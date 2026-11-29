@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 29 Nov 2026 10:27:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:00:07 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -464,6 +464,36 @@
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
     <item>
+      <guid isPermaLink="false">925369947</guid>
+      <g:id>925369947</g:id>
+      <g:title>سکری ضمید کھجور 3 کلو</g:title>
+      <g:description>سکری ضمید کھجور 3 کلو. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/3/p925369947?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/ju77Nb5WTO8kCo9nLGcek1CIkkxAG7P4CaHGWbSe.jpg</g:image_link>
+      <g:availability>out of stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:brand>عریش</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>005001003</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">558057053</guid>
+      <g:id>558057053</g:id>
+      <g:title>سکری ضمید کھجور 6 کلو</g:title>
+      <g:description>سکری ضمید کھجور 6 کلو. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/6/p558057053?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/TU3h1UYOuC550dGjI8jTSPLmqp3hYNxzGomRiWux.jpg</g:image_link>
+      <g:availability>out of stock</g:availability>
+      <g:price>149.00 SAR</g:price>
+      <g:brand>عریش</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>005001006</g:item_group_id>
+      <g:shipping_weight>6.5 kg</g:shipping_weight>
+    </item>
+    <item>
       <guid isPermaLink="false">311732055</guid>
       <g:id>311732055</g:id>
       <g:title>پروپولس پاؤڈر (Propolis یا شہد کی مکھی کا گوند Bee Glue) 15 گرام</g:title>
@@ -849,6 +879,23 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0151007006</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1509229887</guid>
+      <g:id>1509229887</g:id>
+      <g:title>20 کلو قدرتی سدر شہد</g:title>
+      <g:description>20 کلو قدرتی سدر شہد. 20.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/20/p1509229887?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/hsvHMQrnaBkgwtl1L7UfTsbcdNmuhOfHu2WfLP4S.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/GNe7LHX2mGhcexnotM9AjZep0boPV3dQe86ZnAgA.jpg</g:additional_image_link>
+      <g:availability>out of stock</g:availability>
+      <g:price>1900.00 SAR</g:price>
+      <g:sale_price>799.00 SAR</g:sale_price>
+      <g:brand>عریش</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>015007020</g:item_group_id>
+      <g:shipping_weight>20.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">893293328</guid>
@@ -1424,6 +1471,20 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041007003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1797099055</guid>
+      <g:id>1797099055</g:id>
+      <g:title>1 کلو قدرتی سدر شہد</g:title>
+      <g:description>1 کلو قدرتی سدر شہد. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ur/1/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/UwGLX2BxIoQrMgdos0yBqbwfSgrmmICH8SgRseuS.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>98.99 SAR</g:price>
+      <g:brand>عریش</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1339577181</guid>
