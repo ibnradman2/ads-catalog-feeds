@@ -167,6 +167,16 @@ def save_cache(cache, lang="en"):
     os.replace(tmp, path)
 
 
+def merge_save(cache, store, before, lang="en"):
+    """يحفظ ما جلبته الدفعة وحده (ما تغيّر عن before) فوق نسخة القرص الحالية، ويعيد النسخة المدموجة.
+    الحفظ الكامل كان يمسح تعديلًا يدويًّا للكاش جرى أثناء الجلب (P-1623، 2026-11-29)."""
+    got = {p: e for p, e in cache.get(store, {}).items() if before.get(p) != e}
+    disk = load_cache(lang)
+    disk.setdefault(store, {}).update(got)
+    save_cache(disk, lang)
+    return disk
+
+
 def parse_page(text):
     """يعيد (العنوان، وصف HTML) من صفحة المنتج الإنجليزية."""
     title = ""
@@ -273,9 +283,16 @@ def _arabic_share(text):
     return (len(AR.findall(text or "")) / len(letters)) if letters else 0.0
 
 
+URDU_ONLY = re.compile("[کگںھہۃیےٹڈڑ]")
+
+
 def _same_text(a, b):
     """الأردية تكتب بالحرف العربي، فنص صفحة /ur الذي يطابق العربي (أو يكاد) لم يُترجم بعد (2026-10-06)."""
     import difflib
+    # حروف خاصة بالأردية (ی ک گ ہ ے ں ٹ ڈ ڑ ھ ۃ) لا تكتبها عناوين سلة العربية. وجودها يعني أن المحرر كتب
+    # الأردية، فالأسماء المنقولة صوتًا (مانوکا، جنسنگ، اکلیل الجبل) ترجمة لا نص عربي (P-1622، 2026-11-29)
+    if URDU_ONLY.search(a or "") and not URDU_ONLY.search(b or ""):
+        return False
     return difflib.SequenceMatcher(None, " ".join((a or "").split()), " ".join((b or "").split())).ratio() >= 0.6
 
 
@@ -403,8 +420,9 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
     items = root.findall(".//item")
     ids = [(it.findtext(G + "id") or "").strip() for it in items]
     ar_t = {pid: (it.findtext(G + "title") or it.findtext("title") or "").strip() for it, pid in zip(items, ids)}
+    before = dict(cache.get(store, {}))
     fetched, stop = refresh(store, [i for i in ids if i], cache, lang, budget, ar_t)
-    save_cache(cache, lang)
+    cache = merge_save(cache, store, before, lang)
     sc = cache.get(store, {})
     parent = {c: p for p in root.iter() for c in p}
     excluded, kept, untranslated = [], 0, set()
