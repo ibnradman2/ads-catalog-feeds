@@ -319,15 +319,71 @@ TITLE_PROMO = [re.compile(p, re.I) for p in (
     r"^[^:]{0,40}\boffers?\s*:\s*", r"\s+offers?\b(?=\s*,)", r"^(?:an?\s+)?offer\s+(?:of\s+)?")]
 
 
-def clean_title(title):
-    """العنوان بلا عبارات ترويجية؛ يعود العنوان كما هو إن صار أقصر من 10 أحرف."""
+# العبارات نفسها في باقي لغات الملفات (المفتاح رمز سلة في الرابط). كان التنظيف للإنجليزية وحدها،
+# فبقي «توصيل مجاني» ونسبة الخصم في 39 عنوانًا هنديًّا (2026-11-29) وفي عناوين اللغات الأخرى.
+# في كل لغة: الشحن المجاني، ونسبة الخصم، والتقسيط والدفع عند الاستلام، وبادئة «عرض:» بكلمتين قبلها أو أقل
+# (البادئة الأطول تبقى لأنها اسم المنتج نفسه)، ومعها حرف العطف الذي قبلها.
+_NUKTA_F = "(?:फ़?|फ़)"          # «फ़» مركّبة أو مفصولة
+_OFFER_HEAD = r"^(?:[^\s:：]+\s+){0,2}"
+TITLE_PROMO_L = {lang: [re.compile(p, re.I) for p in pats] for lang, pats in {
+    "hi": (r"(?:(?:और|तथा)\s+)?(?:मु" + _NUKTA_F + r"्त|" + _NUKTA_F + r"्री|निःशुल्क)\s+(?:होम\s+)?(?:डिलीवरी|डिलिवरी|शिपिंग)(?:\s+के\s+साथ)?",
+           r"(?:(?:और|तथा)\s+)?(?:\d+(?:\.\d+)?\s*%\s*(?:की\s+)?छूट(?:\s+(?:पर|के\s+साथ))?|छूट\s+(?:पर|के\s+साथ))",
+           r"(?:(?:और|तथा)\s+)?(?:(?:क़?|क़)िस्तों\s+में\s+भुगतान(?:\s+की\s+सुविधा)?|(?:डिलीवरी|प्राप्ति)\s+पर\s+भुगतान|कैश\s+ऑन\s+डिलीवरी)",
+           _OFFER_HEAD + r"ऑ" + _NUKTA_F + r"(?:र|र्स)\s*:\s*"),
+    "tl": (r"(?:\bat\s+)?\bLibreng\s+(?:Pagpapadala|Padala|Delivery|Shipping|Paghahatid)\b",
+           r"(?:\bmay\s+)?\b\d+(?:\.\d+)?\s*%\s*(?:na\s+)?(?:Diskwento|Bawas|Off)\b",
+           r"(?:\bat\s+)?\b(?:Hulugan|Bayad\s+sa\s+Pagdating)\b",
+           _OFFER_HEAD + r"Alok\s*:\s*"),
+    "ind": (r"(?:\b(?:dengan|dan)\s+)?\b(?:Gratis\s+(?:Ongkir|Ongkos\s+Kirim|Pengiriman)|(?:Pengiriman|Ongkos\s+Kirim)\s+Gratis|Free\s+Ongkir)\b",
+            r"(?:\bdengan\s+)?(?:\b(?:Diskon|Potongan)\s+\d+(?:[.,]\d+)?\s*%|\b\d+(?:[.,]\d+)?\s*%\s*(?:Diskon|Off)\b)",
+            r"(?:\b(?:dan|dengan)\s+)?\b(?:Bisa\s+)?(?:Cicilan|Cicil|Bayar\s+di\s+Tempat)\b",
+            _OFFER_HEAD + r"(?:Penawaran|Promo)\s*:\s*"),
+    "fr": (r"(?:\b(?:et|avec)\s+)?\blivraison\s+(?:gratuite|offerte)\b",
+           r"(?:\bavec\s+)?\b(?:\d+(?:[.,]\d+)?\s*(?:%|pour\s+cent)\s*de\s+(?:remise|réduction)|(?:remise|réduction)\s+de\s+\d+(?:[.,]\d+)?\s*(?:%|pour\s+cent))",
+           r"(?:\bet\s+)?\bpaiement\s+(?:échelonné|en\s+plusieurs\s+fois|à\s+la\s+livraison)",
+           _OFFER_HEAD + r"Offres?\s*:\s*"),
+    "tr": (r"(?:\bve\s+)?\b(?:Ücretsiz|Bedava)\s+(?:Kargo|Teslimat)\w*",
+           r"(?:%\s*\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s*%|\d+\s+yüzde)\s*[İIi]ndirim\w*",
+           r"(?:\bve\s+)?\b(?:Taksit\s+[İIi]mk[aâ]n[ıi]|Taksitli\s+[Öö]deme|Kapıda\s+[Öö]deme)",
+           _OFFER_HEAD + r"(?:Kampanya|Fırsat|Teklif)\s*:\s*"),
+    "zh": (r"免费(?:配送|送货|运送|快递|邮寄)|包邮|免运费",
+           r"立减\s*(?:\d+(?:\.\d+)?\s*%|百分之[零一二三四五六七八九十百]+)|\d+(?:\.\d+)?\s*%\s*(?:折扣|优惠)",
+           r"分期付款|货到付款",
+           r"^[^:：\s]{0,8}(?:优惠|特惠|特价)\s*[:：]\s*"),
+    "es": (r"(?:\b(?:y|con)\s+)?\benv[íi]o\s+(?:gratis|gratuito)\b",
+           r"(?:\bcon\s+(?:un\s+)?)?(?:\b\d+(?:[.,]\d+)?\s*%\s*(?:de\s+)?descuento|\bdescuento\s+del?\s+\d+(?:[.,]\d+)?\s*%)",
+           r"(?:\bcon\s+)?(?:\b(?:\d+(?:[.,]\d+)?|[a-záéíóú]+(?:\s+y\s+[a-záéíóú]+)?)\s+por\s+ciento\s+de\s+descuento|\bdescuento\s+del?\s+(?:\d+(?:[.,]\d+)?|[a-záéíóú]+(?:\s+y\s+[a-záéíóú]+)?)\s+por\s+ciento)",
+           r"(?:\by\s+)?\bpago\s+(?:a\s+plazos|en\s+cuotas|contra\s+entrega|al\s+recibir)\b",
+           _OFFER_HEAD + r"Ofertas?\s*:\s*"),
+    "ur": (r"(?:اور\s+)?مفت\s+(?:ہوم\s+)?(?:ڈیلیوری|ڈلیوری|شپنگ|ترسیل)(?:\s+کے\s+ساتھ)?",
+           r"(?:اور\s+)?[\d۰-۹]+(?:\.\d+)?\s*(?:%|فیصد)\s*(?:کی\s+)?(?:رعایت|ڈسکاؤنٹ|چھوٹ)(?:\s+(?:پر|کے\s+ساتھ))?",
+           r"(?:اور\s+)?(?:اقساط|قسطوں)\s*(?:میں\s+ادائیگی\s*)?(?:کی\s+سہولت)?",
+           _OFFER_HEAD + r"آفر\s*:\s*"),
+}.items()}
+TITLE_PROMO_L["id"] = TITLE_PROMO_L["ind"]      # رمز Merchant للإندونيسية
+
+
+def clean_title(title, lang="en"):
+    """العنوان بلا عبارات ترويجية في كل اللغات؛ يعود العنوان كما هو إن صار أقصر من 10 أحرف (4 في الصينية).
+    الإنجليزية بسلوكها الأصلي حرفًا بحرف، وباقي اللغات بعباراتها في TITLE_PROMO_L فوق الإنجليزية."""
     t = title
-    for rx in TITLE_PROMO:
+    for rx in TITLE_PROMO + (TITLE_PROMO_L.get(lang, []) if lang != "en" else []):
         t = rx.sub(" ", t)
-    t = re.sub(r"\(\s*\)", " ", t)
-    t = re.sub(r"\s*\+\s*(?=\+|$)", " ", t)
-    t = re.sub(r"\s+([,)])", r"\1", re.sub(r"\s+", " ", t)).strip(" ,-+:")
-    return t[:1].upper() + t[1:] if len(t) >= 10 else title
+    if lang == "en":
+        t = re.sub(r"\(\s*\)", " ", t)
+        t = re.sub(r"\s*\+\s*(?=\+|$)", " ", t)
+        t = re.sub(r"\s+([,)])", r"\1", re.sub(r"\s+", " ", t)).strip(" ,-+:")
+        return t[:1].upper() + t[1:] if len(t) >= 10 else title
+    if t == title:
+        return title
+    t = re.sub(r"[(（]\s*[)）]|\s*[(（]\s*$", " ", t)                 # قوس فارغ، أو قوس مفتوح في آخر العنوان
+    t = re.sub(r"[,،，、]\s*(?=[,،，、+]|[(（]|$)", " ", t)            # فاصلة بقيت بلا ما بعدها
+    for _ in range(3):
+        t = re.sub(r"\s*\+\s*(?=\+|[,،，、]|[(（]|$)", " ", t)       # «+» بقيت بلا ما بعدها
+    t = re.sub(r"\s+([,،，、)）])", r"\1", re.sub(r"\s+", " ", t)).strip(" ,-+:،，、：")
+    if len(t) < (4 if lang == "zh" else 10):       # العنوان الصيني قصير بطبعه
+        return title
+    return ("İ" + t[1:] if lang == "tr" and t[:1] == "i" else t[:1].upper() + t[1:])
 
 
 def _script_ok(lang_script, text):
@@ -387,8 +443,9 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
             excluded.append((pid, why))
             parent[it].remove(it)
             continue
-        if lang == "en":
-            title = clean_title(title)
+        title = clean_title(title, lang)          # كل اللغات، لا الإنجليزية وحدها (2026-11-29)
+        if lang != "en":
+            desc = title
         for tag, value in (("title", title[:150]), ("description", desc[:4900])):
             el = it.find(G + tag)
             if el is None:
