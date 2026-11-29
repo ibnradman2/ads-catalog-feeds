@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 29 Nov 2026 04:07:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:27:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2047975632</g:id>
+      <g:title>12 Kilo Doğal Çiçek Balı</g:title>
+      <g:description>12 Kilo Doğal Çiçek Balı. 12.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/12-kilo-do-al-i-ek-bal/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1256707703</g:id>
       <g:title>Macar Beyaz Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye</g:title>
@@ -301,12 +307,6 @@
       <g:title>6 Kilo Çörek Otu Balı</g:title>
       <g:description>6 Kilo Çörek Otu Balı. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/6-kilo-rek-otu-bal/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>2047975632</g:id>
-      <g:title>12 Kilo Doğal Çiçek Balı</g:title>
-      <g:description>12 Kilo Doğal Çiçek Balı. 12.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/12-kilo-do-al-i-ek-bal/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>277670775</g:id>
