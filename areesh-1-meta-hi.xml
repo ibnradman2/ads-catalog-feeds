@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 29 Nov 2026 10:27:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:13:29 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>311501392</g:id>
+      <g:title>8 किलो प्राकृतिक फूलों का शहद</g:title>
+      <g:description>8 किलो प्राकृतिक फूलों का शहद. 8.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/8/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3 किलो प्राकृतिक सिदर शहद</g:title>
+      <g:description>3 किलो प्राकृतिक सिदर शहद. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>2047975632</g:id>
       <g:title>12 किलो प्राकृतिक फूलों का शहद</g:title>
@@ -79,12 +91,6 @@
       <g:title>आसीमी शाही सिद्र शहद 1 किलो</g:title>
       <g:description>आसीमी शाही सिद्र शहद 1 किलो. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/hi/1/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>311501392</g:id>
-      <g:title>8 किलो प्राकृतिक फूलों का शहद</g:title>
-      <g:description>8 किलो प्राकृतिक फूलों का शहद. 8.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/8/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>427525089</g:id>
@@ -277,12 +283,6 @@
       <g:title>12 जार प्राकृतिक सिद्र शहद</g:title>
       <g:description>12 जार प्राकृतिक सिद्र शहद. 3.0 kg.</g:description>
       <g:link>https://areesh.sa/hi/12/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>146284993</g:id>
-      <g:title>3 किलो प्राकृतिक सिदर शहद</g:title>
-      <g:description>3 किलो प्राकृतिक सिदर शहद. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>717865418</g:id>
