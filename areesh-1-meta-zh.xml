@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 11:39:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:01:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>827374682</g:id>
+      <g:title>6公斤黑种草蜜</g:title>
+      <g:description>6公斤黑种草蜜. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/6/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>717865418</g:id>
+      <g:title>礼盒 8罐天然西德尔蜂蜜</g:title>
+      <g:description>礼盒 8罐天然西德尔蜂蜜. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/8/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>190273304</g:id>
       <g:title>天然西德尔蜂蜜 2公斤 + 天然百花蜜 2公斤 + 欧洲黑森林蜂蜜 2公斤</g:title>
@@ -291,12 +303,6 @@
       <g:link>https://areesh.sa/zh/1/p587159425?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>717865418</g:id>
-      <g:title>礼盒 8罐天然西德尔蜂蜜</g:title>
-      <g:description>礼盒 8罐天然西德尔蜂蜜. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/8/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>893293328</g:id>
       <g:title>4罐黑种草蜂蜜</g:title>
       <g:description>4罐黑种草蜂蜜. 2.0 kg.</g:description>
@@ -307,12 +313,6 @@
       <g:title>5公斤黑种草蜂蜜</g:title>
       <g:description>5公斤黑种草蜂蜜. 5.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/5/p381216167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>827374682</g:id>
-      <g:title>6公斤黑种草蜜</g:title>
-      <g:description>6公斤黑种草蜜. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/6/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>277670775</g:id>

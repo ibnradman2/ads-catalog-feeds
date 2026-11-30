@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 11:39:48 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:00:35 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1376557630</g:id>
+      <g:title>Offre Bombe : 3 pots de miel aux noix</g:title>
+      <g:description>Offre Bombe : 3 pots de miel aux noix. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/offre-bombe-3-pots-de-miel-aux-noix/p1376557630?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>2138516999</g:id>
+      <g:title>Bidon de 3 kg de miel à la nigelle + graines de nigelle offertes</g:title>
+      <g:description>Bidon de 3 kg de miel à la nigelle + graines de nigelle offertes. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/bidon-de-3-kg-de-miel-la-nigelle-graines-de-nigelle-offertes/p2138516999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1941051716</g:id>
+      <g:title>Rayon de miel de fleurs sauvages du pays, 1 kg</g:title>
+      <g:description>Rayon de miel de fleurs sauvages du pays, 1 kg. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/rayon-de-miel-de-fleurs-sauvages-du-pays-1-kg/p1941051716?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>991857534</g:id>
+      <g:title>3 pots de miel de forêt noire espagnol 500 g</g:title>
+      <g:description>3 pots de miel de forêt noire espagnol 500 g. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/3-pots-de-miel-de-for-t-noire-espagnol-500-g/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1191377337</g:id>
       <g:title>Miel de Sidr royal Asimi, bidon de 10 kg, prix de gros</g:title>
@@ -1075,30 +1099,6 @@
       <g:title>Pollen d'abeille (grains de pollen) – 3 sachets × 500 g</g:title>
       <g:description>Pollen d'abeille (grains de pollen) – 3 sachets × 500 g. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/pollen-d-abeille-grains-de-pollen-3-sachets-500-g/p1245825048?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1376557630</g:id>
-      <g:title>Offre Bombe : 3 pots de miel aux noix</g:title>
-      <g:description>Offre Bombe : 3 pots de miel aux noix. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/offre-bombe-3-pots-de-miel-aux-noix/p1376557630?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>991857534</g:id>
-      <g:title>3 pots de miel de forêt noire espagnol 500 g</g:title>
-      <g:description>3 pots de miel de forêt noire espagnol 500 g. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/3-pots-de-miel-de-for-t-noire-espagnol-500-g/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>2138516999</g:id>
-      <g:title>Bidon de 3 kg de miel à la nigelle + graines de nigelle offertes</g:title>
-      <g:description>Bidon de 3 kg de miel à la nigelle + graines de nigelle offertes. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/bidon-de-3-kg-de-miel-la-nigelle-graines-de-nigelle-offertes/p2138516999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1941051716</g:id>
-      <g:title>Rayon de miel de fleurs sauvages du pays, 1 kg</g:title>
-      <g:description>Rayon de miel de fleurs sauvages du pays, 1 kg. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/rayon-de-miel-de-fleurs-sauvages-du-pays-1-kg/p1941051716?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>501836455</g:id>

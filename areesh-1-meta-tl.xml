@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 11:39:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:01:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>827374682</g:id>
+      <g:title>6 Kilo Pulot ng Habbat al-Barakah</g:title>
+      <g:description>6 Kilo Pulot ng Habbat al-Barakah. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/6-kilo-pulot-ng-habbat-al-barakah/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>717865418</g:id>
+      <g:title>Gift Box: 8 Garapon ng Natural na Sidr Honey</g:title>
+      <g:description>Gift Box: 8 Garapon ng Natural na Sidr Honey. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/gift-box-8-garapon-ng-natural-na-sidr-honey/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>190273304</g:id>
       <g:title>2 Kilong Natural na Pulot ng Sidr + 2 Kilong Natural na Pulot ng Bulaklak + 2 Kilong Pulot ng European Black Forest</g:title>
@@ -291,12 +303,6 @@
       <g:link>https://areesh.sa/tl/samra-may-tinik-na-pulot-sa-honeycomb-1-kilo/p587159425?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>717865418</g:id>
-      <g:title>Gift Box: 8 Garapon ng Natural na Sidr Honey</g:title>
-      <g:description>Gift Box: 8 Garapon ng Natural na Sidr Honey. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/gift-box-8-garapon-ng-natural-na-sidr-honey/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>893293328</g:id>
       <g:title>4 na Garapon ng Black Seed Honey</g:title>
       <g:description>4 na Garapon ng Black Seed Honey. 2.0 kg.</g:description>
@@ -307,12 +313,6 @@
       <g:title>5 kg Pulot ng Itim na Buto</g:title>
       <g:description>5 kg Pulot ng Itim na Buto. 5.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/5-kg-pulot-ng-itim-na-buto/p381216167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>827374682</g:id>
-      <g:title>6 Kilo Pulot ng Habbat al-Barakah</g:title>
-      <g:description>6 Kilo Pulot ng Habbat al-Barakah. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/6-kilo-pulot-ng-habbat-al-barakah/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>277670775</g:id>
