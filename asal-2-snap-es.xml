@@ -4,10 +4,630 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 29 Nov 2026 18:25:11 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 22:00:12 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">405294933</guid>
+      <g:id>405294933</g:id>
+      <g:title>Panal de miel de sidr de montaña, 500 g</g:title>
+      <g:description>Panal de miel de sidr de montaña, 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/panal-de-miel-de-sidr-de-monta-a-500-g/p405294933?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/gGYF1rijy0IYCXaiArZBnegSA5nD1oooI2WjMLYt.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>220.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>003-10015001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">162134594</guid>
+      <g:id>162134594</g:id>
+      <g:title>Miel de qatad, 500 g</g:title>
+      <g:description>Miel de qatad, 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-qatad-500-g/p162134594?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/80c175ee-7405-421c-86e4-4ae9caf1116b-500x500-JKK4lgecrKodTq7uXH8yRHfpx32EFuov2XuWBy4i.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>220.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>01088502</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">519107408</guid>
+      <g:id>519107408</g:id>
+      <g:title>Miel de flores silvestres del sur o de Hadramaut 1 kg</g:title>
+      <g:description>Miel de flores silvestres del sur o de Hadramaut 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-1-kg/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Bn4ZoVfmkcKuj0nMiGcizQEj9fofZzQWI9jSngie.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>229.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021002003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1994787951</guid>
+      <g:id>1994787951</g:id>
+      <g:title>Miel de talh premium 500 g</g:title>
+      <g:description>Miel de talh premium 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-talh-premium-500-g/p1994787951?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/X7L4ffJ4EejkFLZ2MROYGFuB1q95R43eQgYwH4IU.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>229.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1506173115</guid>
+      <g:id>1506173115</g:id>
+      <g:title>Miel de castaño Abu Farwa (castaño) 1 kg</g:title>
+      <g:description>Miel de castaño Abu Farwa (castaño) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-casta-o-abu-farwa-casta-o-1-kg/p1506173115?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LzLnxi0oexT1VPDm7pvzBEaoU5OW5OA3cBv3VqbS.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/K9WvVs8JyIA6YHdv6RQ452JVMbiMxFrB5E2Zgagu.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>210.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041027003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1298329746</guid>
+      <g:id>1298329746</g:id>
+      <g:title>Miel de Sidr Peshawari pakistaní, 2 kg</g:title>
+      <g:description>Miel de Sidr Peshawari pakistaní, 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-peshawari-pakistan-2-kg/p1298329746?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/iLarCm6xDO6kloFpBmnF4EvPZJYu1VJCoVGg99uY.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>229.00 SAR</g:price>
+      <g:sale_price>206.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1125352869</guid>
+      <g:id>1125352869</g:id>
+      <g:title>Miel de flor de trébol 2 kg</g:title>
+      <g:description>Miel de flor de trébol 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-flor-de-tr-bol-2-kg/p1125352869?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/GfW3qSXGGFDQBVxfooRAraXqAnj9TcQqhgUoLUkR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>229.00 SAR</g:price>
+      <g:sale_price>206.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041003004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">501836455</guid>
+      <g:id>501836455</g:id>
+      <g:title>Polen de Abeja 1 kg</g:title>
+      <g:description>Polen de Abeja 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/polen-de-abeja-1-kg/p501836455?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7rUruUjMjkGqgWBirn0qLINcb8QGfInckhSFeXPi.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>200.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061007003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1376557630</guid>
+      <g:id>1376557630</g:id>
+      <g:title>Oferta Bomba: 3 frascos de miel con frutos secos</g:title>
+      <g:description>Oferta Bomba: 3 frascos de miel con frutos secos. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/oferta-bomba-3-frascos-de-miel-con-frutos-secos/p1376557630?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/QHIERl2qcONQ9h22yi2CQ09aQmbdCPnwsKy1jg8G.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/T8HP6vSJmUCqDs63WWtXW0MaRFumDWSvfYClLn1t.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>320.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0304010703</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2138516999</guid>
+      <g:id>2138516999</g:id>
+      <g:title>Garrafón de 3 kg de miel de comino negro + granos de comino negro de regalo</g:title>
+      <g:description>Garrafón de 3 kg de miel de comino negro + granos de comino negro de regalo. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/garraf-n-de-3-kg-de-miel-de-comino-negro-granos-de-comino-negro-de-regalo/p2138516999?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/dr381b2x7swCfEUSpUpJRj7q5jlGy7LtUaPNiAIN.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>450.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410040101</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1941051716</guid>
+      <g:id>1941051716</g:id>
+      <g:title>Panal de cera de flores silvestres del país, 1 kg</g:title>
+      <g:description>Panal de cera de flores silvestres del país, 1 kg. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/panal-de-cera-de-flores-silvestres-del-pa-s-1-kg/p1941051716?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/srpwU7E0y0BzFtxUeBGuUc2lmzRZKzhESXd5SOjQ.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>400.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">991857534</guid>
+      <g:id>991857534</g:id>
+      <g:title>3 envases de miel de bosque negro española de 500 g</g:title>
+      <g:description>3 envases de miel de bosque negro española de 500 g. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/3-envases-de-miel-de-bosque-negro-espa-ola-de-500-g/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/DDlYjWI0vOWq4KUA8hBUGmP6m2EJsxg0Ftq6rjLA.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>317.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>2020202003</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1191377337</guid>
+      <g:id>1191377337</g:id>
+      <g:title>Miel de Sidr real Usaimi yemení 10 kg, garrafa a precio de mayorista</g:title>
+      <g:description>Miel de Sidr real Usaimi yemení 10 kg, garrafa a precio de mayorista. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-usaimi-yemen-10-kg-garrafa-a-precio-de-mayorista/p1191377337?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>6883.00 SAR</g:price>
+      <g:sale_price>4818.01 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024007</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">706847623</guid>
+      <g:id>706847623</g:id>
+      <g:title>Miel de Sidr real Usaimi yemení 250 g</g:title>
+      <g:description>Miel de Sidr real Usaimi yemení 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-usaimi-yemen-250-g/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1965415096</guid>
+      <g:id>1965415096</g:id>
+      <g:title>Miel de Sidr real en panal 500 g de las montañas de Asir</g:title>
+      <g:description>Miel de Sidr real en panal 500 g de las montañas de Asir. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-en-panal-500-g-de-las-monta-as-de-asir/p1965415096?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>344.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024008</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">284318205</guid>
+      <g:id>284318205</g:id>
+      <g:title>Miel de Manuka de Nueva Zelanda Honey Bros Premium Manuka Honey UMF+10, MGO 300+, 250 g</g:title>
+      <g:description>Miel de Manuka de Nueva Zelanda Honey Bros Premium Manuka Honey UMF+10, MGO 300+, 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-manuka-de-nueva-zelanda-honey-bros-premium-manuka-honey-umf-10-mgo-300-2/p284318205?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Clo7Vy6BmhhkLThXIsczmk5NhGSBBwBjYAVTAtWg.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/EhLlSjPu88PVWH1ZlD6cxw2BZOWMfrTMEowvI9MY.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/f1Mwux8l0fy1vxV1WVDOB9W5BcB5M6wySx6eT8XP.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/799oKNLYy49K7uZBuxFQLItxEtcXfvrEQxvb3qZP.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/iqo36b5KcwY4ll2SgzwLf9Y3HiEaPNVSQxZ0Espx.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>220.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041047001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1060367261</guid>
+      <g:id>1060367261</g:id>
+      <g:title>Dátiles Ajwa premium de Al Aliyah, Medina (3) kg</g:title>
+      <g:description>Dátiles Ajwa premium de Al Aliyah, Medina (3) kg. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/d-tiles-ajwa-premium-de-al-aliyah-medina-3-kg/p1060367261?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>255.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020003</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">406422116</guid>
+      <g:id>406422116</g:id>
+      <g:title>Almendra yemení, 500 g</g:title>
+      <g:description>Almendra yemení, 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/almendra-yemen-500-g/p406422116?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/SqPnLx0sGRRgEpRuE13asNdBE9yZVdnqG5tutG5S.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>185.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0081003001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1212649180</guid>
+      <g:id>1212649180</g:id>
+      <g:title>Miel de anís 1 kg</g:title>
+      <g:description>Miel de anís 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-an-s-1-kg/p1212649180?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/TJJiNF8dJhJ7JJDvs2tScM2tbgbnWf2wf9q7fVI0.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>180.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1725149288</guid>
+      <g:id>1725149288</g:id>
+      <g:title>Miel de mejorana 1 kg</g:title>
+      <g:description>Miel de mejorana 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-mejorana-1-kg/p1725149288?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/YyiUGTjIChleaWrXXZfw9C92W7jjg0XL144PAZaG.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>180.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041018003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1030292422</guid>
+      <g:id>1030292422</g:id>
+      <g:title>Medio kilo de miel de Sidr de Cachemira + medio kilo de miel de comino negro + 2 envases de miel con jengibre, limón y cúrcuma (470 g) + granos de com</g:title>
+      <g:description>Medio kilo de miel de Sidr de Cachemira + medio kilo de miel de comino negro + 2 envases de miel con jengibre, limón y cúrcuma (470 g) + granos de comino negro. 2.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/medio-kilo-de-miel-de-sidr-de-cachemira-medio-kilo-de-miel-de-comino-negro-2-env/p1030292422?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>226.00 SAR</g:price>
+      <g:sale_price>174.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101019</g:item_group_id>
+      <g:shipping_weight>2.44 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1152618316</guid>
+      <g:id>1152618316</g:id>
+      <g:title>Miel de Samar premium 500 g</g:title>
+      <g:description>Miel de Samar premium 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-samar-premium-500-g/p1152618316?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/clrNlh5pc0i2wHG1QBnmISONJ4qvzySo7kTEgpmc.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021091002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1884272643</guid>
+      <g:id>1884272643</g:id>
+      <g:title>Miel de acacia 1 kg</g:title>
+      <g:description>Miel de acacia 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-acacia-1-kg/p1884272643?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/pywxZOgZEh5PwNbRvjERBKexiamgBhsHUxELH6jD.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>180.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041035003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">768106172</guid>
+      <g:id>768106172</g:id>
+      <g:title>Miel en panal de Sidr real 7 kg</g:title>
+      <g:description>Miel en panal de Sidr real 7 kg. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-en-panal-de-sidr-real-7-kg/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/6RSkUUMgTVRJeGlU3pmb6PUpWIsa1V615yBxoUgS.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/1DePzNStmErgm8tnYuF0lSqScWGesDDZnIoCj0L2.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>4818.01 SAR</g:price>
+      <g:sale_price>4015.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024012</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">312187437</guid>
+      <g:id>312187437</g:id>
+      <g:title>Miel de sidr de montaña de Peshawar, 3 kg</g:title>
+      <g:description>Miel de sidr de montaña de Peshawar, 3 kg. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-monta-a-de-peshawar-3-kg/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/sRJTzaa4EjEQzqM6yuway5ehw6iImIqy62euF0KI.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>345.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101059</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1059074726</guid>
+      <g:id>1059074726</g:id>
+      <g:title>Miel de Athel (Al Sal), 500 gramos</g:title>
+      <g:description>Miel de Athel (Al Sal), 500 gramos. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-athel-al-sal-500-gramos/p1059074726?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VncitdKlT1bI6j8YM6MRzdl3t4NVFOoi7KZllVoW.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>165.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021003002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">327789971</guid>
+      <g:id>327789971</g:id>
+      <g:title>Dátiles Ajwa premium de Al Aliyah, Medina (2) kg</g:title>
+      <g:description>Dátiles Ajwa premium de Al Aliyah, Medina (2) kg. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/d-tiles-ajwa-premium-de-al-aliyah-medina-2-kg/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/sbuuqMxqmcKJFUalupUPekYQTXqjyfwGWmne9GMD.jpeg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/a1i3Ia0h4mMG01ztJrJUluaW0jMHAYeEusETNMLW.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rJDjtgwV8B5EJT64ENTB4a6duhUn9RKWorURcINe.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>170.00 SAR</g:price>
+      <g:sale_price>150.01 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020002</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1051366582</guid>
+      <g:id>1051366582</g:id>
+      <g:title>Miel de Sidr de Cachemira 2 kg</g:title>
+      <g:description>Miel de Sidr de Cachemira 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-2-kg/p1051366582?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/FpaSj6aHM5rxXVDOB0snWB06ZwpUJAM3PT6ikcjE.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>170.00 SAR</g:price>
+      <g:sale_price>153.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041006004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1679623271</guid>
+      <g:id>1679623271</g:id>
+      <g:title>Pasas rojas de Yemen 1 kg</g:title>
+      <g:description>Pasas rojas de Yemen 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/pasas-rojas-de-yemen-1-kg/p1679623271?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/x5pkmwIrF0SHKVpDI42XrAsjyYlrEb4m1o7addlN.jpeg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>008100101</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1829509087</guid>
+      <g:id>1829509087</g:id>
+      <g:title>3 Frascos de Miel de Sidr Natural</g:title>
+      <g:description>3 Frascos de Miel de Sidr Natural. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/3-frascos-de-miel-de-sidr-natural/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>149.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">200318229</guid>
+      <g:id>200318229</g:id>
+      <g:title>Cucharas de miel de sidr natural envasadas, 50 unidades</g:title>
+      <g:description>Cucharas de miel de sidr natural envasadas, 50 unidades. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/cucharas-de-miel-de-sidr-natural-envasadas-50-unidades/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/e133kv25skuJbgd54mkYGaAEGCqrxVleZxBd13VY.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>250.00 SAR</g:price>
+      <g:sale_price>196.01 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041036002</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">423197268</guid>
+      <g:id>423197268</g:id>
+      <g:title>Mezcla Real de Al Jabal con sidr natural, 250 g</g:title>
+      <g:description>Mezcla Real de Al Jabal con sidr natural, 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/mezcla-real-de-al-jabal-con-sidr-natural-250-g/p423197268?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/PQojDTgeWAC7vhpWO41tYMhEm673Vfg2LIwiPRdU.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>149.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">685341090</guid>
+      <g:id>685341090</g:id>
+      <g:title>2 panales de miel de flores silvestres locales</g:title>
+      <g:description>2 panales de miel de flores silvestres locales. 1.4 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/2-panales-de-miel-de-flores-silvestres-locales/p685341090?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fjGg6ewSz0r5tbUs5O6SDPdywbT5nr9qZ0CNYQgW.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>574.00 SAR</g:price>
+      <g:sale_price>392.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101041</g:item_group_id>
+      <g:shipping_weight>1.4 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">375800244</guid>
+      <g:id>375800244</g:id>
+      <g:title>Miel de sidr de Cachemira, 500 g, con comino negro y panal de flores</g:title>
+      <g:description>Miel de sidr de Cachemira, 500 g, con comino negro y panal de flores. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-500-g-con-comino-negro-y-panal-de-flores/p375800244?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/h1vADNewK9R0k2seWnCkyJgjHQKdcprKg84x8P6v.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>199.00 SAR</g:price>
+      <g:sale_price>148.99 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101058</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1531426089</guid>
+      <g:id>1531426089</g:id>
+      <g:title>Miel de Manuka de Nueva Zelanda Honey Bros Premium UMF+5, MGO 100+, 250 g</g:title>
+      <g:description>Miel de Manuka de Nueva Zelanda Honey Bros Premium UMF+5, MGO 100+, 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-manuka-de-nueva-zelanda-honey-bros-premium-umf-5-mgo-100-250-g/p1531426089?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/8fa4f373-18f4-42bb-95bb-ace5618b3d79-821.09375x1000-HKNRTuER17F1CR0DiWCun5cnPxl3Y8RadyXQND5C.jpg</g:additional_image_link><g:additional_image_link>https://cdn.salla.sa/mgEBE/08c7d087-3799-4563-87a0-2b0772a3f25e-821.09375x1000-xzC2VB9MGY53z3XpPOI01qTdrhCLVOV5zBAP5dyo.jpg</g:additional_image_link><g:additional_image_link>https://cdn.salla.sa/mgEBE/1773b67c-221d-4f64-a0ce-a5f548c63dca-992.73255813953x1000-BHsoxKjpTIyOuUjkjlEcmUTXOVEiZSC2V3RFpFfs.png</g:additional_image_link><g:availability>in stock</g:availability>
+      <g:price>150.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1045</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1862684535</guid>
+      <g:id>1862684535</g:id>
+      <g:title>Miel blanca húngara Mardisia, 2 frascos de 500 g</g:title>
+      <g:description>Miel blanca húngara Mardisia, 2 frascos de 500 g. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-blanca-h-ngara-mardisia-2-frascos-de-500-g/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>346.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1013002</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1267460776</guid>
+      <g:id>1267460776</g:id>
+      <g:title>Miel de comino negro 1 kg</g:title>
+      <g:description>Miel de comino negro 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-comino-negro-1-kg/p1267460776?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/HRwoRSsapbjUbuXe6HMXYQaYeSpmKsUQPQHSW8QV.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>145.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041004003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">54884563</guid>
+      <g:id>54884563</g:id>
+      <g:title>Polen de Abeja 500 g</g:title>
+      <g:description>Polen de Abeja 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/polen-de-abeja-500-g/p54884563?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/leWoYbMgfTqBGa5eeMsSVtvRX3spPjuzkcFzwBxn.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/us4hMgGXikh3PuHoAGXvPD97dzyFqQ6v797s9vxR.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>140.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061007002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1429478431</guid>
+      <g:id>1429478431</g:id>
+      <g:title>Ghee de oveja tradicional 680 g</g:title>
+      <g:description>Ghee de oveja tradicional 680 g. 1.18 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/ghee-de-oveja-tradicional-680-g/p1429478431?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LaAiZVx0kFiB8BXJtkmSVVhJhdN0iQirX7nr1Z3S.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>148.06 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091001</g:item_group_id>
+      <g:shipping_weight>1.18 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1303334119</guid>
       <g:id>1303334119</g:id>
@@ -131,23 +751,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>00910002</g:item_group_id>
       <g:shipping_weight>1.18 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">768106172</guid>
-      <g:id>768106172</g:id>
-      <g:title>Miel en panal de Sidr real 7 kg</g:title>
-      <g:description>Miel en panal de Sidr real 7 kg. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-en-panal-de-sidr-real-7-kg/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/6RSkUUMgTVRJeGlU3pmb6PUpWIsa1V615yBxoUgS.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/1DePzNStmErgm8tnYuF0lSqScWGesDDZnIoCj0L2.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>4818.01 SAR</g:price>
-      <g:sale_price>4015.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024012</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1372377871</guid>
@@ -456,22 +1059,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061007001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">685341090</guid>
-      <g:id>685341090</g:id>
-      <g:title>2 panales de miel de flores silvestres locales</g:title>
-      <g:description>2 panales de miel de flores silvestres locales. 1.4 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/2-panales-de-miel-de-flores-silvestres-locales/p685341090?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fjGg6ewSz0r5tbUs5O6SDPdywbT5nr9qZ0CNYQgW.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>574.00 SAR</g:price>
-      <g:sale_price>392.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101041</g:item_group_id>
-      <g:shipping_weight>1.4 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">275181506</guid>
@@ -962,7 +1549,7 @@
       <g:additional_image_link>https://cdn.salla.sa/mgEBE/yUTqEw9DfHFrj6iGypjq8UH1iUsZ7MPtIvceG7cH.jpg</g:additional_image_link>
       <g:additional_image_link>https://cdn.salla.sa/mgEBE/TmQEYx6WkuENj92VuSDNfWK2SlWG4TybPDfC28As.jpg</g:additional_image_link>
       <g:additional_image_link>https://cdn.salla.sa/mgEBE/Xq5LqyqYh4Uxf7bUzYSWLA3E66Mqth3l0uqBM6qg.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/jjGBpDxED1OXmV2EJVaOSzxZRQTZuF8tLNOuYkMV.jpg</g:additional_image_link><g:additional_image_link>https://cdn.salla.sa/mgEBE/ZhutNwOBEzk5UJYuE2jOk0OZb3hjdW1d7ojNiQus.jpg</g:additional_image_link><g:availability>in stock</g:availability>
       <g:price>6883.00 SAR</g:price>
       <g:sale_price>5162.01 SAR</g:sale_price>
       <g:brand>Asal Aljebal</g:brand>
@@ -1418,24 +2005,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041010006</g:item_group_id>
       <g:shipping_weight>7.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1862684535</guid>
-      <g:id>1862684535</g:id>
-      <g:title>Miel blanca húngara Mardisia, 2 frascos de 500 g</g:title>
-      <g:description>Miel blanca húngara Mardisia, 2 frascos de 500 g. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-blanca-h-ngara-mardisia-2-frascos-de-500-g/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>346.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1013002</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1528377487</guid>
@@ -2172,22 +2741,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">312187437</guid>
-      <g:id>312187437</g:id>
-      <g:title>Miel de sidr de montaña de Peshawar, 3 kg</g:title>
-      <g:description>Miel de sidr de montaña de Peshawar, 3 kg. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-monta-a-de-peshawar-3-kg/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/sRJTzaa4EjEQzqM6yuway5ehw6iImIqy62euF0KI.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>345.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101059</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">216808863</guid>
       <g:id>216808863</g:id>
       <g:title>Miel de Nigella (comino negro) 5 kg</g:title>
@@ -2202,22 +2755,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0140101036</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">200318229</guid>
-      <g:id>200318229</g:id>
-      <g:title>Cucharas de miel de sidr natural envasadas, 50 unidades</g:title>
-      <g:description>Cucharas de miel de sidr natural envasadas, 50 unidades. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/cucharas-de-miel-de-sidr-natural-envasadas-50-unidades/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/e133kv25skuJbgd54mkYGaAEGCqrxVleZxBd13VY.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>250.00 SAR</g:price>
-      <g:sale_price>196.01 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041036002</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1726967627</guid>
@@ -2357,22 +2894,6 @@
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1965415096</guid>
-      <g:id>1965415096</g:id>
-      <g:title>Miel de Sidr real en panal 500 g de las montañas de Asir</g:title>
-      <g:description>Miel de Sidr real en panal 500 g de las montañas de Asir. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-en-panal-500-g-de-las-monta-as-de-asir/p1965415096?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>344.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024008</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1961576516</guid>
       <g:id>1961576516</g:id>
       <g:title>3 Frascos de Miel de Manuka de Nueva Zelanda UMF+10, MGO 300+, 250 g</g:title>
@@ -2504,294 +3025,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">54884563</guid>
-      <g:id>54884563</g:id>
-      <g:title>Polen de Abeja 500 g</g:title>
-      <g:description>Polen de Abeja 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/polen-de-abeja-500-g/p54884563?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/leWoYbMgfTqBGa5eeMsSVtvRX3spPjuzkcFzwBxn.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/us4hMgGXikh3PuHoAGXvPD97dzyFqQ6v797s9vxR.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>140.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061007002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1267460776</guid>
-      <g:id>1267460776</g:id>
-      <g:title>Miel de comino negro 1 kg</g:title>
-      <g:description>Miel de comino negro 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-comino-negro-1-kg/p1267460776?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/HRwoRSsapbjUbuXe6HMXYQaYeSpmKsUQPQHSW8QV.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>145.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041004003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1429478431</guid>
-      <g:id>1429478431</g:id>
-      <g:title>Ghee de oveja tradicional 680 g</g:title>
-      <g:description>Ghee de oveja tradicional 680 g. 1.18 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/ghee-de-oveja-tradicional-680-g/p1429478431?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LaAiZVx0kFiB8BXJtkmSVVhJhdN0iQirX7nr1Z3S.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>148.06 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091001</g:item_group_id>
-      <g:shipping_weight>1.18 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">375800244</guid>
-      <g:id>375800244</g:id>
-      <g:title>Miel de sidr de Cachemira, 500 g, con comino negro y panal de flores</g:title>
-      <g:description>Miel de sidr de Cachemira, 500 g, con comino negro y panal de flores. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-500-g-con-comino-negro-y-panal-de-flores/p375800244?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/h1vADNewK9R0k2seWnCkyJgjHQKdcprKg84x8P6v.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>199.00 SAR</g:price>
-      <g:sale_price>148.99 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101058</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">423197268</guid>
-      <g:id>423197268</g:id>
-      <g:title>Mezcla Real de Al Jabal con sidr natural, 250 g</g:title>
-      <g:description>Mezcla Real de Al Jabal con sidr natural, 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/mezcla-real-de-al-jabal-con-sidr-natural-250-g/p423197268?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/PQojDTgeWAC7vhpWO41tYMhEm673Vfg2LIwiPRdU.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>149.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1531426089</guid>
-      <g:id>1531426089</g:id>
-      <g:title>Miel de Manuka de Nueva Zelanda Honey Bros Premium UMF+5, MGO 100+, 250 g</g:title>
-      <g:description>Miel de Manuka de Nueva Zelanda Honey Bros Premium UMF+5, MGO 100+, 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-manuka-de-nueva-zelanda-honey-bros-premium-umf-5-mgo-100-250-g/p1531426089?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>150.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1045</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">327789971</guid>
-      <g:id>327789971</g:id>
-      <g:title>Dátiles Ajwa premium de Al Aliyah, Medina (2) kg</g:title>
-      <g:description>Dátiles Ajwa premium de Al Aliyah, Medina (2) kg. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/d-tiles-ajwa-premium-de-al-aliyah-medina-2-kg/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/sbuuqMxqmcKJFUalupUPekYQTXqjyfwGWmne9GMD.jpeg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/a1i3Ia0h4mMG01ztJrJUluaW0jMHAYeEusETNMLW.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rJDjtgwV8B5EJT64ENTB4a6duhUn9RKWorURcINe.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>170.00 SAR</g:price>
-      <g:sale_price>150.01 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020002</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1051366582</guid>
-      <g:id>1051366582</g:id>
-      <g:title>Miel de Sidr de Cachemira 2 kg</g:title>
-      <g:description>Miel de Sidr de Cachemira 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-2-kg/p1051366582?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/FpaSj6aHM5rxXVDOB0snWB06ZwpUJAM3PT6ikcjE.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>170.00 SAR</g:price>
-      <g:sale_price>153.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1059074726</guid>
-      <g:id>1059074726</g:id>
-      <g:title>Miel de Athel (Al Sal), 500 gramos</g:title>
-      <g:description>Miel de Athel (Al Sal), 500 gramos. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-athel-al-sal-500-gramos/p1059074726?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VncitdKlT1bI6j8YM6MRzdl3t4NVFOoi7KZllVoW.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>165.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021003002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1679623271</guid>
-      <g:id>1679623271</g:id>
-      <g:title>Pasas rojas de Yemen 1 kg</g:title>
-      <g:description>Pasas rojas de Yemen 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/pasas-rojas-de-yemen-1-kg/p1679623271?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/x5pkmwIrF0SHKVpDI42XrAsjyYlrEb4m1o7addlN.jpeg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>008100101</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1152618316</guid>
-      <g:id>1152618316</g:id>
-      <g:title>Miel de Samar premium 500 g</g:title>
-      <g:description>Miel de Samar premium 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-samar-premium-500-g/p1152618316?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/clrNlh5pc0i2wHG1QBnmISONJ4qvzySo7kTEgpmc.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021091002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1030292422</guid>
-      <g:id>1030292422</g:id>
-      <g:title>Medio kilo de miel de Sidr de Cachemira + medio kilo de miel de comino negro + 2 envases de miel con jengibre, limón y cúrcuma (470 g) + granos de com</g:title>
-      <g:description>Medio kilo de miel de Sidr de Cachemira + medio kilo de miel de comino negro + 2 envases de miel con jengibre, limón y cúrcuma (470 g) + granos de comino negro. 2.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/medio-kilo-de-miel-de-sidr-de-cachemira-medio-kilo-de-miel-de-comino-negro-2-env/p1030292422?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>226.00 SAR</g:price>
-      <g:sale_price>174.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101019</g:item_group_id>
-      <g:shipping_weight>2.44 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1884272643</guid>
-      <g:id>1884272643</g:id>
-      <g:title>Miel de acacia 1 kg</g:title>
-      <g:description>Miel de acacia 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-acacia-1-kg/p1884272643?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/pywxZOgZEh5PwNbRvjERBKexiamgBhsHUxELH6jD.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>180.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041035003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1725149288</guid>
-      <g:id>1725149288</g:id>
-      <g:title>Miel de mejorana 1 kg</g:title>
-      <g:description>Miel de mejorana 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-mejorana-1-kg/p1725149288?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/YyiUGTjIChleaWrXXZfw9C92W7jjg0XL144PAZaG.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>180.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041018003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1212649180</guid>
-      <g:id>1212649180</g:id>
-      <g:title>Miel de anís 1 kg</g:title>
-      <g:description>Miel de anís 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-an-s-1-kg/p1212649180?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/TJJiNF8dJhJ7JJDvs2tScM2tbgbnWf2wf9q7fVI0.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>180.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">406422116</guid>
-      <g:id>406422116</g:id>
-      <g:title>Almendra yemení, 500 g</g:title>
-      <g:description>Almendra yemení, 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/almendra-yemen-500-g/p406422116?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/SqPnLx0sGRRgEpRuE13asNdBE9yZVdnqG5tutG5S.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>185.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0081003001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1060367261</guid>
-      <g:id>1060367261</g:id>
-      <g:title>Dátiles Ajwa premium de Al Aliyah, Medina (3) kg</g:title>
-      <g:description>Dátiles Ajwa premium de Al Aliyah, Medina (3) kg. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/d-tiles-ajwa-premium-de-al-aliyah-medina-3-kg/p1060367261?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>255.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020003</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">284318205</guid>
-      <g:id>284318205</g:id>
-      <g:title>Miel de Manuka de Nueva Zelanda Honey Bros Premium Manuka Honey UMF+10, MGO 300+, 250 g</g:title>
-      <g:description>Miel de Manuka de Nueva Zelanda Honey Bros Premium Manuka Honey UMF+10, MGO 300+, 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-manuka-de-nueva-zelanda-honey-bros-premium-manuka-honey-umf-10-mgo-300-2/p284318205?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Clo7Vy6BmhhkLThXIsczmk5NhGSBBwBjYAVTAtWg.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/EhLlSjPu88PVWH1ZlD6cxw2BZOWMfrTMEowvI9MY.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/f1Mwux8l0fy1vxV1WVDOB9W5BcB5M6wySx6eT8XP.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/799oKNLYy49K7uZBuxFQLItxEtcXfvrEQxvb3qZP.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/iqo36b5KcwY4ll2SgzwLf9Y3HiEaPNVSQxZ0Espx.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>220.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041047001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1245825048</guid>
       <g:id>1245825048</g:id>
       <g:title>Polen de abeja – 3 envases × 500 g</g:title>
@@ -2806,193 +3039,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061007004</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1376557630</guid>
-      <g:id>1376557630</g:id>
-      <g:title>Oferta Bomba: 3 frascos de miel con frutos secos</g:title>
-      <g:description>Oferta Bomba: 3 frascos de miel con frutos secos. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/oferta-bomba-3-frascos-de-miel-con-frutos-secos/p1376557630?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/QHIERl2qcONQ9h22yi2CQ09aQmbdCPnwsKy1jg8G.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/T8HP6vSJmUCqDs63WWtXW0MaRFumDWSvfYClLn1t.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>320.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0304010703</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">991857534</guid>
-      <g:id>991857534</g:id>
-      <g:title>3 envases de miel de bosque negro española de 500 g</g:title>
-      <g:description>3 envases de miel de bosque negro española de 500 g. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/3-envases-de-miel-de-bosque-negro-espa-ola-de-500-g/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/DDlYjWI0vOWq4KUA8hBUGmP6m2EJsxg0Ftq6rjLA.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>317.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>2020202003</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2138516999</guid>
-      <g:id>2138516999</g:id>
-      <g:title>Garrafón de 3 kg de miel de comino negro + granos de comino negro de regalo</g:title>
-      <g:description>Garrafón de 3 kg de miel de comino negro + granos de comino negro de regalo. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/garraf-n-de-3-kg-de-miel-de-comino-negro-granos-de-comino-negro-de-regalo/p2138516999?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/dr381b2x7swCfEUSpUpJRj7q5jlGy7LtUaPNiAIN.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>450.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00410040101</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1941051716</guid>
-      <g:id>1941051716</g:id>
-      <g:title>Panal de cera de flores silvestres del país, 1 kg</g:title>
-      <g:description>Panal de cera de flores silvestres del país, 1 kg. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/panal-de-cera-de-flores-silvestres-del-pa-s-1-kg/p1941051716?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/srpwU7E0y0BzFtxUeBGuUc2lmzRZKzhESXd5SOjQ.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>400.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">501836455</guid>
-      <g:id>501836455</g:id>
-      <g:title>Polen de Abeja 1 kg</g:title>
-      <g:description>Polen de Abeja 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/polen-de-abeja-1-kg/p501836455?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7rUruUjMjkGqgWBirn0qLINcb8QGfInckhSFeXPi.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>200.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061007003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1125352869</guid>
-      <g:id>1125352869</g:id>
-      <g:title>Miel de flor de trébol 2 kg</g:title>
-      <g:description>Miel de flor de trébol 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-flor-de-tr-bol-2-kg/p1125352869?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/GfW3qSXGGFDQBVxfooRAraXqAnj9TcQqhgUoLUkR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>229.00 SAR</g:price>
-      <g:sale_price>206.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041003004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1298329746</guid>
-      <g:id>1298329746</g:id>
-      <g:title>Miel de Sidr Peshawari pakistaní, 2 kg</g:title>
-      <g:description>Miel de Sidr Peshawari pakistaní, 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-peshawari-pakistan-2-kg/p1298329746?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/iLarCm6xDO6kloFpBmnF4EvPZJYu1VJCoVGg99uY.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>229.00 SAR</g:price>
-      <g:sale_price>206.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1506173115</guid>
-      <g:id>1506173115</g:id>
-      <g:title>Miel de castaño Abu Farwa (castaño) 1 kg</g:title>
-      <g:description>Miel de castaño Abu Farwa (castaño) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-casta-o-abu-farwa-casta-o-1-kg/p1506173115?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LzLnxi0oexT1VPDm7pvzBEaoU5OW5OA3cBv3VqbS.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/K9WvVs8JyIA6YHdv6RQ452JVMbiMxFrB5E2Zgagu.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>210.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041027003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">405294933</guid>
-      <g:id>405294933</g:id>
-      <g:title>Panal de miel de sidr de montaña, 500 g</g:title>
-      <g:description>Panal de miel de sidr de montaña, 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/panal-de-miel-de-sidr-de-monta-a-500-g/p405294933?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/gGYF1rijy0IYCXaiArZBnegSA5nD1oooI2WjMLYt.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>220.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>003-10015001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">162134594</guid>
-      <g:id>162134594</g:id>
-      <g:title>Miel de qatad, 500 g</g:title>
-      <g:description>Miel de qatad, 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-qatad-500-g/p162134594?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/80c175ee-7405-421c-86e4-4ae9caf1116b-500x500-JKK4lgecrKodTq7uXH8yRHfpx32EFuov2XuWBy4i.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>220.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>01088502</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1994787951</guid>
-      <g:id>1994787951</g:id>
-      <g:title>Miel de talh premium 500 g</g:title>
-      <g:description>Miel de talh premium 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-talh-premium-500-g/p1994787951?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/X7L4ffJ4EejkFLZ2MROYGFuB1q95R43eQgYwH4IU.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>229.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">519107408</guid>
-      <g:id>519107408</g:id>
-      <g:title>Miel de flores silvestres del sur o de Hadramaut 1 kg</g:title>
-      <g:description>Miel de flores silvestres del sur o de Hadramaut 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-1-kg/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Bn4ZoVfmkcKuj0nMiGcizQEj9fofZzQWI9jSngie.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>229.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021002003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">650316978</guid>
@@ -3956,52 +4002,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061041001</g:item_group_id>
       <g:shipping_weight>0.515 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1191377337</guid>
-      <g:id>1191377337</g:id>
-      <g:title>Miel de Sidr real Usaimi yemení 10 kg, garrafa a precio de mayorista</g:title>
-      <g:description>Miel de Sidr real Usaimi yemení 10 kg, garrafa a precio de mayorista. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-usaimi-yemen-10-kg-garrafa-a-precio-de-mayorista/p1191377337?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>6883.00 SAR</g:price>
-      <g:sale_price>4818.01 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024007</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1829509087</guid>
-      <g:id>1829509087</g:id>
-      <g:title>3 Frascos de Miel de Sidr Natural</g:title>
-      <g:description>3 Frascos de Miel de Sidr Natural. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/3-frascos-de-miel-de-sidr-natural/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>149.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">706847623</guid>
-      <g:id>706847623</g:id>
-      <g:title>Miel de Sidr real Usaimi yemení 250 g</g:title>
-      <g:description>Miel de Sidr real Usaimi yemení 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-usaimi-yemen-250-g/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">2024213782</guid>
