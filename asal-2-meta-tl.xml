@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 22:00:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:07:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1720926903</g:id>
+      <g:title>Royal Jelly 250 gramo</g:title>
+      <g:description>Royal Jelly 250 gramo. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/royal-jelly-250-gramo/p1720926903?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>2062622663</g:id>
+      <g:title>3 Pakete ng Pulot ng Kastanyas mula sa Espanya, 500 Gramo</g:title>
+      <g:description>3 Pakete ng Pulot ng Kastanyas mula sa Espanya, 500 Gramo. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-kastanyas-mula-sa-espanya-500-gramo/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>650316978</g:id>
+      <g:title>Pulot ng Moringa, 1 Kilo</g:title>
+      <g:description>Pulot ng Moringa, 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-moringa-1-kilo/p650316978?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>520040245</g:id>
+      <g:title>Pulot na Sidr ng Hadhramaut na Doani 500 gramo</g:title>
+      <g:description>Pulot na Sidr ng Hadhramaut na Doani 500 gramo. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-500-gramo/p520040245?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>405294933</g:id>
       <g:title>Pulot-pukyutan na may Suklay ng Sidr mula sa Bundok, 500 Gramo</g:title>
@@ -1159,30 +1183,6 @@
       <g:title>Pollen ng Bubuyog – 3 Pakete × 500 g</g:title>
       <g:description>Pollen ng Bubuyog – 3 Pakete × 500 g. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/pollen-ng-bubuyog-3-pakete-500-g/p1245825048?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>650316978</g:id>
-      <g:title>Pulot ng Moringa, 1 Kilo</g:title>
-      <g:description>Pulot ng Moringa, 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-moringa-1-kilo/p650316978?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>520040245</g:id>
-      <g:title>Pulot na Sidr ng Hadhramaut na Doani 500 gramo</g:title>
-      <g:description>Pulot na Sidr ng Hadhramaut na Doani 500 gramo. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-500-gramo/p520040245?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2062622663</g:id>
-      <g:title>3 Pakete ng Pulot ng Kastanyas mula sa Espanya, 500 Gramo</g:title>
-      <g:description>3 Pakete ng Pulot ng Kastanyas mula sa Espanya, 500 Gramo. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-kastanyas-mula-sa-espanya-500-gramo/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1720926903</g:id>
-      <g:title>Royal Jelly 250 gramo</g:title>
-      <g:description>Royal Jelly 250 gramo. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/royal-jelly-250-gramo/p1720926903?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>304404767</g:id>

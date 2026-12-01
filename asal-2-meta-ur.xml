@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 22:00:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:07:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1720926903</g:id>
+      <g:title>رائل جیلی (شہد کی ملکہ کی غذا) 250 گرام</g:title>
+      <g:description>رائل جیلی (شہد کی ملکہ کی غذا) 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/250/p1720926903?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>2062622663</g:id>
+      <g:title>ہسپانوی شاہ بلوط (چیسٹ نٹ) شہد، 500 گرام کے 3 ڈبے</g:title>
+      <g:description>ہسپانوی شاہ بلوط (چیسٹ نٹ) شہد، 500 گرام کے 3 ڈبے. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500-3/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>650316978</g:id>
+      <g:title>مورنگا شہد 1 کلو (روزمرہ استعمال کے لیے)</g:title>
+      <g:description>مورنگا شہد 1 کلو (روزمرہ استعمال کے لیے). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/1/p650316978?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>520040245</g:id>
+      <g:title>حضرمی سدر شہد دوعنی 500 گرام</g:title>
+      <g:description>حضرمی سدر شہد دوعنی 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p520040245?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>405294933</g:id>
       <g:title>موم والا پہاڑی سدر شہد 500 گرام</g:title>
@@ -985,30 +1009,6 @@
       <g:title>شہد کی مکھی کا زردانہ (بی پولن) – 3 ڈبے × 500 گرام</g:title>
       <g:description>شہد کی مکھی کا زردانہ (بی پولن) – 3 ڈبے × 500 گرام. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/3-500/p1245825048?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>650316978</g:id>
-      <g:title>مورنگا شہد 1 کلو (روزمرہ استعمال کے لیے)</g:title>
-      <g:description>مورنگا شہد 1 کلو (روزمرہ استعمال کے لیے). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/1/p650316978?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>520040245</g:id>
-      <g:title>حضرمی سدر شہد دوعنی 500 گرام</g:title>
-      <g:description>حضرمی سدر شہد دوعنی 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p520040245?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>2062622663</g:id>
-      <g:title>ہسپانوی شاہ بلوط (چیسٹ نٹ) شہد، 500 گرام کے 3 ڈبے</g:title>
-      <g:description>ہسپانوی شاہ بلوط (چیسٹ نٹ) شہد، 500 گرام کے 3 ڈبے. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500-3/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1720926903</g:id>
-      <g:title>رائل جیلی (شہد کی ملکہ کی غذا) 250 گرام</g:title>
-      <g:description>رائل جیلی (شہد کی ملکہ کی غذا) 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/250/p1720926903?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>304404767</g:id>
