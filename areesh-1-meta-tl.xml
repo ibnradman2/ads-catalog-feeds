@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>503369224</g:id>
+      <g:title>10 kg Kashmiri Sidr na Pulot</g:title>
+      <g:description>10 kg Kashmiri Sidr na Pulot. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/10-kg-kashmiri-sidr-na-pulot/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>399980213</g:id>
+      <g:title>Royal na Pulot ng Sidr na Aseemi, 1 Kilo</g:title>
+      <g:description>Royal na Pulot ng Sidr na Aseemi, 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/royal-na-pulot-ng-sidr-na-aseemi-1-kilo/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>982423131</g:id>
       <g:title>7 Kilong Galon ng Pulot ng Itim na Buto</g:title>
@@ -127,18 +139,6 @@
       <g:title>Hadhrami Sidr na Pulot 1 kg</g:title>
       <g:description>Hadhrami Sidr na Pulot 1 kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/hadhrami-sidr-na-pulot-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>503369224</g:id>
-      <g:title>10 kg Kashmiri Sidr na Pulot</g:title>
-      <g:description>10 kg Kashmiri Sidr na Pulot. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/10-kg-kashmiri-sidr-na-pulot/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>399980213</g:id>
-      <g:title>Royal na Pulot ng Sidr na Aseemi, 1 Kilo</g:title>
-      <g:description>Royal na Pulot ng Sidr na Aseemi, 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/royal-na-pulot-ng-sidr-na-aseemi-1-kilo/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>427525089</g:id>

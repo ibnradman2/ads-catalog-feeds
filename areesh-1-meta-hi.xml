@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 00:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>503369224</g:id>
+      <g:title>10 किलो कश्मीरी सिद्र शहद</g:title>
+      <g:description>10 किलो कश्मीरी सिद्र शहद. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/10/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>399980213</g:id>
+      <g:title>आसीमी शाही सिद्र शहद 1 किलो</g:title>
+      <g:description>आसीमी शाही सिद्र शहद 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/1/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>982423131</g:id>
       <g:title>7 किलो गैलन ब्लैक सीड (कलौंजी) शहद</g:title>
@@ -127,18 +139,6 @@
       <g:title>हद्रमी सिद्र शहद 1 किलो</g:title>
       <g:description>हद्रमी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/hi/1/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>503369224</g:id>
-      <g:title>10 किलो कश्मीरी सिद्र शहद</g:title>
-      <g:description>10 किलो कश्मीरी सिद्र शहद. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/10/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>399980213</g:id>
-      <g:title>आसीमी शाही सिद्र शहद 1 किलो</g:title>
-      <g:description>आसीमी शाही सिद्र शहद 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/1/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>427525089</g:id>

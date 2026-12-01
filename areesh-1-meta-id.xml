@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 02:07:44 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>503369224</g:id>
+      <g:title>10 Kilo Madu Sidr Kashmir</g:title>
+      <g:description>10 Kilo Madu Sidr Kashmir. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/10-kilo-madu-sidr-kashmir/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>399980213</g:id>
+      <g:title>Madu Sidr Royal Osaimi 1 kg</g:title>
+      <g:description>Madu Sidr Royal Osaimi 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-sidr-royal-osaimi-1-kg/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>982423131</g:id>
       <g:title>Galon 7 kg madu jintan hitam</g:title>
@@ -127,18 +139,6 @@
       <g:title>Madu Sidr Hadrami 1 Kilo</g:title>
       <g:description>Madu Sidr Hadrami 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/madu-sidr-hadrami-1-kilo/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>503369224</g:id>
-      <g:title>10 Kilo Madu Sidr Kashmir</g:title>
-      <g:description>10 Kilo Madu Sidr Kashmir. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/10-kilo-madu-sidr-kashmir/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>399980213</g:id>
-      <g:title>Madu Sidr Royal Osaimi 1 kg</g:title>
-      <g:description>Madu Sidr Royal Osaimi 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-sidr-royal-osaimi-1-kg/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>427525089</g:id>

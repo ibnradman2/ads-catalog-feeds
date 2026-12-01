@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 03:14:42 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:12 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>282374221</g:id>
+      <g:title>4 kg de miel de sidr natural + 2 kg gratis</g:title>
+      <g:description>4 kg de miel de sidr natural + 2 kg gratis. 6.5 kg.</g:description>
+      <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>497613295</g:id>
       <g:title>Garrafa de miel de comino negro 5 kg</g:title>
@@ -235,12 +241,6 @@
       <g:title>Cardamomo americano de primera calidad n.º 3, 6 mm de grosor, caja de cartón de 2.5 kg</g:title>
       <g:description>Cardamomo americano de primera calidad n.º 3, 6 mm de grosor, caja de cartón de 2.5 kg. 3.0 kg.</g:description>
       <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-3-6-mm-de-grosor-caja-de-cart-n-de-2-5-/p1111478955?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>282374221</g:id>
-      <g:title>4 kg de miel de sidr natural + 2 kg gratis</g:title>
-      <g:description>4 kg de miel de sidr natural + 2 kg gratis. 6.5 kg.</g:description>
-      <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>528140923</g:id>
