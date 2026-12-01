@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 23:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:14:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>497613295</g:id>
+      <g:title>5 kg Kara Çörek Otu Balı Bidonu</g:title>
+      <g:description>5 kg Kara Çörek Otu Balı Bidonu. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/tr/5-kg-kara-rek-otu-bal-bidonu/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1533464823</g:id>
+      <g:title>Lüks Medine Aliye Acve Hurması 5 kg</g:title>
+      <g:description>Lüks Medine Aliye Acve Hurması 5 kg. 5.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/l-ks-medine-aliye-acve-hurmas-5-kg/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1992072436</g:id>
+      <g:title>Mumlu Semer (Dikenli) Balı 1 Kg</g:title>
+      <g:description>Mumlu Semer (Dikenli) Balı 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tr/mumlu-semer-dikenli-bal-1-kg/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>834579494</g:id>
       <g:title>Dağ Sidr Mumlu Bal 1 Kg</g:title>
@@ -49,18 +67,6 @@
       <g:title>Kurutulmuş Mango 1 kilo</g:title>
       <g:description>Kurutulmuş Mango 1 kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tr/kurutulmu-mango-1-kilo/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>497613295</g:id>
-      <g:title>5 kg Kara Çörek Otu Balı Bidonu</g:title>
-      <g:description>5 kg Kara Çörek Otu Balı Bidonu. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/tr/5-kg-kara-rek-otu-bal-bidonu/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1533464823</g:id>
-      <g:title>Lüks Medine Aliye Acve Hurması 5 kg</g:title>
-      <g:description>Lüks Medine Aliye Acve Hurması 5 kg. 5.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/l-ks-medine-aliye-acve-hurmas-5-kg/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1718132750</g:id>
@@ -433,12 +439,6 @@
       <g:title>Hediye Kutusu - Süper Negin Safran 50 g</g:title>
       <g:description>Hediye Kutusu - Süper Negin Safran 50 g. 0.55 kg.</g:description>
       <g:link>https://hayala.co/tr/hediye-kutusu-s-per-negin-safran-50-g/p1376854197?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1992072436</g:id>
-      <g:title>Mumlu Semer (Dikenli) Balı 1 Kg</g:title>
-      <g:description>Mumlu Semer (Dikenli) Balı 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tr/mumlu-semer-dikenli-bal-1-kg/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1730613591</g:id>

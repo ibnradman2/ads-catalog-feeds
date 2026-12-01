@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 23:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:14:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>497613295</g:id>
+      <g:title>Garrafa de miel de comino negro 5 kg</g:title>
+      <g:description>Garrafa de miel de comino negro 5 kg. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/garrafa-de-miel-de-comino-negro-5-kg/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1533464823</g:id>
+      <g:title>Dátiles ajwa de Aliyat Medina de lujo (5) kg</g:title>
+      <g:description>Dátiles ajwa de Aliyat Medina de lujo (5) kg. 5.0 kg.</g:description>
+      <g:link>https://hayala.co/es/d-tiles-ajwa-de-aliyat-medina-de-lujo-5-kg/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1992072436</g:id>
+      <g:title>Miel en panal de samra (shawka) 1 kg</g:title>
+      <g:description>Miel en panal de samra (shawka) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/miel-en-panal-de-samra-shawka-1-kg/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>834579494</g:id>
       <g:title>Miel de sidr de montaña en panal 1 kg</g:title>
@@ -43,18 +61,6 @@
       <g:title>Mango deshidratado 1 kg</g:title>
       <g:description>Mango deshidratado 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/mango-deshidratado-1-kg/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>497613295</g:id>
-      <g:title>Garrafa de miel de comino negro 5 kg</g:title>
-      <g:description>Garrafa de miel de comino negro 5 kg. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/garrafa-de-miel-de-comino-negro-5-kg/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1533464823</g:id>
-      <g:title>Dátiles ajwa de Aliyat Medina de lujo (5) kg</g:title>
-      <g:description>Dátiles ajwa de Aliyat Medina de lujo (5) kg. 5.0 kg.</g:description>
-      <g:link>https://hayala.co/es/d-tiles-ajwa-de-aliyat-medina-de-lujo-5-kg/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1718132750</g:id>
@@ -433,12 +439,6 @@
       <g:title>Cajas de regalo - Azafrán súper negin 50 g</g:title>
       <g:description>Cajas de regalo - Azafrán súper negin 50 g. 0.55 kg.</g:description>
       <g:link>https://hayala.co/es/cajas-de-regalo-azafr-n-s-per-negin-50-g/p1376854197?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1992072436</g:id>
-      <g:title>Miel en panal de samra (shawka) 1 kg</g:title>
-      <g:description>Miel en panal de samra (shawka) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/miel-en-panal-de-samra-shawka-1-kg/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1730613591</g:id>

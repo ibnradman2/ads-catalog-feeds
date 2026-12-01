@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 23:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:14:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>497613295</g:id>
+      <g:title>5公斤装黑种草蜂蜜桶</g:title>
+      <g:description>5公斤装黑种草蜂蜜桶. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/5/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1533464823</g:id>
+      <g:title>麦地那阿利亚阿杰瓦椰枣 5公斤 优质装</g:title>
+      <g:description>麦地那阿利亚阿杰瓦椰枣 5公斤 优质装. 5.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/5/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1992072436</g:id>
+      <g:title>萨姆拉（刺蜜）蜂巢蜜 1公斤</g:title>
+      <g:description>萨姆拉（刺蜜）蜂巢蜜 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>834579494</g:id>
       <g:title>山地Sidr蜂巢蜜 1公斤</g:title>
@@ -49,18 +67,6 @@
       <g:title>1公斤芒果干</g:title>
       <g:description>1公斤芒果干. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>497613295</g:id>
-      <g:title>5公斤装黑种草蜂蜜桶</g:title>
-      <g:description>5公斤装黑种草蜂蜜桶. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/5/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1533464823</g:id>
-      <g:title>麦地那阿利亚阿杰瓦椰枣 5公斤 优质装</g:title>
-      <g:description>麦地那阿利亚阿杰瓦椰枣 5公斤 优质装. 5.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/5/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1718132750</g:id>
@@ -427,12 +433,6 @@
       <g:title>礼盒 - 超级Negin藏红花 50克</g:title>
       <g:description>礼盒 - 超级Negin藏红花 50克. 0.55 kg.</g:description>
       <g:link>https://hayala.co/zh/negin-50/p1376854197?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1992072436</g:id>
-      <g:title>萨姆拉（刺蜜）蜂巢蜜 1公斤</g:title>
-      <g:description>萨姆拉（刺蜜）蜂巢蜜 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1730613591</g:id>

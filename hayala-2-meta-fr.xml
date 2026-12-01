@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 30 Nov 2026 23:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 03:14:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>497613295</g:id>
+      <g:title>Bidon de miel de nigelle noire 5 kg</g:title>
+      <g:description>Bidon de miel de nigelle noire 5 kg. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/bidon-de-miel-de-nigelle-noire-5-kg/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1533464823</g:id>
+      <g:title>Dattes Ajwa premium d’Al Aliyah de Médine (5) kg</g:title>
+      <g:description>Dattes Ajwa premium d’Al Aliyah de Médine (5) kg. 5.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/dattes-ajwa-premium-d-al-aliyah-de-m-dine-5-kg/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1992072436</g:id>
+      <g:title>Miel en rayon de Samra (Shawka) 1 kg</g:title>
+      <g:description>Miel en rayon de Samra (Shawka) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/miel-en-rayon-de-samra-shawka-1-kg/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>834579494</g:id>
       <g:title>Miel de sidr de montagne en rayon 1 kg</g:title>
@@ -43,18 +61,6 @@
       <g:title>Mangue séchée 1 kg</g:title>
       <g:description>Mangue séchée 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/fr/mangue-s-ch-e-1-kg/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>497613295</g:id>
-      <g:title>Bidon de miel de nigelle noire 5 kg</g:title>
-      <g:description>Bidon de miel de nigelle noire 5 kg. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/bidon-de-miel-de-nigelle-noire-5-kg/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1533464823</g:id>
-      <g:title>Dattes Ajwa premium d’Al Aliyah de Médine (5) kg</g:title>
-      <g:description>Dattes Ajwa premium d’Al Aliyah de Médine (5) kg. 5.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/dattes-ajwa-premium-d-al-aliyah-de-m-dine-5-kg/p1533464823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1718132750</g:id>
@@ -427,12 +433,6 @@
       <g:title>Coffret cadeau – Safran Super Negin 50 g</g:title>
       <g:description>Coffret cadeau – Safran Super Negin 50 g. 0.55 kg.</g:description>
       <g:link>https://hayala.co/fr/coffret-cadeau-safran-super-negin-50-g/p1376854197?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1992072436</g:id>
-      <g:title>Miel en rayon de Samra (Shawka) 1 kg</g:title>
-      <g:description>Miel en rayon de Samra (Shawka) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/miel-en-rayon-de-samra-shawka-1-kg/p1992072436?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1730613591</g:id>
