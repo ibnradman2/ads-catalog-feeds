@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 16:10:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:18:53 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>83194573</g:id>
+      <g:title>5 kg Peşaver Sidr Balı</g:title>
+      <g:description>5 kg Peşaver Sidr Balı. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/5-kg-pe-aver-sidr-bal/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>649125645</g:id>
       <g:title>Ilgın (Sal) Balı 2 kg</g:title>
@@ -571,12 +577,6 @@
       <g:title>Premium Samra (Dikenli Akasya) Balı 2 Kilo</g:title>
       <g:description>Premium Samra (Dikenli Akasya) Balı 2 Kilo. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/premium-samra-dikenli-akasya-bal-2-kilo/p658291884?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>83194573</g:id>
-      <g:title>5 kg Peşaver Sidr Balı</g:title>
-      <g:description>5 kg Peşaver Sidr Balı. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/5-kg-pe-aver-sidr-bal/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>973260804</g:id>

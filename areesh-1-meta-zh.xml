@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 16:10:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 19:18:53 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>83194573</g:id>
+      <g:title>白沙瓦西德尔蜂蜜5公斤</g:title>
+      <g:description>白沙瓦西德尔蜂蜜5公斤. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/5/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>649125645</g:id>
       <g:title>柽柳蜂蜜（Al Sal）2公斤</g:title>
@@ -571,12 +577,6 @@
       <g:title>萨马尔蜂蜜（Shawka优质款）2公斤</g:title>
       <g:description>萨马尔蜂蜜（Shawka优质款）2公斤. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/shawka-2/p658291884?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>83194573</g:id>
-      <g:title>白沙瓦西德尔蜂蜜5公斤</g:title>
-      <g:description>白沙瓦西德尔蜂蜜5公斤. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/5/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>973260804</g:id>
