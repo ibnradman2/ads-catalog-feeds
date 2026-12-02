@@ -4,10 +4,46 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 04:13:07 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:00:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1829509087</g:id>
+      <g:title>3 Kavanoz Doğal Sidr Balı</g:title>
+      <g:description>3 Kavanoz Doğal Sidr Balı. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/3-kavanoz-do-al-sidr-bal/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>200318229</g:id>
+      <g:title>Doğal Sidr Balı Kaşıkları - 50 Adet</g:title>
+      <g:description>Doğal Sidr Balı Kaşıkları - 50 Adet. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-50-adet/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>797605987</g:id>
+      <g:title>Premium Talh Balı 5 Kilo Toptan Bidon</g:title>
+      <g:description>Premium Talh Balı 5 Kilo Toptan Bidon. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-5-kilo-toptan-bidon/p797605987?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1735868163</g:id>
+      <g:title>Anason Balı 2 Kilo</g:title>
+      <g:description>Anason Balı 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/anason-bal-2-kilo/p1735868163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1374413185</g:id>
+      <g:title>Dağ Sidr Balı 10 kg Galon, Toptan Fiyat</g:title>
+      <g:description>Dağ Sidr Balı 10 kg Galon, Toptan Fiyat. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/da-sidr-bal-10-kg-galon-toptan-fiyat/p1374413185?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1349303537</g:id>
+      <g:title>6 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği</g:title>
+      <g:description>6 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/6-kavanoz-zencefilli-limonlu-ve-zerde-all-bal-i-ece-i/p1349303537?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>34055028</g:id>
       <g:title>Kasım Halas Hurması Kolisi 8 Kilo</g:title>
@@ -49,12 +85,6 @@
       <g:title>Toptan Yonca Balı 10 Kilo Bidon</g:title>
       <g:description>Toptan Yonca Balı 10 Kilo Bidon. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/toptan-yonca-bal-10-kilo-bidon/p1434663258?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>797605987</g:id>
-      <g:title>Premium Talh Balı 5 Kilo Toptan Bidon</g:title>
-      <g:description>Premium Talh Balı 5 Kilo Toptan Bidon. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-5-kilo-toptan-bidon/p797605987?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1050095293</g:id>
@@ -183,12 +213,6 @@
       <g:link>https://asalaljebal.sa/tr/kraliyet-sidr-petek-bal-5-kilo/p2140503485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1374413185</g:id>
-      <g:title>Dağ Sidr Balı 10 kg Galon, Toptan Fiyat</g:title>
-      <g:description>Dağ Sidr Balı 10 kg Galon, Toptan Fiyat. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/da-sidr-bal-10-kg-galon-toptan-fiyat/p1374413185?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>149216914</g:id>
       <g:title>Yeni Zelanda Manuka Balı UMF+20 + UMF+5 (2 Kavanoz)</g:title>
       <g:description>Yeni Zelanda Manuka Balı UMF+20 + UMF+5 (2 Kavanoz). 0.5 kg.</g:description>
@@ -199,12 +223,6 @@
       <g:title>10 kg Asimi Kraliyet Sidr Balı Galon, Toptan Fiyat</g:title>
       <g:description>10 kg Asimi Kraliyet Sidr Balı Galon, Toptan Fiyat. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/10-kg-asimi-kraliyet-sidr-bal-galon-toptan-fiyat/p1191377337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1829509087</g:id>
-      <g:title>3 Kavanoz Doğal Sidr Balı</g:title>
-      <g:description>3 Kavanoz Doğal Sidr Balı. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/3-kavanoz-do-al-sidr-bal/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>706847623</g:id>
@@ -445,12 +463,6 @@
       <g:title>Yemen Kırmızı Kuru Üzüm 1 Kilo</g:title>
       <g:description>Yemen Kırmızı Kuru Üzüm 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/yemen-k-rm-z-kuru-z-m-1-kilo/p1679623271?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>200318229</g:id>
-      <g:title>Doğal Sidr Balı Kaşıkları - 50 Adet</g:title>
-      <g:description>Doğal Sidr Balı Kaşıkları - 50 Adet. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-50-adet/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>423197268</g:id>
@@ -1401,12 +1413,6 @@
       <g:link>https://asalaljebal.sa/tr/3-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1735868163</g:id>
-      <g:title>Anason Balı 2 Kilo</g:title>
-      <g:description>Anason Balı 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/anason-bal-2-kilo/p1735868163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1333415564</g:id>
       <g:title>2 Kg Dağ Sidr Balı</g:title>
       <g:description>2 Kg Dağ Sidr Balı. 2.5 kg.</g:description>
@@ -1525,12 +1531,6 @@
       <g:title>9 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği</g:title>
       <g:description>9 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği. 4.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/9-kavanoz-zencefilli-limonlu-ve-zerde-all-bal-i-ece-i/p622236865?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1349303537</g:id>
-      <g:title>6 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği</g:title>
-      <g:description>6 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/6-kavanoz-zencefilli-limonlu-ve-zerde-all-bal-i-ece-i/p1349303537?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>402261162</g:id>
