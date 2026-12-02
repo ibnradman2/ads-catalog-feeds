@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 00:04:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:13:07 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>34055028</g:id>
+      <g:title>क़सीम खलास खजूर का कार्टन 8 किलो</g:title>
+      <g:description>क़सीम खलास खजूर का कार्टन 8 किलो. 8.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/8/p34055028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>394421153</g:id>
+      <g:title>कोरियाई लाल जिनसेंग (Ginseng) का तरल अर्क 30 ग्राम</g:title>
+      <g:description>कोरियाई लाल जिनसेंग (Ginseng) का तरल अर्क 30 ग्राम. 0.53 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/ginseng-30/p394421153?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1715451278</g:id>
       <g:title>अबू फ़रवा (चेस्टनट) शहद 10 किलो गैलन, थोक मूल्य पर</g:title>
@@ -1399,18 +1411,6 @@
       <g:title>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम</g:title>
       <g:description>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/3-umf-5-mgo-100-250/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>394421153</g:id>
-      <g:title>कोरियाई लाल जिनसेंग (Ginseng) का तरल अर्क 30 ग्राम</g:title>
-      <g:description>कोरियाई लाल जिनसेंग (Ginseng) का तरल अर्क 30 ग्राम. 0.53 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/ginseng-30/p394421153?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>34055028</g:id>
-      <g:title>क़सीम खलास खजूर का कार्टन 8 किलो</g:title>
-      <g:description>क़सीम खलास खजूर का कार्टन 8 किलो. 8.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/8/p34055028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1735868163</g:id>
