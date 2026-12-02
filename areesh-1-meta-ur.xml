@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 12:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:20:35 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2057449096</g:id>
+      <g:title>5 کلو گیلن جنگلی پھولوں کا شہد</g:title>
+      <g:description>5 کلو گیلن جنگلی پھولوں کا شہد. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/5/p2057449096?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1001322391</g:id>
+      <g:title>گیلن 7 کلو جنگلی پھولوں کا شہد</g:title>
+      <g:description>گیلن 7 کلو جنگلی پھولوں کا شہد. 7.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/7/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1282566969</g:id>
+      <g:title>5 کلو گیلن پریمیم طلح شہد</g:title>
+      <g:description>5 کلو گیلن پریمیم طلح شہد. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/5/p1282566969?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1457720894</g:id>
       <g:title>7 کلو گیلن پریمیم طلح شہد</g:title>
@@ -79,18 +97,6 @@
       <g:title>4 کلو قدرتی سدر شہد + 2 کلو مفت</g:title>
       <g:description>4 کلو قدرتی سدر شہد + 2 کلو مفت. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>2057449096</g:id>
-      <g:title>5 کلو گیلن جنگلی پھولوں کا شہد</g:title>
-      <g:description>5 کلو گیلن جنگلی پھولوں کا شہد. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/5/p2057449096?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1001322391</g:id>
-      <g:title>گیلن 7 کلو جنگلی پھولوں کا شہد</g:title>
-      <g:description>گیلن 7 کلو جنگلی پھولوں کا شہد. 7.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/7/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>2097645574</g:id>
@@ -649,12 +655,6 @@
       <g:title>7 کلو گیلن پریمیم شوکہ سمرہ شہد</g:title>
       <g:description>7 کلو گیلن پریمیم شوکہ سمرہ شہد. 7.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/7/p699162529?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1282566969</g:id>
-      <g:title>5 کلو گیلن پریمیم طلح شہد</g:title>
-      <g:description>5 کلو گیلن پریمیم طلح شہد. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/5/p1282566969?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>509119034</g:id>
