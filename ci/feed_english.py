@@ -347,8 +347,11 @@ TITLE_PROMO_L = {lang: [re.compile(p, re.I) for p in pats] for lang, pats in {
            r"(?:(?:और|तथा)\s+)?(?:\d+(?:\.\d+)?\s*%\s*(?:की\s+)?छूट(?:\s+(?:पर|के\s+साथ))?|छूट\s+(?:पर|के\s+साथ))",
            r"(?:(?:और|तथा)\s+)?(?:(?:क़?|क़)िस्तों\s+में\s+भुगतान(?:\s+की\s+सुविधा)?|(?:डिलीवरी|प्राप्ति)\s+पर\s+भुगतान|कैश\s+ऑन\s+डिलीवरी)",
            _OFFER_HEAD + r"ऑ" + _NUKTA_F + r"(?:र|र्स)\s*:\s*"),
-    "tl": (r"(?:\bat\s+)?\bLibreng\s+(?:Pagpapadala|Padala|Delivery|Shipping|Paghahatid)\b",
-           r"(?:\bmay\s+)?\b\d+(?:\.\d+)?\s*%\s*(?:na\s+)?(?:Diskwento|Bawas|Off)\b",
+    # «na may» (مع) تُحذف مع الشحن والخصم، وإلا انتهى العنوان بـ«na may» (2026-12-02).
+    # والخصم بالكلمة أيضًا: «36 Porsiyentong Diskwento» و«Diskwentong 15 Porsyento».
+    "tl": (r"(?:\b(?:at|na\s+may|may)\s+)?\bLibreng\s+(?:Pagpapadala|Padala|Delivery|Shipping|Paghahatid)\b",
+           r"(?:\b(?:na\s+)?may\s+)?(?:\b\d+(?:\.\d+)?\s*(?:%|Porsi?yento(?:ng)?)\s*(?:na\s+)?(?:Diskwento|Bawas|Off)\b"
+           r"|\bDiskwentong\s+\d+(?:\.\d+)?\s*(?:%|Porsi?yento)\b)",
            r"(?:\bat\s+)?\b(?:Hulugan|Bayad\s+sa\s+Pagdating)\b",
            _OFFER_HEAD + r"Alok\s*:\s*"),
     "ind": (r"(?:\b(?:dengan|dan)\s+)?\b(?:Gratis\s+(?:Ongkir|Ongkos\s+Kirim|Pengiriman)|(?:Pengiriman|Ongkos\s+Kirim)\s+Gratis|Free\s+Ongkir)\b",
