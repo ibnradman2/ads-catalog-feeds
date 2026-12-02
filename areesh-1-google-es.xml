@@ -4,10 +4,55 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 16:20:35 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:00:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">399980213</guid>
+      <g:id>399980213</g:id>
+      <g:title>Miel de Sidr real Asimi 1 kg</g:title>
+      <g:description>Miel de Sidr real Asimi 1 kg. Miel de Sidr. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-real-asimi-1-kg/p399980213?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/9AlLVVvgQFgf9aUk7BfzU7jWZ0wLDx6gSpeLOgnR.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>680.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>001002003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>001002003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">982423131</guid>
+      <g:id>982423131</g:id>
+      <g:title>Garrafa de 7 kilos de miel de comino negro</g:title>
+      <g:description>Garrafa de 7 kilos de miel de comino negro. Otras mieles. 7.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/garrafa-de-7-kilos-de-miel-de-comino-negro/p982423131?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/brb37iULGcTRGk08U1PfOSfABbotth4Ti18svuNF.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>803.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041004007</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    <g:mpn>0041004007</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
+    <item>
+      <guid isPermaLink="false">509119034</guid>
+      <g:id>509119034</g:id>
+      <g:title>Miel de talh premium 2 kg</g:title>
+      <g:description>Miel de talh premium 2 kg. Miel de Talh. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-talh-premium-2-kg/p509119034?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/P9v18xrgJMLYM9Q66dj2rRXmz3UXwisSXxSKS3sb.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>804.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:mpn>0041029004</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Talh</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">2057449096</guid>
       <g:id>2057449096</g:id>
@@ -194,36 +239,6 @@
       <g:item_group_id>0041006010</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:mpn>0041006010</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
-    <item>
-      <guid isPermaLink="false">399980213</guid>
-      <g:id>399980213</g:id>
-      <g:title>Miel de Sidr real Asimi 1 kg</g:title>
-      <g:description>Miel de Sidr real Asimi 1 kg. Miel de Sidr. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-real-asimi-1-kg/p399980213?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/9AlLVVvgQFgf9aUk7BfzU7jWZ0wLDx6gSpeLOgnR.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>680.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>001002003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>001002003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">982423131</guid>
-      <g:id>982423131</g:id>
-      <g:title>Garrafa de 7 kilos de miel de comino negro</g:title>
-      <g:description>Garrafa de 7 kilos de miel de comino negro. Otras mieles. 7.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/garrafa-de-7-kilos-de-miel-de-comino-negro/p982423131?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/brb37iULGcTRGk08U1PfOSfABbotth4Ti18svuNF.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>803.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041004007</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
-    <g:mpn>0041004007</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
       <guid isPermaLink="false">827374682</guid>
       <g:id>827374682</g:id>
@@ -1464,21 +1479,6 @@
       <g:item_group_id>0021092007</g:item_group_id>
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:mpn>0021092007</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Samra</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
-    <item>
-      <guid isPermaLink="false">509119034</guid>
-      <g:id>509119034</g:id>
-      <g:title>Miel de talh premium 2 kg</g:title>
-      <g:description>Miel de talh premium 2 kg. Miel de Talh. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-talh-premium-2-kg/p509119034?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/P9v18xrgJMLYM9Q66dj2rRXmz3UXwisSXxSKS3sb.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>804.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:mpn>0041029004</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Talh</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">658291884</guid>
       <g:id>658291884</g:id>
