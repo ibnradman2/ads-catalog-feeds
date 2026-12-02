@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 09:00:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:13:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>312187437</g:id>
+      <g:title>3 Kg Dağ Sidr Balı Peşaver</g:title>
+      <g:description>3 Kg Dağ Sidr Balı Peşaver. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/3-kg-da-sidr-bal-pe-aver/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1333415564</g:id>
+      <g:title>2 Kg Dağ Sidr Balı</g:title>
+      <g:description>2 Kg Dağ Sidr Balı. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/2-kg-da-sidr-bal/p1333415564?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>344412243</g:id>
+      <g:title>Orijinal Kara Orman Balı 10 Kilo Bidon, Toptan</g:title>
+      <g:description>Orijinal Kara Orman Balı 10 Kilo Bidon, Toptan. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/orijinal-kara-orman-bal-10-kilo-bidon-toptan/p344412243?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>340956813</g:id>
+      <g:title>Abu Farwa Kestane Balı 5 Kilo Bidon Toptan Fiyat</g:title>
+      <g:description>Abu Farwa Kestane Balı 5 Kilo Bidon Toptan Fiyat. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/abu-farwa-kestane-bal-5-kilo-bidon-toptan-fiyat/p340956813?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1497729139</g:id>
+      <g:title>Akasya Balı 10 Kilo Bidon, Toptan Fiyat</g:title>
+      <g:description>Akasya Balı 10 Kilo Bidon, Toptan Fiyat. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/akasya-bal-10-kilo-bidon-toptan-fiyat/p1497729139?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1829509087</g:id>
       <g:title>3 Kavanoz Doğal Sidr Balı</g:title>
@@ -433,12 +463,6 @@
       <g:title>Kraliyet Sidr Petek Balı 7 Kilo</g:title>
       <g:description>Kraliyet Sidr Petek Balı 7 Kilo. 7.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/kraliyet-sidr-petek-bal-7-kilo/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>312187437</g:id>
-      <g:title>3 Kg Dağ Sidr Balı Peşaver</g:title>
-      <g:description>3 Kg Dağ Sidr Balı Peşaver. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/3-kg-da-sidr-bal-pe-aver/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1059074726</g:id>
@@ -1411,30 +1435,6 @@
       <g:title>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
       <g:description>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/3-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1333415564</g:id>
-      <g:title>2 Kg Dağ Sidr Balı</g:title>
-      <g:description>2 Kg Dağ Sidr Balı. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/2-kg-da-sidr-bal/p1333415564?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>340956813</g:id>
-      <g:title>Abu Farwa Kestane Balı 5 Kilo Bidon Toptan Fiyat</g:title>
-      <g:description>Abu Farwa Kestane Balı 5 Kilo Bidon Toptan Fiyat. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/abu-farwa-kestane-bal-5-kilo-bidon-toptan-fiyat/p340956813?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>344412243</g:id>
-      <g:title>Orijinal Kara Orman Balı 10 Kilo Bidon, Toptan</g:title>
-      <g:description>Orijinal Kara Orman Balı 10 Kilo Bidon, Toptan. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/orijinal-kara-orman-bal-10-kilo-bidon-toptan/p344412243?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1497729139</g:id>
-      <g:title>Akasya Balı 10 Kilo Bidon, Toptan Fiyat</g:title>
-      <g:description>Akasya Balı 10 Kilo Bidon, Toptan Fiyat. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/akasya-bal-10-kilo-bidon-toptan-fiyat/p1497729139?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>843246671</g:id>
