@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 01 Dec 2026 19:18:56 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:04:06 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1434663258</g:id>
+      <g:title>Toptan Yonca Balı 10 Kilo Bidon</g:title>
+      <g:description>Toptan Yonca Balı 10 Kilo Bidon. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/toptan-yonca-bal-10-kilo-bidon/p1434663258?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>797605987</g:id>
       <g:title>Premium Talh Balı 5 Kilo Toptan Bidon</g:title>
@@ -1369,12 +1375,6 @@
       <g:title>Premium Dikenli Semure Balı 2 kg</g:title>
       <g:description>Premium Dikenli Semure Balı 2 kg. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/premium-dikenli-semure-bal-2-kg/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1434663258</g:id>
-      <g:title>Toptan Yonca Balı 10 Kilo Bidon</g:title>
-      <g:description>Toptan Yonca Balı 10 Kilo Bidon. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/toptan-yonca-bal-10-kilo-bidon/p1434663258?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>953218840</g:id>
