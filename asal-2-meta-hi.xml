@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 16:00:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:16:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1445425444</g:id>
+      <g:title>हज़रमी दोअनी सिद्र शहद 5 किलो</g:title>
+      <g:description>हज़रमी दोअनी सिद्र शहद 5 किलो. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/5/p1445425444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>2101740352</g:id>
+      <g:title>प्रीमियम शौका (समर) शहद 7 किलो गैलन, थोक भाव में</g:title>
+      <g:description>प्रीमियम शौका (समर) शहद 7 किलो गैलन, थोक भाव में. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/7/p2101740352?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>24757641</g:id>
       <g:title>मोरिंगा शहद 10 किलो गैलन थोक दाम पर</g:title>
@@ -1471,18 +1483,6 @@
       <g:title>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम</g:title>
       <g:description>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/3-umf-5-mgo-100-250/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1445425444</g:id>
-      <g:title>हज़रमी दोअनी सिद्र शहद 5 किलो</g:title>
-      <g:description>हज़रमी दोअनी सिद्र शहद 5 किलो. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/5/p1445425444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2101740352</g:id>
-      <g:title>प्रीमियम शौका (समर) शहद 7 किलो गैलन, थोक भाव में</g:title>
-      <g:description>प्रीमियम शौका (समर) शहद 7 किलो गैलन, थोक भाव में. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/7/p2101740352?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>2107453315</g:id>
