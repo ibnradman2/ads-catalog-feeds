@@ -4,10 +4,58 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 19:16:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:01:44 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006758939</g:id>
+      <g:title>Propolis (Arı Zamkı - Bee Glue) 15 g</g:title>
+      <g:description>Propolis (Arı Zamkı - Bee Glue) 15 g. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/propolis-ar-zamk-bee-glue-15-g/p2006758939?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>63390305</g:id>
+      <g:title>Premium Talh Balı 10 Kilo Toptan Bidon</g:title>
+      <g:description>Premium Talh Balı 10 Kilo Toptan Bidon. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-10-kilo-toptan-bidon/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>598737026</g:id>
+      <g:title>Dağ Sidr Balı 7 Kg Galon Toptan Fiyat</g:title>
+      <g:description>Dağ Sidr Balı 7 Kg Galon Toptan Fiyat. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/da-sidr-bal-7-kg-galon-toptan-fiyat/p598737026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>177144225</g:id>
+      <g:title>Yonca Çiçeği Balı 250 Gram</g:title>
+      <g:description>Yonca Çiçeği Balı 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/yonca-i-e-i-bal-250-gram/p177144225?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>2107453315</g:id>
+      <g:title>5 Kg Yerel Dağ Sidr Balı</g:title>
+      <g:description>5 Kg Yerel Dağ Sidr Balı. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/5-kg-yerel-da-sidr-bal/p2107453315?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1947615263</g:id>
+      <g:title>Doğal Petek Bal 200 Gram</g:title>
+      <g:description>Doğal Petek Bal 200 Gram. 0.7 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/do-al-petek-bal-200-gram/p1947615263?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1934538070</g:id>
+      <g:title>Güney veya Hadramut Yabani Çiçek Balı 2 kg</g:title>
+      <g:description>Güney veya Hadramut Yabani Çiçek Balı 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/g-ney-veya-hadramut-yabani-i-ek-bal-2-kg/p1934538070?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>275719624</g:id>
+      <g:title>Abu Farwa Kestane Balı 500 Gram</g:title>
+      <g:description>Abu Farwa Kestane Balı 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/abu-farwa-kestane-bal-500-gram/p275719624?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1445425444</g:id>
       <g:title>Hadramut Dû'an Sidr Balı 5 kg</g:title>
@@ -1471,54 +1519,6 @@
       <g:title>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
       <g:description>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/3-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>2107453315</g:id>
-      <g:title>5 Kg Yerel Dağ Sidr Balı</g:title>
-      <g:description>5 Kg Yerel Dağ Sidr Balı. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/5-kg-yerel-da-sidr-bal/p2107453315?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>275719624</g:id>
-      <g:title>Abu Farwa Kestane Balı 500 Gram</g:title>
-      <g:description>Abu Farwa Kestane Balı 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/abu-farwa-kestane-bal-500-gram/p275719624?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1947615263</g:id>
-      <g:title>Doğal Petek Bal 200 Gram</g:title>
-      <g:description>Doğal Petek Bal 200 Gram. 0.7 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/do-al-petek-bal-200-gram/p1947615263?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1934538070</g:id>
-      <g:title>Güney veya Hadramut Yabani Çiçek Balı 2 kg</g:title>
-      <g:description>Güney veya Hadramut Yabani Çiçek Balı 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/g-ney-veya-hadramut-yabani-i-ek-bal-2-kg/p1934538070?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>598737026</g:id>
-      <g:title>Dağ Sidr Balı 7 Kg Galon Toptan Fiyat</g:title>
-      <g:description>Dağ Sidr Balı 7 Kg Galon Toptan Fiyat. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/da-sidr-bal-7-kg-galon-toptan-fiyat/p598737026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>63390305</g:id>
-      <g:title>Premium Talh Balı 10 Kilo Toptan Bidon</g:title>
-      <g:description>Premium Talh Balı 10 Kilo Toptan Bidon. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-10-kilo-toptan-bidon/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>177144225</g:id>
-      <g:title>Yonca Çiçeği Balı 250 Gram</g:title>
-      <g:description>Yonca Çiçeği Balı 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/yonca-i-e-i-bal-250-gram/p177144225?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>2006758939</g:id>
-      <g:title>Propolis (Arı Zamkı - Bee Glue) 15 g</g:title>
-      <g:description>Propolis (Arı Zamkı - Bee Glue) 15 g. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/propolis-ar-zamk-bee-glue-15-g/p2006758939?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2024213782</g:id>

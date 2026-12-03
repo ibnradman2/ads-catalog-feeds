@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 02 Dec 2026 21:15:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 01:00:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>973260804</g:id>
+      <g:title>Premium na Pulot ng Talh na 1 Kilo</g:title>
+      <g:description>Premium na Pulot ng Talh na 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/premium-na-pulot-ng-talh-na-1-kilo/p973260804?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>643067018</g:id>
+      <g:title>Pulot ng Ligaw na Bulaklak, 2 Kilo</g:title>
+      <g:description>Pulot ng Ligaw na Bulaklak, 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/pulot-ng-ligaw-na-bulaklak-2-kilo/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>378951093</g:id>
+      <g:title>Hadhrami Sidr na Pulot 1 kg</g:title>
+      <g:description>Hadhrami Sidr na Pulot 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/hadhrami-sidr-na-pulot-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>83194573</g:id>
       <g:title>Pulot ng Sidr na Peshawari, 5 Kilo</g:title>
@@ -85,18 +103,6 @@
       <g:title>Pulot ng Ligaw na Bulaklak sa Wax (Lokal), Palayok na 2.5 Kg</g:title>
       <g:description>Pulot ng Ligaw na Bulaklak sa Wax (Lokal), Palayok na 2.5 Kg. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/pulot-ng-ligaw-na-bulaklak-sa-wax-lokal-palayok-na-2-5-kg/p1927503162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>643067018</g:id>
-      <g:title>Pulot ng Ligaw na Bulaklak, 2 Kilo</g:title>
-      <g:description>Pulot ng Ligaw na Bulaklak, 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/pulot-ng-ligaw-na-bulaklak-2-kilo/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>378951093</g:id>
-      <g:title>Hadhrami Sidr na Pulot 1 kg</g:title>
-      <g:description>Hadhrami Sidr na Pulot 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/hadhrami-sidr-na-pulot-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>827374682</g:id>
@@ -589,12 +595,6 @@
       <g:title>Pulot ng Shawk (Premium na Samra) 2 kg</g:title>
       <g:description>Pulot ng Shawk (Premium na Samra) 2 kg. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/pulot-ng-shawk-premium-na-samra-2-kg/p658291884?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>973260804</g:id>
-      <g:title>Premium na Pulot ng Talh na 1 Kilo</g:title>
-      <g:description>Premium na Pulot ng Talh na 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/premium-na-pulot-ng-talh-na-1-kilo/p973260804?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1808589975</g:id>
