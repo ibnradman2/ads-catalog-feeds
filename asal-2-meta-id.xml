@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 00:01:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 04:12:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1016153732</g:id>
+      <g:title>2 Kg Madu Sidr Royal Asimi</g:title>
+      <g:description>2 Kg Madu Sidr Royal Asimi. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kg-madu-sidr-royal-asimi/p1016153732?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>2006758939</g:id>
       <g:title>Propolis (Lem Lebah atau Bee Glue) 15 gram</g:title>
@@ -889,12 +895,6 @@
       <g:title>Akar Ginseng</g:title>
       <g:description>Akar Ginseng. 0.025 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/akar-ginseng/p1165273283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1016153732</g:id>
-      <g:title>2 Kg Madu Sidr Royal Asimi</g:title>
-      <g:description>2 Kg Madu Sidr Royal Asimi. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kg-madu-sidr-royal-asimi/p1016153732?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>858223421</g:id>
