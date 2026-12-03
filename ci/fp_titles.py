@@ -1,0 +1,85 @@
+# -*- coding: utf-8 -*-
+"""عناوين ملف جوجل المحسّنة والملف التكميلي (من catalog_feed_proxy)."""
+import re
+import xml.etree.ElementTree as ET
+from defusedxml.ElementTree import fromstring as safe_fromstring
+from fp_clean import G
+from fp_enrich import FAMILIES, PERF_TIERS, _text
+
+
+# تحسين عناوين ملف جوجل العربي (خطة Merchant 2026-10-19، أمر المالك بالتنفيذ في كل المتاجر).
+# جوجل يطابق البحث بكلمات العنوان أولًا، وعناويننا قصيرة (28 إلى 43 حرفًا من 150 متاحة) وبعضها فيه نص ترويجي
+# يخالف إرشاداته. التحسين: توحيد الوحدات، وحذف «شحن مجاني» والخصم من العنوان، و«طبيعي» للعسل الصافي
+# (المادة 59: وصف صحيح لا ادعاء)، واسم العلامة في آخره. ويُستثنى منه المنتج في شريحة «أ» (نصف النقرات الأول):
+# حماية للكسبان (المادتان 271 و277) ومجموعة مقارنة تقيس الأثر بعد 14 يومًا.
+# يُطبَّق على الملف المنشور وحده، وملفات اللغات تُبنى من العنوان الأصلي كما كانت.
+TITLE_UNITS = [(re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:جم|غم|غرام|جرام|gm|g)(?![A-Za-zء-ي])"), r"\1 جرام"),
+               (re.compile(r"(\d+(?:[.,]\d+)?)\s*(?:كيلوجرام|كيلو جرام|كيلو غرام|كجم|كغ|كيلو|kg)(?![A-Za-zء-ي])"), r"\1 كيلو")]
+TITLE_PROMO = re.compile(r"\s*[+،,-]?\s*\(?\s*(?:مع\s+|و)?شحن مجاني\s*\)?|\s*\(?\s*(?:بخصم|خصم)\s*\d+(?:[.,]\d+)?\s*[%٪]\s*\)?")
+PURE_HONEY = {"سدر", "طلح", "سمرة", "زهور", "مجرى أبيض", "مانوكا", "عسل آخر"}
+NOT_PURE = re.compile(r"مكسرات|زنجبيل|ليمون|كركم|نكهة|خلطة|مشروب")   # عسل مخلوط بغيره: لا «طبيعي»
+BRAND_SHORT = {"مؤسسة خيرات عريش للتجارة": "عريش", "إنصاف العسل": "إنصاف"}
+TITLE_MAX = 150
+
+
+def better_title(title, brand, family):
+    """يعيد العنوان المحسّن، أو العنوان نفسه إن لم يلزم تغيير."""
+    t = TITLE_PROMO.sub("", title)
+    for rx, rep in TITLE_UNITS:
+        t = rx.sub(rep, t)
+    t = re.sub(r"\s+", " ", t).strip(" -+،,")
+    if family in PURE_HONEY and "عسل" in t and "طبيعي" not in t and "+" not in t and not NOT_PURE.search(t):
+        m = re.match(r"^(.*?عسل[^\d+]*?)\s+(\d.*)$", t)
+        t = f"{m.group(1)} طبيعي {m.group(2)}" if m else t + " طبيعي"
+    b = BRAND_SHORT.get(brand, brand)
+    if b and b not in t and len(t) + len(b) + 3 <= TITLE_MAX:
+        t = f"{t} - {b}"
+    return t[:TITLE_MAX].strip()
+
+
+def improve_titles(xml_bytes, store):
+    """يحسّن عناوين ملف جوجل العربي خارج شريحة «أ». يعيد (xml، عدد المتغيّر، عيّنات قبل/بعد)."""
+    root = safe_fromstring(xml_bytes)
+    tiers = PERF_TIERS.get(store, {})
+    n, samples = 0, []
+    for it in root.findall(".//item"):
+        el = it.find(G + "title")
+        if el is None or not (el.text or "").strip() or tiers.get(_text(it, "id")) == "أ":
+            continue
+        old = el.text.strip()
+        text = old + " " + _text(it, "product_type")
+        fam = next((name for name, _, rx in FAMILIES if rx.search(text)), "أخرى")
+        new = better_title(old, _text(it, "brand").strip(), fam)
+        if new != old:
+            el.text = new
+            n += 1
+            if len(samples) < 8:
+                samples.append((old, new))
+    return ET.tostring(root, encoding="utf-8", xml_declaration=True), n, samples
+
+
+# متجر يجلب Merchant ملفه العربي من سلة مباشرة لا من ملفنا (إنصاف، insaf_mc_fetch.py): تصله العناوين المحسّنة
+# والصور الإضافية بمصدر تكميلي في Merchant يقرأ هذا الملف (خطة Merchant 2026-10-19). اسمه بلاحقة -sup
+# فيُعامل في شرط النشر معاملة ملفات اللغات: نقصه تحذير لا يوقف النشر.
+SUPPLEMENT_STORES = {"insaf"}
+
+
+def supplement_xml(pub_xml, base_xml):
+    """ملف تكميلي: المعرّف والعنوان وكل الصور الإضافية، لكل منتج تغيّر عنوانه أو له صور إضافية."""
+    base = {_text(it, "id"): _text(it, "title") for it in safe_fromstring(base_xml).findall(".//item")}
+    rss = ET.Element("rss", {"version": "2.0"})
+    ch = ET.SubElement(rss, "channel")
+    ET.SubElement(ch, "title").text = "supplemental: titles and images"
+    n = 0
+    for it in safe_fromstring(pub_xml).findall(".//item"):
+        pid, title = _text(it, "id"), _text(it, "title")
+        imgs = [e.text for e in it.findall(G + "additional_image_link") if (e.text or "").startswith("https://")]
+        if not pid or (title == base.get(pid) and not imgs):
+            continue
+        row = ET.SubElement(ch, "item")
+        ET.SubElement(row, G + "id").text = pid
+        ET.SubElement(row, G + "title").text = title
+        for u in imgs:
+            ET.SubElement(row, G + "additional_image_link").text = u
+        n += 1
+    return ET.tostring(rss, encoding="utf-8", xml_declaration=True), n

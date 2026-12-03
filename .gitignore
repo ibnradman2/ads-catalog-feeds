@@ -46,6 +46,12 @@
 !ci/pf_snap.py
 !ci/pf_google.py
 !ci/catalog_feed_proxy.py
+# وحدات المولّد بعد تقسيمه (حارس الأداء، 2026-12-03): بلا أسرار، وبغيرها يفشل catalog_feed_proxy.py على Actions.
+!ci/fp_clean.py
+!ci/fp_enrich.py
+!ci/fp_images.py
+!ci/fp_titles.py
+!ci/fp_lang.py
 !ci/feed_english.py
 !ci/data/
 !ci/data/meta_desc_override.json
