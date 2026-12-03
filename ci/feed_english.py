@@ -313,6 +313,7 @@ def _numbers(text):
     text = EN_NUMBER_WORD_RE.sub(lambda m: EN_NUMBER_WORDS[m.group(1).lower()], text or "")
     # نسبة الخصم (37%) ترويج لا هوية منتج: عنوان الإنجليزية النظيف بلا خصم صحيح، فلا تُعدّ رقمًا ناقصًا
     text = re.sub(r"\d+(?:\.\d+)?\s*[%٪]", " ", text.translate(AR_DIGITS))
+    text = re.sub(r"(?<=\d),(?=\d{1,2}(?!\d))", ".", text)   # الفاصلة العشرية (5,5 في الإندونيسية والتركية والفرنسية) = 5.5
     return set(re.findall(r"\d+(?:\.\d+)?", text))
 
 
