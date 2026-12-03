@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:09 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:18:11 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -1395,16 +1395,16 @@
       <g:link>https://asalaljebal.sa/tr/2-kutu-kraliyet-da-kar-m-500-g-yar-m-kilo-kuruyemi-li-bal/p425796384?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>646285546</g:id>
-      <g:title>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
-      <g:description>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/4-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1092237227</g:id>
       <g:title>Keşmir Sidr Balı 10 Kilo Galon Teklifi, Polenli</g:title>
       <g:description>Keşmir Sidr Balı 10 Kilo Galon Teklifi, Polenli. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/ke-mir-sidr-bal-10-kilo-galon-teklifi-polenli/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>646285546</g:id>
+      <g:title>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
+      <g:description>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/4-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>821410085</g:id>
