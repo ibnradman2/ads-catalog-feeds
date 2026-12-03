@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 13:25:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:00:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>472529251</g:id>
+      <g:title>क़तद शहद (1 किलोग्राम)</g:title>
+      <g:description>क़तद शहद (1 किलोग्राम). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1519634473</g:id>
+      <g:title>(बलदी सलम मोम-छत्ता शहद 1 किलो)</g:title>
+      <g:description>(बलदी सलम मोम-छत्ता शहद 1 किलो). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p1519634473?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>660293034</g:id>
+      <g:title>हद्रामी दोअनी सिद्र शहद 250 ग्राम</g:title>
+      <g:description>हद्रामी दोअनी सिद्र शहद 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p660293034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>640611244</g:id>
       <g:title>मार्जोरम शहद 2 किलो</g:title>
@@ -1555,24 +1573,6 @@
       <g:title>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम</g:title>
       <g:description>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/3-umf-5-mgo-100-250/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>660293034</g:id>
-      <g:title>हद्रामी दोअनी सिद्र शहद 250 ग्राम</g:title>
-      <g:description>हद्रामी दोअनी सिद्र शहद 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p660293034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1519634473</g:id>
-      <g:title>(बलदी सलम मोम-छत्ता शहद 1 किलो)</g:title>
-      <g:description>(बलदी सलम मोम-छत्ता शहद 1 किलो). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p1519634473?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>472529251</g:id>
-      <g:title>क़तद शहद (1 किलोग्राम)</g:title>
-      <g:description>क़तद शहद (1 किलोग्राम). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>653909050</g:id>

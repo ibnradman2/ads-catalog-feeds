@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 13:25:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:00:23 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1927503162</g:id>
+      <g:title>Olla de panal de flores silvestres locales</g:title>
+      <g:description>Olla de panal de flores silvestres locales. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/olla-de-panal-de-flores-silvestres-locales/p1927503162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>503369224</g:id>
       <g:title>10 kg de miel de Sidr de Cachemira</g:title>
@@ -97,12 +103,6 @@
       <g:title>Miel de flores natural 12 kg</g:title>
       <g:description>Miel de flores natural 12 kg. 12.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flores-natural-12-kg/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1927503162</g:id>
-      <g:title>Olla de panal de flores silvestres locales</g:title>
-      <g:description>Olla de panal de flores silvestres locales. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/olla-de-panal-de-flores-silvestres-locales/p1927503162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>827374682</g:id>

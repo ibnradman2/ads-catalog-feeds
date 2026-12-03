@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 13:25:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:00:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>472529251</g:id>
+      <g:title>Pulot ng Qatad (1 kilo)</g:title>
+      <g:description>Pulot ng Qatad (1 kilo). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-qatad-1-kilo/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1519634473</g:id>
+      <g:title>(Pulot-pukyutan ng Salam na Baladi 1 Kilo)</g:title>
+      <g:description>(Pulot-pukyutan ng Salam na Baladi 1 Kilo). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-pukyutan-ng-salam-na-baladi-1-kilo/p1519634473?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>660293034</g:id>
+      <g:title>Pulot na Sidr ng Hadhramaut na Doani 250 gramo</g:title>
+      <g:description>Pulot na Sidr ng Hadhramaut na Doani 250 gramo. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-250-gramo/p660293034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>640611244</g:id>
       <g:title>Pulot ng Marjoram 2 Kilo</g:title>
@@ -1555,24 +1573,6 @@
       <g:title>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 gm</g:title>
       <g:description>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 gm. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-5-mgo-100-250-gm/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>660293034</g:id>
-      <g:title>Pulot na Sidr ng Hadhramaut na Doani 250 gramo</g:title>
-      <g:description>Pulot na Sidr ng Hadhramaut na Doani 250 gramo. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-250-gramo/p660293034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1519634473</g:id>
-      <g:title>(Pulot-pukyutan ng Salam na Baladi 1 Kilo)</g:title>
-      <g:description>(Pulot-pukyutan ng Salam na Baladi 1 Kilo). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-pukyutan-ng-salam-na-baladi-1-kilo/p1519634473?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>472529251</g:id>
-      <g:title>Pulot ng Qatad (1 kilo)</g:title>
-      <g:description>Pulot ng Qatad (1 kilo). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-qatad-1-kilo/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>653909050</g:id>
