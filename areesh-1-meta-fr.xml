@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:25:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>503369224</g:id>
+      <g:title>Miel de Sidr du Cachemire 10 kg</g:title>
+      <g:description>Miel de Sidr du Cachemire 10 kg. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-10-kg/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>399980213</g:id>
+      <g:title>Miel de sidr royal Oussaïmi 1 kg</g:title>
+      <g:description>Miel de sidr royal Oussaïmi 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-royal-oussa-mi-1-kg/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>509119034</g:id>
+      <g:title>Miel de Talh premium 2 kg</g:title>
+      <g:description>Miel de Talh premium 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-talh-premium-2-kg/p509119034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>2057449096</g:id>
       <g:title>Bidon 5 kg de miel de fleurs sauvages</g:title>
@@ -63,28 +81,10 @@
       <g:link>https://areesh.sa/fr/miel-de-tamaris-athel-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>503369224</g:id>
-      <g:title>Miel de Sidr du Cachemire 10 kg</g:title>
-      <g:description>Miel de Sidr du Cachemire 10 kg. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-10-kg/p503369224?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>399980213</g:id>
-      <g:title>Miel de sidr royal Oussaïmi 1 kg</g:title>
-      <g:description>Miel de sidr royal Oussaïmi 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-royal-oussa-mi-1-kg/p399980213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>982423131</g:id>
       <g:title>Bidon de 7 kg de miel de nigelle</g:title>
       <g:description>Bidon de 7 kg de miel de nigelle. 7.5 kg.</g:description>
       <g:link>https://areesh.sa/fr/bidon-de-7-kg-de-miel-de-nigelle/p982423131?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>509119034</g:id>
-      <g:title>Miel de Talh premium 2 kg</g:title>
-      <g:description>Miel de Talh premium 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-talh-premium-2-kg/p509119034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1001322391</g:id>

@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 12:18:11 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:25:13 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">640611244</guid>
+      <g:id>640611244</g:id>
+      <g:title>Pulot ng Marjoram 2 Kilo</g:title>
+      <g:description>Pulot ng Marjoram 2 Kilo. Ibang Pulot-pukyutan. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-marjoram-2-kilo/p640611244?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/4IaExBjVjIefqKBgFMRZeDVo50rSwCjGyVwNY15I.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041018004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:mpn>640611244</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap D</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>300 hanggang 599</g:custom_label_2><g:custom_label_3>Ibang Pulot-pukyutan</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">402261162</guid>
+      <g:id>402261162</g:id>
+      <g:title>Pulot ng Moringa, 500 Gramo</g:title>
+      <g:description>Pulot ng Moringa, 500 Gramo. Ibang Pulot-pukyutan. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-moringa-500-gramo/p402261162?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041034002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>402261162</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>100 hanggang 299</g:custom_label_2><g:custom_label_3>Ibang Pulot-pukyutan</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1349303537</guid>
       <g:id>1349303537</g:id>
@@ -3663,6 +3693,22 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:mpn>425796384</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>300 hanggang 599</g:custom_label_2><g:custom_label_3>Halo ng Pulot</g:custom_label_3></item>
     <item>
+      <guid isPermaLink="false">646285546</guid>
+      <g:id>646285546</g:id>
+      <g:title>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g</g:title>
+      <g:description>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g. Manuka. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/4-na-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>600.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041045001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>646285546</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap B</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>300 hanggang 599</g:custom_label_2><g:custom_label_3>Manuka</g:custom_label_3></item>
+    <item>
       <guid isPermaLink="false">1092237227</guid>
       <g:id>1092237227</g:id>
       <g:title>Kashmiri Sidr na Pulot, 10 Kilo na Galon na may Bee Pollen</g:title>
@@ -3680,22 +3726,6 @@
       <g:item_group_id>0041006007</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:mpn>1092237227</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap B</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>300 hanggang 599</g:custom_label_2><g:custom_label_3>Pulot ng Sidr</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">646285546</guid>
-      <g:id>646285546</g:id>
-      <g:title>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g</g:title>
-      <g:description>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g. Manuka. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/4-na-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>600.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041045001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>646285546</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap B</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>300 hanggang 599</g:custom_label_2><g:custom_label_3>Manuka</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">821410085</guid>
       <g:id>821410085</g:id>
@@ -4074,36 +4104,6 @@
       <g:item_group_id>0041051005</g:item_group_id>
       <g:shipping_weight>1.25 kg</g:shipping_weight>
     <g:mpn>1407830458</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap B</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>100 hanggang 299</g:custom_label_2><g:custom_label_3>Manuka</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">402261162</guid>
-      <g:id>402261162</g:id>
-      <g:title>Pulot ng Moringa, 500 Gramo</g:title>
-      <g:description>Pulot ng Moringa, 500 Gramo. Ibang Pulot-pukyutan. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-moringa-500-gramo/p402261162?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>120.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041034002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>402261162</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>100 hanggang 299</g:custom_label_2><g:custom_label_3>Ibang Pulot-pukyutan</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">640611244</guid>
-      <g:id>640611244</g:id>
-      <g:title>Pulot ng Marjoram 2 Kilo</g:title>
-      <g:description>Pulot ng Marjoram 2 Kilo. Ibang Pulot-pukyutan. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-marjoram-2-kilo/p640611244?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/4IaExBjVjIefqKBgFMRZeDVo50rSwCjGyVwNY15I.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041018004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:mpn>640611244</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap D</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>300 hanggang 599</g:custom_label_2><g:custom_label_3>Ibang Pulot-pukyutan</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">660293034</guid>
       <g:id>660293034</g:id>
