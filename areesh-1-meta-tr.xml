@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:19:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:27:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>893293328</g:id>
+      <g:title>4 kavanoz çörek otu balı</g:title>
+      <g:description>4 kavanoz çörek otu balı. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/4-kavanoz-rek-otu-bal/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>649125645</g:id>
+      <g:title>Ilgın (Sal) Balı 2 kg</g:title>
+      <g:description>Ilgın (Sal) Balı 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/ilg-n-sal-bal-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>643067018</g:id>
+      <g:title>Yabani Çiçek Balı 2 kg</g:title>
+      <g:description>Yabani Çiçek Balı 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/yabani-i-ek-bal-2-kg/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>83194573</g:id>
+      <g:title>5 kg Peşaver Sidr Balı</g:title>
+      <g:description>5 kg Peşaver Sidr Balı. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/5-kg-pe-aver-sidr-bal/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1559827680</g:id>
       <g:title>Keşmir Sidr Balı 5 kg</g:title>
@@ -73,24 +97,6 @@
       <g:title>Yeni Zelanda Manuka Balı Homeland Premium UMF 20+, MGO 830+, 250 g</g:title>
       <g:description>Yeni Zelanda Manuka Balı Homeland Premium UMF 20+, MGO 830+, 250 g. 0.75 kg.</g:description>
       <g:link>https://areesh.sa/tr/yeni-zelanda-manuka-bal-homeland-premium-umf-20-mgo-830-250-g/p552143552?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>643067018</g:id>
-      <g:title>Yabani Çiçek Balı 2 kg</g:title>
-      <g:description>Yabani Çiçek Balı 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/yabani-i-ek-bal-2-kg/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>83194573</g:id>
-      <g:title>5 kg Peşaver Sidr Balı</g:title>
-      <g:description>5 kg Peşaver Sidr Balı. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/5-kg-pe-aver-sidr-bal/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>649125645</g:id>
-      <g:title>Ilgın (Sal) Balı 2 kg</g:title>
-      <g:description>Ilgın (Sal) Balı 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/ilg-n-sal-bal-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>982423131</g:id>
@@ -367,12 +373,6 @@
       <g:title>Mumlu Semer (Dikenli) Balı 1 Kg</g:title>
       <g:description>Mumlu Semer (Dikenli) Balı 1 Kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/mumlu-semer-dikenli-bal-1-kg/p587159425?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>893293328</g:id>
-      <g:title>4 kavanoz çörek otu balı</g:title>
-      <g:description>4 kavanoz çörek otu balı. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/4-kavanoz-rek-otu-bal/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>381216167</g:id>

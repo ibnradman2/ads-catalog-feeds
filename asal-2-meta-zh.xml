@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:19:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:27:03 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>464019410</g:id>
+      <g:title>正宗新西兰麦卢卡蜂蜜 UMF 20+ MGO 850+ – 3罐 × 250克</g:title>
+      <g:description>正宗新西兰麦卢卡蜂蜜 UMF 20+ MGO 850+ – 3罐 × 250克. 1.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/umf-20-mgo-850-3-250/p464019410?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1473483671</g:id>
       <g:title>优惠套装：白沙瓦西德尔蜂蜜10公斤两桶，附蜂花粉、黑种草籽和蜂蜜木勺</g:title>
@@ -1441,12 +1447,6 @@
       <g:title>10公斤克什米尔西德尔蜂蜜 + 250克花粉 （稀有品质采收，数量极少）</g:title>
       <g:description>10公斤克什米尔西德尔蜂蜜 + 250克花粉 （稀有品质采收，数量极少）. 10.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/10-250/p821410085?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>464019410</g:id>
-      <g:title>正宗新西兰麦卢卡蜂蜜 UMF 20+ MGO 850+ – 3罐 × 250克</g:title>
-      <g:description>正宗新西兰麦卢卡蜂蜜 UMF 20+ MGO 850+ – 3罐 × 250克. 1.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/umf-20-mgo-850-3-250/p464019410?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1480885382</g:id>

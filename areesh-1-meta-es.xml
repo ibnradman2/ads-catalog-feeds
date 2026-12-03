@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 19:19:10 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:27:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>893293328</g:id>
+      <g:title>4 envases de miel de Habba Sawda (comino negro)</g:title>
+      <g:description>4 envases de miel de Habba Sawda (comino negro). 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/4-envases-de-miel-de-habba-sawda-comino-negro/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>649125645</g:id>
+      <g:title>Miel de athl (salal) 2 kg</g:title>
+      <g:description>Miel de athl (salal) 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-athl-salal-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>643067018</g:id>
+      <g:title>Miel de flores silvestres 2 kg</g:title>
+      <g:description>Miel de flores silvestres 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-flores-silvestres-2-kg/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>83194573</g:id>
+      <g:title>5 kg de miel de Sidr de Peshawar</g:title>
+      <g:description>5 kg de miel de Sidr de Peshawar. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/5-kg-de-miel-de-sidr-de-peshawar/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1559827680</g:id>
       <g:title>5 kg de miel de Sidr de Cachemira</g:title>
@@ -73,24 +97,6 @@
       <g:title>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 20+, MGO 830+, 250 g</g:title>
       <g:description>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 20+, MGO 830+, 250 g. 0.75 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-manuka-de-nueva-zelanda-homeland-premium-umf-20-mgo-830-250-g/p552143552?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>643067018</g:id>
-      <g:title>Miel de flores silvestres 2 kg</g:title>
-      <g:description>Miel de flores silvestres 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-flores-silvestres-2-kg/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>83194573</g:id>
-      <g:title>5 kg de miel de Sidr de Peshawar</g:title>
-      <g:description>5 kg de miel de Sidr de Peshawar. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/5-kg-de-miel-de-sidr-de-peshawar/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>649125645</g:id>
-      <g:title>Miel de athl (salal) 2 kg</g:title>
-      <g:description>Miel de athl (salal) 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-athl-salal-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>982423131</g:id>
@@ -367,12 +373,6 @@
       <g:title>Miel de samura en panal (espino) 1 kg</g:title>
       <g:description>Miel de samura en panal (espino) 1 kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-samura-en-panal-espino-1-kg/p587159425?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>893293328</g:id>
-      <g:title>4 envases de miel de Habba Sawda (comino negro)</g:title>
-      <g:description>4 envases de miel de Habba Sawda (comino negro). 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/4-envases-de-miel-de-habba-sawda-comino-negro/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>381216167</g:id>
