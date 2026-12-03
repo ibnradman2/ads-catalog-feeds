@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 17:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:19:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1473483671</g:id>
+      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 10 किलो, दो गैलन, साथ में पराग कण, कलौंजी और लकड़ी का शहद चम्मच</g:title>
+      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 10 किलो, दो गैलन, साथ में पराग कण, कलौंजी और लकड़ी का शहद चम्मच. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/10/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>653909050</g:id>
+      <g:title>छत्ते वाला शहद समरा काँटेदार पेड़ 500 ग्राम</g:title>
+      <g:description>छत्ते वाला शहद समरा काँटेदार पेड़ 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p653909050?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>472529251</g:id>
       <g:title>क़तद शहद (1 किलोग्राम)</g:title>
@@ -721,12 +733,6 @@
       <g:title>हाइल का तल्ह शहद छत्ते सहित 1 किलो</g:title>
       <g:description>हाइल का तल्ह शहद छत्ते सहित 1 किलो. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/1/p1372377871?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1473483671</g:id>
-      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 10 किलो, दो गैलन, साथ में पराग कण, कलौंजी और लकड़ी का शहद चम्मच</g:title>
-      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 10 किलो, दो गैलन, साथ में पराग कण, कलौंजी और लकड़ी का शहद चम्मच. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/10/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>879350052</g:id>
@@ -1573,12 +1579,6 @@
       <g:title>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम</g:title>
       <g:description>न्यूज़ीलैंड मनुका शहद के 3 जार UMF+5, MGO 100+, 250 ग्राम. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/3-umf-5-mgo-100-250/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>653909050</g:id>
-      <g:title>छत्ते वाला शहद समरा काँटेदार पेड़ 500 ग्राम</g:title>
-      <g:description>छत्ते वाला शहद समरा काँटेदार पेड़ 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p653909050?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
   </channel>
 </rss>

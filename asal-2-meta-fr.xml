@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 17:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:19:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1473483671</g:id>
+      <g:title>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois</g:title>
+      <g:description>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/offre-miel-de-sidr-de-peshawar-pakistanais-10-kg-deux-bidons-avec-pollen-nigelle/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>653909050</g:id>
+      <g:title>Miel en rayon d'épine de samar 500 g</g:title>
+      <g:description>Miel en rayon d'épine de samar 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-en-rayon-d-pine-de-samar-500-g/p653909050?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>472529251</g:id>
       <g:title>Miel d'astragale Qatad (1 kg)</g:title>
@@ -721,12 +733,6 @@
       <g:title>Miel de talh de Haïl en rayon 1 kg</g:title>
       <g:description>Miel de talh de Haïl en rayon 1 kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-talh-de-ha-l-en-rayon-1-kg/p1372377871?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1473483671</g:id>
-      <g:title>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois</g:title>
-      <g:description>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/offre-miel-de-sidr-de-peshawar-pakistanais-10-kg-deux-bidons-avec-pollen-nigelle/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>879350052</g:id>
@@ -1573,12 +1579,6 @@
       <g:title>3 pots de miel de Manuka néo-zélandais UMF+5, MGO 100+, 250 g</g:title>
       <g:description>3 pots de miel de Manuka néo-zélandais UMF+5, MGO 100+, 250 g. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/3-pots-de-miel-de-manuka-n-o-z-landais-umf-5-mgo-100-250-g/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>653909050</g:id>
-      <g:title>Miel en rayon d'épine de samar 500 g</g:title>
-      <g:description>Miel en rayon d'épine de samar 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-en-rayon-d-pine-de-samar-500-g/p653909050?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
   </channel>
 </rss>
