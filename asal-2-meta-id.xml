@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 04:12:57 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:09 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1349303537</g:id>
+      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol</g:title>
+      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-6-botol/p1349303537?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>2024213782</g:id>
+      <g:title>Madu Akasia 2 Kilo</g:title>
+      <g:description>Madu Akasia 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-akasia-2-kilo/p2024213782?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>622236865</g:id>
+      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol</g:title>
+      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol. 4.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-9-botol/p622236865?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1016153732</g:id>
       <g:title>2 Kg Madu Sidr Royal Asimi</g:title>
@@ -157,12 +175,6 @@
       <g:title>Madu Sidr Gunung 10 Kg Galon Harga Grosir</g:title>
       <g:description>Madu Sidr Gunung 10 Kg Galon Harga Grosir. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-sidr-gunung-10-kg-galon-harga-grosir/p1374413185?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1349303537</g:id>
-      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol</g:title>
-      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-6-botol/p1349303537?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>34055028</g:id>
@@ -1519,18 +1531,6 @@
       <g:title>3 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram</g:title>
       <g:description>3 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram. 1.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-manuka-selandia-baru-umf-5-mgo-100-250-gram/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>2024213782</g:id>
-      <g:title>Madu Akasia 2 Kilo</g:title>
-      <g:description>Madu Akasia 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-akasia-2-kilo/p2024213782?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>622236865</g:id>
-      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol</g:title>
-      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol. 4.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-9-botol/p622236865?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>402261162</g:id>
