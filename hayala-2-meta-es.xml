@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 03 Dec 2026 09:23:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 17:40:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1303028575</g:id>
+      <g:title>4 envases de especias para sopa</g:title>
+      <g:description>4 envases de especias para sopa. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/4-envases-de-especias-para-sopa/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>432604828</g:id>
       <g:title>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, 1 kg</g:title>
@@ -39,16 +45,16 @@
       <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1126381181</g:id>
-      <g:title>Moringa molida (500 g)</g:title>
-      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>291133519</g:id>
       <g:title>Propóleo líquido baladí natural - 65 g</g:title>
       <g:description>Propóleo líquido baladí natural - 65 g. 0.565 kg.</g:description>
       <g:link>https://hayala.co/es/prop-leo-l-quido-balad-natural-65-g/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1126381181</g:id>
+      <g:title>Moringa molida (500 g)</g:title>
+      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1147148756</g:id>
@@ -217,12 +223,6 @@
       <g:title>3 envases de bebida de miel con jengibre, limón y cúrcuma</g:title>
       <g:description>3 envases de bebida de miel con jengibre, limón y cúrcuma. 0.47 kg.</g:description>
       <g:link>https://hayala.co/es/3-envases-de-bebida-de-miel-con-jengibre-lim-n-y-c-rcuma/p1588483287?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1303028575</g:id>
-      <g:title>4 envases de especias para sopa</g:title>
-      <g:description>4 envases de especias para sopa. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/4-envases-de-especias-para-sopa/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1232653674</g:id>
