@@ -4,10 +4,352 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 03:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:27:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">581260348</guid>
+      <g:id>581260348</g:id>
+      <g:title>Coffret Prestige (deux pots de miel de sidr naturel)</g:title>
+      <g:description>Coffret Prestige (deux pots de miel de sidr naturel). 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/coffret-prestige-deux-pots-de-miel-de-sidr-naturel/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/fC9eRTb9c4kKCskqR7jwRSoM6K3wuNIIwXUcwxhl.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/G6gl8bKXEOEDWco37zY0hv7gO5pbhVyYC1aWdjUM.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/fN0zV071PfVeubrp5bCpLg0jdLeLdhlTcErDBTJv.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/b6DthAAhp2R57u8Wx6kiFo2riVD5XWhx9yqYd746.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/ugT6nKxlp6YeHKgPudC6lIV1TSTYvsg6BDkEkXz2.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>250.00 SAR</g:price>
+      <g:sale_price>138.99 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>014001003</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1753534952</guid>
+      <g:id>1753534952</g:id>
+      <g:title>Miel de sidr du Cachemire 1 kg</g:title>
+      <g:description>Miel de sidr du Cachemire 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-1-kg/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/ADWqnYXGOetks2JDbpcZyA1A1cMeNISUJE44M4zL.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041006003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1957761862</guid>
+      <g:id>1957761862</g:id>
+      <g:title>Miel de Sidr de montagne 500 g</g:title>
+      <g:description>Miel de Sidr de montagne 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-500-g/p1957761862?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/78hvWvsY1IgbOvGVvLP9bUpvt8o5G1viZyBlr5Je.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>258.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041021002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">162309629</guid>
+      <g:id>162309629</g:id>
+      <g:title>Miel de sidr de montagne en rayon 1 kg</g:title>
+      <g:description>Miel de sidr de montagne en rayon 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-en-rayon-1-kg/p162309629?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/dcR95uSPq2g8blc8FnBCV7rG2qo3VjY9Rd2jEFv8.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>390.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1400408185</guid>
+      <g:id>1400408185</g:id>
+      <g:title>Bidon de 7 kg de miel de Sidr de montagne</g:title>
+      <g:description>Bidon de 7 kg de miel de Sidr de montagne. 7.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/bidon-de-7-kg-de-miel-de-sidr-de-montagne/p1400408185?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/NoiLxOHjIRLXAoRdJ1r5iHpNp9nnpbCjQZLPqzRM.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>3212.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041021007</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">450163781</guid>
+      <g:id>450163781</g:id>
+      <g:title>Miel de Sidr de montagne 1 kg</g:title>
+      <g:description>Miel de Sidr de montagne 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-1-kg/p450163781?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/0NrOwtTtyPkeFBqMX6xH0vT1nN4eQnHI1K7cS4Ry.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>459.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041021003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2132981371</guid>
+      <g:id>2132981371</g:id>
+      <g:title>Miel de Sidr de montagne 5 kg</g:title>
+      <g:description>Miel de Sidr de montagne 5 kg. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-5-kg/p2132981371?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/rtA4zst9LpHawvL78J2Ompj3Nb71Z9yOiV49Wh3p.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>2294.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041021005</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1225774404</guid>
+      <g:id>1225774404</g:id>
+      <g:title>Miel de Sidr de montagne 2 kg</g:title>
+      <g:description>Miel de Sidr de montagne 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-2-kg/p1225774404?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/SAQ9E9yYKsJVPTJchn6vQITnz5tqcKV9bFqWTdrJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>918.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041021004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1789520129</guid>
+      <g:id>1789520129</g:id>
+      <g:title>Pot de rayon de miel de sidr royal de la région d'Asir</g:title>
+      <g:description>Pot de rayon de miel de sidr royal de la région d'Asir. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/pot-de-rayon-de-miel-de-sidr-royal-de-la-r-gion-d-asir/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/NcgSuZpEmGrrsXy35Ul4V4Z58SwAHG10YMKQCwDx.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1500.00 SAR</g:price>
+      <g:sale_price>900.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1307810461</guid>
+      <g:id>1307810461</g:id>
+      <g:title>Miel en rayon naturel 200 grammes</g:title>
+      <g:description>Miel en rayon naturel 200 grammes. 0.7 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-en-rayon-naturel-200-grammes/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/dDHuOwKl4ds7vFSTE5jPHY6x0IFXtVDjRRzI1LD2.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/wMO8bPjYhFzWmV3aWs6YCXwgKqW4kcXY2xCTMxCF.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/Qga6E8lCUEBkxkB33FzPrE3JMI9rgFwGP0uW5rk0.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031015</g:item_group_id>
+      <g:shipping_weight>0.7 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1425604290</guid>
+      <g:id>1425604290</g:id>
+      <g:title>Miel de Sidr naturel 2 kg + miel de fleurs naturel 2 kg</g:title>
+      <g:description>Miel de Sidr naturel 2 kg + miel de fleurs naturel 2 kg. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-naturel-2-kg-miel-de-fleurs-naturel-2-kg/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/AwYM1NezQwrNJG2WGmohuoDgsLw0KdI6AqzFm73T.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>209.99 SAR</g:price>
+      <g:sale_price>148.99 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004100700302</g:item_group_id>
+      <g:shipping_weight>4.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">515879663</guid>
+      <g:id>515879663</g:id>
+      <g:title>Miel de sidr du Cachemire 2 kg</g:title>
+      <g:description>Miel de sidr du Cachemire 2 kg. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-2-kg/p515879663?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/CFlHtusVrxS6y5RCtKT7gA62nkesoKr1Fp6AOM7a.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>170.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041006004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1303550999</guid>
+      <g:id>1303550999</g:id>
+      <g:title>Miel de sidr de montagne en rayon 500 g</g:title>
+      <g:description>Miel de sidr de montagne en rayon 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-en-rayon-500-g/p1303550999?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/MSnHM5i8k2tNPKlX2zQnxMhL4oBtSbdEZdhOKwxn.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>220.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">427525089</guid>
+      <g:id>427525089</g:id>
+      <g:title>Miel de sidr royal Oussaïmi 250 g</g:title>
+      <g:description>Miel de sidr royal Oussaïmi 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-royal-oussa-mi-250-g/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/Kywlg8BoSYhjO7VnjtnY0ACbQ48bUrPbJqKIodoH.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>169.99 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>001002001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">769082882</guid>
+      <g:id>769082882</g:id>
+      <g:title>Miel de la Forêt-Noire 250 g</g:title>
+      <g:description>Miel de la Forêt-Noire 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-la-for-t-noire-250-g/p769082882?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/X21NBmmELIX9Zd4S416sdB00PQxGukbOHQrvjpva.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>43.45 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041010001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1115299087</guid>
+      <g:id>1115299087</g:id>
+      <g:title>Miel d’Athel (Sal) 500 g</g:title>
+      <g:description>Miel d’Athel (Sal) 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-d-athel-sal-500-g/p1115299087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/YiR4vDHjYxdqbbqzCJBOyimrZkv8N3uGUhbfb4Qt.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>165.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021003002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">689992194</guid>
+      <g:id>689992194</g:id>
+      <g:title>Miel Majra blanc 500 g</g:title>
+      <g:description>Miel Majra blanc 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-majra-blanc-500-g/p689992194?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/WijCXW3hc5D9ooAXJ37ClrKipuKchaJHijGR3Q4Q.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041012001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1036170524</guid>
+      <g:id>1036170524</g:id>
+      <g:title>2 kg de miel de Sidr naturel + 2 kg offerts</g:title>
+      <g:description>2 kg de miel de Sidr naturel + 2 kg offerts. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/2-kg-de-miel-de-sidr-naturel-2-kg-offerts/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/QsvJDuVC0z17RwjDImPaDKUdcSdl3rINi2Nt91Mk.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>398.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>015007004</g:item_group_id>
+      <g:shipping_weight>4.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">552143552</guid>
+      <g:id>552143552</g:id>
+      <g:title>Miel de manuka néo-zélandais Homeland Premium Manuka Honey UMF+20, MGO 830+, 250 g</g:title>
+      <g:description>Miel de manuka néo-zélandais Homeland Premium Manuka Honey UMF+20, MGO 830+, 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-manuka-n-o-z-landais-homeland-premium-manuka-honey-umf-20-mgo-830-250-g/p552143552?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/1mrXQSiPaYO45MRHX5U4os9cxYg4IeZ37plxXKxg.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>500.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041051001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1927503162</guid>
+      <g:id>1927503162</g:id>
+      <g:title>Pot de rayon de miel de fleurs sauvages baladi</g:title>
+      <g:description>Pot de rayon de miel de fleurs sauvages baladi. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/pot-de-rayon-de-miel-de-fleurs-sauvages-baladi/p1927503162?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/jJnGInOhEolMiMkMp330IcrZMfuAvRdmCxVKFqIu.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/nFJtmAq4BzJKzHo0RlAcMO5LAdtWiVHb9v9o9sLf.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1000.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1559827680</guid>
+      <g:id>1559827680</g:id>
+      <g:title>Miel de Sidr du Cachemire 5 kg</g:title>
+      <g:description>Miel de Sidr du Cachemire 5 kg. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-5-kg/p1559827680?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/DgU8MajbDJ7KBoHvqmR0u939kxf31bAOIbkY2wQd.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/3NnOcvbds4KTM6SbTMVrPjFMV9dsRqn9kVlVo9vz.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>424.99 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041006005</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">893293328</guid>
+      <g:id>893293328</g:id>
+      <g:title>4 pots de miel de nigelle (graine noire)</g:title>
+      <g:description>4 pots de miel de nigelle (graine noire). 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/4-pots-de-miel-de-nigelle-graine-noire/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/0362ba37-c03f-4008-ab55-1a7980fc5ee9-500x500-gEY3C9bRPfugvjP8xJuxdpoQIifCAqG2t7x5tBgM.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>593.40 SAR</g:price>
+      <g:sale_price>228.85 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0151004004</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1001322391</guid>
       <g:id>1001322391</g:id>
@@ -131,22 +473,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">893293328</guid>
-      <g:id>893293328</g:id>
-      <g:title>4 pots de miel de nigelle (graine noire)</g:title>
-      <g:description>4 pots de miel de nigelle (graine noire). 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/4-pots-de-miel-de-nigelle-graine-noire/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/0362ba37-c03f-4008-ab55-1a7980fc5ee9-500x500-gEY3C9bRPfugvjP8xJuxdpoQIifCAqG2t7x5tBgM.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>593.40 SAR</g:price>
-      <g:sale_price>228.85 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0151004004</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">649125645</guid>
       <g:id>649125645</g:id>
       <g:title>Miel de tamaris (Athel) 2 kg</g:title>
@@ -193,23 +519,6 @@
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1559827680</guid>
-      <g:id>1559827680</g:id>
-      <g:title>Miel de Sidr du Cachemire 5 kg</g:title>
-      <g:description>Miel de Sidr du Cachemire 5 kg. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-5-kg/p1559827680?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/DgU8MajbDJ7KBoHvqmR0u939kxf31bAOIbkY2wQd.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/3NnOcvbds4KTM6SbTMVrPjFMV9dsRqn9kVlVo9vz.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>424.99 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006005</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">378951093</guid>
       <g:id>378951093</g:id>
       <g:title>Miel de Sidr du Hadramaout 1 kg</g:title>
@@ -238,38 +547,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041029003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1927503162</guid>
-      <g:id>1927503162</g:id>
-      <g:title>Pot de rayon de miel de fleurs sauvages baladi</g:title>
-      <g:description>Pot de rayon de miel de fleurs sauvages baladi. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/pot-de-rayon-de-miel-de-fleurs-sauvages-baladi/p1927503162?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/jJnGInOhEolMiMkMp330IcrZMfuAvRdmCxVKFqIu.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/nFJtmAq4BzJKzHo0RlAcMO5LAdtWiVHb9v9o9sLf.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1000.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">552143552</guid>
-      <g:id>552143552</g:id>
-      <g:title>Miel de manuka néo-zélandais Homeland Premium Manuka Honey UMF+20, MGO 830+, 250 g</g:title>
-      <g:description>Miel de manuka néo-zélandais Homeland Premium Manuka Honey UMF+20, MGO 830+, 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-manuka-n-o-z-landais-homeland-premium-manuka-honey-umf-20-mgo-830-250-g/p552143552?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/1mrXQSiPaYO45MRHX5U4os9cxYg4IeZ37plxXKxg.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>500.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041051001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">2047975632</guid>
@@ -432,21 +709,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">769082882</guid>
-      <g:id>769082882</g:id>
-      <g:title>Miel de la Forêt-Noire 250 g</g:title>
-      <g:description>Miel de la Forêt-Noire 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-la-for-t-noire-250-g/p769082882?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/X21NBmmELIX9Zd4S416sdB00PQxGukbOHQrvjpva.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>43.45 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041010001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">443912774</guid>
       <g:id>443912774</g:id>
       <g:title>Miel de sidr naturel 10 kg</g:title>
@@ -479,189 +741,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041045001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">581260348</guid>
-      <g:id>581260348</g:id>
-      <g:title>Coffret Prestige (deux pots de miel de sidr naturel)</g:title>
-      <g:description>Coffret Prestige (deux pots de miel de sidr naturel). 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/coffret-prestige-deux-pots-de-miel-de-sidr-naturel/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/fC9eRTb9c4kKCskqR7jwRSoM6K3wuNIIwXUcwxhl.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/G6gl8bKXEOEDWco37zY0hv7gO5pbhVyYC1aWdjUM.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/fN0zV071PfVeubrp5bCpLg0jdLeLdhlTcErDBTJv.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/b6DthAAhp2R57u8Wx6kiFo2riVD5XWhx9yqYd746.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/ugT6nKxlp6YeHKgPudC6lIV1TSTYvsg6BDkEkXz2.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>250.00 SAR</g:price>
-      <g:sale_price>138.99 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>014001003</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">427525089</guid>
-      <g:id>427525089</g:id>
-      <g:title>Miel de sidr royal Oussaïmi 250 g</g:title>
-      <g:description>Miel de sidr royal Oussaïmi 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-royal-oussa-mi-250-g/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/Kywlg8BoSYhjO7VnjtnY0ACbQ48bUrPbJqKIodoH.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>169.99 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>001002001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">515879663</guid>
-      <g:id>515879663</g:id>
-      <g:title>Miel de sidr du Cachemire 2 kg</g:title>
-      <g:description>Miel de sidr du Cachemire 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-2-kg/p515879663?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/CFlHtusVrxS6y5RCtKT7gA62nkesoKr1Fp6AOM7a.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>170.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1303550999</guid>
-      <g:id>1303550999</g:id>
-      <g:title>Miel de sidr de montagne en rayon 500 g</g:title>
-      <g:description>Miel de sidr de montagne en rayon 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-en-rayon-500-g/p1303550999?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/MSnHM5i8k2tNPKlX2zQnxMhL4oBtSbdEZdhOKwxn.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>220.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">450163781</guid>
-      <g:id>450163781</g:id>
-      <g:title>Miel de Sidr de montagne 1 kg</g:title>
-      <g:description>Miel de Sidr de montagne 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-1-kg/p450163781?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/0NrOwtTtyPkeFBqMX6xH0vT1nN4eQnHI1K7cS4Ry.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>459.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041021003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1789520129</guid>
-      <g:id>1789520129</g:id>
-      <g:title>Pot de rayon de miel de sidr royal de la région d'Asir</g:title>
-      <g:description>Pot de rayon de miel de sidr royal de la région d'Asir. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/pot-de-rayon-de-miel-de-sidr-royal-de-la-r-gion-d-asir/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/NcgSuZpEmGrrsXy35Ul4V4Z58SwAHG10YMKQCwDx.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1500.00 SAR</g:price>
-      <g:sale_price>900.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1225774404</guid>
-      <g:id>1225774404</g:id>
-      <g:title>Miel de Sidr de montagne 2 kg</g:title>
-      <g:description>Miel de Sidr de montagne 2 kg. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-2-kg/p1225774404?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/SAQ9E9yYKsJVPTJchn6vQITnz5tqcKV9bFqWTdrJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>918.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041021004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2132981371</guid>
-      <g:id>2132981371</g:id>
-      <g:title>Miel de Sidr de montagne 5 kg</g:title>
-      <g:description>Miel de Sidr de montagne 5 kg. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-5-kg/p2132981371?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/rtA4zst9LpHawvL78J2Ompj3Nb71Z9yOiV49Wh3p.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>2294.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041021005</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1400408185</guid>
-      <g:id>1400408185</g:id>
-      <g:title>Bidon de 7 kg de miel de Sidr de montagne</g:title>
-      <g:description>Bidon de 7 kg de miel de Sidr de montagne. 7.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/bidon-de-7-kg-de-miel-de-sidr-de-montagne/p1400408185?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/NoiLxOHjIRLXAoRdJ1r5iHpNp9nnpbCjQZLPqzRM.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>3212.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041021007</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">162309629</guid>
-      <g:id>162309629</g:id>
-      <g:title>Miel de sidr de montagne en rayon 1 kg</g:title>
-      <g:description>Miel de sidr de montagne en rayon 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-en-rayon-1-kg/p162309629?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/dcR95uSPq2g8blc8FnBCV7rG2qo3VjY9Rd2jEFv8.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>390.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1957761862</guid>
-      <g:id>1957761862</g:id>
-      <g:title>Miel de Sidr de montagne 500 g</g:title>
-      <g:description>Miel de Sidr de montagne 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-de-montagne-500-g/p1957761862?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/78hvWvsY1IgbOvGVvLP9bUpvt8o5G1viZyBlr5Je.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>258.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041021002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1753534952</guid>
-      <g:id>1753534952</g:id>
-      <g:title>Miel de sidr du Cachemire 1 kg</g:title>
-      <g:description>Miel de sidr du Cachemire 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-1-kg/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/ADWqnYXGOetks2JDbpcZyA1A1cMeNISUJE44M4zL.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>85.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">311732055</guid>
@@ -697,8 +776,8 @@
     <item>
       <guid isPermaLink="false">765679051</guid>
       <g:id>765679051</g:id>
-      <g:title>Miel de Sidr Areesh à la gelée royale et à la propolis (pot de 500 g)</g:title>
-      <g:description>Miel de Sidr Areesh à la gelée royale et à la propolis (pot de 500 g). 1.0 kg.</g:description>
+      <g:title>Miel de Sidr Areesh à la gelée royale et à la propolis, pot de 500 g</g:title>
+      <g:description>Miel de Sidr Areesh à la gelée royale et à la propolis, pot de 500 g. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/fr/miel-de-sidr-areesh-la-gel-e-royale-et-la-propolis-pot-de-500-g/p765679051?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:image_link>https://cdn.salla.sa/KPEvG/kBWnitw0lX4P3ps8jmOim5oBCXNWansuWbHzNPn0.png</g:image_link>
       <g:additional_image_link>https://cdn.salla.sa/KPEvG/MFDl8ZIKYtEx6xAzQ1MnFA5PZHxGx4S48686lJ9F.png</g:additional_image_link>
@@ -926,22 +1005,6 @@
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1425604290</guid>
-      <g:id>1425604290</g:id>
-      <g:title>Miel de Sidr naturel 2 kg + miel de fleurs naturel 2 kg</g:title>
-      <g:description>Miel de Sidr naturel 2 kg + miel de fleurs naturel 2 kg. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-naturel-2-kg-miel-de-fleurs-naturel-2-kg/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/AwYM1NezQwrNJG2WGmohuoDgsLw0KdI6AqzFm73T.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>209.99 SAR</g:price>
-      <g:sale_price>148.99 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004100700302</g:item_group_id>
-      <g:shipping_weight>4.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">587159425</guid>
       <g:id>587159425</g:id>
       <g:title>Miel de Samra en rayon (acacia épineux) 1 kg</g:title>
@@ -985,22 +1048,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>00410030404</g:item_group_id>
-      <g:shipping_weight>4.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1036170524</guid>
-      <g:id>1036170524</g:id>
-      <g:title>2 kg de miel de Sidr naturel + 2 kg offerts</g:title>
-      <g:description>2 kg de miel de Sidr naturel + 2 kg offerts. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/2-kg-de-miel-de-sidr-naturel-2-kg-offerts/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/QsvJDuVC0z17RwjDImPaDKUdcSdl3rINi2Nt91Mk.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>398.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>015007004</g:item_group_id>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
     </item>
     <item>
@@ -1406,21 +1453,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1307810461</guid>
-      <g:id>1307810461</g:id>
-      <g:title>Miel en rayon naturel 200 grammes</g:title>
-      <g:description>Miel en rayon naturel 200 grammes. 0.7 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-en-rayon-naturel-200-grammes/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/3GVwyVd3Zh7gytSCM16urysElpxHtRf38Bu5nFdu.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031015</g:item_group_id>
-      <g:shipping_weight>0.7 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">979497193</guid>
       <g:id>979497193</g:id>
       <g:title>Miel de sidr du Cachemire 500 g</g:title>
@@ -1525,36 +1557,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061007004</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">689992194</guid>
-      <g:id>689992194</g:id>
-      <g:title>Miel Majra blanc 500 g</g:title>
-      <g:description>Miel Majra blanc 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-majra-blanc-500-g/p689992194?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/WijCXW3hc5D9ooAXJ37ClrKipuKchaJHijGR3Q4Q.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041012001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1115299087</guid>
-      <g:id>1115299087</g:id>
-      <g:title>Miel d’Athel (Sal) 500 g</g:title>
-      <g:description>Miel d’Athel (Sal) 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-d-athel-sal-500-g/p1115299087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/YiR4vDHjYxdqbbqzCJBOyimrZkv8N3uGUhbfb4Qt.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>165.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021003002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1122433710</guid>
