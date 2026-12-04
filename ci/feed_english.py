@@ -152,11 +152,24 @@ def cache_path(lang):
     return CACHE if lang == "en" else os.path.join(REPO, f"texts_{lang}.json")
 
 
-def load_cache(lang="en"):
-    try:
-        return json.load(open(cache_path(lang), encoding="utf-8"))
-    except (OSError, ValueError):
-        return {}
+def load_cache(lang="en", strict=False):
+    """يقرأ كاش اللغة. يعيد المحاولة 5 مرات، لأن القراءة تفشل في ويندوز أثناء os.replace من عملية أخرى.
+    strict: إن بقي الملف موجودًا ولم يُقرأ يرفع الخطأ بدل {}، فلا يُحفظ فوقه كاش ناقص
+    (حادثة 2026-12-04 01:00: فُرّغ texts_ind.json كله وضاعت نصوص إنصاف المحلية، P-2277)."""
+    path = cache_path(lang)
+    err = None
+    for i in range(5):
+        try:
+            with open(path, encoding="utf-8") as f:
+                return json.load(f)
+        except FileNotFoundError:
+            return {}
+        except (OSError, ValueError) as e:
+            err = e
+            time.sleep(1 + i)
+    if strict:
+        raise RuntimeError(f"تعذّرت قراءة {path}: {err}")
+    return {}
 
 
 def save_cache(cache, lang="en"):
@@ -171,7 +184,11 @@ def merge_save(cache, store, before, lang="en"):
     """يحفظ ما جلبته الدفعة وحده (ما تغيّر عن before) فوق نسخة القرص الحالية، ويعيد النسخة المدموجة.
     الحفظ الكامل كان يمسح تعديلًا يدويًّا للكاش جرى أثناء الجلب (P-1623، 2026-11-29)."""
     got = {p: e for p, e in cache.get(store, {}).items() if before.get(p) != e}
-    disk = load_cache(lang)
+    try:
+        disk = load_cache(lang, strict=True)
+    except RuntimeError as e:   # لا حفظ فوق ملف لم يُقرأ: الدفعة تضيع وتُجلب في الجولة التالية
+        print("⚠️ لم يُحفظ الكاش:", e, file=sys.stderr)
+        return cache
     disk.setdefault(store, {}).update(got)
     save_cache(disk, lang)
     return disk
