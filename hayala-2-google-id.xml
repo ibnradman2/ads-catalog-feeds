@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 11:00:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:00:46 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -2144,5 +2144,19 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    </channel>
+    <item>
+      <guid isPermaLink="false">638751991</guid>
+      <g:id>638751991</g:id>
+      <g:title>Samin Domba Tradisional 680 Gram</g:title>
+      <g:description>Samin Domba Tradisional 680 Gram. 1.18 kg.</g:description>
+      <g:link>https://hayala.co/ind/samin-domba-tradisional-680-gram/p638751991?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/DDGs1Jbk4Z51IMXT1S0NYuIozZyfMogktAbi7cK3.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>148.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.18 kg</g:shipping_weight>
+    <g:google_product_category>5827</g:google_product_category><g:unit_pricing_measure>680g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+  </channel>
 </rss>

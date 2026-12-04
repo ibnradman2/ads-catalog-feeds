@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 11:00:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:00:46 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -902,5 +902,11 @@
       <g:description>Royal Jelly (Makanan Ratu Lebah) 15 gram. 0.515 kg.</g:description>
       <g:link>https://hayala.co/ind/royal-jelly-makanan-ratu-lebah-15-gram/p1300632420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
-    </channel>
+    <item>
+      <g:id>638751991</g:id>
+      <g:title>Samin Domba Tradisional 680 Gram</g:title>
+      <g:description>Samin Domba Tradisional 680 Gram. 1.18 kg.</g:description>
+      <g:link>https://hayala.co/ind/samin-domba-tradisional-680-gram/p638751991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+  </channel>
 </rss>
