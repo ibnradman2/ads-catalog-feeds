@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 03:00:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:00:37 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>565752464</g:id>
+      <g:title>白沙瓦西德尔蜂蜜 7公斤桶装 批发价</g:title>
+      <g:description>白沙瓦西德尔蜂蜜 7公斤桶装 批发价. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/7/p565752464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>419971394</g:id>
+      <g:title>高级萨姆拉刺树蜂蜜 2公斤</g:title>
+      <g:description>高级萨姆拉刺树蜂蜜 2公斤. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1190839815</g:id>
       <g:title>1公斤西德尔蜂蜜 + 1公斤野花蜜 + 1公斤精选塔勒赫蜂蜜</g:title>
@@ -259,12 +271,6 @@
       <g:title>天然西德尔蜂蜜便携小勺 25支</g:title>
       <g:description>天然西德尔蜂蜜便携小勺 25支. 0.25 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/25/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>419971394</g:id>
-      <g:title>高级萨姆拉刺树蜂蜜 2公斤</g:title>
-      <g:description>高级萨姆拉刺树蜂蜜 2公斤. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>810196573</g:id>
@@ -1081,12 +1087,6 @@
       <g:title>马郁兰蜂蜜 10公斤桶装批发价</g:title>
       <g:description>马郁兰蜂蜜 10公斤桶装批发价. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/10/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>565752464</g:id>
-      <g:title>白沙瓦西德尔蜂蜜 7公斤桶装 批发价</g:title>
-      <g:description>白沙瓦西德尔蜂蜜 7公斤桶装 批发价. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/7/p565752464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1232313534</g:id>
