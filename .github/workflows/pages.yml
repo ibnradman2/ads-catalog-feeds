@@ -1,0 +1,86 @@
+# فحص صفحات المتاجر من خوادم GitHub، بديلًا حين تحجب Cloudflare واجهة سلة عن عنوان شبكة المكتب (P-2207، P-1883).
+# يطلبه dashboard\cloud_pages.py في الجهاز بأمر gh workflow run، ثم ينزّل الناتج (pages.json) من التشغيل.
+# يقرأ صفحات المتاجر الأربعة العامة وحدها، بفاصل 3 ثوانٍ، ويقف عند أول حجب (429 أو تحدي Cloudflare) حتى لا يطيله.
+# لا أسرار فيه، والروابط صفحات عامة.
+
+name: فحص صفحات المتاجر
+run-name: pages ${{ inputs.tag }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: معرّف الطلب
+        required: true
+      urls:
+        description: الروابط، رابط في كل سطر
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      URLS: ${{ inputs.urls }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: تثبيت المكتبات
+        run: pip install --quiet requests
+
+      - name: قراءة الصفحات
+        run: |
+          python - <<'EOF'
+          import json, os, re, time
+          from urllib.parse import urlsplit
+          import requests
+          HOSTS = ("asalaljebal.sa", "areesh.sa", "hayala.co", "insafcompany.sa")
+          META = r'<meta[^>]+property="product:{}"[^>]+content="([^"]*)"'
+          PID = re.compile(r"/p(\d{5,})(?=[/?#]|$)")
+          UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                "Chrome/124.0 Safari/537.36")
+          urls = [u.strip() for u in os.environ.get("URLS", "").splitlines() if u.strip()][:200]
+          out, blocked = {}, None
+          for u in urls:
+              host = urlsplit(u).netloc.lower()
+              if not any(host == h or host.endswith("." + h) for h in HOSTS):
+                  out[u] = {"error": "نطاق غير مسموح"}
+                  continue
+              if blocked:
+                  out[u] = {"error": blocked}
+                  continue
+              try:
+                  r = requests.get(u, timeout=30, allow_redirects=True,
+                                   headers={"User-Agent": UA, "Accept-Language": "ar"})
+              except Exception as e:  # noqa: BLE001
+                  out[u] = {"error": str(e)[:200]}
+                  continue
+              code = r.status_code
+              if code == 429 or (code == 403 and r.headers.get("cf-mitigated")) or r.headers.get("cf-mitigated"):
+                  blocked = "حجب Cloudflare في خوادم GitHub أيضًا (%d)" % code
+                  out[u] = {"error": blocked}
+                  continue
+              t = r.text if code == 200 else ""
+              pid = re.search(META.format("retailer_item_id"), t)
+              av = re.search(META.format("availability"), t)
+              m = PID.search(urlsplit(r.url).path)
+              out[u] = {"status": code, "final_url": re.sub(r"\?.*$", "", r.url),
+                        "product_id": pid.group(1).strip() if pid else (m.group(1) if m else None),
+                        "availability": av.group(1).strip().lower() if av else None, "via": "github"}
+              print(code, u[:100])
+              time.sleep(3)
+          json.dump(out, open("pages.json", "w", encoding="utf-8"), ensure_ascii=False)
+          print("قُرئت", sum(1 for v in out.values() if "status" in v), "من", len(urls))
+          EOF
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pages
+          path: pages.json
+          retention-days: 2
