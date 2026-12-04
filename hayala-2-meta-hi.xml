@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 17:27:08 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:10:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2069148014</g:id>
+      <g:title>पिसा जीरा 500gm</g:title>
+      <g:description>पिसा जीरा 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500gm/p2069148014?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1270839426</g:id>
       <g:title>प्रथम श्रेणी की अमेरिकन इलायची एक्स्ट्रा जंबो नंबर 1, 8 मिमी मोटाई, 5 किलो कार्टन</g:title>
@@ -757,12 +763,6 @@
       <g:title>अनीसून 1 किलो</g:title>
       <g:description>अनीसून 1 किलो. 1.5 kg.</g:description>
       <g:link>https://hayala.co/hi/1/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2069148014</g:id>
-      <g:title>पिसा जीरा 500gm</g:title>
-      <g:description>पिसा जीरा 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500gm/p2069148014?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>572967102</g:id>

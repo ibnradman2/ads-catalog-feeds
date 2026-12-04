@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 17:27:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 21:05:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1050095293</g:id>
+      <g:title>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+15, MGO 550+, 250 gm</g:title>
+      <g:description>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+15, MGO 550+, 250 gm. 1.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-15-mgo-550-250-gm/p1050095293?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>821410085</g:id>
       <g:title>10 Kilo ng Pulot na Sidr ng Kashmir na may Diskwento + Isang Kapat na Kilo ng Polen ng Bulaklak (Bihirang Kalidad ng Ani, Napakalimitadong Dami)</g:title>
@@ -295,12 +301,6 @@
       <g:title>Clover Honey Galon na 10 Kilo sa Presyong Pakyawan</g:title>
       <g:description>Clover Honey Galon na 10 Kilo sa Presyong Pakyawan. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/clover-honey-galon-na-10-kilo-sa-presyong-pakyawan/p1434663258?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1050095293</g:id>
-      <g:title>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+15, MGO 550+, 250 gm</g:title>
-      <g:description>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+15, MGO 550+, 250 gm. 1.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-15-mgo-550-250-gm/p1050095293?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>2084549860</g:id>
