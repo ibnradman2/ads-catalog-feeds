@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 05:05:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:12:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>424111501</g:id>
+      <g:title>山区西德尔蜂蜜 1公斤</g:title>
+      <g:description>山区西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>623445940</g:id>
       <g:title>本地萨拉姆蜂蜜（金合欢蜜）1000克</g:title>
@@ -337,12 +343,6 @@
       <g:title>半公斤山地西德尔 + 半公斤沙瓦卡 + 半公斤匈牙利白蜜 + 半公斤黑森林 + 半公斤野花蜂蜜</g:title>
       <g:description>半公斤山地西德尔 + 半公斤沙瓦卡 + 半公斤匈牙利白蜜 + 半公斤黑森林 + 半公斤野花蜂蜜. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/product/p756867072?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>424111501</g:id>
-      <g:title>山区西德尔蜂蜜 1公斤</g:title>
-      <g:description>山区西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>622456174</g:id>
