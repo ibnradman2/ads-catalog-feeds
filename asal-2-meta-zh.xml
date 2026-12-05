@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:05:05 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:00:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>260814103</g:id>
+      <g:title>1 公斤萨姆拉（刺相思树）蜂蜜 + 1 公斤</g:title>
+      <g:description>1 公斤萨姆拉（刺相思树）蜂蜜 + 1 公斤. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1-1/p260814103?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1436534649</g:id>
+      <g:title>麦卢卡蜂蜜 UMF 5+ | UMF 15+ | UMF 20+</g:title>
+      <g:description>麦卢卡蜂蜜 UMF 5+ | UMF 15+ | UMF 20+. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/umf-5-umf-15-umf-20/p1436534649?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1050095293</g:id>
       <g:title>3罐新西兰麦卢卡蜂蜜 UMF+15, MGO 550+, 250克</g:title>
@@ -307,12 +319,6 @@
       <g:title>麦地那高地阿杰瓦特级椰枣 10公斤</g:title>
       <g:description>麦地那高地阿杰瓦特级椰枣 10公斤. 10.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/10/p2084549860?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1436534649</g:id>
-      <g:title>麦卢卡蜂蜜 UMF 5+ | UMF 15+ | UMF 20+</g:title>
-      <g:description>麦卢卡蜂蜜 UMF 5+ | UMF 15+ | UMF 20+. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/umf-5-umf-15-umf-20/p1436534649?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>317150900</g:id>
@@ -1423,12 +1429,6 @@
       <g:title>坚果蜂蜜1公斤（杏仁、腰果、核桃、碧根果、榛子、开心果）</g:title>
       <g:description>坚果蜂蜜1公斤（杏仁、腰果、核桃、碧根果、榛子、开心果）. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/1/p1113268922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>260814103</g:id>
-      <g:title>1 公斤萨姆拉（刺相思树）蜂蜜 + 1 公斤</g:title>
-      <g:description>1 公斤萨姆拉（刺相思树）蜂蜜 + 1 公斤. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1-1/p260814103?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1766152166</g:id>
