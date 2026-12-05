@@ -49,6 +49,9 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 MAX_FETCH = int(os.environ.get("FEEDS_MAX_FETCH") or 260)   # حد طلبات واحد لكل تشغيل موزّع على كل المتاجر واللغات (سلة تردّ 429 بعد نحو 300)
 FRESH_HOURS = int(os.environ.get("FEEDS_FRESH_HOURS") or 72)   # كان 24: نحو 5000 صفحة لغة يوميًّا تستهلك ميزانية حاكم القراءة (المادة 248) فيتوقف حارس الترجمة وفحص السيو بـBlocked؛ والصفحة المترجمة نادرًا ما تتغير
+# الفاصل بين صفحتين: 0.3 ثانية في GitHub، و1.5 على الجهاز لأن القراءة من شبكة المكتب تثير تحدي Cloudflare
+# لعنوانها كله فيرى المالك والفريق «التحقق البشري» بدل المتجر (P-2207، 2026-12-05)
+PACE_S = float(os.environ.get("FEEDS_PACE_S") or (0.3 if os.environ.get("GITHUB_ACTIONS") else 1.5))
 AR = re.compile(r"[\u0600-\u06FF]")
 LETTER = re.compile(r"[A-Za-z\u0600-\u06FF]")
 
@@ -291,7 +294,7 @@ def refresh(store, ids, cache, lang="en", budget=None, ar_titles=None):
             break
         done += 1
         budget.left -= 1
-        time.sleep(0.3)
+        time.sleep(PACE_S)
     return done, budget.stop_by.get(store)
 
 
