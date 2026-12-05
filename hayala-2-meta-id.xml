@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:10:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:11:48 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2071592201</g:id>
+      <g:title>Kapulaga Amerika Kelas Satu Nomor 1 Ketebalan 8 mm Kardus 2,5 Kilo</g:title>
+      <g:description>Kapulaga Amerika Kelas Satu Nomor 1 Ketebalan 8 mm Kardus 2,5 Kilo. 3.0 kg.</g:description>
+      <g:link>https://hayala.co/ind/kapulaga-amerika-kelas-satu-nomor-1-ketebalan-8-mm-kardus-2-5-kilo/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>2069148014</g:id>
       <g:title>Jintan Bubuk 500 Gram</g:title>
@@ -51,12 +57,6 @@
       <g:link>https://hayala.co/ind/kapulaga-amerika-kelas-satu-nomor-2-ketebalan-7-mm-kardus-2-5-kilo/p10846494?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>863440747</g:id>
-      <g:title>Akar Manis Bubuk (500 g)</g:title>
-      <g:description>Akar Manis Bubuk (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ind/akar-manis-bubuk-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>291133519</g:id>
       <g:title>Propolis Cair Lokal Alami - 65 gram</g:title>
       <g:description>Propolis Cair Lokal Alami - 65 gram. 0.565 kg.</g:description>
@@ -67,6 +67,12 @@
       <g:title>Moringa Bubuk (500 g)</g:title>
       <g:description>Moringa Bubuk (500 g). 1.0 kg.</g:description>
       <g:link>https://hayala.co/ind/moringa-bubuk-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>863440747</g:id>
+      <g:title>Akar Manis Bubuk (500 g)</g:title>
+      <g:description>Akar Manis Bubuk (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ind/akar-manis-bubuk-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1147148756</g:id>
@@ -103,12 +109,6 @@
       <g:title>4 Kilo Madu Sidr Alami + 2 Kilo Gratis</g:title>
       <g:description>4 Kilo Madu Sidr Alami + 2 Kilo Gratis. 6.5 kg.</g:description>
       <g:link>https://hayala.co/ind/4-kilo-madu-sidr-alami-2-kilo-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>2071592201</g:id>
-      <g:title>Kapulaga Amerika Kelas Satu Nomor 1 Ketebalan 8 mm Kardus 2,5 Kilo</g:title>
-      <g:description>Kapulaga Amerika Kelas Satu Nomor 1 Ketebalan 8 mm Kardus 2,5 Kilo. 3.0 kg.</g:description>
-      <g:link>https://hayala.co/ind/kapulaga-amerika-kelas-satu-nomor-1-ketebalan-8-mm-kardus-2-5-kilo/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>497613295</g:id>

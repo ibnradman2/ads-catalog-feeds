@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:10:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:11:48 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2071592201</g:id>
+      <g:title>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱</g:title>
+      <g:description>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱. 3.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/1-8-2-5/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>2069148014</g:id>
       <g:title>孜然粉 500克</g:title>
@@ -45,12 +51,6 @@
       <g:link>https://hayala.co/zh/2-7-2-5/p10846494?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>863440747</g:id>
-      <g:title>甘草粉（500克）</g:title>
-      <g:description>甘草粉（500克）. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>291133519</g:id>
       <g:title>天然本地蜂胶液65克</g:title>
       <g:description>天然本地蜂胶液65克. 0.565 kg.</g:description>
@@ -61,6 +61,12 @@
       <g:title>辣木粉（500克）</g:title>
       <g:description>辣木粉（500克）. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>863440747</g:id>
+      <g:title>甘草粉（500克）</g:title>
+      <g:description>甘草粉（500克）. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1147148756</g:id>
@@ -97,12 +103,6 @@
       <g:title>4公斤天然西德尔蜂蜜 + 赠送2公斤</g:title>
       <g:description>4公斤天然西德尔蜂蜜 + 赠送2公斤. 6.5 kg.</g:description>
       <g:link>https://hayala.co/zh/4-2/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2071592201</g:id>
-      <g:title>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱</g:title>
-      <g:description>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱. 3.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/1-8-2-5/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>497613295</g:id>

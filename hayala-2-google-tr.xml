@@ -4,10 +4,29 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 10:45:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:11:48 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">2071592201</guid>
+      <g:id>2071592201</g:id>
+      <g:title>Birinci Sınıf Amerikan Kakule No. 1 8 mm Kalınlık 2.5 Kilo Karton</g:title>
+      <g:description>Birinci Sınıf Amerikan Kakule No. 1 8 mm Kalınlık 2.5 Kilo Karton. Kakule. 3.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/birinci-s-n-f-amerikan-kakule-no-1-8-mm-kal-nl-k-2-5-kilo-karton/p2071592201?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/4iqgcFq1ACNpxDfYi1lCF6tgJ0CK9Bg2oQfIB3gM.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/CEpHOEwJh7k6KEronqNuGqeMyRzjOOhfJJMXXrOV.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/l01UpaV8R5co0nzOcSiN1wi4ZWQmqqMcqc8Rz4Qg.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/3tDReig80j8sPvbKXBjoJjkjMggM4hM9wB1DAWVP.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/0QhkSfzebfMzDfwvqBOW88hjVaASZWiBeBEipjx6.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>599.00 SAR</g:price>
+      <g:sale_price>596.00 SAR</g:sale_price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    <g:mpn>2071592201</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Performans B</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>300 ila 599</g:custom_label_2><g:custom_label_3>Kakule</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
       <guid isPermaLink="false">2069148014</guid>
       <g:id>2069148014</g:id>
@@ -114,20 +133,6 @@
       <g:shipping_weight>3.0 kg</g:shipping_weight>
     <g:mpn>10846494</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Performans C</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>300 ila 599</g:custom_label_2><g:custom_label_3>Kakule</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
-      <guid isPermaLink="false">863440747</guid>
-      <g:id>863440747</g:id>
-      <g:title>Öğütülmüş Meyan Kökü (500 g)</g:title>
-      <g:description>Öğütülmüş Meyan Kökü (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/t-lm-meyan-k-k-500-g/p863440747?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>18.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>863440747</g:mpn><g:custom_label_0>Performans C</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>100'ün altı</g:custom_label_2><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">291133519</guid>
       <g:id>291133519</g:id>
       <g:title>Doğal Yerli Sıvı Propolis - 65 gram</g:title>
@@ -155,6 +160,20 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>1126381181</g:mpn><g:custom_label_0>Performans C</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>100'ün altı</g:custom_label_2><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">863440747</guid>
+      <g:id>863440747</g:id>
+      <g:title>Öğütülmüş Meyan Kökü (500 g)</g:title>
+      <g:description>Öğütülmüş Meyan Kökü (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/t-lm-meyan-k-k-500-g/p863440747?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>18.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>863440747</g:mpn><g:custom_label_0>Performans C</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>100'ün altı</g:custom_label_2><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1147148756</guid>
       <g:id>1147148756</g:id>
@@ -228,25 +247,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
     <g:mpn>282374221</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performans C</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>100 ila 299</g:custom_label_2><g:custom_label_3>Sidr Balı</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2071592201</guid>
-      <g:id>2071592201</g:id>
-      <g:title>Birinci Sınıf Amerikan Kakule No. 1 8 mm Kalınlık 2.5 Kilo Karton</g:title>
-      <g:description>Birinci Sınıf Amerikan Kakule No. 1 8 mm Kalınlık 2.5 Kilo Karton. Kakule. 3.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/birinci-s-n-f-amerikan-kakule-no-1-8-mm-kal-nl-k-2-5-kilo-karton/p2071592201?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/4iqgcFq1ACNpxDfYi1lCF6tgJ0CK9Bg2oQfIB3gM.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/CEpHOEwJh7k6KEronqNuGqeMyRzjOOhfJJMXXrOV.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/l01UpaV8R5co0nzOcSiN1wi4ZWQmqqMcqc8Rz4Qg.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/3tDReig80j8sPvbKXBjoJjkjMggM4hM9wB1DAWVP.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/0QhkSfzebfMzDfwvqBOW88hjVaASZWiBeBEipjx6.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>599.00 SAR</g:price>
-      <g:sale_price>596.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    <g:mpn>2071592201</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Performans B</g:custom_label_0><g:custom_label_1>Tüm yıl</g:custom_label_1><g:custom_label_2>300 ila 599</g:custom_label_2><g:custom_label_3>Kakule</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
       <guid isPermaLink="false">497613295</guid>
       <g:id>497613295</g:id>

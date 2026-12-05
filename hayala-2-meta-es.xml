@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:10:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 13:11:48 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -45,12 +45,6 @@
       <g:link>https://hayala.co/es/especias-enteras-500-g/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>863440747</g:id>
-      <g:title>Raíz de regaliz molida (500 g)</g:title>
-      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>291133519</g:id>
       <g:title>Propóleo líquido baladí natural - 65 g</g:title>
       <g:description>Propóleo líquido baladí natural - 65 g. 0.565 kg.</g:description>
@@ -61,6 +55,12 @@
       <g:title>Moringa molida (500 g)</g:title>
       <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>863440747</g:id>
+      <g:title>Raíz de regaliz molida (500 g)</g:title>
+      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1147148756</g:id>
