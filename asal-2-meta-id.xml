@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 08:12:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:55:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>195894643</g:id>
+      <g:title>Qidr Sarang Bunga Liar Lokal</g:title>
+      <g:description>Qidr Sarang Bunga Liar Lokal. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/qidr-sarang-bunga-liar-lokal/p195894643?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>622456174</g:id>
+      <g:title>Madu Talh Premium 1 Kg</g:title>
+      <g:description>Madu Talh Premium 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-talh-premium-1-kg/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>612621130</g:id>
+      <g:title>Paket Madu Bunga Liar - Madu Sidr Pegunungan - Madu Syauka Samar</g:title>
+      <g:description>Paket Madu Bunga Liar - Madu Sidr Pegunungan - Madu Syauka Samar. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/paket-madu-bunga-liar-madu-sidr-pegunungan-madu-syauka-samar/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>424111501</g:id>
       <g:title>Madu Sidr Gunung 1 Kg</g:title>
@@ -345,12 +363,6 @@
       <g:link>https://asalaljebal.sa/ind/setengah-kilo-sidr-pegunungan-setengah-kilo-syauka-setengah-kilo-putih-hungaria-/p756867072?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>622456174</g:id>
-      <g:title>Madu Talh Premium 1 Kg</g:title>
-      <g:description>Madu Talh Premium 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-talh-premium-1-kg/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1298738551</g:id>
       <g:title>Madu Sidr Hadhrami Do'an 1 kg</g:title>
       <g:description>Madu Sidr Hadhrami Do'an 1 kg. 1.5 kg.</g:description>
@@ -373,12 +385,6 @@
       <g:title>Sendok Madu Sidr Alami - 100 Buah</g:title>
       <g:description>Sendok Madu Sidr Alami - 100 Buah. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-100-buah/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>612621130</g:id>
-      <g:title>Paket Madu Bunga Liar - Madu Sidr Pegunungan - Madu Syauka Samar</g:title>
-      <g:description>Paket Madu Bunga Liar - Madu Sidr Pegunungan - Madu Syauka Samar. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/paket-madu-bunga-liar-madu-sidr-pegunungan-madu-syauka-samar/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1698035471</g:id>
@@ -1549,12 +1555,6 @@
       <g:title>Galon 3 Kilo Madu Sidr Kashmir + 3 Kemasan Talbina Nabawi (Hadiah)</g:title>
       <g:description>Galon 3 Kilo Madu Sidr Kashmir + 3 Kemasan Talbina Nabawi (Hadiah). 3.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/galon-3-kilo-madu-sidr-kashmir-3-kemasan-talbina-nabawi-hadiah/p1592997301?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>195894643</g:id>
-      <g:title>Qidr Sarang Bunga Liar Lokal</g:title>
-      <g:description>Qidr Sarang Bunga Liar Lokal. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/qidr-sarang-bunga-liar-lokal/p195894643?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1281597213</g:id>

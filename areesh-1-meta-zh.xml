@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 13:04:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:00:11 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>226374656</g:id>
+      <g:title>优质塔勒赫蜂蜜 250克</g:title>
+      <g:description>优质塔勒赫蜂蜜 250克. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/zh/250/p226374656?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1774315670</g:id>
+      <g:title>野花蜂蜜250克</g:title>
+      <g:description>野花蜂蜜250克. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/zh/250/p1774315670?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1109371540</g:id>
+      <g:title>野花蜂蜜500克</g:title>
+      <g:description>野花蜂蜜500克. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/500/p1109371540?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1753534952</g:id>
       <g:title>克什米尔西德尔蜂蜜 1公斤</g:title>
@@ -109,12 +127,6 @@
       <g:title>白沙瓦西德尔蜂蜜1公斤</g:title>
       <g:description>白沙瓦西德尔蜂蜜1公斤. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/1/p548974799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>226374656</g:id>
-      <g:title>优质塔勒赫蜂蜜 250克</g:title>
-      <g:description>优质塔勒赫蜂蜜 250克. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/zh/250/p226374656?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>26663992</g:id>
@@ -517,18 +529,6 @@
       <g:title>三叶草花蜜1公斤</g:title>
       <g:description>三叶草花蜜1公斤. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/1/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1774315670</g:id>
-      <g:title>野花蜂蜜250克</g:title>
-      <g:description>野花蜂蜜250克. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/zh/250/p1774315670?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1109371540</g:id>
-      <g:title>野花蜂蜜500克</g:title>
-      <g:description>野花蜂蜜500克. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/500/p1109371540?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>482548143</g:id>
