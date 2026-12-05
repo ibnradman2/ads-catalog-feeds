@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 01:00:10 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:05:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>623445940</g:id>
+      <g:title>Lokal na Pulot ng Salam 1000 Gramo</g:title>
+      <g:description>Lokal na Pulot ng Salam 1000 Gramo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/lokal-na-pulot-ng-salam-1000-gramo/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>260814103</g:id>
       <g:title>1 Kilo ng Pulot na Shawka (Samra) + 1 Kilo</g:title>
@@ -331,12 +337,6 @@
       <g:title>Kalahating Kilo ng Sidr ng Bundok + Kalahating Kilo ng Shawka + Kalahating Kilo ng Puting Hungarian + Kalahating Kilo ng Black Forest + Kalahating Kil</g:title>
       <g:description>Kalahating Kilo ng Sidr ng Bundok + Kalahating Kilo ng Shawka + Kalahating Kilo ng Puting Hungarian + Kalahating Kilo ng Black Forest + Kalahating Kilo ng Ligaw na Bulaklak. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/kalahating-kilo-ng-sidr-ng-bundok-kalahating-kilo-ng-shawka-kalahating-kilo-ng-p/p756867072?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>623445940</g:id>
-      <g:title>Lokal na Pulot ng Salam 1000 Gramo</g:title>
-      <g:description>Lokal na Pulot ng Salam 1000 Gramo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/lokal-na-pulot-ng-salam-1000-gramo/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>424111501</g:id>

@@ -4,10 +4,25 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 02:00:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:05:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">623445940</guid>
+      <g:id>623445940</g:id>
+      <g:title>本地萨拉姆蜂蜜（金合欢蜜）1000克</g:title>
+      <g:description>本地萨拉姆蜂蜜（金合欢蜜）1000克. 其他蜂蜜. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1000/p623445940?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/3PfalWQUaMz5X3oGZvRgrdd0b0BqsHRoSoQ6eflq.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>480.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>002-10008002</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>623445940</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">260814103</guid>
       <g:id>260814103</g:id>
@@ -878,21 +893,6 @@
       <g:item_group_id>0140101024</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:mpn>756867072</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>白色马吉拉蜂蜜</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">623445940</guid>
-      <g:id>623445940</g:id>
-      <g:title>本地萨拉姆蜂蜜（金合欢蜜）1000克</g:title>
-      <g:description>本地萨拉姆蜂蜜（金合欢蜜）1000克. 其他蜂蜜. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1000/p623445940?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/3PfalWQUaMz5X3oGZvRgrdd0b0BqsHRoSoQ6eflq.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>480.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>002-10008002</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>623445940</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">424111501</guid>
       <g:id>424111501</g:id>
