@@ -4,10 +4,58 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:09:55 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:00:12 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1525447859</g:id>
+      <g:title>Miel en panal natural 400 g</g:title>
+      <g:description>Miel en panal natural 400 g. 0.9 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-en-panal-natural-400-g/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>758688219</g:id>
+      <g:title>Bebida de miel natural con jengibre, limón y cúrcuma, 550 ml</g:title>
+      <g:description>Bebida de miel natural con jengibre, limón y cúrcuma, 550 ml. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/es/bebida-de-miel-natural-con-jengibre-lim-n-y-c-rcuma-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>979497193</g:id>
+      <g:title>Miel de Sidr de Cachemira 500 g</g:title>
+      <g:description>Miel de Sidr de Cachemira 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-500-g/p979497193?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1606889632</g:id>
+      <g:title>Miel de nigella 250 g</g:title>
+      <g:description>Miel de nigella 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-nigella-250-g/p1606889632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1921376200</g:id>
+      <g:title>Miel de Sidr de Peshawar 500 g</g:title>
+      <g:description>Miel de Sidr de Peshawar 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-peshawar-500-g/p1921376200?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1404273996</g:id>
+      <g:title>Ginseng 15 g</g:title>
+      <g:description>Ginseng 15 g. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/es/ginseng-15-g/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1714110187</g:id>
+      <g:title>Miel de Sidr de Cachemira 250 g</g:title>
+      <g:description>Miel de Sidr de Cachemira 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-250-g/p1714110187?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1281556169</g:id>
+      <g:title>Miel de Sidr de Peshawar 250 g</g:title>
+      <g:description>Miel de Sidr de Peshawar 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-peshawar-250-g/p1281556169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>234492327</g:id>
       <g:title>Miel de nigella 500 g</g:title>
@@ -535,54 +583,6 @@
       <g:title>Miel de flor de trébol 1 kilo</g:title>
       <g:description>Miel de flor de trébol 1 kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-1-kilo/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1714110187</g:id>
-      <g:title>Miel de Sidr de Cachemira 250 g</g:title>
-      <g:description>Miel de Sidr de Cachemira 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-250-g/p1714110187?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1281556169</g:id>
-      <g:title>Miel de Sidr de Peshawar 250 g</g:title>
-      <g:description>Miel de Sidr de Peshawar 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-peshawar-250-g/p1281556169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>758688219</g:id>
-      <g:title>Bebida de miel natural con jengibre, limón y cúrcuma, 550 ml</g:title>
-      <g:description>Bebida de miel natural con jengibre, limón y cúrcuma, 550 ml. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/es/bebida-de-miel-natural-con-jengibre-lim-n-y-c-rcuma-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1525447859</g:id>
-      <g:title>Miel en panal natural 400 g</g:title>
-      <g:description>Miel en panal natural 400 g. 0.9 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-en-panal-natural-400-g/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1606889632</g:id>
-      <g:title>Miel de nigella 250 g</g:title>
-      <g:description>Miel de nigella 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-nigella-250-g/p1606889632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1404273996</g:id>
-      <g:title>Ginseng 15 g</g:title>
-      <g:description>Ginseng 15 g. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/es/ginseng-15-g/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1921376200</g:id>
-      <g:title>Miel de Sidr de Peshawar 500 g</g:title>
-      <g:description>Miel de Sidr de Peshawar 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-peshawar-500-g/p1921376200?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>979497193</g:id>
-      <g:title>Miel de Sidr de Cachemira 500 g</g:title>
-      <g:description>Miel de Sidr de Cachemira 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-500-g/p979497193?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1339577181</g:id>

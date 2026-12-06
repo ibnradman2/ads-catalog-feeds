@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:09:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:00:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1961576516</g:id>
+      <g:title>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+10, MGO 300+, 250 g</g:title>
+      <g:description>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+10, MGO 300+, 250 g. 1.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-10-mgo-300-250-g/p1961576516?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>646285546</g:id>
       <g:title>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g</g:title>
@@ -1531,12 +1537,6 @@
       <g:title>Dalawang Bote ng Maharlikang Khalta 1 Kilo + Pakete ng mga Kutsara ng Khalta bilang Regalo</g:title>
       <g:description>Dalawang Bote ng Maharlikang Khalta 1 Kilo + Pakete ng mga Kutsara ng Khalta bilang Regalo. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/dalawang-bote-ng-maharlikang-khalta-1-kilo-pakete-ng-mga-kutsara-ng-khalta-bilan/p1162802741?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1961576516</g:id>
-      <g:title>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+10, MGO 300+, 250 g</g:title>
-      <g:description>3 Pakete ng Pulot ng Manuka mula New Zealand UMF+10, MGO 300+, 250 g. 1.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-10-mgo-300-250-g/p1961576516?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1938149777</g:id>
