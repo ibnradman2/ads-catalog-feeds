@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 07:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:00:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -235,7 +235,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Kashmiri Sidr Honey</g:product_type>
+      <g:product_type>10 kg</g:product_type>
       <g:item_group_id>0140101031</g:item_group_id>
       <g:shipping_weight>10.75 kg</g:shipping_weight>
     <g:mpn>821410085</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
@@ -999,6 +999,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
+      <g:product_type>Honey Spoons</g:product_type>
       <g:item_group_id>0041036002</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:mpn>200318229</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance A</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
@@ -1168,7 +1169,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>10 kg</g:product_type>
+      <g:product_type>Honey by Weight</g:product_type>
       <g:item_group_id>0041027006</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:mpn>1715451278</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3></item>
@@ -1486,7 +1487,6 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>New Zealand Manuka Honey</g:product_type>
       <g:item_group_id>0502001</g:item_group_id>
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     <g:mpn>149216914</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Manuka</g:custom_label_3></item>
@@ -2207,7 +2207,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>New Zealand Manuka Honey</g:product_type>
+      <g:product_type>Honey by Weight</g:product_type>
       <g:item_group_id>004-1045</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>1531426089</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Manuka</g:custom_label_3></item>
@@ -2564,7 +2564,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>2 kg</g:product_type>
+      <g:product_type>Honey by Weight</g:product_type>
       <g:item_group_id>0041004004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:mpn>801221806</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3></item>
@@ -2846,7 +2846,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Athal (Tamarisk) Honey</g:product_type>
+      <g:product_type>Quarter Kilo (250 g)</g:product_type>
       <g:item_group_id>0021003001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>1129449226</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
@@ -3044,7 +3044,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Honey by Weight</g:product_type>
+      <g:product_type>Half Kilo (500 g)</g:product_type>
       <g:item_group_id>0041010002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>702151512</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
@@ -3110,7 +3110,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Honey Varieties</g:product_type>
+      <g:product_type>Moringa Honey</g:product_type>
       <g:item_group_id>0041034001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>1695821747</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
@@ -3346,7 +3346,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Honey by Weight</g:product_type>
+      <g:product_type>10 kg</g:product_type>
       <g:item_group_id>0041018006</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:mpn>1883389928</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
@@ -3482,7 +3482,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>5 kg</g:product_type>
+      <g:product_type>Honey by Weight</g:product_type>
       <g:item_group_id>0041034005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:mpn>1257152391</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
@@ -3550,7 +3550,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Wholesale Honey</g:product_type>
+      <g:product_type>Honey Varieties</g:product_type>
       <g:item_group_id>005-1108</g:item_group_id>
       <g:shipping_weight>6.0 kg</g:shipping_weight>
     <g:mpn>1597532260</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3></item>
@@ -3582,7 +3582,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Honey Spoons</g:product_type>
+      <g:product_type>Honey Varieties</g:product_type>
       <g:item_group_id>004-1005006</g:item_group_id>
       <g:shipping_weight>0.43 kg</g:shipping_weight>
     <g:mpn>523734598</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Honey Blends</g:custom_label_3></item>
@@ -3632,7 +3632,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>5 kg</g:product_type>
+      <g:product_type>Acacia Honey</g:product_type>
       <g:item_group_id>0041035005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:mpn>2125447012</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
@@ -4151,7 +4151,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Peshawari Sidr Honey</g:product_type>
+      <g:product_type>Honey Varieties</g:product_type>
       <g:item_group_id>0041007001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>988896669</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
@@ -4453,7 +4453,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Black Seed Honey</g:product_type>
+      <g:product_type>Honey Varieties</g:product_type>
       <g:item_group_id>0140101036</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:mpn>216808863</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3></item>
@@ -4598,7 +4598,6 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Aljebal Mountain Mix</g:product_type>
       <g:item_group_id>1005005</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:mpn>1162802741</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Gifts</g:custom_label_3></item>
@@ -4615,7 +4614,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>5 kg</g:product_type>
+      <g:product_type>Honey by Weight</g:product_type>
       <g:item_group_id>0041007005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:mpn>1938149777</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
@@ -4719,7 +4718,6 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>New Zealand Manuka Honey</g:product_type>
       <g:item_group_id>0041051005</g:item_group_id>
       <g:shipping_weight>1.25 kg</g:shipping_weight>
     <g:mpn>1407830458</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Manuka</g:custom_label_3></item>

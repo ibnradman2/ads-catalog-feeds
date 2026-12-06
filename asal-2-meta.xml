@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 07:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:00:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -258,7 +258,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل سدر كشميري</g:product_type>
+      <g:product_type>10 كيلو</g:product_type>
       <g:item_group_id>0140101031</g:item_group_id>
       <g:shipping_weight>10.75 kg</g:shipping_weight>
     </item>
@@ -1068,7 +1068,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عروضنا</g:product_type>
+      <g:product_type>ملاعق عسل</g:product_type>
       <g:item_group_id>0041036002</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
@@ -1247,7 +1247,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>10 كيلو</g:product_type>
+      <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>0041027006</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     </item>
@@ -1566,7 +1566,7 @@
       <g:brand>Honey Bros</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل مانوكا نيوزلندي</g:product_type>
+      <g:product_type>عروض الجمعة الذهبية</g:product_type>
       <g:item_group_id>0502001</g:item_group_id>
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
@@ -2317,7 +2317,7 @@
       <g:brand>Honey Bros</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل مانوكا نيوزلندي</g:product_type>
+      <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>004-1045</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
@@ -2675,7 +2675,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>2 كيلو</g:product_type>
+      <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>0041004004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
@@ -2968,7 +2968,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل الأثل</g:product_type>
+      <g:product_type>ربع كيلو</g:product_type>
       <g:item_group_id>0021003001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
@@ -3166,7 +3166,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>أعسال بالوزن</g:product_type>
+      <g:product_type>نصف كيلو</g:product_type>
       <g:item_group_id>0041010002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
@@ -3232,7 +3232,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>أصناف العسل</g:product_type>
+      <g:product_type>عسل المورينجا</g:product_type>
       <g:item_group_id>0041034001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
@@ -3478,7 +3478,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>أعسال بالوزن</g:product_type>
+      <g:product_type>10 كيلو</g:product_type>
       <g:item_group_id>0041018006</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     </item>
@@ -3623,7 +3623,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>5 كيلو</g:product_type>
+      <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>0041034005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
@@ -3708,7 +3708,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>أعسال بالجملة</g:product_type>
+      <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>005-1108</g:item_group_id>
       <g:shipping_weight>6.0 kg</g:shipping_weight>
     </item>
@@ -3740,7 +3740,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>ملاعق عسل</g:product_type>
+      <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>004-1005006</g:item_group_id>
       <g:shipping_weight>0.43 kg</g:shipping_weight>
     </item>
@@ -3795,7 +3795,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>5 كيلو</g:product_type>
+      <g:product_type>عسل أكاسيا</g:product_type>
       <g:item_group_id>0041035005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
@@ -4314,7 +4314,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل سدر بيشاوري</g:product_type>
+      <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>0041007001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
@@ -4618,7 +4618,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل حبة البركة السوداء</g:product_type>
+      <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>0140101036</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
@@ -4763,7 +4763,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>خلطة الجبال</g:product_type>
+      <g:product_type>عروض الجمعة الذهبية</g:product_type>
       <g:item_group_id>1005005</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
@@ -4780,7 +4780,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>5 كيلو</g:product_type>
+      <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>0041007005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
@@ -4895,7 +4895,7 @@
       <g:brand>Honey Bros</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>عسل مانوكا نيوزلندي</g:product_type>
+      <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>0041051005</g:item_group_id>
       <g:shipping_weight>1.25 kg</g:shipping_weight>
     </item>
