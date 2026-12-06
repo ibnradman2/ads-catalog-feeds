@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 15:01:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:07:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1487430420</g:id>
+      <g:title>4 کلو قدرتی سدر شہد + 2 کلو مفت</g:title>
+      <g:description>4 کلو قدرتی سدر شہد + 2 کلو مفت. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1281556169</g:id>
+      <g:title>پشاوری سدر شہد 250 گرام</g:title>
+      <g:description>پشاوری سدر شہد 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/ur/250/p1281556169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1307810461</g:id>
+      <g:title>قدرتی چھتے والا شہد 200 گرام</g:title>
+      <g:description>قدرتی چھتے والا شہد 200 گرام. 0.7 kg.</g:description>
+      <g:link>https://areesh.sa/ur/200/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>979497193</g:id>
       <g:title>کشمیری سدر شہد 500 گرام</g:title>
@@ -103,12 +121,6 @@
       <g:title>کشمیری سدر شہد 250 گرام</g:title>
       <g:description>کشمیری سدر شہد 250 گرام. 0.75 kg.</g:description>
       <g:link>https://areesh.sa/ur/250/p1714110187?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1281556169</g:id>
-      <g:title>پشاوری سدر شہد 250 گرام</g:title>
-      <g:description>پشاوری سدر شہد 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/ur/250/p1281556169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>234492327</g:id>
@@ -223,12 +235,6 @@
       <g:title>قدرتی دیسی پروپولس (عکبر) - 65 گرام</g:title>
       <g:description>قدرتی دیسی پروپولس (عکبر) - 65 گرام. 0.565 kg.</g:description>
       <g:link>https://areesh.sa/ur/65/p283801056?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1307810461</g:id>
-      <g:title>قدرتی چھتے والا شہد 200 گرام</g:title>
-      <g:description>قدرتی چھتے والا شہد 200 گرام. 0.7 kg.</g:description>
-      <g:link>https://areesh.sa/ur/200/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>26663992</g:id>
@@ -427,12 +433,6 @@
       <g:title>عسیر کا شاہی سدر چھتے کا مٹکا</g:title>
       <g:description>عسیر کا شاہی سدر چھتے کا مٹکا. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/product/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1487430420</g:id>
-      <g:title>4 کلو قدرتی سدر شہد + 2 کلو مفت</g:title>
-      <g:description>4 کلو قدرتی سدر شہد + 2 کلو مفت. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1425604290</g:id>
