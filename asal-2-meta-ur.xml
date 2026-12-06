@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 18:01:46 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:00:12 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>425796384</g:id>
+      <g:title>شاہی خلطہ الجبال کے دو ڈبے 500 گرام + آدھا کلو میوہ جات والا شہد</g:title>
+      <g:description>شاہی خلطہ الجبال کے دو ڈبے 500 گرام + آدھا کلو میوہ جات والا شہد. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p425796384?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1590017383</g:id>
       <g:title>موم والا پہاڑی سدر شہد 1 کلو</g:title>
@@ -1249,12 +1255,6 @@
       <g:title>شہد کے ساتھ میوہ جات (بادام - کاجو - اخروٹ - پیکن - فندق - پستہ) (1 کلوگرام)</g:title>
       <g:description>شہد کے ساتھ میوہ جات (بادام - کاجو - اخروٹ - پیکن - فندق - پستہ) (1 کلوگرام). 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/1/p1113268922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>425796384</g:id>
-      <g:title>شاہی خلطہ الجبال کے دو ڈبے 500 گرام + آدھا کلو میوہ جات والا شہد</g:title>
-      <g:description>شاہی خلطہ الجبال کے دو ڈبے 500 گرام + آدھا کلو میوہ جات والا شہد. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p425796384?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1092237227</g:id>
