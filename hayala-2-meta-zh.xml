@@ -4,10 +4,40 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 12:00:14 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:00:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1932133262</g:id>
+      <g:title>黑胡椒粉 500克</g:title>
+      <g:description>黑胡椒粉 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1932133262?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>2069148014</g:id>
+      <g:title>孜然粉 500克</g:title>
+      <g:description>孜然粉 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p2069148014?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1832849003</g:id>
+      <g:title>整粒香料 500克</g:title>
+      <g:description>整粒香料 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>291133519</g:id>
+      <g:title>天然本地蜂胶液65克</g:title>
+      <g:description>天然本地蜂胶液65克. 0.565 kg.</g:description>
+      <g:link>https://hayala.co/zh/65/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1091901970</g:id>
+      <g:title>汤料香料</g:title>
+      <g:description>汤料香料. 0.2 kg.</g:description>
+      <g:link>https://hayala.co/zh/product/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1303028575</g:id>
       <g:title>汤料香料 4盒装</g:title>
@@ -21,28 +51,10 @@
       <g:link>https://hayala.co/zh/12/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1832849003</g:id>
-      <g:title>整粒香料 500克</g:title>
-      <g:description>整粒香料 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1091901970</g:id>
-      <g:title>汤料香料</g:title>
-      <g:description>汤料香料. 0.2 kg.</g:description>
-      <g:link>https://hayala.co/zh/product/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>2071592201</g:id>
       <g:title>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱</g:title>
       <g:description>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱. 3.0 kg.</g:description>
       <g:link>https://hayala.co/zh/1-8-2-5/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2069148014</g:id>
-      <g:title>孜然粉 500克</g:title>
-      <g:description>孜然粉 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p2069148014?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1270839426</g:id>
@@ -55,12 +67,6 @@
       <g:title>美国一级绿小豆蔻 2号 7毫米 2.5公斤整箱</g:title>
       <g:description>美国一级绿小豆蔻 2号 7毫米 2.5公斤整箱. 3.0 kg.</g:description>
       <g:link>https://hayala.co/zh/2-7-2-5/p10846494?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>291133519</g:id>
-      <g:title>天然本地蜂胶液65克</g:title>
-      <g:description>天然本地蜂胶液65克. 0.565 kg.</g:description>
-      <g:link>https://hayala.co/zh/65/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1126381181</g:id>
@@ -757,12 +763,6 @@
       <g:title>干无花果 500克</g:title>
       <g:description>干无花果 500克. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p5849117?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1932133262</g:id>
-      <g:title>黑胡椒粉 500克</g:title>
-      <g:description>黑胡椒粉 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1932133262?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1003247052</g:id>

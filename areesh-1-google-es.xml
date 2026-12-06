@@ -4,10 +4,25 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 10:05:12 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:01:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">979497193</guid>
+      <g:id>979497193</g:id>
+      <g:title>Miel de Sidr de Cachemira 500 g</g:title>
+      <g:description>Miel de Sidr de Cachemira 500 g. Miel de Sidr. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-500-g/p979497193?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/pfmDvmQJvTfnunY1ulJ6Qnt0zbjRCflj5xXuFitJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>43.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041006002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>0041006002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1122433710</guid>
       <g:id>1122433710</g:id>
@@ -174,21 +189,6 @@
       <g:item_group_id>0041050</g:item_group_id>
       <g:shipping_weight>0.55 kg</g:shipping_weight>
     <g:mpn>0041050</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Invierno</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Bebida de miel</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">979497193</guid>
-      <g:id>979497193</g:id>
-      <g:title>Miel de Sidr de Cachemira 500 g</g:title>
-      <g:description>Miel de Sidr de Cachemira 500 g. Miel de Sidr. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-500-g/p979497193?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/pfmDvmQJvTfnunY1ulJ6Qnt0zbjRCflj5xXuFitJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>43.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>0041006002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1921376200</guid>
       <g:id>1921376200</g:id>
