@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 17:07:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:00:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -74,7 +74,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041006002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>0041006002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>0041006002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1122433710</guid>
       <g:id>1122433710</g:id>
@@ -150,7 +150,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041010001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>0041010001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>دیگر شہد</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>0041010001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>دیگر شہد</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1606889632</guid>
       <g:id>1606889632</g:id>
@@ -194,7 +194,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>1797099055</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3></item>
+    <g:mpn>1797099055</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">2072608418</guid>
       <g:id>2072608418</g:id>
@@ -209,7 +209,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0021092005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:mpn>0021092005</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>600 اور اس سے زیادہ</g:custom_label_2><g:custom_label_3>سمرہ شہد</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
+    <g:mpn>0021092005</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>600 اور اس سے زیادہ</g:custom_label_2><g:custom_label_3>سمرہ شہد</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
       <guid isPermaLink="false">1339577181</guid>
       <g:id>1339577181</g:id>
@@ -224,7 +224,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041010002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>0041010002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>دیگر شہد</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>0041010002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>دیگر شہد</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1525447859</guid>
       <g:id>1525447859</g:id>
@@ -343,7 +343,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0021092001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>0021092001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>سمرہ شہد</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>0021092001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے کم</g:custom_label_2><g:custom_label_3>سمرہ شہد</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">940145162</guid>
       <g:id>940145162</g:id>
@@ -433,7 +433,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041021001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>0041021001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>0041021001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1930504799</guid>
       <g:id>1930504799</g:id>
@@ -995,7 +995,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041021002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>0041021002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>0041021002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">162309629</guid>
       <g:id>162309629</g:id>
@@ -1054,7 +1054,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041021005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:mpn>0041021005</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>600 اور اس سے زیادہ</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>0041021005</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>600 اور اس سے زیادہ</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1225774404</guid>
       <g:id>1225774404</g:id>
@@ -1115,7 +1115,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041006004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:mpn>0041006004</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>0041006004</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی د</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سدر شہد</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1303550999</guid>
       <g:id>1303550999</g:id>
@@ -1516,7 +1516,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>014001002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>014001002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ج</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>300 سے 599</g:custom_label_2><g:custom_label_3>شہد کے آمیزے</g:custom_label_3></item>
+    <g:mpn>014001002</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ب</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>300 سے 599</g:custom_label_2><g:custom_label_3>شہد کے آمیزے</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">827374682</guid>
       <g:id>827374682</g:id>
@@ -1596,7 +1596,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>00401050003</g:item_group_id>
       <g:shipping_weight>0.47 kg</g:shipping_weight>
-    <g:mpn>00401050003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ب</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>شہد کا مشروب</g:custom_label_3></item>
+    <g:mpn>00401050003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی الف</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>شہد کا مشروب</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">14589094</guid>
       <g:id>14589094</g:id>
@@ -1660,7 +1660,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>00410120202</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>00410120202</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی الف</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سفید مجرہ شہد</g:custom_label_3></item>
+    <g:mpn>00410120202</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>کارکردگی ب</g:custom_label_0><g:custom_label_1>سال بھر</g:custom_label_1><g:custom_label_2>100 سے 299</g:custom_label_2><g:custom_label_3>سفید مجرہ شہد</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">443912774</guid>
       <g:id>443912774</g:id>
