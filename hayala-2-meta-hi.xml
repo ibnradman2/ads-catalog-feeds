@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 23:14:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1303028575</g:id>
+      <g:title>4 सूप मसाला पैक</g:title>
+      <g:description>4 सूप मसाला पैक. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/4/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>528140923</g:id>
+      <g:title>बुनियादी मसाले - 12 पैक + आधा किलो तले हुए प्याज़</g:title>
+      <g:description>बुनियादी मसाले - 12 पैक + आधा किलो तले हुए प्याज़. 1.6 kg.</g:description>
+      <g:link>https://hayala.co/hi/12/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1832849003</g:id>
+      <g:title>साबुत मसाले 500 ग्राम</g:title>
+      <g:description>साबुत मसाले 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1091901970</g:id>
       <g:title>सूप मसाला</g:title>
@@ -37,24 +55,6 @@
       <g:title>प्रथम श्रेणी की अमेरिकन इलायची एक्स्ट्रा जंबो नंबर 1, 8 मिमी मोटाई, 1 किलो</g:title>
       <g:description>प्रथम श्रेणी की अमेरिकन इलायची एक्स्ट्रा जंबो नंबर 1, 8 मिमी मोटाई, 1 किलो. 1.5 kg.</g:description>
       <g:link>https://hayala.co/hi/1-8-1/p432604828?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1303028575</g:id>
-      <g:title>4 सूप मसाला पैक</g:title>
-      <g:description>4 सूप मसाला पैक. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/4/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>528140923</g:id>
-      <g:title>बुनियादी मसाले - 12 पैक + आधा किलो तले हुए प्याज़</g:title>
-      <g:description>बुनियादी मसाले - 12 पैक + आधा किलो तले हुए प्याज़. 1.6 kg.</g:description>
-      <g:link>https://hayala.co/hi/12/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1832849003</g:id>
-      <g:title>साबुत मसाले 500 ग्राम</g:title>
-      <g:description>साबुत मसाले 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>10846494</g:id>

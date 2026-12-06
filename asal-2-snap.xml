@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 10:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:04:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -396,7 +396,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>تمر سكري القصيم</g:product_type>
+      <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>0051020008</g:item_group_id>
       <g:shipping_weight>9.5 kg</g:shipping_weight>
     </item>
@@ -461,7 +461,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>تمر سكري القصيم</g:product_type>
+      <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>0051020007</g:item_group_id>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
     </item>
@@ -1277,7 +1277,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>تمر عجوة عالية المدينة</g:product_type>
+      <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>0051020005</g:item_group_id>
       <g:shipping_weight>10.0 kg</g:shipping_weight>
     </item>
@@ -3091,7 +3091,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>تين مجفف</g:product_type>
+      <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>02020203</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
@@ -3678,7 +3678,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>منتجات طبيعية</g:product_type>
+      <g:product_type>كريم سم النحل</g:product_type>
       <g:item_group_id>006006006001</g:item_group_id>
       <g:shipping_weight>0.02 kg</g:shipping_weight>
     </item>
@@ -3986,7 +3986,7 @@
       <g:brand>عسل الجبال</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>تين مجفف</g:product_type>
+      <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>02020204</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>

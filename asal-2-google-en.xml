@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 10:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:04:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -391,7 +391,6 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Qassim Sukkari Dates</g:product_type>
       <g:item_group_id>0051020008</g:item_group_id>
       <g:shipping_weight>9.5 kg</g:shipping_weight>
     <g:mpn>401025842</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Gifts</g:custom_label_3></item>
@@ -456,7 +455,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Qassim Sukkari Dates</g:product_type>
+      <g:product_type>Natural Products</g:product_type>
       <g:item_group_id>0051020007</g:item_group_id>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
     <g:mpn>896811152</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Dates</g:custom_label_3><g:unit_pricing_measure>6kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
@@ -1238,7 +1237,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Ajwa Alia Al-Madina Dates</g:product_type>
+      <g:product_type>Natural Products</g:product_type>
       <g:item_group_id>0051020005</g:item_group_id>
       <g:shipping_weight>10.0 kg</g:shipping_weight>
     <g:mpn>2084549860</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Dates</g:custom_label_3></item>
@@ -3028,7 +3027,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Dried Figs</g:product_type>
+      <g:product_type>Natural Products</g:product_type>
       <g:item_group_id>02020203</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>858223421</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Dried Fruits</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
@@ -3615,7 +3614,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Natural Products</g:product_type>
+      <g:product_type>Bee Venom Cream</g:product_type>
       <g:item_group_id>006006006001</g:item_group_id>
       <g:shipping_weight>0.02 kg</g:shipping_weight>
     <g:mpn>1204991584</g:mpn><g:google_product_category>567</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Skin Care</g:custom_label_3></item>
@@ -3923,7 +3922,7 @@
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:product_type>Dried Figs</g:product_type>
+      <g:product_type>Natural Products</g:product_type>
       <g:item_group_id>02020204</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>581887586</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Dried Fruits</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
