@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 07:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:01:46 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1590017383</g:id>
+      <g:title>छत्ते वाला पहाड़ी सिद्र शहद 1 किलो</g:title>
+      <g:description>छत्ते वाला पहाड़ी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p1590017383?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1293030213</g:id>
       <g:title>मोम सहित पहाड़ी देसी सिद्र शहद 1 किलो</g:title>
@@ -811,12 +817,6 @@
       <g:title>बरसीम (क्लोवर) फूल का शहद 5 किलो गैलन, थोक दाम पर</g:title>
       <g:description>बरसीम (क्लोवर) फूल का शहद 5 किलो गैलन, थोक दाम पर. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/5/p1914385815?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1590017383</g:id>
-      <g:title>छत्ते वाला पहाड़ी सिद्र शहद 1 किलो</g:title>
-      <g:description>छत्ते वाला पहाड़ी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p1590017383?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1758124226</g:id>

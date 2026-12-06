@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 07:09:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 18:01:46 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1590017383</g:id>
+      <g:title>Madu Sarang Sidr Gunung 1 kilo</g:title>
+      <g:description>Madu Sarang Sidr Gunung 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-gunung-1-kilo/p1590017383?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1293030213</g:id>
       <g:title>Madu Sidr Gunung Lokal dengan Sarang 1 kilo</g:title>
@@ -811,12 +817,6 @@
       <g:title>Madu Bunga Semanggi (Barsim) Galon 5 Kg Harga Grosir</g:title>
       <g:description>Madu Bunga Semanggi (Barsim) Galon 5 Kg Harga Grosir. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-bunga-semanggi-barsim-galon-5-kg-harga-grosir/p1914385815?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1590017383</g:id>
-      <g:title>Madu Sarang Sidr Gunung 1 kilo</g:title>
-      <g:description>Madu Sarang Sidr Gunung 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-gunung-1-kilo/p1590017383?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1758124226</g:id>
