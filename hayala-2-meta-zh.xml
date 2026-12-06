@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 13:11:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:14:58 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1091901970</g:id>
+      <g:title>汤料香料</g:title>
+      <g:description>汤料香料. 0.2 kg.</g:description>
+      <g:link>https://hayala.co/zh/product/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>2071592201</g:id>
       <g:title>美国一级绿小豆蔻 1号 8毫米 2.5公斤整箱</g:title>
@@ -769,12 +775,6 @@
       <g:title>奇亚籽 - 500克</g:title>
       <g:description>奇亚籽 - 500克. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p540081798?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1091901970</g:id>
-      <g:title>汤料香料</g:title>
-      <g:description>汤料香料. 0.2 kg.</g:description>
-      <g:link>https://hayala.co/zh/product/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>339666110</g:id>

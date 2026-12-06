@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 13:11:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:14:58 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1091901970</g:id>
+      <g:title>Pampalasa sa Sopas ng Hayala</g:title>
+      <g:description>Pampalasa sa Sopas ng Hayala. 0.2 kg.</g:description>
+      <g:link>https://hayala.co/tl/pampalasa-sa-sopas-ng-hayala/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>2071592201</g:id>
       <g:title>Grade 1 American Cardamom Blg. 1, 8mm ang Kapal, Karton na 2.5 Kilo</g:title>
@@ -799,12 +805,6 @@
       <g:title>Buto ng Chia - 500 Gramo</g:title>
       <g:description>Buto ng Chia - 500 Gramo. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tl/buto-ng-chia-500-gramo/p540081798?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1091901970</g:id>
-      <g:title>Pampalasa sa Sopas ng Hayala</g:title>
-      <g:description>Pampalasa sa Sopas ng Hayala. 0.2 kg.</g:description>
-      <g:link>https://hayala.co/tl/pampalasa-sa-sopas-ng-hayala/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>339666110</g:id>

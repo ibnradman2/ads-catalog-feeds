@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:09:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>234492327</g:id>
+      <g:title>黑种草蜂蜜 500克</g:title>
+      <g:description>黑种草蜂蜜 500克. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/500/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>2144586991</g:id>
+      <g:title>天然蜂巢蜜 1250克</g:title>
+      <g:description>天然蜂巢蜜 1250克. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/zh/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>482548143</g:id>
+      <g:title>萨马尔蜂蜜（Shawka优质款）250克</g:title>
+      <g:description>萨马尔蜂蜜（Shawka优质款）250克. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/zh/shawka-250/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>940145162</g:id>
+      <g:title>柽柳蜂蜜（萨勒蜂蜜）250克</g:title>
+      <g:description>柽柳蜂蜜（萨勒蜂蜜）250克. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/zh/250/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>226374656</g:id>
       <g:title>优质塔勒赫蜂蜜 250克</g:title>
@@ -31,18 +55,6 @@
       <g:title>克什米尔西德尔蜂蜜 1公斤</g:title>
       <g:description>克什米尔西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/1/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2144586991</g:id>
-      <g:title>天然蜂巢蜜 1250克</g:title>
-      <g:description>天然蜂巢蜜 1250克. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/zh/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>234492327</g:id>
-      <g:title>黑种草蜂蜜 500克</g:title>
-      <g:description>黑种草蜂蜜 500克. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/500/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>276517184</g:id>
@@ -91,12 +103,6 @@
       <g:title>蜂王浆（蜂王食物）15克</g:title>
       <g:description>蜂王浆（蜂王食物）15克. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/zh/15/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>940145162</g:id>
-      <g:title>柽柳蜂蜜（萨勒蜂蜜）250克</g:title>
-      <g:description>柽柳蜂蜜（萨勒蜂蜜）250克. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/zh/250/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>689992194</g:id>
@@ -529,12 +535,6 @@
       <g:title>三叶草花蜜1公斤</g:title>
       <g:description>三叶草花蜜1公斤. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/1/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>482548143</g:id>
-      <g:title>萨马尔蜂蜜（Shawka优质款）250克</g:title>
-      <g:description>萨马尔蜂蜜（Shawka优质款）250克. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/zh/shawka-250/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1714110187</g:id>

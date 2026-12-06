@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:09:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>234492327</g:id>
+      <g:title>کلونجی کا شہد 500 گرام</g:title>
+      <g:description>کلونجی کا شہد 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ur/500/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>2144586991</g:id>
+      <g:title>قدرتی چھتے والا شہد 1250 گرام</g:title>
+      <g:description>قدرتی چھتے والا شہد 1250 گرام. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/ur/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>482548143</g:id>
+      <g:title>شوکہ شہد (پریمیم سمرہ) 250 گرام</g:title>
+      <g:description>شوکہ شہد (پریمیم سمرہ) 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/ur/250/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>940145162</g:id>
+      <g:title>اثل (صال) شہد 250 گرام</g:title>
+      <g:description>اثل (صال) شہد 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/ur/250/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>226374656</g:id>
       <g:title>پریمیم طلح شہد 250 گرام</g:title>
@@ -31,18 +55,6 @@
       <g:title>کشمیری سدر شہد 1 کلو</g:title>
       <g:description>کشمیری سدر شہد 1 کلو. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/1/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>2144586991</g:id>
-      <g:title>قدرتی چھتے والا شہد 1250 گرام</g:title>
-      <g:description>قدرتی چھتے والا شہد 1250 گرام. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/ur/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>234492327</g:id>
-      <g:title>کلونجی کا شہد 500 گرام</g:title>
-      <g:description>کلونجی کا شہد 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/ur/500/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>276517184</g:id>
@@ -91,12 +103,6 @@
       <g:title>رائل جیلی (شہد کی ملکہ مکھی کی غذا) 15 گرام</g:title>
       <g:description>رائل جیلی (شہد کی ملکہ مکھی کی غذا) 15 گرام. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/ur/15/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>940145162</g:id>
-      <g:title>اثل (صال) شہد 250 گرام</g:title>
-      <g:description>اثل (صال) شہد 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/ur/250/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1797099055</g:id>
@@ -607,12 +613,6 @@
       <g:title>برسیم کے پھول کا شہد 1 کلو</g:title>
       <g:description>برسیم کے پھول کا شہد 1 کلو. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/1/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>482548143</g:id>
-      <g:title>شوکہ شہد (پریمیم سمرہ) 250 گرام</g:title>
-      <g:description>شوکہ شہد (پریمیم سمرہ) 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/ur/250/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1714110187</g:id>

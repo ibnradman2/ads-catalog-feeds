@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:09:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>234492327</g:id>
+      <g:title>Çörek Otu Balı 500 Gram</g:title>
+      <g:description>Çörek Otu Balı 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/rek-otu-bal-500-gram/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>2144586991</g:id>
+      <g:title>Doğal Petek Balı 1250 gram</g:title>
+      <g:description>Doğal Petek Balı 1250 gram. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-petek-bal-1250-gram/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>482548143</g:id>
+      <g:title>Premium Samra (Dikenli Akasya) Balı 250 Gram</g:title>
+      <g:description>Premium Samra (Dikenli Akasya) Balı 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/tr/premium-samra-dikenli-akasya-bal-250-gram/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>940145162</g:id>
+      <g:title>Ilgın (Sal) Balı 250 g</g:title>
+      <g:description>Ilgın (Sal) Balı 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/tr/ilg-n-sal-bal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>226374656</g:id>
       <g:title>Lüks Talh Balı 250 g</g:title>
@@ -31,18 +55,6 @@
       <g:title>Keşmir Sidr Balı 1 Kilo</g:title>
       <g:description>Keşmir Sidr Balı 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/ke-mir-sidr-bal-1-kilo/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>2144586991</g:id>
-      <g:title>Doğal Petek Balı 1250 gram</g:title>
-      <g:description>Doğal Petek Balı 1250 gram. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-petek-bal-1250-gram/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>234492327</g:id>
-      <g:title>Çörek Otu Balı 500 Gram</g:title>
-      <g:description>Çörek Otu Balı 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/rek-otu-bal-500-gram/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>276517184</g:id>
@@ -91,12 +103,6 @@
       <g:title>Arı Sütü 15 g</g:title>
       <g:description>Arı Sütü 15 g. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/tr/ar-s-t-15-g/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>940145162</g:id>
-      <g:title>Ilgın (Sal) Balı 250 g</g:title>
-      <g:description>Ilgın (Sal) Balı 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/tr/ilg-n-sal-bal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>689992194</g:id>
@@ -529,12 +535,6 @@
       <g:title>Yonca Çiçeği Balı 1 Kg</g:title>
       <g:description>Yonca Çiçeği Balı 1 Kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/yonca-i-e-i-bal-1-kg/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>482548143</g:id>
-      <g:title>Premium Samra (Dikenli Akasya) Balı 250 Gram</g:title>
-      <g:description>Premium Samra (Dikenli Akasya) Balı 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/tr/premium-samra-dikenli-akasya-bal-250-gram/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1714110187</g:id>

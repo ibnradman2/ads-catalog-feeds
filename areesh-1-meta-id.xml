@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:00:16 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:09:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>234492327</g:id>
+      <g:title>Madu Habbatussauda 500 g</g:title>
+      <g:description>Madu Habbatussauda 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-habbatussauda-500-g/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>2144586991</g:id>
+      <g:title>Madu Sarang Alami 1250 Gram</g:title>
+      <g:description>Madu Sarang Alami 1250 Gram. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-sarang-alami-1250-gram/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>482548143</g:id>
+      <g:title>Madu Syauka (Samra Premium) 250 g</g:title>
+      <g:description>Madu Syauka (Samra Premium) 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-syauka-samra-premium-250-g/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>940145162</g:id>
+      <g:title>Madu Athl (Saal) 250 gram</g:title>
+      <g:description>Madu Athl (Saal) 250 gram. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-athl-saal-250-gram/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>226374656</g:id>
       <g:title>Madu Talh Premium 250 gram</g:title>
@@ -31,18 +55,6 @@
       <g:title>Madu Sidr Kashmiri 1 Kilo</g:title>
       <g:description>Madu Sidr Kashmiri 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/madu-sidr-kashmiri-1-kilo/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>2144586991</g:id>
-      <g:title>Madu Sarang Alami 1250 Gram</g:title>
-      <g:description>Madu Sarang Alami 1250 Gram. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-sarang-alami-1250-gram/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>234492327</g:id>
-      <g:title>Madu Habbatussauda 500 g</g:title>
-      <g:description>Madu Habbatussauda 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-habbatussauda-500-g/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>276517184</g:id>
@@ -91,12 +103,6 @@
       <g:title>Makanan Ratu Lebah 15 Gram</g:title>
       <g:description>Makanan Ratu Lebah 15 Gram. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/ind/makanan-ratu-lebah-15-gram/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>940145162</g:id>
-      <g:title>Madu Athl (Saal) 250 gram</g:title>
-      <g:description>Madu Athl (Saal) 250 gram. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-athl-saal-250-gram/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>689992194</g:id>
@@ -529,12 +535,6 @@
       <g:title>Madu bunga semanggi 1 kg</g:title>
       <g:description>Madu bunga semanggi 1 kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/madu-bunga-semanggi-1-kg/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>482548143</g:id>
-      <g:title>Madu Syauka (Samra Premium) 250 g</g:title>
-      <g:description>Madu Syauka (Samra Premium) 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-syauka-samra-premium-250-g/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1714110187</g:id>

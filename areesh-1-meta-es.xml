@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 05 Dec 2026 19:00:11 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:09:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>234492327</g:id>
+      <g:title>Miel de nigella 500 g</g:title>
+      <g:description>Miel de nigella 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-nigella-500-g/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2144586991</g:id>
+      <g:title>Miel en panal natural 1250 g</g:title>
+      <g:description>Miel en panal natural 1250 g. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-en-panal-natural-1250-g/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>482548143</g:id>
+      <g:title>Miel de Shawka Samra premium 250 g</g:title>
+      <g:description>Miel de Shawka Samra premium 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-shawka-samra-premium-250-g/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>940145162</g:id>
+      <g:title>Miel de Athl (Saal) 250 g</g:title>
+      <g:description>Miel de Athl (Saal) 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-athl-saal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>226374656</g:id>
       <g:title>Miel de talh premium 250 g</g:title>
@@ -31,18 +55,6 @@
       <g:title>Miel de Sidr de Cachemira 1 kg</g:title>
       <g:description>Miel de Sidr de Cachemira 1 kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-sidr-de-cachemira-1-kg/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>2144586991</g:id>
-      <g:title>Miel en panal natural 1250 g</g:title>
-      <g:description>Miel en panal natural 1250 g. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-en-panal-natural-1250-g/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>234492327</g:id>
-      <g:title>Miel de nigella 500 g</g:title>
-      <g:description>Miel de nigella 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-nigella-500-g/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>276517184</g:id>
@@ -91,12 +103,6 @@
       <g:title>Alimento de reinas de las abejas 15 g</g:title>
       <g:description>Alimento de reinas de las abejas 15 g. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/es/alimento-de-reinas-de-las-abejas-15-g/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>940145162</g:id>
-      <g:title>Miel de Athl (Saal) 250 g</g:title>
-      <g:description>Miel de Athl (Saal) 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-athl-saal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>689992194</g:id>
@@ -529,12 +535,6 @@
       <g:title>Miel de flor de trébol 1 kilo</g:title>
       <g:description>Miel de flor de trébol 1 kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-1-kilo/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>482548143</g:id>
-      <g:title>Miel de Shawka Samra premium 250 g</g:title>
-      <g:description>Miel de Shawka Samra premium 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-shawka-samra-premium-250-g/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1714110187</g:id>
