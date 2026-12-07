@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:00:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 02:51:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1292771214</g:id>
+      <g:title>Sendok Madu Sidr Alami - 100 Buah</g:title>
+      <g:description>Sendok Madu Sidr Alami - 100 Buah. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-100-buah/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1170804255</g:id>
+      <g:title>Campuran Al Jabal Royal 1 kilo</g:title>
+      <g:description>Campuran Al Jabal Royal 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/campuran-al-jabal-royal-1-kilo/p1170804255?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>425796384</g:id>
       <g:title>2 Kemasan Campuran Al Jabal Royal 500 gram + 1 Kemasan Madu Kacang Setengah Kilo</g:title>
@@ -415,12 +427,6 @@
       <g:title>Madu Syauk Samra Premium 1 Kg</g:title>
       <g:description>Madu Syauk Samra Premium 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-syauk-samra-premium-1-kg/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1292771214</g:id>
-      <g:title>Sendok Madu Sidr Alami - 100 Buah</g:title>
-      <g:description>Sendok Madu Sidr Alami - 100 Buah. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-100-buah/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1698035471</g:id>
@@ -1561,12 +1567,6 @@
       <g:title>Dua Kemasan Madu Talh Lokal Mewah</g:title>
       <g:description>Dua Kemasan Madu Talh Lokal Mewah. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/dua-kemasan-madu-talh-lokal-mewah/p1281597213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1170804255</g:id>
-      <g:title>Campuran Al Jabal Royal 1 kilo</g:title>
-      <g:description>Campuran Al Jabal Royal 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/campuran-al-jabal-royal-1-kilo/p1170804255?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1245825048</g:id>

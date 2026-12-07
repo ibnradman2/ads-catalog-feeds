@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 06 Dec 2026 23:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:00:13 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1959531644</g:id>
+      <g:title>Pimentón dulce molido (paprika) 500 g</g:title>
+      <g:description>Pimentón dulce molido (paprika) 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/piment-n-dulce-molido-paprika-500-g/p1959531644?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1837829247</g:id>
+      <g:title>Miel de samra (espinos) premium de 500 g</g:title>
+      <g:description>Miel de samra (espinos) premium de 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/miel-de-samra-espinos-premium-de-500-g/p1837829247?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1038697929</g:id>
+      <g:title>Cajas de regalo - Cardamomo americano de lujo + azafrán súper negin + rallador de regalo</g:title>
+      <g:description>Cajas de regalo - Cardamomo americano de lujo + azafrán súper negin + rallador de regalo. 0.031 kg.</g:description>
+      <g:link>https://hayala.co/es/cajas-de-regalo-cardamomo-americano-de-lujo-azafr-n-s-per-negin-rallador-de-rega/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>348925444</g:id>
+      <g:title>Nuez (americana) - 1 kg</g:title>
+      <g:description>Nuez (americana) - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/nuez-americana-1-kg/p348925444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>946188382</g:id>
+      <g:title>Dátiles ajwa Aliyat Al Madinah premium de 1 kg</g:title>
+      <g:description>Dátiles ajwa Aliyat Al Madinah premium de 1 kg. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/d-tiles-ajwa-aliyat-al-madinah-premium-de-1-kg/p946188382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>331895065</g:id>
+      <g:title>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g)</g:title>
+      <g:description>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/miel-con-frutos-secos-almendras-anacardos-nueces-nueces-pecanas-avellanas-pistac/p331895065?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>428797377</g:id>
+      <g:title>Piña deshidratada 1 kg</g:title>
+      <g:description>Piña deshidratada 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/pi-a-deshidratada-1-kg/p428797377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>801044632</g:id>
+      <g:title>Kiwi deshidratado 1 kg</g:title>
+      <g:description>Kiwi deshidratado 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/kiwi-deshidratado-1-kg/p801044632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1072059977</g:id>
       <g:title>Aguacate deshidratado 1 kg</g:title>
@@ -183,52 +231,10 @@
       <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>801044632</g:id>
-      <g:title>Kiwi deshidratado 1 kg</g:title>
-      <g:description>Kiwi deshidratado 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-1-kg/p801044632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>428797377</g:id>
-      <g:title>Piña deshidratada 1 kg</g:title>
-      <g:description>Piña deshidratada 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/pi-a-deshidratada-1-kg/p428797377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>331895065</g:id>
-      <g:title>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g)</g:title>
-      <g:description>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/miel-con-frutos-secos-almendras-anacardos-nueces-nueces-pecanas-avellanas-pistac/p331895065?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>348925444</g:id>
-      <g:title>Nuez (americana) - 1 kg</g:title>
-      <g:description>Nuez (americana) - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/nuez-americana-1-kg/p348925444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>946188382</g:id>
-      <g:title>Dátiles ajwa Aliyat Al Madinah premium de 1 kg</g:title>
-      <g:description>Dátiles ajwa Aliyat Al Madinah premium de 1 kg. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/d-tiles-ajwa-aliyat-al-madinah-premium-de-1-kg/p946188382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>2038336306</g:id>
       <g:title>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
       <g:description>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe. 10.5 kg.</g:description>
       <g:link>https://hayala.co/es/caf-lokmati-bashenfer-10-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p2038336306?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1837829247</g:id>
-      <g:title>Miel de samra (espinos) premium de 500 g</g:title>
-      <g:description>Miel de samra (espinos) premium de 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/miel-de-samra-espinos-premium-de-500-g/p1837829247?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1038697929</g:id>
-      <g:title>Cajas de regalo - Cardamomo americano de lujo + azafrán súper negin + rallador de regalo</g:title>
-      <g:description>Cajas de regalo - Cardamomo americano de lujo + azafrán súper negin + rallador de regalo. 0.031 kg.</g:description>
-      <g:link>https://hayala.co/es/cajas-de-regalo-cardamomo-americano-de-lujo-azafr-n-s-per-negin-rallador-de-rega/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1408049071</g:id>
@@ -865,12 +871,6 @@
       <g:title>Curry molido 500 g</g:title>
       <g:description>Curry molido 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/curry-molido-500-g/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1959531644</g:id>
-      <g:title>Pimentón dulce molido (paprika) 500 g</g:title>
-      <g:description>Pimentón dulce molido (paprika) 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/piment-n-dulce-molido-paprika-500-g/p1959531644?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1701109911</g:id>
