@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 16:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:18:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>868577170</g:id>
+      <g:title>天然姜柠檬姜黄蜂蜜饮品 470克</g:title>
+      <g:description>天然姜柠檬姜黄蜂蜜饮品 470克. 0.97 kg.</g:description>
+      <g:link>https://hayala.co/zh/470/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1303028575</g:id>
       <g:title>汤料香料 4盒装</g:title>
@@ -331,12 +337,6 @@
       <g:title>Super Naqeel藏红花 28克（1盎司）</g:title>
       <g:description>Super Naqeel藏红花 28克（1盎司）. 0.528 kg.</g:description>
       <g:link>https://hayala.co/zh/super-naqeel-28-1/p895361493?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>868577170</g:id>
-      <g:title>天然姜柠檬姜黄蜂蜜饮品 470克</g:title>
-      <g:description>天然姜柠檬姜黄蜂蜜饮品 470克. 0.97 kg.</g:description>
-      <g:link>https://hayala.co/zh/470/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1511230577</g:id>

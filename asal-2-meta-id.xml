@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:08:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>313018985</g:id>
+      <g:title>Madu Talh Hail 1 Kg</g:title>
+      <g:description>Madu Talh Hail 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-talh-hail-1-kg/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>419971394</g:id>
+      <g:title>Madu Syauk Samra Premium 2 Kg</g:title>
+      <g:description>Madu Syauk Samra Premium 2 Kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-syauk-samra-premium-2-kg/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>Paket Madu Sidr Kerajaan Usaimi + Sidr Pegunungan Selatan + Syauka Samar Selatan + Talh Premium Selatan</g:title>
+      <g:description>Paket Madu Sidr Kerajaan Usaimi + Sidr Pegunungan Selatan + Syauka Samar Selatan + Talh Premium Selatan. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/paket-madu-sidr-kerajaan-usaimi-sidr-pegunungan-selatan-syauka-samar-selatan-tal/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1792368707</g:id>
       <g:title>Madu Syauk Samra Premium 1 Kg</g:title>
@@ -123,34 +141,16 @@
       <g:link>https://asalaljebal.sa/ind/10-kg-madu-sidr-kashmiri-seperempat-kilo-serbuk-sari-panen-kualitas-langka-jumla/p821410085?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>313018985</g:id>
-      <g:title>Madu Talh Hail 1 Kg</g:title>
-      <g:description>Madu Talh Hail 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-talh-hail-1-kg/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>565752464</g:id>
       <g:title>Madu Sidr Peshawari Pakistan Galon 7 Kg Harga Grosir</g:title>
       <g:description>Madu Sidr Peshawari Pakistan Galon 7 Kg Harga Grosir. 7.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-sidr-peshawari-pakistan-galon-7-kg-harga-grosir/p565752464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>419971394</g:id>
-      <g:title>Madu Syauk Samra Premium 2 Kg</g:title>
-      <g:description>Madu Syauk Samra Premium 2 Kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-syauk-samra-premium-2-kg/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1190839815</g:id>
       <g:title>1 Kg Sidr Pegunungan + 1 Kg Bunga Liar + 1 Kg Talh Premium</g:title>
       <g:description>1 Kg Sidr Pegunungan + 1 Kg Bunga Liar + 1 Kg Talh Premium. 3.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/1-kg-sidr-pegunungan-1-kg-bunga-liar-1-kg-talh-premium/p1190839815?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>Paket Madu Sidr Kerajaan Usaimi + Sidr Pegunungan Selatan + Syauka Samar Selatan + Talh Premium Selatan</g:title>
-      <g:description>Paket Madu Sidr Kerajaan Usaimi + Sidr Pegunungan Selatan + Syauka Samar Selatan + Talh Premium Selatan. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/paket-madu-sidr-kerajaan-usaimi-sidr-pegunungan-selatan-syauka-samar-selatan-tal/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>464019410</g:id>
