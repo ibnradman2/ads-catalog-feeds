@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 06:10:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 09:00:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -13,6 +13,12 @@
       <g:title>Karışık Öğütülmüş Baharat 500 gr</g:title>
       <g:description>Karışık Öğütülmüş Baharat 500 gr. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tr/kar-k-t-lm-baharat-500-gr/p1732878396?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1588483287</g:id>
+      <g:title>3 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği</g:title>
+      <g:description>3 Kavanoz Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği. 0.47 kg.</g:description>
+      <g:link>https://hayala.co/tr/3-kavanoz-zencefilli-limonlu-ve-zerde-all-bal-i-ece-i/p1588483287?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1932133262</g:id>
@@ -211,6 +217,12 @@
       <g:title>Mumlu Dikenli Bal 500 Gram</g:title>
       <g:description>Mumlu Dikenli Bal 500 Gram. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tr/mumlu-dikenli-bal-500-gram/p323557872?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1666723060</g:id>
+      <g:title>2 Kavanoz Kuruyemişli Bal (500 g) + 1 Kavanoz (500 g) Hediye</g:title>
+      <g:description>2 Kavanoz Kuruyemişli Bal (500 g) + 1 Kavanoz (500 g) Hediye. 2.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/2-kavanoz-kuruyemi-li-bal-500-g-1-kavanoz-500-g-hediye/p1666723060?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1147148756</g:id>
