@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 19:18:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:00:34 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2065623105</g:id>
+      <g:title>जौ का आटा 250 ग्राम</g:title>
+      <g:description>जौ का आटा 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1632683015</g:id>
+      <g:title>कैमोमाइल के फूल 1 किलो</g:title>
+      <g:description>कैमोमाइल के फूल 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>150479264</g:id>
+      <g:title>सूखा कीवी 250 ग्राम</g:title>
+      <g:description>सूखा कीवी 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1073244520</g:id>
+      <g:title>सूखा कीवी 500 ग्राम</g:title>
+      <g:description>सूखा कीवी 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>868577170</g:id>
       <g:title>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम</g:title>
@@ -361,30 +385,6 @@
       <g:title>सूखा आम 500 ग्राम</g:title>
       <g:description>सूखा आम 500 ग्राम. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1073244520</g:id>
-      <g:title>सूखा कीवी 500 ग्राम</g:title>
-      <g:description>सूखा कीवी 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>150479264</g:id>
-      <g:title>सूखा कीवी 250 ग्राम</g:title>
-      <g:description>सूखा कीवी 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1632683015</g:id>
-      <g:title>कैमोमाइल के फूल 1 किलो</g:title>
-      <g:description>कैमोमाइल के फूल 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2065623105</g:id>
-      <g:title>जौ का आटा 250 ग्राम</g:title>
-      <g:description>जौ का आटा 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>441888257</g:id>
