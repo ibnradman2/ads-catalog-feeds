@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 19:08:42 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:11:52 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>424111501</g:id>
+      <g:title>Madu Sidr Gunung 1 Kg</g:title>
+      <g:description>Madu Sidr Gunung 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-gunung-1-kg/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>623445940</g:id>
+      <g:title>Madu Salam Lokal 1000 gram</g:title>
+      <g:description>Madu Salam Lokal 1000 gram. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-salam-lokal-1000-gram/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>313018985</g:id>
       <g:title>Madu Talh Hail 1 Kg</g:title>
@@ -103,18 +115,6 @@
       <g:title>Paket Madu Bunga Liar - Madu Sidr Pegunungan - Madu Syauka Samar</g:title>
       <g:description>Paket Madu Bunga Liar - Madu Sidr Pegunungan - Madu Syauka Samar. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/paket-madu-bunga-liar-madu-sidr-pegunungan-madu-syauka-samar/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>424111501</g:id>
-      <g:title>Madu Sidr Gunung 1 Kg</g:title>
-      <g:description>Madu Sidr Gunung 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-gunung-1-kg/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>623445940</g:id>
-      <g:title>Madu Salam Lokal 1000 gram</g:title>
-      <g:description>Madu Salam Lokal 1000 gram. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-salam-lokal-1000-gram/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>260814103</g:id>
