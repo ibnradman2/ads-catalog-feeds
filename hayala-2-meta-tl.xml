@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:14:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:16:38 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1091901970</g:id>
+      <g:title>Pampalasa sa Sopas ng Hayala</g:title>
+      <g:description>Pampalasa sa Sopas ng Hayala. 0.2 kg.</g:description>
+      <g:link>https://hayala.co/tl/pampalasa-sa-sopas-ng-hayala/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>897901817</g:id>
       <g:title>Tuyong Papaya 500g</g:title>
@@ -331,12 +337,6 @@
       <g:title>Natural na Liquid Propolis na Lokal - 65 gramo</g:title>
       <g:description>Natural na Liquid Propolis na Lokal - 65 gramo. 0.565 kg.</g:description>
       <g:link>https://hayala.co/tl/natural-na-liquid-propolis-na-lokal-65-gramo/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1091901970</g:id>
-      <g:title>Pampalasa sa Sopas ng Hayala</g:title>
-      <g:description>Pampalasa sa Sopas ng Hayala. 0.2 kg.</g:description>
-      <g:link>https://hayala.co/tl/pampalasa-sa-sopas-ng-hayala/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>282374221</g:id>

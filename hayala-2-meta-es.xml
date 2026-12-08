@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:14:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 02:16:38 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1091901970</g:id>
+      <g:title>Especias para sopa, envase de 12 bolsitas</g:title>
+      <g:description>Especias para sopa, envase de 12 bolsitas. 0.2 kg.</g:description>
+      <g:link>https://hayala.co/es/especias-para-sopa-envase-de-12-bolsitas/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>897901817</g:id>
       <g:title>Papaya deshidratada 500 g</g:title>
@@ -319,12 +325,6 @@
       <g:title>Propóleo líquido baladí natural - 65 g</g:title>
       <g:description>Propóleo líquido baladí natural - 65 g. 0.565 kg.</g:description>
       <g:link>https://hayala.co/es/prop-leo-l-quido-balad-natural-65-g/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1091901970</g:id>
-      <g:title>Especias para sopa, envase de 12 bolsitas</g:title>
-      <g:description>Especias para sopa, envase de 12 bolsitas. 0.2 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-para-sopa-envase-de-12-bolsitas/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>282374221</g:id>
