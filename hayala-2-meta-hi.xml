@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 12:18:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:29:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1665411110</g:id>
+      <g:title>पिसा हुआ गोंद अरबी 500 ग्राम</g:title>
+      <g:description>पिसा हुआ गोंद अरबी 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p1665411110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1376854197</g:id>
+      <g:title>गिफ़्ट बॉक्स - सुपर नक़ील केसर की उक़िया 50 ग्राम</g:title>
+      <g:description>गिफ़्ट बॉक्स - सुपर नक़ील केसर की उक़िया 50 ग्राम. 0.55 kg.</g:description>
+      <g:link>https://hayala.co/hi/50/p1376854197?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>257201169</g:id>
+      <g:title>नख़वा (नानख़ा) 1 किलो</g:title>
+      <g:description>नख़वा (नानख़ा) 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>656732927</g:id>
+      <g:title>लुबान ज़ुकर हौजरी (50 ग्राम)</g:title>
+      <g:description>लुबान ज़ुकर हौजरी (50 ग्राम). 0.55 kg.</g:description>
+      <g:link>https://hayala.co/hi/50/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>432604828</g:id>
       <g:title>प्रथम श्रेणी की अमेरिकन इलायची एक्स्ट्रा जंबो नंबर 1, 8 मिमी मोटाई, 1 किलो</g:title>
@@ -493,30 +517,6 @@
       <g:title>प्रथम श्रेणी की अमेरिकन इलायची नंबर 3, 6 मिमी मोटाई, 1 किलो</g:title>
       <g:description>प्रथम श्रेणी की अमेरिकन इलायची नंबर 3, 6 मिमी मोटाई, 1 किलो. 1.5 kg.</g:description>
       <g:link>https://hayala.co/hi/3-6-1/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>257201169</g:id>
-      <g:title>नख़वा (नानख़ा) 1 किलो</g:title>
-      <g:description>नख़वा (नानख़ा) 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>656732927</g:id>
-      <g:title>लुबान ज़ुकर हौजरी (50 ग्राम)</g:title>
-      <g:description>लुबान ज़ुकर हौजरी (50 ग्राम). 0.55 kg.</g:description>
-      <g:link>https://hayala.co/hi/50/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1665411110</g:id>
-      <g:title>पिसा हुआ गोंद अरबी 500 ग्राम</g:title>
-      <g:description>पिसा हुआ गोंद अरबी 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p1665411110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1376854197</g:id>
-      <g:title>गिफ़्ट बॉक्स - सुपर नक़ील केसर की उक़िया 50 ग्राम</g:title>
-      <g:description>गिफ़्ट बॉक्स - सुपर नक़ील केसर की उक़िया 50 ग्राम. 0.55 kg.</g:description>
-      <g:link>https://hayala.co/hi/50/p1376854197?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1730613591</g:id>
