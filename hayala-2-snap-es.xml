@@ -4,10 +4,80 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:16:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:00:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">692080584</guid>
+      <g:id>692080584</g:id>
+      <g:title>Cebolla frita (kashna) de primera calidad 500 g</g:title>
+      <g:description>Cebolla frita (kashna) de primera calidad 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/cebolla-frita-kashna-de-primera-calidad-500-g/p692080584?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/nUrFg9f1HGRoYPzzEcaUxzTTtzvjM251Zdb1B63I.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1959531644</guid>
+      <g:id>1959531644</g:id>
+      <g:title>Pimentón dulce molido (paprika) 500 g</g:title>
+      <g:description>Pimentón dulce molido (paprika) 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/piment-n-dulce-molido-paprika-500-g/p1959531644?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/nGtTWhwD7bZ2nQ9JTP2Mbs9Y9f1ICoDULFCyeqbT.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.30 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1732878396</guid>
+      <g:id>1732878396</g:id>
+      <g:title>Especias variadas molidas 500 g</g:title>
+      <g:description>Especias variadas molidas 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/especias-variadas-molidas-500-g/p1732878396?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/bzbOxKnhJ7grJC7KJSZ1tcA5GKpJB7q2APnP0AwI.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.30 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1841971411</guid>
+      <g:id>1841971411</g:id>
+      <g:title>Semillas de lino - 250 g</g:title>
+      <g:description>Semillas de lino - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/eoZBMN8bjIUHnEZ2S8m9fZT0xTLIT6q4zV8ogRbJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>20.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1433640019</guid>
+      <g:id>1433640019</g:id>
+      <g:title>Piña deshidratada 500 g</g:title>
+      <g:description>Piña deshidratada 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/pi-a-deshidratada-500-g/p1433640019?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/s1bG0EQSEH2glSPF2CePy1yE9y7fBrdNa98dmNgC.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>42.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1091901970</guid>
       <g:id>1091901970</g:id>
@@ -222,20 +292,6 @@
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1732878396</guid>
-      <g:id>1732878396</g:id>
-      <g:title>Especias variadas molidas 500 g</g:title>
-      <g:description>Especias variadas molidas 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-variadas-molidas-500-g/p1732878396?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/bzbOxKnhJ7grJC7KJSZ1tcA5GKpJB7q2APnP0AwI.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.30 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1588483287</guid>
       <g:id>1588483287</g:id>
       <g:title>3 envases de bebida de miel con jengibre, limón y cúrcuma</g:title>
@@ -362,20 +418,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1959531644</guid>
-      <g:id>1959531644</g:id>
-      <g:title>Pimentón dulce molido (paprika) 500 g</g:title>
-      <g:description>Pimentón dulce molido (paprika) 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/piment-n-dulce-molido-paprika-500-g/p1959531644?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/nGtTWhwD7bZ2nQ9JTP2Mbs9Y9f1ICoDULFCyeqbT.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.30 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1837829247</guid>
@@ -945,34 +987,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1433640019</guid>
-      <g:id>1433640019</g:id>
-      <g:title>Piña deshidratada 500 g</g:title>
-      <g:description>Piña deshidratada 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/pi-a-deshidratada-500-g/p1433640019?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/s1bG0EQSEH2glSPF2CePy1yE9y7fBrdNa98dmNgC.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>42.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1841971411</guid>
-      <g:id>1841971411</g:id>
-      <g:title>Semillas de lino - 250 g</g:title>
-      <g:description>Semillas de lino - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/eoZBMN8bjIUHnEZ2S8m9fZT0xTLIT6q4zV8ogRbJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>20.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1468610802</guid>
       <g:id>1468610802</g:id>
       <g:title>Nueces (americanas) - 500 g</g:title>
@@ -1465,20 +1479,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">692080584</guid>
-      <g:id>692080584</g:id>
-      <g:title>Cebolla frita (kashna) de primera calidad 500 g</g:title>
-      <g:description>Cebolla frita (kashna) de primera calidad 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/cebolla-frita-kashna-de-primera-calidad-500-g/p692080584?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/nUrFg9f1HGRoYPzzEcaUxzTTtzvjM251Zdb1B63I.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">2059144227</guid>

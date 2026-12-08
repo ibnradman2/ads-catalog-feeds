@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:09:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:00:29 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1369228614</g:id>
+      <g:title>Miel en panal de samar (espinosa) 1 kg</g:title>
+      <g:description>Miel en panal de samar (espinosa) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-en-panal-de-samar-espinosa-1-kg/p1369228614?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1792368707</g:id>
+      <g:title>Miel de Samar premium 1 kg</g:title>
+      <g:description>Miel de Samar premium 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-samar-premium-1-kg/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1293030213</g:id>
       <g:title>Miel de Sidr de montaña tradicional en panal, 1 kg</g:title>
@@ -49,18 +61,6 @@
       <g:title>Oferta de miel de Sidr real Usaimi + Sidr de montaña del sur + Samar del sur + Talh premium del sur</g:title>
       <g:description>Oferta de miel de Sidr real Usaimi + Sidr de montaña del sur + Samar del sur + Talh premium del sur. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/oferta-de-miel-de-sidr-real-usaimi-sidr-de-monta-a-del-sur-samar-del-sur-talh-pr/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1792368707</g:id>
-      <g:title>Miel de Samar premium 1 kg</g:title>
-      <g:description>Miel de Samar premium 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-samar-premium-1-kg/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1369228614</g:id>
-      <g:title>Miel en panal de samar (espinosa) 1 kg</g:title>
-      <g:description>Miel en panal de samar (espinosa) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-en-panal-de-samar-espinosa-1-kg/p1369228614?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1292771214</g:id>
@@ -795,6 +795,12 @@
       <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-en-panal-1-kg-de-las-monta-as-de-al-usaimat/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
+      <g:id>1005020989</g:id>
+      <g:title>Olla de miel de sidr en panal real de la región de Asir</g:title>
+      <g:description>Olla de miel de sidr en panal real de la región de Asir. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/olla-de-miel-de-sidr-en-panal-real-de-la-regi-n-de-asir/p1005020989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
       <g:id>1250122150</g:id>
       <g:title>5 kilos de miel de Sidr de Cachemira + envase de polen de abeja (cosecha de calidad excepcional en cantidad muy limitada)</g:title>
       <g:description>5 kilos de miel de Sidr de Cachemira + envase de polen de abeja (cosecha de calidad excepcional en cantidad muy limitada). 5.5 kg.</g:description>
@@ -1207,6 +1213,12 @@
       <g:title>Miel de Sidr de Hadramaut, Do'an, garrafa de 7 kg</g:title>
       <g:description>Miel de Sidr de Hadramaut, Do'an, garrafa de 7 kg. 7.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-hadramaut-do-an-garrafa-de-7-kg/p1750448135?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>523734598</g:id>
+      <g:title>Cucharas de miel real de la Mezcla Real de Al Jabal</g:title>
+      <g:description>Cucharas de miel real de la Mezcla Real de Al Jabal. 0.43 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/cucharas-de-miel-real-de-la-mezcla-real-de-al-jabal/p523734598?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1605830592</g:id>
