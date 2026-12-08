@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 22:18:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:14:23 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>897901817</g:id>
+      <g:title>干木瓜 500克</g:title>
+      <g:description>干木瓜 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1511230577</g:id>
+      <g:title>500克芒果干</g:title>
+      <g:description>500克芒果干. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>533576722</g:id>
+      <g:title>干木瓜片 250克</g:title>
+      <g:description>干木瓜片 250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>441888257</g:id>
+      <g:title>干牛油果 500克</g:title>
+      <g:description>干牛油果 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p441888257?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1932133262</g:id>
       <g:title>黑胡椒粉 500克</g:title>
@@ -363,30 +387,6 @@
       <g:link>https://hayala.co/zh/super-naqeel-28-1/p895361493?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1511230577</g:id>
-      <g:title>500克芒果干</g:title>
-      <g:description>500克芒果干. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>441888257</g:id>
-      <g:title>干牛油果 500克</g:title>
-      <g:description>干牛油果 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p441888257?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>533576722</g:id>
-      <g:title>干木瓜片 250克</g:title>
-      <g:description>干木瓜片 250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>897901817</g:id>
-      <g:title>干木瓜 500克</g:title>
-      <g:description>干木瓜 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1433640019</g:id>
       <g:title>500克菠萝干</g:title>
       <g:description>500克菠萝干. 1.0 kg.</g:description>
@@ -541,6 +541,12 @@
       <g:title>鼠尾草250克</g:title>
       <g:description>鼠尾草250克. 0.75 kg.</g:description>
       <g:link>https://hayala.co/zh/250/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>758738089</g:id>
+      <g:title>超级Naqeel藏红花 1.75克</g:title>
+      <g:description>超级Naqeel藏红花 1.75克. 0.502 kg.</g:description>
+      <g:link>https://hayala.co/zh/naqeel-1-75/p758738089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>522208565</g:id>
