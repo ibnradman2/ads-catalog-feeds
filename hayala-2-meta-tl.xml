@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 07 Dec 2026 22:18:55 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -555,16 +555,16 @@
       <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-250-gramo/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1467466677</g:id>
-      <g:title>Sage (Maramiyah) 250 Gramo</g:title>
-      <g:description>Sage (Maramiyah) 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/sage-maramiyah-250-gramo/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>1859497066</g:id>
       <g:title>Nakhwa (Nankhah) 250 Gramo</g:title>
       <g:description>Nakhwa (Nankhah) 250 Gramo. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tl/nakhwa-nankhah-250-gramo/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1467466677</g:id>
+      <g:title>Sage (Maramiyah) 250 Gramo</g:title>
+      <g:description>Sage (Maramiyah) 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/sage-maramiyah-250-gramo/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>758738089</g:id>
