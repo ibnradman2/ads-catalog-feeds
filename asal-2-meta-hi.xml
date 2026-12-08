@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:29:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>622456174</g:id>
+      <g:title>प्रीमियम तलह शहद 1 किलो</g:title>
+      <g:description>प्रीमियम तलह शहद 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>424111501</g:id>
+      <g:title>पहाड़ी सिद्र शहद 1 किलो</g:title>
+      <g:description>पहाड़ी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>623445940</g:id>
+      <g:title>देसी सलम शहद 1000 ग्राम</g:title>
+      <g:description>देसी सलम शहद 1000 ग्राम. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1000/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>313018985</g:id>
       <g:title>हाइल का तलह शहद 1 किलो</g:title>
@@ -85,24 +103,6 @@
       <g:title>मोम सहित पहाड़ी देसी सिद्र शहद 1 किलो</g:title>
       <g:description>मोम सहित पहाड़ी देसी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/1/p1293030213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>622456174</g:id>
-      <g:title>प्रीमियम तलह शहद 1 किलो</g:title>
-      <g:description>प्रीमियम तलह शहद 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>424111501</g:id>
-      <g:title>पहाड़ी सिद्र शहद 1 किलो</g:title>
-      <g:description>पहाड़ी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>623445940</g:id>
-      <g:title>देसी सलम शहद 1000 ग्राम</g:title>
-      <g:description>देसी सलम शहद 1000 ग्राम. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1000/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1292771214</g:id>

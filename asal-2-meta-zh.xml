@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 13:07:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:29:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>622456174</g:id>
+      <g:title>特级塔勒蜂蜜 1公斤</g:title>
+      <g:description>特级塔勒蜂蜜 1公斤. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>424111501</g:id>
+      <g:title>山区西德尔蜂蜜 1公斤</g:title>
+      <g:description>山区西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>623445940</g:id>
+      <g:title>本地萨拉姆蜂蜜（金合欢蜜）1000克</g:title>
+      <g:description>本地萨拉姆蜂蜜（金合欢蜜）1000克. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1000/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>313018985</g:id>
       <g:title>哈伊勒塔勒赫蜂蜜 1公斤</g:title>
@@ -85,24 +103,6 @@
       <g:title>带蜂巢的本地山地西德尔蜂蜜 1公斤</g:title>
       <g:description>带蜂巢的本地山地西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/1/p1293030213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>622456174</g:id>
-      <g:title>特级塔勒蜂蜜 1公斤</g:title>
-      <g:description>特级塔勒蜂蜜 1公斤. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>424111501</g:id>
-      <g:title>山区西德尔蜂蜜 1公斤</g:title>
-      <g:description>山区西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>623445940</g:id>
-      <g:title>本地萨拉姆蜂蜜（金合欢蜜）1000克</g:title>
-      <g:description>本地萨拉姆蜂蜜（金合欢蜜）1000克. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1000/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1292771214</g:id>

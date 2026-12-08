@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:14 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 16:29:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>622456174</g:id>
+      <g:title>Premium Talh Balı 1 Kilo</g:title>
+      <g:description>Premium Talh Balı 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-1-kilo/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>424111501</g:id>
+      <g:title>Dağ Sidr Balı 1 Kg</g:title>
+      <g:description>Dağ Sidr Balı 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/da-sidr-bal-1-kg/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>623445940</g:id>
+      <g:title>Yerli Sidr Balı 1000 gr</g:title>
+      <g:description>Yerli Sidr Balı 1000 gr. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/yerli-sidr-bal-1000-gr/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>313018985</g:id>
       <g:title>Hail Talh Balı 1 Kilo</g:title>
@@ -85,24 +103,6 @@
       <g:title>Dağ Yöresel Petekli Sidr Balı 1 Kilo</g:title>
       <g:description>Dağ Yöresel Petekli Sidr Balı 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/da-y-resel-petekli-sidr-bal-1-kilo/p1293030213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>622456174</g:id>
-      <g:title>Premium Talh Balı 1 Kilo</g:title>
-      <g:description>Premium Talh Balı 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-1-kilo/p622456174?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>424111501</g:id>
-      <g:title>Dağ Sidr Balı 1 Kg</g:title>
-      <g:description>Dağ Sidr Balı 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/da-sidr-bal-1-kg/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>623445940</g:id>
-      <g:title>Yerli Sidr Balı 1000 gr</g:title>
-      <g:description>Yerli Sidr Balı 1000 gr. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/yerli-sidr-bal-1000-gr/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1292771214</g:id>
