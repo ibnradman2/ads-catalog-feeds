@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 11:00:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>313018985</g:id>
+      <g:title>Miel de Talh de Haïl 1 kg</g:title>
+      <g:description>Miel de Talh de Haïl 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-talh-de-ha-l-1-kg/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>419971394</g:id>
+      <g:title>Miel de samar épineux premium 2 kg</g:title>
+      <g:description>Miel de samar épineux premium 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-samar-pineux-premium-2-kg/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>Offre de miel : Sidr royal Osaïmi + Sidr de montagne du Sud + Samra du Sud + Talh premium du Sud</g:title>
+      <g:description>Offre de miel : Sidr royal Osaïmi + Sidr de montagne du Sud + Samra du Sud + Talh premium du Sud. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/offre-de-miel-sidr-royal-osa-mi-sidr-de-montagne-du-sud-samra-du-sud-talh-premiu/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1196894843</g:id>
       <g:title>Miel de Salam en rayon 500 g</g:title>
@@ -85,24 +103,6 @@
       <g:title>Miel de Salam du terroir 1000 g</g:title>
       <g:description>Miel de Salam du terroir 1000 g. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-salam-du-terroir-1000-g/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>313018985</g:id>
-      <g:title>Miel de Talh de Haïl 1 kg</g:title>
-      <g:description>Miel de Talh de Haïl 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-talh-de-ha-l-1-kg/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>419971394</g:id>
-      <g:title>Miel de samar épineux premium 2 kg</g:title>
-      <g:description>Miel de samar épineux premium 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-samar-pineux-premium-2-kg/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>Offre de miel : Sidr royal Osaïmi + Sidr de montagne du Sud + Samra du Sud + Talh premium du Sud</g:title>
-      <g:description>Offre de miel : Sidr royal Osaïmi + Sidr de montagne du Sud + Samra du Sud + Talh premium du Sud. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/offre-de-miel-sidr-royal-osa-mi-sidr-de-montagne-du-sud-samra-du-sud-talh-premiu/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1292771214</g:id>

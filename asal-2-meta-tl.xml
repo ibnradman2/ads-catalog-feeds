@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 08 Dec 2026 11:00:12 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>313018985</g:id>
+      <g:title>Pulot ng Talh ng Ha'il 1 Kilo</g:title>
+      <g:description>Pulot ng Talh ng Ha'il 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-talh-ng-ha-il-1-kilo/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>419971394</g:id>
+      <g:title>Premium Samra Thorn Honey, 2 Kilo</g:title>
+      <g:description>Premium Samra Thorn Honey, 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-2-kilo/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>Alok sa Pulot: Royal Usaimi Sidr + Southern Mountain Sidr + Southern Shawka Samar + Premium Southern Talh</g:title>
+      <g:description>Alok sa Pulot: Royal Usaimi Sidr + Southern Mountain Sidr + Southern Shawka Samar + Premium Southern Talh. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/alok-sa-pulot-royal-usaimi-sidr-southern-mountain-sidr-southern-shawka-samar-pre/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1196894843</g:id>
       <g:title>Pulot ng Salam sa Suklay, Lokal, 500 Gramo</g:title>
@@ -85,24 +103,6 @@
       <g:title>Lokal na Pulot ng Salam 1000 Gramo</g:title>
       <g:description>Lokal na Pulot ng Salam 1000 Gramo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/lokal-na-pulot-ng-salam-1000-gramo/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>313018985</g:id>
-      <g:title>Pulot ng Talh ng Ha'il 1 Kilo</g:title>
-      <g:description>Pulot ng Talh ng Ha'il 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-talh-ng-ha-il-1-kilo/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>419971394</g:id>
-      <g:title>Premium Samra Thorn Honey, 2 Kilo</g:title>
-      <g:description>Premium Samra Thorn Honey, 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-2-kilo/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>Alok sa Pulot: Royal Usaimi Sidr + Southern Mountain Sidr + Southern Shawka Samar + Premium Southern Talh</g:title>
-      <g:description>Alok sa Pulot: Royal Usaimi Sidr + Southern Mountain Sidr + Southern Shawka Samar + Premium Southern Talh. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/alok-sa-pulot-royal-usaimi-sidr-southern-mountain-sidr-southern-shawka-samar-pre/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1292771214</g:id>
