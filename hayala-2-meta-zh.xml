@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 16:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:12:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1833333665</g:id>
+      <g:title>干无花果 1公斤</g:title>
+      <g:description>干无花果 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p1833333665?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1293815972</g:id>
+      <g:title>洛神花干 1公斤</g:title>
+      <g:description>洛神花干 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p1293815972?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>特级Negin藏红花 5克</g:title>
+      <g:description>特级Negin藏红花 5克. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/zh/negin-5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1635363747</g:id>
       <g:title>巴基斯坦松子 - 250gm</g:title>
@@ -757,24 +775,6 @@
       <g:title>卡图纳籽 1公斤</g:title>
       <g:description>卡图纳籽 1公斤. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>398016781</g:id>
-      <g:title>特级Negin藏红花 5克</g:title>
-      <g:description>特级Negin藏红花 5克. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/zh/negin-5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1833333665</g:id>
-      <g:title>干无花果 1公斤</g:title>
-      <g:description>干无花果 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p1833333665?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1293815972</g:id>
-      <g:title>洛神花干 1公斤</g:title>
-      <g:description>洛神花干 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p1293815972?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1381474212</g:id>
