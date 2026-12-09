@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:02:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:08:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1819634026</g:id>
+      <g:title>Madu Talh Hail 500 g</g:title>
+      <g:description>Madu Talh Hail 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-talh-hail-500-g/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>987199113</g:id>
+      <g:title>Paket Perak (Madu Hutan Hitam + Madu Jintan Hitam + Madu Bunga Clover)</g:title>
+      <g:description>Paket Perak (Madu Hutan Hitam + Madu Jintan Hitam + Madu Bunga Clover). 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/paket-perak-madu-hutan-hitam-madu-jintan-hitam-madu-bunga-clover/p987199113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1407830458</g:id>
+      <g:title>3 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram</g:title>
+      <g:description>3 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram. 1.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-manuka-selandia-baru-umf-5-mgo-100-250-gram/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1792368707</g:id>
       <g:title>Madu Syauk Samra Premium 1 Kg</g:title>
@@ -535,12 +553,6 @@
       <g:title>Madu Sidr Kerajaan Asimi Yaman 250 g</g:title>
       <g:description>Madu Sidr Kerajaan Asimi Yaman 250 g. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-sidr-kerajaan-asimi-yaman-250-g/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1819634026</g:id>
-      <g:title>Madu Talh Hail 500 g</g:title>
-      <g:description>Madu Talh Hail 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-talh-hail-500-g/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>2037297617</g:id>
@@ -1221,12 +1233,6 @@
       <g:link>https://asalaljebal.sa/ind/madu-putih-mujra-mardisia-1-kg/p1228632179?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>987199113</g:id>
-      <g:title>Paket Perak (Madu Hutan Hitam + Madu Jintan Hitam + Madu Bunga Clover)</g:title>
-      <g:description>Paket Perak (Madu Hutan Hitam + Madu Jintan Hitam + Madu Bunga Clover). 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/paket-perak-madu-hutan-hitam-madu-jintan-hitam-madu-bunga-clover/p987199113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1597532260</g:id>
       <g:title>6 Galon Madu Lebah Alami</g:title>
       <g:description>6 Galon Madu Lebah Alami. 6.0 kg.</g:description>
@@ -1573,12 +1579,6 @@
       <g:title>Serbuk Sari Lebah - 3 Kemasan × 500 g</g:title>
       <g:description>Serbuk Sari Lebah - 3 Kemasan × 500 g. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/serbuk-sari-lebah-3-kemasan-500-g/p1245825048?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1407830458</g:id>
-      <g:title>3 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram</g:title>
-      <g:description>3 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram. 1.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-manuka-selandia-baru-umf-5-mgo-100-250-gram/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
   </channel>
 </rss>

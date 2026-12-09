@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:02:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:08:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1819634026</g:id>
+      <g:title>Hail Talh Balı 500 Gram</g:title>
+      <g:description>Hail Talh Balı 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/hail-talh-bal-500-gram/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>987199113</g:id>
+      <g:title>Gümüş Teklif (Kara Orman Balı + Çörek Otu Balı + Yonca Çiçeği Balı)</g:title>
+      <g:description>Gümüş Teklif (Kara Orman Balı + Çörek Otu Balı + Yonca Çiçeği Balı). 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/g-m-teklif-kara-orman-bal-rek-otu-bal-yonca-i-e-i-bal/p987199113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1407830458</g:id>
+      <g:title>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
+      <g:description>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/3-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1792368707</g:id>
       <g:title>Premium Dikenli Semure Balı 1 kg</g:title>
@@ -541,12 +559,6 @@
       <g:title>Asimi Kraliyet Sidr Balı 250 gram</g:title>
       <g:description>Asimi Kraliyet Sidr Balı 250 gram. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/asimi-kraliyet-sidr-bal-250-gram/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1819634026</g:id>
-      <g:title>Hail Talh Balı 500 Gram</g:title>
-      <g:description>Hail Talh Balı 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/hail-talh-bal-500-gram/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2037297617</g:id>
@@ -1233,12 +1245,6 @@
       <g:link>https://asalaljebal.sa/tr/beyaz-macar-bal-mardisia-1-kilo/p1228632179?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>987199113</g:id>
-      <g:title>Gümüş Teklif (Kara Orman Balı + Çörek Otu Balı + Yonca Çiçeği Balı)</g:title>
-      <g:description>Gümüş Teklif (Kara Orman Balı + Çörek Otu Balı + Yonca Çiçeği Balı). 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/g-m-teklif-kara-orman-bal-rek-otu-bal-yonca-i-e-i-bal/p987199113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1597532260</g:id>
       <g:title>6 Galon Doğal Arı Balı</g:title>
       <g:description>6 Galon Doğal Arı Balı. 6.0 kg.</g:description>
@@ -1591,12 +1597,6 @@
       <g:title>Bal Poleni (Arı Poleni) - 3 Paket x 500 g</g:title>
       <g:description>Bal Poleni (Arı Poleni) - 3 Paket x 500 g. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/bal-poleni-ar-poleni-3-paket-x-500-g/p1245825048?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1407830458</g:id>
-      <g:title>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
-      <g:description>3 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/3-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p1407830458?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
   </channel>
 </rss>
