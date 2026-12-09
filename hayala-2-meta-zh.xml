@@ -4,10 +4,40 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 19:12:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:13:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>655013926</g:id>
+      <g:title>芫荽粉 500克</g:title>
+      <g:description>芫荽粉 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1297784385</g:id>
+      <g:title>卡图纳籽 500克</g:title>
+      <g:description>卡图纳籽 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1297784385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>572967102</g:id>
+      <g:title>沙兹利亚咖啡500克</g:title>
+      <g:description>沙兹利亚咖啡500克. 0.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>357854595</g:id>
+      <g:title>茴芹籽1公斤</g:title>
+      <g:description>茴芹籽1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>988412748</g:id>
+      <g:title>卡图纳籽 1公斤</g:title>
+      <g:description>卡图纳籽 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1833333665</g:id>
       <g:title>干无花果 1公斤</g:title>
@@ -115,12 +145,6 @@
       <g:title>姜黄粉 500克</g:title>
       <g:description>姜黄粉 500克. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>655013926</g:id>
-      <g:title>芫荽粉 500克</g:title>
-      <g:description>芫荽粉 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1017600485</g:id>
@@ -771,34 +795,10 @@
       <g:link>https://hayala.co/zh/3-6-1/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>988412748</g:id>
-      <g:title>卡图纳籽 1公斤</g:title>
-      <g:description>卡图纳籽 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1381474212</g:id>
       <g:title>也门黑葡萄干 - 1公斤</g:title>
       <g:description>也门黑葡萄干 - 1公斤. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p1381474212?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>357854595</g:id>
-      <g:title>茴芹籽1公斤</g:title>
-      <g:description>茴芹籽1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>572967102</g:id>
-      <g:title>沙兹利亚咖啡500克</g:title>
-      <g:description>沙兹利亚咖啡500克. 0.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1297784385</g:id>
-      <g:title>卡图纳籽 500克</g:title>
-      <g:description>卡图纳籽 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1297784385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>5849117</g:id>

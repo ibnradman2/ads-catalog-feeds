@@ -4,10 +4,40 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 19:12:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:13:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>655013926</g:id>
+      <g:title>Coriandre Moulue 500 g</g:title>
+      <g:description>Coriandre Moulue 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/coriandre-moulue-500-g/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1297784385</g:id>
+      <g:title>Graines de psyllium (Qatouna) - 500 g</g:title>
+      <g:description>Graines de psyllium (Qatouna) - 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/graines-de-psyllium-qatouna-500-g/p1297784385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>572967102</g:id>
+      <g:title>Café Al Shadhiliyah</g:title>
+      <g:description>Café Al Shadhiliyah. 0.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/caf-al-shadhiliyah/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>357854595</g:id>
+      <g:title>Anis en grains 1 kg</g:title>
+      <g:description>Anis en grains 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/anis-en-grains-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>988412748</g:id>
+      <g:title>Graines de psyllium (Qatouna) - 1 kg</g:title>
+      <g:description>Graines de psyllium (Qatouna) - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/graines-de-psyllium-qatouna-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1833333665</g:id>
       <g:title>Figues sèches 1 kg</g:title>
@@ -115,12 +145,6 @@
       <g:title>Curcuma en poudre 500 g</g:title>
       <g:description>Curcuma en poudre 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/fr/curcuma-en-poudre-500-g/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>655013926</g:id>
-      <g:title>Coriandre Moulue 500 g</g:title>
-      <g:description>Coriandre Moulue 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/coriandre-moulue-500-g/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1017600485</g:id>
@@ -771,34 +795,10 @@
       <g:link>https://hayala.co/fr/cardamome-am-ricaine-de-premier-choix-n-3-calibre-6-mm-1-kg/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>988412748</g:id>
-      <g:title>Graines de psyllium (Qatouna) - 1 kg</g:title>
-      <g:description>Graines de psyllium (Qatouna) - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/graines-de-psyllium-qatouna-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>1381474212</g:id>
       <g:title>Raisin sec noir du Yémen - 1 kg</g:title>
       <g:description>Raisin sec noir du Yémen - 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/fr/raisin-sec-noir-du-y-men-1-kg/p1381474212?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>357854595</g:id>
-      <g:title>Anis en grains 1 kg</g:title>
-      <g:description>Anis en grains 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/anis-en-grains-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>572967102</g:id>
-      <g:title>Café Al Shadhiliyah</g:title>
-      <g:description>Café Al Shadhiliyah. 0.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/caf-al-shadhiliyah/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1297784385</g:id>
-      <g:title>Graines de psyllium (Qatouna) - 500 g</g:title>
-      <g:description>Graines de psyllium (Qatouna) - 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/graines-de-psyllium-qatouna-500-g/p1297784385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>5849117</g:id>

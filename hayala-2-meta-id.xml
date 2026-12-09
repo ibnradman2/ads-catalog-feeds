@@ -4,10 +4,40 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 19:12:54 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:13:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>655013926</g:id>
+      <g:title>Ketumbar Bubuk 500 Gram</g:title>
+      <g:description>Ketumbar Bubuk 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ind/ketumbar-bubuk-500-gram/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1297784385</g:id>
+      <g:title>Biji Qatuna - 500 gram</g:title>
+      <g:description>Biji Qatuna - 500 gram. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ind/biji-qatuna-500-gram/p1297784385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>572967102</g:id>
+      <g:title>Kopi Arab Al-Shadhliyah</g:title>
+      <g:description>Kopi Arab Al-Shadhliyah. 0.5 kg.</g:description>
+      <g:link>https://hayala.co/ind/kopi-arab-al-shadhliyah/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>357854595</g:id>
+      <g:title>Adas Manis (Anise) 1 Kg</g:title>
+      <g:description>Adas Manis (Anise) 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/ind/adas-manis-anise-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>988412748</g:id>
+      <g:title>Biji Qatuna - 1 Kg</g:title>
+      <g:description>Biji Qatuna - 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/ind/biji-qatuna-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1833333665</g:id>
       <g:title>Buah Ara Kering 1 Kilo</g:title>
@@ -115,12 +145,6 @@
       <g:title>Kunyit Bubuk 500 Gram</g:title>
       <g:description>Kunyit Bubuk 500 Gram. 1.0 kg.</g:description>
       <g:link>https://hayala.co/ind/kunyit-bubuk-500-gram/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>655013926</g:id>
-      <g:title>Ketumbar Bubuk 500 Gram</g:title>
-      <g:description>Ketumbar Bubuk 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ind/ketumbar-bubuk-500-gram/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1017600485</g:id>
@@ -771,34 +795,10 @@
       <g:link>https://hayala.co/ind/kapulaga-amerika-grade-satu-no-3-ketebalan-6-mm-1-kilo/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>988412748</g:id>
-      <g:title>Biji Qatuna - 1 Kg</g:title>
-      <g:description>Biji Qatuna - 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/ind/biji-qatuna-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1381474212</g:id>
       <g:title>Kismis Hitam Yaman - 1 Kg</g:title>
       <g:description>Kismis Hitam Yaman - 1 Kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/ind/kismis-hitam-yaman-1-kg/p1381474212?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>357854595</g:id>
-      <g:title>Adas Manis (Anise) 1 Kg</g:title>
-      <g:description>Adas Manis (Anise) 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/ind/adas-manis-anise-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>572967102</g:id>
-      <g:title>Kopi Arab Al-Shadhliyah</g:title>
-      <g:description>Kopi Arab Al-Shadhliyah. 0.5 kg.</g:description>
-      <g:link>https://hayala.co/ind/kopi-arab-al-shadhliyah/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1297784385</g:id>
-      <g:title>Biji Qatuna - 500 gram</g:title>
-      <g:description>Biji Qatuna - 500 gram. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ind/biji-qatuna-500-gram/p1297784385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>5849117</g:id>
