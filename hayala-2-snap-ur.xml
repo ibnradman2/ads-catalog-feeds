@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 13:08:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 14:12:51 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1111478955</guid>
+      <g:id>1111478955</g:id>
+      <g:title>امریکی الائچی نمبر 3 درجہ اول، موٹائی 6 ملی میٹر، کارٹن 2.5 کلو</g:title>
+      <g:description>امریکی الائچی نمبر 3 درجہ اول، موٹائی 6 ملی میٹر، کارٹن 2.5 کلو. 3.0 kg.</g:description>
+      <g:link>https://hayala.co/ur/3-6-2-5/p1111478955?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/yDfgjuzC5K1q5attstTp34ypHCwTKfjrMnRlzSmA.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/cCxTf6nUljcT5pyLMYE44cusr4ufmS447O27Vm7p.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/Yd1hWzGTAMLd8vGqSnvgIDD4VDTVynICH7ng5hsp.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ExT6FZ4lf4B2bQvJDuK50m8wuh15Zfcm1hwqKUTz.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/i4EJChNxgAr36f9nwSS9i0FAXez2XH2MaoDwucO0.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/11d15f14-e522-45a5-8d01-90ebd86c5024-1000x1000-vyyGAYw9GlhLqIpui6oORlKSRwSGszTTG278jFQ1.png</g:additional_image_link><g:availability>in stock</g:availability>
+      <g:price>550.00 SAR</g:price>
+      <g:brand>ہیالہ</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1087629233</guid>
       <g:id>1087629233</g:id>
@@ -1067,24 +1085,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1111478955</guid>
-      <g:id>1111478955</g:id>
-      <g:title>امریکی الائچی نمبر 3 درجہ اول، موٹائی 6 ملی میٹر، کارٹن 2.5 کلو</g:title>
-      <g:description>امریکی الائچی نمبر 3 درجہ اول، موٹائی 6 ملی میٹر، کارٹن 2.5 کلو. 3.0 kg.</g:description>
-      <g:link>https://hayala.co/ur/3-6-2-5/p1111478955?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/yDfgjuzC5K1q5attstTp34ypHCwTKfjrMnRlzSmA.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/cCxTf6nUljcT5pyLMYE44cusr4ufmS447O27Vm7p.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/Yd1hWzGTAMLd8vGqSnvgIDD4VDTVynICH7ng5hsp.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ExT6FZ4lf4B2bQvJDuK50m8wuh15Zfcm1hwqKUTz.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/i4EJChNxgAr36f9nwSS9i0FAXez2XH2MaoDwucO0.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/11d15f14-e522-45a5-8d01-90ebd86c5024-1000x1000-vyyGAYw9GlhLqIpui6oORlKSRwSGszTTG278jFQ1.png</g:additional_image_link><g:availability>in stock</g:availability>
-      <g:price>550.00 SAR</g:price>
-      <g:brand>ہیالہ</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">10846494</guid>
