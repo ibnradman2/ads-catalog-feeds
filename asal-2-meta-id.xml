@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 09:19:43 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:02:01 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1792368707</g:id>
+      <g:title>Madu Syauk Samra Premium 1 Kg</g:title>
+      <g:description>Madu Syauk Samra Premium 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-syauk-samra-premium-1-kg/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1293030213</g:id>
+      <g:title>Madu Sidr Gunung Lokal dengan Sarang 1 kilo</g:title>
+      <g:description>Madu Sidr Gunung Lokal dengan Sarang 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-gunung-lokal-dengan-sarang-1-kilo/p1293030213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>313018985</g:id>
       <g:title>Madu Talh Hail 1 Kg</g:title>
@@ -121,18 +133,6 @@
       <g:title>Madu Sarang Samra (Duri) 1 Kg</g:title>
       <g:description>Madu Sarang Samra (Duri) 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-sarang-samra-duri-1-kg/p1369228614?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1792368707</g:id>
-      <g:title>Madu Syauk Samra Premium 1 Kg</g:title>
-      <g:description>Madu Syauk Samra Premium 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-syauk-samra-premium-1-kg/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1293030213</g:id>
-      <g:title>Madu Sidr Gunung Lokal dengan Sarang 1 kilo</g:title>
-      <g:description>Madu Sidr Gunung Lokal dengan Sarang 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-gunung-lokal-dengan-sarang-1-kilo/p1293030213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1292771214</g:id>

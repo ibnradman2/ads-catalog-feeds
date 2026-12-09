@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 09:19:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:08:51 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1087629233</g:id>
+      <g:title>Panggiling ng Saffron</g:title>
+      <g:description>Panggiling ng Saffron. 0.04 kg.</g:description>
+      <g:link>https://hayala.co/tl/panggiling-ng-saffron/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1666335790</g:id>
+      <g:title>Fennel 500 Gramo</g:title>
+      <g:description>Fennel 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/fennel-500-gramo/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>190195544</g:id>
+      <g:title>Buto ng Fenugreek (Hulba) 500 Gramo</g:title>
+      <g:description>Buto ng Fenugreek (Hulba) 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/buto-ng-fenugreek-hulba-500-gramo/p190195544?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>130562279</g:id>
+      <g:title>Bulaklak ng Chamomile 250 Gramo</g:title>
+      <g:description>Bulaklak ng Chamomile 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/bulaklak-ng-chamomile-250-gramo/p130562279?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>518818921</g:id>
+      <g:title>Dahon ng Ligaw na Thyme 500 Gramo</g:title>
+      <g:description>Dahon ng Ligaw na Thyme 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-500-gramo/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>373779673</g:id>
+      <g:title>Giniling na Luyang Dilaw 500gm</g:title>
+      <g:description>Giniling na Luyang Dilaw 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-luyang-dilaw-500gm/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>655013926</g:id>
+      <g:title>Giniling na Kulantro (Coriander) 500 Gramo</g:title>
+      <g:description>Giniling na Kulantro (Coriander) 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-kulantro-coriander-500-gramo/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1017600485</g:id>
+      <g:title>Giniling na Gum Arabic 250 Gramo</g:title>
+      <g:description>Giniling na Gum Arabic 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-gum-arabic-250-gramo/p1017600485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1474254823</g:id>
       <g:title>Giniling na Kanela 500gm</g:title>
@@ -31,12 +79,6 @@
       <g:title>Tuyong Avocado 250g</g:title>
       <g:description>Tuyong Avocado 250g. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tl/tuyong-avocado-250g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>373779673</g:id>
-      <g:title>Giniling na Luyang Dilaw 500gm</g:title>
-      <g:description>Giniling na Luyang Dilaw 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-luyang-dilaw-500gm/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1956516321</g:id>
@@ -661,48 +703,6 @@
       <g:title>Amerikanong Cardamom na Unang Grado Blg. 3, 6 mm, 1 Kilo</g:title>
       <g:description>Amerikanong Cardamom na Unang Grado Blg. 3, 6 mm, 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/amerikanong-cardamom-na-unang-grado-blg-3-6-mm-1-kilo/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1017600485</g:id>
-      <g:title>Giniling na Gum Arabic 250 Gramo</g:title>
-      <g:description>Giniling na Gum Arabic 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-gum-arabic-250-gramo/p1017600485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>655013926</g:id>
-      <g:title>Giniling na Kulantro (Coriander) 500 Gramo</g:title>
-      <g:description>Giniling na Kulantro (Coriander) 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-kulantro-coriander-500-gramo/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>518818921</g:id>
-      <g:title>Dahon ng Ligaw na Thyme 500 Gramo</g:title>
-      <g:description>Dahon ng Ligaw na Thyme 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-500-gramo/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1087629233</g:id>
-      <g:title>Panggiling ng Saffron</g:title>
-      <g:description>Panggiling ng Saffron. 0.04 kg.</g:description>
-      <g:link>https://hayala.co/tl/panggiling-ng-saffron/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1666335790</g:id>
-      <g:title>Fennel 500 Gramo</g:title>
-      <g:description>Fennel 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/fennel-500-gramo/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>130562279</g:id>
-      <g:title>Bulaklak ng Chamomile 250 Gramo</g:title>
-      <g:description>Bulaklak ng Chamomile 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/bulaklak-ng-chamomile-250-gramo/p130562279?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>190195544</g:id>
-      <g:title>Buto ng Fenugreek (Hulba) 500 Gramo</g:title>
-      <g:description>Buto ng Fenugreek (Hulba) 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/buto-ng-fenugreek-hulba-500-gramo/p190195544?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>999780142</g:id>

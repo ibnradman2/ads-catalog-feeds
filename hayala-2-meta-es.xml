@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 09:19:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:08:51 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1087629233</g:id>
+      <g:title>Rallador de azafrán</g:title>
+      <g:description>Rallador de azafrán. 0.04 kg.</g:description>
+      <g:link>https://hayala.co/es/rallador-de-azafr-n/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1666335790</g:id>
+      <g:title>Hinojo 500 g</g:title>
+      <g:description>Hinojo 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/hinojo-500-g/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>190195544</g:id>
+      <g:title>Fenogreco en grano 500 g</g:title>
+      <g:description>Fenogreco en grano 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/fenogreco-en-grano-500-g/p190195544?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>130562279</g:id>
+      <g:title>Flores de manzanilla 250 gramos</g:title>
+      <g:description>Flores de manzanilla 250 gramos. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/flores-de-manzanilla-250-gramos/p130562279?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>518818921</g:id>
+      <g:title>Hojas de tomillo silvestre (500 g)</g:title>
+      <g:description>Hojas de tomillo silvestre (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-500-g/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>373779673</g:id>
+      <g:title>Cúrcuma molida 500 g</g:title>
+      <g:description>Cúrcuma molida 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/c-rcuma-molida-500-g/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>655013926</g:id>
+      <g:title>Cilantro molido 500 g</g:title>
+      <g:description>Cilantro molido 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/cilantro-molido-500-g/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1017600485</g:id>
+      <g:title>Goma arábiga molida 250 g</g:title>
+      <g:description>Goma arábiga molida 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/goma-ar-biga-molida-250-g/p1017600485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1474254823</g:id>
       <g:title>Canela molida 500 g</g:title>
@@ -31,12 +79,6 @@
       <g:title>Aguacate deshidratado 250 g</g:title>
       <g:description>Aguacate deshidratado 250 g. 0.75 kg.</g:description>
       <g:link>https://hayala.co/es/aguacate-deshidratado-250-g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>373779673</g:id>
-      <g:title>Cúrcuma molida 500 g</g:title>
-      <g:description>Cúrcuma molida 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/c-rcuma-molida-500-g/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1956516321</g:id>
@@ -649,48 +691,6 @@
       <g:title>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg</g:title>
       <g:description>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-1-kg/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1017600485</g:id>
-      <g:title>Goma arábiga molida 250 g</g:title>
-      <g:description>Goma arábiga molida 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/goma-ar-biga-molida-250-g/p1017600485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>655013926</g:id>
-      <g:title>Cilantro molido 500 g</g:title>
-      <g:description>Cilantro molido 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/cilantro-molido-500-g/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>518818921</g:id>
-      <g:title>Hojas de tomillo silvestre (500 g)</g:title>
-      <g:description>Hojas de tomillo silvestre (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-500-g/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1087629233</g:id>
-      <g:title>Rallador de azafrán</g:title>
-      <g:description>Rallador de azafrán. 0.04 kg.</g:description>
-      <g:link>https://hayala.co/es/rallador-de-azafr-n/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1666335790</g:id>
-      <g:title>Hinojo 500 g</g:title>
-      <g:description>Hinojo 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/hinojo-500-g/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>130562279</g:id>
-      <g:title>Flores de manzanilla 250 gramos</g:title>
-      <g:description>Flores de manzanilla 250 gramos. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/flores-de-manzanilla-250-gramos/p130562279?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>190195544</g:id>
-      <g:title>Fenogreco en grano 500 g</g:title>
-      <g:description>Fenogreco en grano 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/fenogreco-en-grano-500-g/p190195544?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>999780142</g:id>
