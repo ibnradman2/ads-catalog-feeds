@@ -4,10 +4,43 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 03:05:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">149216914</guid>
+      <g:id>149216914</g:id>
+      <g:title>Envase de miel de manuka neozelandesa UMF+20 + envase de miel de manuka neozelandesa UMF+5</g:title>
+      <g:description>Envase de miel de manuka neozelandesa UMF+20 + envase de miel de manuka neozelandesa UMF+5. 0.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/envase-de-miel-de-manuka-neozelandesa-umf-20-envase-de-miel-de-manuka-neozelande/p149216914?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7hK87umb0cEbdg6tvZYMWx5ID0MV6Q9mpQXlhaKw.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>650.00 SAR</g:price>
+      <g:sale_price>296.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0502001</g:item_group_id>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">52483795</guid>
+      <g:id>52483795</g:id>
+      <g:title>Dos envases de mezcla de miel Al Jabal con Sidr natural, polen, jalea real y ginseng, 500 g</g:title>
+      <g:description>Dos envases de mezcla de miel Al Jabal con Sidr natural, polen, jalea real y ginseng, 500 g. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/dos-envases-de-mezcla-de-miel-al-jabal-con-sidr-natural-polen-jalea-real-y-ginse/p52483795?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/bfsCkqy0KIz6MhqIUemK0hgJMnDBuYvDITfHre9P.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>780.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005002001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">605570884</guid>
       <g:id>605570884</g:id>
@@ -1352,22 +1385,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0031024011</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">149216914</guid>
-      <g:id>149216914</g:id>
-      <g:title>Envase de miel de manuka neozelandesa UMF+20 + envase de miel de manuka neozelandesa UMF+5</g:title>
-      <g:description>Envase de miel de manuka neozelandesa UMF+20 + envase de miel de manuka neozelandesa UMF+5. 0.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/envase-de-miel-de-manuka-neozelandesa-umf-20-envase-de-miel-de-manuka-neozelande/p149216914?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7hK87umb0cEbdg6tvZYMWx5ID0MV6Q9mpQXlhaKw.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>650.00 SAR</g:price>
-      <g:sale_price>296.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0502001</g:item_group_id>
-      <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1191377337</guid>
@@ -4080,23 +4097,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0081002004</g:item_group_id>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">52483795</guid>
-      <g:id>52483795</g:id>
-      <g:title>Dos envases de mezcla de miel Al Jabal con Sidr natural, polen, jalea real y ginseng, 500 g</g:title>
-      <g:description>Dos envases de mezcla de miel Al Jabal con Sidr natural, polen, jalea real y ginseng, 500 g. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/dos-envases-de-mezcla-de-miel-al-jabal-con-sidr-natural-polen-jalea-real-y-ginse/p52483795?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/bfsCkqy0KIz6MhqIUemK0hgJMnDBuYvDITfHre9P.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>780.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005002001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1162802741</guid>
