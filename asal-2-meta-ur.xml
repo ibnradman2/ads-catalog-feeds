@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 15:08:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:01:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>472529251</g:id>
+      <g:title>قتاد شہد (1 کلو)</g:title>
+      <g:description>قتاد شہد (1 کلو). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/1/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>162134594</g:id>
+      <g:title>قتاد شہد (500 گرام)</g:title>
+      <g:description>قتاد شہد (500 گرام). 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p162134594?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1798147214</g:id>
+      <g:title>پہاڑی سدر شہد 500 گرام، الباحہ سے</g:title>
+      <g:description>پہاڑی سدر شہد 500 گرام، الباحہ سے. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p1798147214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>2037297617</g:id>
+      <g:title>نیوزی لینڈ مانوکا شہد Honey Bros Premium Manuka Honey UMF+15, MGO 550+, 250 گرام</g:title>
+      <g:description>نیوزی لینڈ مانوکا شہد Honey Bros Premium Manuka Honey UMF+15, MGO 550+, 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/honey-bros-premium-manuka-honey-umf-15-mgo-550-250/p2037297617?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>987199113</g:id>
       <g:title>چاندی کی پیشکش (بلیک فارسٹ شہد + کلونجی کا شہد + برسیم کے پھول کا شہد)</g:title>
@@ -223,12 +247,6 @@
       <g:title>پاکستانی پشاوری سدر شہد 10 کلو کے دو گیلن، ساتھ بی پولن، کلونجی اور شہد کا لکڑی کا چمچ</g:title>
       <g:description>پاکستانی پشاوری سدر شہد 10 کلو کے دو گیلن، ساتھ بی پولن، کلونجی اور شہد کا لکڑی کا چمچ. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/10/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>472529251</g:id>
-      <g:title>قتاد شہد (1 کلو)</g:title>
-      <g:description>قتاد شہد (1 کلو). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/1/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>660293034</g:id>
@@ -489,12 +507,6 @@
       <g:link>https://asalaljebal.sa/ur/250/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
-      <g:id>2037297617</g:id>
-      <g:title>نیوزی لینڈ مانوکا شہد Honey Bros Premium Manuka Honey UMF+15, MGO 550+, 250 گرام</g:title>
-      <g:description>نیوزی لینڈ مانوکا شہد Honey Bros Premium Manuka Honey UMF+15, MGO 550+, 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/honey-bros-premium-manuka-honey-umf-15-mgo-550-250/p2037297617?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
       <g:id>2030973022</g:id>
       <g:title>پیشکش: شوکہ شہد (سمرہ) - بلیک فاریسٹ شہد - کلونجی کا شہد</g:title>
       <g:description>پیشکش: شوکہ شہد (سمرہ) - بلیک فاریسٹ شہد - کلونجی کا شہد. 2.0 kg.</g:description>
@@ -505,12 +517,6 @@
       <g:title>کالے جنگل کا اصلی شہد 2 کلو</g:title>
       <g:description>کالے جنگل کا اصلی شہد 2 کلو. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/2/p35110238?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1798147214</g:id>
-      <g:title>پہاڑی سدر شہد 500 گرام، الباحہ سے</g:title>
-      <g:description>پہاڑی سدر شہد 500 گرام، الباحہ سے. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p1798147214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>138985906</g:id>
@@ -547,12 +553,6 @@
       <g:title>موم والا پہاڑی سدر شہد 500 گرام</g:title>
       <g:description>موم والا پہاڑی سدر شہد 500 گرام. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/500/p405294933?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>162134594</g:id>
-      <g:title>قتاد شہد (500 گرام)</g:title>
-      <g:description>قتاد شہد (500 گرام). 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p162134594?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>519107408</g:id>
