@@ -4,10 +4,28 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:19:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>313018985</g:id>
+      <g:title>哈伊勒塔勒赫蜂蜜 1公斤</g:title>
+      <g:description>哈伊勒塔勒赫蜂蜜 1公斤. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>419971394</g:id>
+      <g:title>高级萨姆拉刺树蜂蜜 2公斤</g:title>
+      <g:description>高级萨姆拉刺树蜂蜜 2公斤. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜</g:title>
+      <g:description>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/product/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>149216914</g:id>
       <g:title>新西兰麦卢卡蜂蜜套装 UMF+20 加 UMF+5</g:title>
@@ -55,24 +73,6 @@
       <g:title>本地萨拉姆蜂蜜（金合欢蜜）1000克</g:title>
       <g:description>本地萨拉姆蜂蜜（金合欢蜜）1000克. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/1000/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>313018985</g:id>
-      <g:title>哈伊勒塔勒赫蜂蜜 1公斤</g:title>
-      <g:description>哈伊勒塔勒赫蜂蜜 1公斤. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>419971394</g:id>
-      <g:title>高级萨姆拉刺树蜂蜜 2公斤</g:title>
-      <g:description>高级萨姆拉刺树蜂蜜 2公斤. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜</g:title>
-      <g:description>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/product/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1196894843</g:id>

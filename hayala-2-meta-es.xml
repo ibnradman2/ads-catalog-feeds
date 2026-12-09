@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:19:45 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1474254823</g:id>
+      <g:title>Canela molida 500 g</g:title>
+      <g:description>Canela molida 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/canela-molida-500-g/p1474254823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>74605069</g:id>
+      <g:title>Jengibre molido 500 g</g:title>
+      <g:description>Jengibre molido 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/jengibre-molido-500-g/p74605069?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>816858337</g:id>
+      <g:title>Curry molido 500 g</g:title>
+      <g:description>Curry molido 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/curry-molido-500-g/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2059144227</g:id>
+      <g:title>Aguacate deshidratado 250 g</g:title>
+      <g:description>Aguacate deshidratado 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/aguacate-deshidratado-250-g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>373779673</g:id>
       <g:title>Cúrcuma molida 500 g</g:title>
@@ -37,18 +61,6 @@
       <g:title>Fenogreco en grano 1 kg</g:title>
       <g:description>Fenogreco en grano 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/fenogreco-en-grano-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1474254823</g:id>
-      <g:title>Canela molida 500 g</g:title>
-      <g:description>Canela molida 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/canela-molida-500-g/p1474254823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>74605069</g:id>
-      <g:title>Jengibre molido 500 g</g:title>
-      <g:description>Jengibre molido 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/jengibre-molido-500-g/p74605069?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>521440913</g:id>
@@ -97,12 +109,6 @@
       <g:title>Salvia 250 gramos</g:title>
       <g:description>Salvia 250 gramos. 0.75 kg.</g:description>
       <g:link>https://hayala.co/es/salvia-250-gramos/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>816858337</g:id>
-      <g:title>Curry molido 500 g</g:title>
-      <g:description>Curry molido 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/curry-molido-500-g/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1859497066</g:id>
@@ -643,12 +649,6 @@
       <g:title>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg</g:title>
       <g:description>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-1-kg/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>2059144227</g:id>
-      <g:title>Aguacate deshidratado 250 g</g:title>
-      <g:description>Aguacate deshidratado 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/aguacate-deshidratado-250-g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1017600485</g:id>

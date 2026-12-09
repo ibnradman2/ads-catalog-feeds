@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 05:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:19:45 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1474254823</g:id>
+      <g:title>Giniling na Kanela 500gm</g:title>
+      <g:description>Giniling na Kanela 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-kanela-500gm/p1474254823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>74605069</g:id>
+      <g:title>Giniling na Luya (Ginger) 500 Gramo</g:title>
+      <g:description>Giniling na Luya (Ginger) 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-luya-ginger-500-gramo/p74605069?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>816858337</g:id>
+      <g:title>Giniling na Curry 500 Gramo</g:title>
+      <g:description>Giniling na Curry 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-curry-500-gramo/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>2059144227</g:id>
+      <g:title>Tuyong Avocado 250g</g:title>
+      <g:description>Tuyong Avocado 250g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/tuyong-avocado-250g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>373779673</g:id>
       <g:title>Giniling na Luyang Dilaw 500gm</g:title>
@@ -37,18 +61,6 @@
       <g:title>Buto ng Fenugreek (Hulba) 1 Kilo</g:title>
       <g:description>Buto ng Fenugreek (Hulba) 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/buto-ng-fenugreek-hulba-1-kilo/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1474254823</g:id>
-      <g:title>Giniling na Kanela 500gm</g:title>
-      <g:description>Giniling na Kanela 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-kanela-500gm/p1474254823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>74605069</g:id>
-      <g:title>Giniling na Luya (Ginger) 500 Gramo</g:title>
-      <g:description>Giniling na Luya (Ginger) 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-luya-ginger-500-gramo/p74605069?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>521440913</g:id>
@@ -97,12 +109,6 @@
       <g:title>Sage (Maramiyah) 250 Gramo</g:title>
       <g:description>Sage (Maramiyah) 250 Gramo. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tl/sage-maramiyah-250-gramo/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>816858337</g:id>
-      <g:title>Giniling na Curry 500 Gramo</g:title>
-      <g:description>Giniling na Curry 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-curry-500-gramo/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1859497066</g:id>
@@ -655,12 +661,6 @@
       <g:title>Amerikanong Cardamom na Unang Grado Blg. 3, 6 mm, 1 Kilo</g:title>
       <g:description>Amerikanong Cardamom na Unang Grado Blg. 3, 6 mm, 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/amerikanong-cardamom-na-unang-grado-blg-3-6-mm-1-kilo/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2059144227</g:id>
-      <g:title>Tuyong Avocado 250g</g:title>
-      <g:description>Tuyong Avocado 250g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/tuyong-avocado-250g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1017600485</g:id>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:19:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>419971394</g:id>
+      <g:title>فاخر سمرہ کانٹے کا شہد 2 کلو</g:title>
+      <g:description>فاخر سمرہ کانٹے کا شہد 2 کلو. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>شاہی عصیمی سدر شہد + جنوبی پہاڑی سدر + جنوبی شوکۃ سمر + ممتاز جنوبی طلح</g:title>
+      <g:description>شاہی عصیمی سدر شہد + جنوبی پہاڑی سدر + جنوبی شوکۃ سمر + ممتاز جنوبی طلح. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/product/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>149216914</g:id>
       <g:title>نیوزی لینڈ مانوکا شہد UMF+20 کا ڈبہ + نیوزی لینڈ مانوکا شہد UMF+5 کا ڈبہ</g:title>
@@ -49,18 +61,6 @@
       <g:title>مقامی سلم شہد 1000 گرام</g:title>
       <g:description>مقامی سلم شہد 1000 گرام. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/1000/p623445940?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>419971394</g:id>
-      <g:title>فاخر سمرہ کانٹے کا شہد 2 کلو</g:title>
-      <g:description>فاخر سمرہ کانٹے کا شہد 2 کلو. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>شاہی عصیمی سدر شہد + جنوبی پہاڑی سدر + جنوبی شوکۃ سمر + ممتاز جنوبی طلح</g:title>
-      <g:description>شاہی عصیمی سدر شہد + جنوبی پہاڑی سدر + جنوبی شوکۃ سمر + ممتاز جنوبی طلح. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/product/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1196894843</g:id>
