@@ -4,10 +4,40 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 21:13:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006358433</g:id>
+      <g:title>Giniling na Bawang 500gm</g:title>
+      <g:description>Giniling na Bawang 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-bawang-500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>339666110</g:id>
+      <g:title>Walnut (Amerikano) - 250 Gramo</g:title>
+      <g:description>Walnut (Amerikano) - 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/walnut-amerikano-250-gramo/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>5849117</g:id>
+      <g:title>Pinatuyong Igos 500 Gramo</g:title>
+      <g:description>Pinatuyong Igos 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/pinatuyong-igos-500-gramo/p5849117?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>540081798</g:id>
+      <g:title>Buto ng Chia - 500 Gramo</g:title>
+      <g:description>Buto ng Chia - 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/buto-ng-chia-500-gramo/p540081798?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1003247052</g:id>
+      <g:title>Pecan Nuts - 250gm</g:title>
+      <g:description>Pecan Nuts - 250gm. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/pecan-nuts-250gm/p1003247052?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>655013926</g:id>
       <g:title>Giniling na Kulantro (Coriander) 500 Gramo</g:title>
@@ -801,30 +831,6 @@
       <g:link>https://hayala.co/tl/itim-na-pasas-na-yemeni-1-kilo/p1381474212?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>5849117</g:id>
-      <g:title>Pinatuyong Igos 500 Gramo</g:title>
-      <g:description>Pinatuyong Igos 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/pinatuyong-igos-500-gramo/p5849117?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1003247052</g:id>
-      <g:title>Pecan Nuts - 250gm</g:title>
-      <g:description>Pecan Nuts - 250gm. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/pecan-nuts-250gm/p1003247052?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>540081798</g:id>
-      <g:title>Buto ng Chia - 500 Gramo</g:title>
-      <g:description>Buto ng Chia - 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/buto-ng-chia-500-gramo/p540081798?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>339666110</g:id>
-      <g:title>Walnut (Amerikano) - 250 Gramo</g:title>
-      <g:description>Walnut (Amerikano) - 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/walnut-amerikano-250-gramo/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>770458728</g:id>
       <g:title>Itim na Pasas na Yemeni - 500 Gramo</g:title>
       <g:description>Itim na Pasas na Yemeni - 500 Gramo. 1.0 kg.</g:description>
@@ -871,12 +877,6 @@
       <g:title>Buto ng Qatuna - 250gm</g:title>
       <g:description>Buto ng Qatuna - 250gm. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tl/buto-ng-qatuna-250gm/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2006358433</g:id>
-      <g:title>Giniling na Bawang 500gm</g:title>
-      <g:description>Giniling na Bawang 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-bawang-500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>811285941</g:id>

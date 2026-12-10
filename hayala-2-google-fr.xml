@@ -4,10 +4,80 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 09 Dec 2026 21:13:24 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">2006358433</guid>
+      <g:id>2006358433</g:id>
+      <g:title>Ail en poudre 500 g</g:title>
+      <g:description>Ail en poudre 500 g. Épices et herbes. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/ail-en-poudre-500-g/p2006358433?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/c5Camb1y9hc5mAGUwMJLVSoa7kOZOEH3QNLk4wrB.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>17.25 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>2006358433</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Épices et herbes</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">339666110</guid>
+      <g:id>339666110</g:id>
+      <g:title>Noix (américaines) - 250 g</g:title>
+      <g:description>Noix (américaines) - 250 g. Noix et graines. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/noix-am-ricaines-250-g/p339666110?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Zv5YQUG1KsctYwKGoe61KO04aYv1WyALDpEIbz59.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>34.99 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>339666110</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">5849117</guid>
+      <g:id>5849117</g:id>
+      <g:title>Figues sèches 500 g</g:title>
+      <g:description>Figues sèches 500 g. Fruits secs. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/figues-s-ches-500-g/p5849117?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Vt7XzuIv3U3t80gfxixLoymhJ3jmOZzkwABgyWz5.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>5849117</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">540081798</guid>
+      <g:id>540081798</g:id>
+      <g:title>Graines de chia - 500 g</g:title>
+      <g:description>Graines de chia - 500 g. Noix et graines. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/graines-de-chia-500-g/p540081798?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/nvdIh9oLjkm6R4UqQon3fXPGwUlRXPLHCCgsgNVf.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>540081798</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1003247052</guid>
+      <g:id>1003247052</g:id>
+      <g:title>Noix de pécan - 250 g</g:title>
+      <g:description>Noix de pécan - 250 g. Noix et graines. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/noix-de-p-can-250-g/p1003247052?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Yn1npazYGThiPAJ9VjxygZHzymK9gIWDLMa2riJQ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>45.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>1003247052</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">655013926</guid>
       <g:id>655013926</g:id>
@@ -1907,62 +1977,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>1381474212</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">5849117</guid>
-      <g:id>5849117</g:id>
-      <g:title>Figues sèches 500 g</g:title>
-      <g:description>Figues sèches 500 g. Fruits secs. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/figues-s-ches-500-g/p5849117?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Vt7XzuIv3U3t80gfxixLoymhJ3jmOZzkwABgyWz5.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>5849117</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1003247052</guid>
-      <g:id>1003247052</g:id>
-      <g:title>Noix de pécan - 250 g</g:title>
-      <g:description>Noix de pécan - 250 g. Noix et graines. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/noix-de-p-can-250-g/p1003247052?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Yn1npazYGThiPAJ9VjxygZHzymK9gIWDLMa2riJQ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>45.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>1003247052</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">540081798</guid>
-      <g:id>540081798</g:id>
-      <g:title>Graines de chia - 500 g</g:title>
-      <g:description>Graines de chia - 500 g. Noix et graines. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/graines-de-chia-500-g/p540081798?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/nvdIh9oLjkm6R4UqQon3fXPGwUlRXPLHCCgsgNVf.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>540081798</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">339666110</guid>
-      <g:id>339666110</g:id>
-      <g:title>Noix (américaines) - 250 g</g:title>
-      <g:description>Noix (américaines) - 250 g. Noix et graines. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/noix-am-ricaines-250-g/p339666110?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Zv5YQUG1KsctYwKGoe61KO04aYv1WyALDpEIbz59.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>34.99 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>339666110</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">770458728</guid>
       <g:id>770458728</g:id>
       <g:title>Raisin sec noir du Yémen - 500 g</g:title>
@@ -2074,20 +2088,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>2139954028</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2006358433</guid>
-      <g:id>2006358433</g:id>
-      <g:title>Ail en poudre 500 g</g:title>
-      <g:description>Ail en poudre 500 g. Épices et herbes. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/ail-en-poudre-500-g/p2006358433?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/c5Camb1y9hc5mAGUwMJLVSoa7kOZOEH3QNLk4wrB.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>17.25 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>2006358433</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Épices et herbes</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">811285941</guid>
       <g:id>811285941</g:id>
