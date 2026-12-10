@@ -37,6 +37,7 @@
 !.github/
 !.github/workflows/
 !.github/workflows/feeds.yml
+!.github/workflows/pages.yml
 !ci/
 !ci/publish_feeds.py
 # وحدات الناشر بعد تقسيمه (حارس الأداء، 2026-11-18): بلا أسرار، وبغيرها يفشل publish_feeds.py على Actions.

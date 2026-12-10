@@ -67,7 +67,16 @@ def main():
     if not IN_CI and sh(["git", "rev-list", "--count", "HEAD..origin/main"], check=False) not in ("", "0"):
         # تفرّع الفرعان (رفع الناشر المحلي وActions في الوقت نفسه): يُدمج البعيد بلا أخذ ملفاته،
         # لأن الملفات المحلية تُولَّد الآن من سلة فهي الأحدث. بغير هذا توقّف النشر المحلي 101 ساعة (2026-10-15).
-        sh(["git", "merge", "-q", "-s", "ours", "--no-edit", "origin/main"], check=False)
+        # «-X ours» لا «-s ours»: الثاني يرمي كل ما أضافه البعيد، فحذف دمجُ 2026-12-04 سير العمل pages.yml
+        # فتعطل فحص الصفحات من GitHub وفشلت مهمة google_revive (P-google_revive-pages). والأول يأخذ ملفاتنا عند التعارض وحده.
+        sh(["git", "merge", "-q", "-X", "ours", "--no-edit", "origin/main"], check=False)
+        if sh(["git", "rev-parse", "-q", "--verify", "MERGE_HEAD"], check=False):
+            # تعارض لا يحلّه «-X ours» (حذف مقابل تعديل): الطريقة القديمة، ثم إرجاع سير العمل من البعيد
+            sh(["git", "merge", "--abort"], check=False)
+            sh(["git", "merge", "-q", "-s", "ours", "--no-edit", "origin/main"], check=False)
+            sh(["git", "checkout", "origin/main", "--", ".github"], check=False)
+            if sh(["git", "status", "--porcelain", "--", ".github"], check=False):
+                sh(["git", "commit", "-q", "-m", "إرجاع سير العمل من البعيد بعد الدمج", "--", ".github"], check=False)
     if not IN_CI and R is not None:   # كل مزامنة محلية تحدّث التصدير من السجل، فيرفعه copy_in مع الملفات (P-merchant-025)
         try:
             drift = S.export_stores(write=not dry)
