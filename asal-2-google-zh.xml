@@ -4,25 +4,685 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:09:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:30 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <guid isPermaLink="false">138985906</guid>
-      <g:id>138985906</g:id>
-      <g:title>本地萨拉姆蜂蜜（金合欢蜜）500克</g:title>
-      <g:description>本地萨拉姆蜂蜜（金合欢蜜）500克. 其他蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p138985906?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VgkGEE4A2NzCg23ff22ZuHj2XOr7yNRWX0LvxzaA.jpg</g:image_link>
+      <guid isPermaLink="false">876212657</guid>
+      <g:id>876212657</g:id>
+      <g:title>克什米尔西德尔蜂蜜500克</g:title>
+      <g:description>克什米尔西德尔蜂蜜500克. 西德尔蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p876212657?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/gXRopskEAGcQrvWFVtZSnwIpLPpR6UXOXcux771T.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>250.00 SAR</g:price>
+      <g:price>43.00 SAR</g:price>
       <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>002-10008001</g:item_group_id>
+      <g:item_group_id>0041006002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1571578210</guid>
+      <g:id>1571578210</g:id>
+      <g:title>特级塔勒蜂蜜 7公斤桶装 批发价</g:title>
+      <g:description>特级塔勒蜂蜜 7公斤桶装 批发价. 塔勒蜂蜜. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/7/p1571578210?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7Q2iWSTsxNbCX4AhQFrVXIhv6HzRY6rVwCpsrRma.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>2814.00 SAR</g:price>
+      <g:sale_price>2409.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029006</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">655440664</guid>
+      <g:id>655440664</g:id>
+      <g:title>天然芝麻油 580克</g:title>
+      <g:description>天然芝麻油 580克. 油类. 1.08 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/580/p655440664?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Glb3LVDT0qZ2oHuWk73JDUNAa6xgYtqn7rOYi84v.jpeg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091008</g:item_group_id>
+      <g:shipping_weight>1.08 kg</g:shipping_weight>
+    <g:google_product_category>2126</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>油类</g:custom_label_3><g:unit_pricing_measure>580g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1086532456</guid>
+      <g:id>1086532456</g:id>
+      <g:title>顶级塔勒赫蜂蜜 250克</g:title>
+      <g:description>顶级塔勒赫蜂蜜 250克. 塔勒蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/250/p1086532456?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/5a4uygUDnooo7GIHHeAA3eMIr76xG4R9q0HyNl6W.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>115.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1819634026</guid>
+      <g:id>1819634026</g:id>
+      <g:title>哈伊勒塔勒赫蜂蜜 500克</g:title>
+      <g:description>哈伊勒塔勒赫蜂蜜 500克. 塔勒蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p1819634026?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2kSpTIfJmnpTHuH1Qsnsx1c0sy4gqmvOMCNwwaiR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>287.01 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021010001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1934538070</guid>
+      <g:id>1934538070</g:id>
+      <g:title>南部或哈德拉毛野花蜂蜜 2公斤</g:title>
+      <g:description>南部或哈德拉毛野花蜂蜜 2公斤. 花蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p1934538070?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fwGWGqEP9IjlQXUlvMaWPRT8aE2JJ8jRed3rkLBU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>459.00 SAR</g:price>
+      <g:sale_price>436.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021002004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2000496810</guid>
+      <g:id>2000496810</g:id>
+      <g:title>黑种草籽蜂蜜 250克</g:title>
+      <g:description>黑种草籽蜂蜜 250克. 其他蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/250/p2000496810?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/g2susDQMUPWeUbqsi80iZBN6GyTG7xoMDtOAbrK2.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>49.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041004001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2140503485</guid>
+      <g:id>2140503485</g:id>
+      <g:title>带蜂巢的皇家西德尔蜂蜜5公斤</g:title>
+      <g:description>带蜂巢的皇家西德尔蜂蜜5公斤. 西德尔蜂蜜. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/5/p2140503485?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LOBFTDmAF0lKJPqwIEzcO7Qh2WtnxEL4zxM3Sugr.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/b2pdN4oTjKvhFsOneNqLhwfBiChH7RlqmOuBmTF4.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>3441.00 SAR</g:price>
+      <g:sale_price>2731.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024011</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">458800063</guid>
+      <g:id>458800063</g:id>
+      <g:title>皇家西德尔蜂巢蜜1公斤</g:title>
+      <g:description>皇家西德尔蜂巢蜜1公斤. 西德尔蜂蜜. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p458800063?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/84o0GRMvuLx0jGrda7MfcqWDeq8OqW9E1ZHOvsrP.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>688.00 SAR</g:price>
+      <g:sale_price>550.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1965415096</guid>
+      <g:id>1965415096</g:id>
+      <g:title>皇家西德尔蜂巢蜜500克</g:title>
+      <g:description>皇家西德尔蜂巢蜜500克. 西德尔蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p1965415096?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>344.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024008</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1191377337</guid>
+      <g:id>1191377337</g:id>
+      <g:title>皇家阿西米西德尔蜂蜜10公斤桶装，批发价</g:title>
+      <g:description>皇家阿西米西德尔蜂蜜10公斤桶装，批发价. 西德尔蜂蜜. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/10/p1191377337?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>6883.00 SAR</g:price>
+      <g:sale_price>4818.01 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024007</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1016153732</guid>
+      <g:id>1016153732</g:id>
+      <g:title>2公斤皇家阿西米西德尔蜂蜜带蜂巢</g:title>
+      <g:description>2公斤皇家阿西米西德尔蜂蜜带蜂巢. 西德尔蜂蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p1016153732?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/WCZWVK9LDrREyBQjoPHyG4u4aEMmov5JhRB9jWQB.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1377.00 SAR</g:price>
+      <g:sale_price>996.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">706847623</guid>
+      <g:id>706847623</g:id>
+      <g:title>皇家阿西米西德尔蜂蜜250克</g:title>
+      <g:description>皇家阿西米西德尔蜂蜜250克. 西德尔蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/250/p706847623?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1762934428</guid>
+      <g:id>1762934428</g:id>
+      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 500克</g:title>
+      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 500克. 西德尔蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p1762934428?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">988896669</guid>
+      <g:id>988896669</g:id>
+      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 250克</g:title>
+      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 250克. 西德尔蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/250/p988896669?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/QaOQNqcSvrNLc6Hhs3GQtkBXFvvktqtuTFclZPdf.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>29.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1999644171</guid>
+      <g:id>1999644171</g:id>
+      <g:title>麦地那高地阿杰瓦椰枣 优质1公斤</g:title>
+      <g:description>麦地那高地阿杰瓦椰枣 优质1公斤. 椰枣. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p1999644171?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/xU0TvXgkeAQUDWS2AlL7faMn62GStzSnqEDD1y3s.jpeg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ApZiDJFARpaWRCoPfqBdUjMojpURmEy6M57bCeXy.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/Yx4exnPeFapP1nX9w9xonLPg94HsvWNh2lKakgsX.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>椰枣</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1060367261</guid>
+      <g:id>1060367261</g:id>
+      <g:title>麦地那高地阿杰瓦椰枣 优质3公斤</g:title>
+      <g:description>麦地那高地阿杰瓦椰枣 优质3公斤. 椰枣. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3/p1060367261?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>255.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020003</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>椰枣</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">112154521</guid>
+      <g:id>112154521</g:id>
+      <g:title>阿利亚阿杰瓦特级椰枣 5公斤</g:title>
+      <g:description>阿利亚阿杰瓦特级椰枣 5公斤. 椰枣. 5.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/5/p112154521?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>455.00 SAR</g:price>
+      <g:sale_price>296.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020004</g:item_group_id>
+      <g:shipping_weight>5.0 kg</g:shipping_weight>
+    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>椰枣</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">326726179</guid>
+      <g:id>326726179</g:id>
+      <g:title>栗子蜂蜜（Abu Farwa）250克</g:title>
+      <g:description>栗子蜂蜜（Abu Farwa）250克. 其他蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/abu-farwa-250/p326726179?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/f8WKQQnrwiSohIi6qOz5yGEZSAUqSQkqSWurQS0G.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/4ukEi7rvoFmBHQxtaCmv27uM64U0AhbtTrC5zFIE.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>53.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041027001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2024213782</guid>
+      <g:id>2024213782</g:id>
+      <g:title>洋槐蜂蜜 2公斤</g:title>
+      <g:description>洋槐蜂蜜 2公斤. 其他蜂蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p2024213782?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VGaqoM6aHOf8BvEsltxmms9iFwzJ1DeVzcV2aZII.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041035004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">402261162</guid>
+      <g:id>402261162</g:id>
+      <g:title>辣木蜂蜜 500克</g:title>
+      <g:description>辣木蜂蜜 500克. 其他蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p402261162?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041034002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1613959166</guid>
+      <g:id>1613959166</g:id>
+      <g:title>姜柠檬姜黄天然蜂蜜饮品 470克</g:title>
+      <g:description>姜柠檬姜黄天然蜂蜜饮品 470克. 蜂蜜饮品. 0.97 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/470/p1613959166?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ooibU1gypC0TmjTtewvbIhrVQhd7wr5HkoTUC0aP.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>70.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041050</g:item_group_id>
+      <g:shipping_weight>0.97 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3><g:unit_pricing_measure>470g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2006758939</guid>
+      <g:id>2006758939</g:id>
+      <g:title>蜂胶（Propolis 蜜蜂树胶）15克</g:title>
+      <g:description>蜂胶（Propolis 蜜蜂树胶）15克. 蜂产品. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/propolis-15/p2006758939?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/scgtk0VfujxdpqIcPJ1tR2zqWnRU77VApJxBSI34.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CHgtebITBwgvNKezSF2mTxFisxJMz9MM17NVosUp.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>34.99 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061041001</g:item_group_id>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    <g:google_product_category>422</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>蜂产品</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2144594011</guid>
+      <g:id>2144594011</g:id>
+      <g:title>洋茴香蜂蜜 250克</g:title>
+      <g:description>洋茴香蜂蜜 250克. 其他蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/250/p2144594011?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/G0u3Zy19mPdLLbgsVJqTvrkHHALJKdHuToalZT45.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1735868163</guid>
+      <g:id>1735868163</g:id>
+      <g:title>茴芹蜂蜜 2公斤</g:title>
+      <g:description>茴芹蜂蜜 2公斤. 其他蜂蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p1735868163?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/trawHAL7jgRgoz9ZGD0xGd6u8RErpgeG8LcmjZ0f.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1688919538</guid>
+      <g:id>1688919538</g:id>
+      <g:title>5公斤黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽</g:title>
+      <g:description>5公斤黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽. 蜂蜜饮品. 6.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/5-2-470/p1688919538?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2MUZPm4Ur4PSSwAsaaFig12u524ZLzqRrYZB5Zmq.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>730.00 SAR</g:price>
+      <g:sale_price>389.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101018</g:item_group_id>
+      <g:shipping_weight>6.44 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1030292422</guid>
+      <g:id>1030292422</g:id>
+      <g:title>500克克什米尔西德尔蜂蜜 + 500克黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽</g:title>
+      <g:description>500克克什米尔西德尔蜂蜜 + 500克黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽. 西德尔蜂蜜. 2.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500-500-2-470/p1030292422?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>226.00 SAR</g:price>
+      <g:sale_price>174.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101019</g:item_group_id>
+      <g:shipping_weight>2.44 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1250122150</guid>
+      <g:id>1250122150</g:id>
+      <g:title>5公斤克什米尔西德尔蜂蜜 + 一罐花粉 （稀有品质采收，数量极少）</g:title>
+      <g:description>5公斤克什米尔西德尔蜂蜜 + 一罐花粉 （稀有品质采收，数量极少）. 西德尔蜂蜜. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/5/p1250122150?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/4OX87IBPwZi8GRlESvjpEsaNHXOF7EXOMAD80yap.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>425.01 SAR</g:price>
+      <g:sale_price>275.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101030</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1190839815</guid>
+      <g:id>1190839815</g:id>
+      <g:title>1公斤西德尔蜂蜜 + 1公斤野花蜜 + 1公斤精选塔勒赫蜂蜜</g:title>
+      <g:description>1公斤西德尔蜂蜜 + 1公斤野花蜜 + 1公斤精选塔勒赫蜂蜜. 西德尔蜂蜜. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1-1-1/p1190839815?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0uBQIWRApBR0GUA87MKLlxyP3dxcxdAhTqirE90g.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1090.00 SAR</g:price>
+      <g:sale_price>695.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101033</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">660293034</guid>
+      <g:id>660293034</g:id>
+      <g:title>哈德拉毛多安西德尔蜂蜜 250 克</g:title>
+      <g:description>哈德拉毛多安西德尔蜂蜜 250 克. 西德尔蜂蜜. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/250/p660293034?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/oAe7RShyCRl8YvIAnT4pXFFR7J7pyguSSbGd3JrC.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>125.01 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0011222001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1829509087</guid>
+      <g:id>1829509087</g:id>
+      <g:title>3罐天然西德尔蜂蜜</g:title>
+      <g:description>3罐天然西德尔蜂蜜. 西德尔蜂蜜. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3/p1829509087?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>149.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1766152166</guid>
+      <g:id>1766152166</g:id>
+      <g:title>山地混合蜂蜜 西德尔天然配方 500克</g:title>
+      <g:description>山地混合蜂蜜 西德尔天然配方 500克. 蜂蜜混合. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p1766152166?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/OhhOYVTT0P0HJemzKeIzdj1KaoKpIoDIBBNBTXzo.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1590568579</guid>
+      <g:id>1590568579</g:id>
+      <g:title>3罐姜柠檬姜黄蜂蜜饮品</g:title>
+      <g:description>3罐姜柠檬姜黄蜂蜜饮品. 蜂蜜饮品. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3/p1590568579?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/vSetQXxwOstzPlo4ZWxQKK4XNMAzveez8Pe4D0mR.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/pH1EMCxmwr1VeUbm5IIOiQmQ6gIXVzXOobMN1ePL.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/5z47kzkPgJ16ggiwnWYlk9eYZOpdGwZEnyvwe15l.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/9EvKP5BBB97jPaARPwDdKQotZPZEZNNCtWhfDUkd.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GXg3JwHQYAgC1jt4yLwICuhqSfzzOwVT3sQw5K2q.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>210.00 SAR</g:price>
+      <g:sale_price>179.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1819446678</guid>
+      <g:id>1819446678</g:id>
+      <g:title>阿拉伯树胶粉 500克</g:title>
+      <g:description>阿拉伯树胶粉 500克. 香料与草本. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p1819446678?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LK3NIZTE1v6h1TY2rYapgJ5jMHjA8uJQYJRGOe2C.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>29.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00610011002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>香料与草本</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1531426089</guid>
+      <g:id>1531426089</g:id>
+      <g:title>Honey Bros 新西兰麦卢卡蜂蜜 UMF 5+ MGO 100+ 250克</g:title>
+      <g:description>Honey Bros 新西兰麦卢卡蜂蜜 UMF 5+ MGO 100+ 250克. 麦卢卡. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/honey-bros-umf-5-mgo-100-250/p1531426089?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>150.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1045</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">646285546</guid>
+      <g:id>646285546</g:id>
+      <g:title>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克</g:title>
+      <g:description>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克. 麦卢卡. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/4-umf-5-mgo-100-250/p646285546?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>600.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041045001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">830068410</guid>
+      <g:id>830068410</g:id>
+      <g:title>黑森林蜂蜜2公斤 + 1公斤赠品</g:title>
+      <g:description>黑森林蜂蜜2公斤 + 1公斤赠品. 礼品. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2-1/p830068410?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/A8fEyIignHWpYP5D6mIwFV4CUSM4nNuU418UEvnx.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>435.00 SAR</g:price>
+      <g:sale_price>276.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>10100033</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    <g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">425796384</guid>
+      <g:id>425796384</g:id>
+      <g:title>两罐皇家山地混合蜜500克 + 一罐半公斤坚果蜂蜜</g:title>
+      <g:description>两罐皇家山地混合蜜500克 + 一罐半公斤坚果蜂蜜. 蜂蜜混合. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p425796384?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/oRiD5CrzcPYZdtpRznW14LrFI0Tdlv9kiQv7s62B.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>780.00 SAR</g:price>
+      <g:sale_price>349.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041005047</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">605570884</guid>
+      <g:id>605570884</g:id>
+      <g:title>两罐山地西德尔蜂蜜500克 + 半公斤先知塔尔比纳（赠品）</g:title>
+      <g:description>两罐山地西德尔蜂蜜500克 + 半公斤先知塔尔比纳（赠品）. 礼品. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p605570884?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/FYfdBFGHa7y6g7UwzNF2OgVPrGUnEUZKvwMbu2Pz.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>530.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410210303</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1862684535</guid>
+      <g:id>1862684535</g:id>
+      <g:title>两罐匈牙利白蜜（Mardisia）500克</g:title>
+      <g:description>两罐匈牙利白蜜（Mardisia）500克. 白色马吉拉蜂蜜. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/mardisia-500/p1862684535?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>346.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1013002</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>白色马吉拉蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">473047885</guid>
+      <g:id>473047885</g:id>
+      <g:title>印度木香粉（150克）</g:title>
+      <g:description>印度木香粉（150克）. 香料与草本. 0.65 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/150/p473047885?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/afxqiBpABId9tihLb7OFc1YU3bVIA87DWdMlOXvj.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/3kHLtUbfIZw5qpDeldxieBoj9bxGbkw6gOSgrFH3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091005</g:item_group_id>
+      <g:shipping_weight>0.65 kg</g:shipping_weight>
+    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>香料与草本</g:custom_label_3><g:unit_pricing_measure>150g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1005020989</guid>
+      <g:id>1005020989</g:id>
+      <g:title>阿西尔地区皇家西德尔巢蜜罐</g:title>
+      <g:description>阿西尔地区皇家西德尔巢蜜罐. 西德尔蜂蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/product/p1005020989?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/OQeUjaB0GMDnT9XdswVPEcxoZovvRiwtpHQePtfh.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/vHcmxsT2YPonhBzVFeePxFD7rqWPxh4WGNHkGasC.png</g:additional_image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/UOilTWeNtJo/mqdefault.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.files.salla.network/other/337286117/73e5ec03-724f-4f13-9c0b-2461a1d12465-thumbnail-1.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1500.00 SAR</g:price>
+      <g:sale_price>896.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>003-1026</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">472529251</guid>
       <g:id>472529251</g:id>
@@ -38,6 +698,140 @@
       <g:item_group_id>01088503</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">195894643</guid>
+      <g:id>195894643</g:id>
+      <g:title>本地野花巢蜜罐</g:title>
+      <g:description>本地野花巢蜜罐. 花蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/product/p195894643?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/qvHMgISuPS29Vkdq9ZaEJIx16ku6NtvVBEjxXCfo.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1000.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1162802741</guid>
+      <g:id>1162802741</g:id>
+      <g:title>两罐1公斤混合蜂蜜 + 赠送混合蜂蜜小勺一罐</g:title>
+      <g:description>两罐1公斤混合蜂蜜 + 赠送混合蜂蜜小勺一罐. 礼品. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p1162802741?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/rlLhU0uJcq0glltU21PwSEf129sY0jQKEwfH2hol.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1200.00 SAR</g:price>
+      <g:sale_price>496.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005005</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1349303537</guid>
+      <g:id>1349303537</g:id>
+      <g:title>6罐姜柠檬姜黄蜂蜜饮品</g:title>
+      <g:description>6罐姜柠檬姜黄蜂蜜饮品. 蜂蜜饮品. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/6/p1349303537?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2mr16twxNSP7duGeQVDIBdkext87Yb44QUac7r1c.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sPZMpQjgTByOJTPwVf4TXu7nzzNQjBNwK3g9RMaH.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GdiJqbI4GXcpuOHUmZJ9XRQH6wFzDgU5XcuXKXwt.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rtvMXMtDFVC4BHgfn4dXiybzarBdooybw8rCd0PI.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/j41bgDZhaO79v8Z3lsd0wIs6kbhftMD8U4vTsu4n.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>420.00 SAR</g:price>
+      <g:sale_price>315.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050002</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">622236865</guid>
+      <g:id>622236865</g:id>
+      <g:title>9罐姜柠檬姜黄蜂蜜饮品</g:title>
+      <g:description>9罐姜柠檬姜黄蜂蜜饮品. 蜂蜜饮品. 4.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/9/p622236865?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2nOryD0Pso8JzqHMML2kht5ZN9OSDNNyOZ2E8m3q.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/O8DCUOPNFW88gU7BlCYShd13Ya0Y3MuY2KaaRjWz.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CvuoLyT44OFhXDZTzuxoxCJMHY53WSKU67WhbJNi.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/7UYV28FkBsmT9K0Lmen7gu2p91O3QWRtD2ZGN9ud.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/QzAuvqDVo8VFJt1mirkrkP7FJIfV6uBKZgQNeRZI.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>630.00 SAR</g:price>
+      <g:sale_price>422.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050003</g:item_group_id>
+      <g:shipping_weight>4.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">523734598</guid>
+      <g:id>523734598</g:id>
+      <g:title>皇家山地复合蜂蜜勺</g:title>
+      <g:description>皇家山地复合蜂蜜勺. 蜂蜜混合. 0.43 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/product/p523734598?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Bj0j6qdIki45WDdoOwGKH9SODH039bjbcSJOvZ2f.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>150.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1005006</g:item_group_id>
+      <g:shipping_weight>0.43 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1774089564</guid>
+      <g:id>1774089564</g:id>
+      <g:title>两罐新西兰麦卢卡蜂蜜 UMF+15 | UMF+10</g:title>
+      <g:description>两罐新西兰麦卢卡蜂蜜 UMF+15 | UMF+10. 麦卢卡. 0.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/umf-15-umf-10/p1774089564?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/u2NURsOFjkcsCXy4bmCby5hWF3ZF0bsoBu7r1WAN.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>486.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041051007</g:item_group_id>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">2062622663</guid>
+      <g:id>2062622663</g:id>
+      <g:title>3罐西班牙栗子蜂蜜 500克</g:title>
+      <g:description>3罐西班牙栗子蜂蜜 500克. 其他蜂蜜. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3-500/p2062622663?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fdTDNk3VeckiZuxVzorAGLjkF7nFiHRC9WnOLOrf.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>381.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>202004</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">138985906</guid>
+      <g:id>138985906</g:id>
+      <g:title>本地萨拉姆蜂蜜（金合欢蜜）500克</g:title>
+      <g:description>本地萨拉姆蜂蜜（金合欢蜜）500克. 其他蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p138985906?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VgkGEE4A2NzCg23ff22ZuHj2XOr7yNRWX0LvxzaA.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>250.00 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>002-10008001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">162134594</guid>
       <g:id>162134594</g:id>
@@ -87,21 +881,6 @@
       <g:item_group_id>0041046001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1819634026</guid>
-      <g:id>1819634026</g:id>
-      <g:title>哈伊勒塔勒赫蜂蜜 500克</g:title>
-      <g:description>哈伊勒塔勒赫蜂蜜 500克. 塔勒蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p1819634026?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2kSpTIfJmnpTHuH1Qsnsx1c0sy4gqmvOMCNwwaiR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>287.01 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021010001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">987199113</guid>
       <g:id>987199113</g:id>
@@ -249,22 +1028,6 @@
       <g:item_group_id>1005002001</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">605570884</guid>
-      <g:id>605570884</g:id>
-      <g:title>两罐山地西德尔蜂蜜500克 + 半公斤先知塔尔比纳（赠品）</g:title>
-      <g:description>两罐山地西德尔蜂蜜500克 + 半公斤先知塔尔比纳（赠品）. 礼品. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p605570884?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/FYfdBFGHa7y6g7UwzNF2OgVPrGUnEUZKvwMbu2Pz.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>530.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00410210303</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1281597213</guid>
       <g:id>1281597213</g:id>
@@ -501,23 +1264,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">425796384</guid>
-      <g:id>425796384</g:id>
-      <g:title>两罐皇家山地混合蜜500克 + 一罐半公斤坚果蜂蜜</g:title>
-      <g:description>两罐皇家山地混合蜜500克 + 一罐半公斤坚果蜂蜜. 蜂蜜混合. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p425796384?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/oRiD5CrzcPYZdtpRznW14LrFI0Tdlv9kiQv7s62B.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>780.00 SAR</g:price>
-      <g:sale_price>349.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041005047</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1590017383</guid>
       <g:id>1590017383</g:id>
       <g:title>山地西德尔蜂巢蜜 1公斤</g:title>
@@ -549,22 +1295,6 @@
       <g:shipping_weight>1.25 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">646285546</guid>
-      <g:id>646285546</g:id>
-      <g:title>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克</g:title>
-      <g:description>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克. 麦卢卡. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/4-umf-5-mgo-100-250/p646285546?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>600.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041045001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1919160088</guid>
       <g:id>1919160088</g:id>
       <g:title>3罐装皇家山地蜂蜜混合装（每罐半公斤）</g:title>
@@ -581,21 +1311,6 @@
       <g:item_group_id>0140101066</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">195894643</guid>
-      <g:id>195894643</g:id>
-      <g:title>本地野花巢蜜罐</g:title>
-      <g:description>本地野花巢蜜罐. 花蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/product/p195894643?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/qvHMgISuPS29Vkdq9ZaEJIx16ku6NtvVBEjxXCfo.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1000.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">612621130</guid>
       <g:id>612621130</g:id>
@@ -694,22 +1409,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1190839815</guid>
-      <g:id>1190839815</g:id>
-      <g:title>1公斤西德尔蜂蜜 + 1公斤野花蜜 + 1公斤精选塔勒赫蜂蜜</g:title>
-      <g:description>1公斤西德尔蜂蜜 + 1公斤野花蜜 + 1公斤精选塔勒赫蜂蜜. 西德尔蜂蜜. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1-1-1/p1190839815?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0uBQIWRApBR0GUA87MKLlxyP3dxcxdAhTqirE90g.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1090.00 SAR</g:price>
-      <g:sale_price>695.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101033</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">464019410</guid>
       <g:id>464019410</g:id>
       <g:title>正宗新西兰麦卢卡蜂蜜 UMF 20+ MGO 850+ – 3罐 × 250克</g:title>
@@ -744,21 +1443,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">660293034</guid>
-      <g:id>660293034</g:id>
-      <g:title>哈德拉毛多安西德尔蜂蜜 250 克</g:title>
-      <g:description>哈德拉毛多安西德尔蜂蜜 250 克. 西德尔蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/250/p660293034?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/oAe7RShyCRl8YvIAnT4pXFFR7J7pyguSSbGd3JrC.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>125.01 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0011222001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">640611244</guid>
       <g:id>640611244</g:id>
       <g:title>马郁兰蜂蜜 2公斤</g:title>
@@ -773,108 +1457,6 @@
       <g:item_group_id>0041018004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">402261162</guid>
-      <g:id>402261162</g:id>
-      <g:title>辣木蜂蜜 500克</g:title>
-      <g:description>辣木蜂蜜 500克. 其他蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p402261162?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>120.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041034002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1349303537</guid>
-      <g:id>1349303537</g:id>
-      <g:title>6罐姜柠檬姜黄蜂蜜饮品</g:title>
-      <g:description>6罐姜柠檬姜黄蜂蜜饮品. 蜂蜜饮品. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/6/p1349303537?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2mr16twxNSP7duGeQVDIBdkext87Yb44QUac7r1c.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sPZMpQjgTByOJTPwVf4TXu7nzzNQjBNwK3g9RMaH.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GdiJqbI4GXcpuOHUmZJ9XRQH6wFzDgU5XcuXKXwt.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rtvMXMtDFVC4BHgfn4dXiybzarBdooybw8rCd0PI.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/j41bgDZhaO79v8Z3lsd0wIs6kbhftMD8U4vTsu4n.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>420.00 SAR</g:price>
-      <g:sale_price>315.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050002</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2024213782</guid>
-      <g:id>2024213782</g:id>
-      <g:title>洋槐蜂蜜 2公斤</g:title>
-      <g:description>洋槐蜂蜜 2公斤. 其他蜂蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p2024213782?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VGaqoM6aHOf8BvEsltxmms9iFwzJ1DeVzcV2aZII.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041035004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">622236865</guid>
-      <g:id>622236865</g:id>
-      <g:title>9罐姜柠檬姜黄蜂蜜饮品</g:title>
-      <g:description>9罐姜柠檬姜黄蜂蜜饮品. 蜂蜜饮品. 4.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/9/p622236865?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2nOryD0Pso8JzqHMML2kht5ZN9OSDNNyOZ2E8m3q.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/O8DCUOPNFW88gU7BlCYShd13Ya0Y3MuY2KaaRjWz.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CvuoLyT44OFhXDZTzuxoxCJMHY53WSKU67WhbJNi.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/7UYV28FkBsmT9K0Lmen7gu2p91O3QWRtD2ZGN9ud.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/QzAuvqDVo8VFJt1mirkrkP7FJIfV6uBKZgQNeRZI.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>630.00 SAR</g:price>
-      <g:sale_price>422.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050003</g:item_group_id>
-      <g:shipping_weight>4.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1016153732</guid>
-      <g:id>1016153732</g:id>
-      <g:title>2公斤皇家阿西米西德尔蜂蜜带蜂巢</g:title>
-      <g:description>2公斤皇家阿西米西德尔蜂蜜带蜂巢. 西德尔蜂蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p1016153732?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/WCZWVK9LDrREyBQjoPHyG4u4aEMmov5JhRB9jWQB.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1377.00 SAR</g:price>
-      <g:sale_price>996.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2006758939</guid>
-      <g:id>2006758939</g:id>
-      <g:title>蜂胶（Propolis 蜜蜂树胶）15克</g:title>
-      <g:description>蜂胶（Propolis 蜜蜂树胶）15克. 蜂产品. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/propolis-15/p2006758939?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/scgtk0VfujxdpqIcPJ1tR2zqWnRU77VApJxBSI34.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CHgtebITBwgvNKezSF2mTxFisxJMz9MM17NVosUp.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>34.99 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061041001</g:item_group_id>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    <g:google_product_category>422</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>蜂产品</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">63390305</guid>
       <g:id>63390305</g:id>
@@ -953,22 +1535,6 @@
       <g:item_group_id>0031016001</g:item_group_id>
       <g:shipping_weight>0.7 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>200g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1934538070</guid>
-      <g:id>1934538070</g:id>
-      <g:title>南部或哈德拉毛野花蜂蜜 2公斤</g:title>
-      <g:description>南部或哈德拉毛野花蜂蜜 2公斤. 花蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p1934538070?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fwGWGqEP9IjlQXUlvMaWPRT8aE2JJ8jRed3rkLBU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>459.00 SAR</g:price>
-      <g:sale_price>436.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021002004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">275719624</guid>
       <g:id>275719624</g:id>
@@ -1161,21 +1727,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1829509087</guid>
-      <g:id>1829509087</g:id>
-      <g:title>3罐天然西德尔蜂蜜</g:title>
-      <g:description>3罐天然西德尔蜂蜜. 西德尔蜂蜜. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3/p1829509087?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>149.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">200318229</guid>
       <g:id>200318229</g:id>
       <g:title>天然西德尔蜂蜜便携小勺 50支</g:title>
@@ -1207,21 +1758,6 @@
       <g:item_group_id>0041029005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1735868163</guid>
-      <g:id>1735868163</g:id>
-      <g:title>茴芹蜂蜜 2公斤</g:title>
-      <g:description>茴芹蜂蜜 2公斤. 其他蜂蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p1735868163?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/trawHAL7jgRgoz9ZGD0xGd6u8RErpgeG8LcmjZ0f.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1374413185</guid>
       <g:id>1374413185</g:id>
@@ -1481,54 +2017,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>白色马吉拉蜂蜜</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">2140503485</guid>
-      <g:id>2140503485</g:id>
-      <g:title>带蜂巢的皇家西德尔蜂蜜5公斤</g:title>
-      <g:description>带蜂巢的皇家西德尔蜂蜜5公斤. 西德尔蜂蜜. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/5/p2140503485?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LOBFTDmAF0lKJPqwIEzcO7Qh2WtnxEL4zxM3Sugr.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/b2pdN4oTjKvhFsOneNqLhwfBiChH7RlqmOuBmTF4.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>3441.00 SAR</g:price>
-      <g:sale_price>2731.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024011</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1191377337</guid>
-      <g:id>1191377337</g:id>
-      <g:title>皇家阿西米西德尔蜂蜜10公斤桶装，批发价</g:title>
-      <g:description>皇家阿西米西德尔蜂蜜10公斤桶装，批发价. 西德尔蜂蜜. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/10/p1191377337?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>6883.00 SAR</g:price>
-      <g:sale_price>4818.01 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024007</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">706847623</guid>
-      <g:id>706847623</g:id>
-      <g:title>皇家阿西米西德尔蜂蜜250克</g:title>
-      <g:description>皇家阿西米西德尔蜂蜜250克. 西德尔蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/250/p706847623?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">35110238</guid>
       <g:id>35110238</g:id>
       <g:title>正宗黑森林蜂蜜 2公斤</g:title>
@@ -1559,22 +2047,6 @@
       <g:item_group_id>0061009003</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂产品</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">2062622663</guid>
-      <g:id>2062622663</g:id>
-      <g:title>3罐西班牙栗子蜂蜜 500克</g:title>
-      <g:description>3罐西班牙栗子蜂蜜 500克. 其他蜂蜜. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3-500/p2062622663?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fdTDNk3VeckiZuxVzorAGLjkF7nFiHRC9WnOLOrf.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>381.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>202004</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">650316978</guid>
       <g:id>650316978</g:id>
@@ -1778,22 +2250,6 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1965415096</guid>
-      <g:id>1965415096</g:id>
-      <g:title>皇家西德尔蜂巢蜜500克</g:title>
-      <g:description>皇家西德尔蜂巢蜜500克. 西德尔蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p1965415096?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>344.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024008</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">284318205</guid>
       <g:id>284318205</g:id>
       <g:title>新西兰麦卢卡蜂蜜 Honey Bros UMF 10+ MGO 300+ 250克</g:title>
@@ -1813,25 +2269,6 @@
       <g:item_group_id>0041047001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1060367261</guid>
-      <g:id>1060367261</g:id>
-      <g:title>麦地那高地阿杰瓦椰枣 优质3公斤</g:title>
-      <g:description>麦地那高地阿杰瓦椰枣 优质3公斤. 椰枣. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3/p1060367261?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>255.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020003</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>椰枣</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">406422116</guid>
       <g:id>406422116</g:id>
@@ -1877,22 +2314,6 @@
       <g:item_group_id>0041018003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1030292422</guid>
-      <g:id>1030292422</g:id>
-      <g:title>500克克什米尔西德尔蜂蜜 + 500克黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽</g:title>
-      <g:description>500克克什米尔西德尔蜂蜜 + 500克黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽. 西德尔蜂蜜. 2.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500-500-2-470/p1030292422?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>226.00 SAR</g:price>
-      <g:sale_price>174.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101019</g:item_group_id>
-      <g:shipping_weight>2.44 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1152618316</guid>
       <g:id>1152618316</g:id>
@@ -2053,40 +2474,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1531426089</guid>
-      <g:id>1531426089</g:id>
-      <g:title>Honey Bros 新西兰麦卢卡蜂蜜 UMF 5+ MGO 100+ 250克</g:title>
-      <g:description>Honey Bros 新西兰麦卢卡蜂蜜 UMF 5+ MGO 100+ 250克. 麦卢卡. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/honey-bros-umf-5-mgo-100-250/p1531426089?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>150.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1045</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1862684535</guid>
-      <g:id>1862684535</g:id>
-      <g:title>两罐匈牙利白蜜（Mardisia）500克</g:title>
-      <g:description>两罐匈牙利白蜜（Mardisia）500克. 白色马吉拉蜂蜜. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/mardisia-500/p1862684535?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>346.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1013002</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>白色马吉拉蜂蜜</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1267460776</guid>
       <g:id>1267460776</g:id>
       <g:title>黑种草籽蜂蜜 1公斤</g:title>
@@ -2194,57 +2581,6 @@
       <g:item_group_id>0041010003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">458800063</guid>
-      <g:id>458800063</g:id>
-      <g:title>皇家西德尔蜂巢蜜1公斤</g:title>
-      <g:description>皇家西德尔蜂巢蜜1公斤. 西德尔蜂蜜. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p458800063?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/84o0GRMvuLx0jGrda7MfcqWDeq8OqW9E1ZHOvsrP.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>688.00 SAR</g:price>
-      <g:sale_price>550.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1005020989</guid>
-      <g:id>1005020989</g:id>
-      <g:title>阿西尔地区皇家西德尔巢蜜罐</g:title>
-      <g:description>阿西尔地区皇家西德尔巢蜜罐. 西德尔蜂蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/product/p1005020989?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/OQeUjaB0GMDnT9XdswVPEcxoZovvRiwtpHQePtfh.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/vHcmxsT2YPonhBzVFeePxFD7rqWPxh4WGNHkGasC.png</g:additional_image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/UOilTWeNtJo/mqdefault.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.files.salla.network/other/337286117/73e5ec03-724f-4f13-9c0b-2461a1d12465-thumbnail-1.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1500.00 SAR</g:price>
-      <g:sale_price>896.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>003-1026</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1250122150</guid>
-      <g:id>1250122150</g:id>
-      <g:title>5公斤克什米尔西德尔蜂蜜 + 一罐花粉 （稀有品质采收，数量极少）</g:title>
-      <g:description>5公斤克什米尔西德尔蜂蜜 + 一罐花粉 （稀有品质采收，数量极少）. 西德尔蜂蜜. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/5/p1250122150?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/4OX87IBPwZi8GRlESvjpEsaNHXOF7EXOMAD80yap.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>425.01 SAR</g:price>
-      <g:sale_price>275.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101030</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">577031151</guid>
       <g:id>577031151</g:id>
@@ -2437,22 +2773,6 @@
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1688919538</guid>
-      <g:id>1688919538</g:id>
-      <g:title>5公斤黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽</g:title>
-      <g:description>5公斤黑种草蜂蜜 + 2罐姜柠檬姜黄蜂蜜饮品（470克）+ 黑种草籽. 蜂蜜饮品. 6.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/5-2-470/p1688919538?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2MUZPm4Ur4PSSwAsaaFig12u524ZLzqRrYZB5Zmq.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>730.00 SAR</g:price>
-      <g:sale_price>389.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101018</g:item_group_id>
-      <g:shipping_weight>6.44 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">486057126</guid>
       <g:id>486057126</g:id>
       <g:title>三叶草花蜂蜜 1公斤</g:title>
@@ -2486,21 +2806,6 @@
       <g:item_group_id>20202020</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1086532456</guid>
-      <g:id>1086532456</g:id>
-      <g:title>顶级塔勒赫蜂蜜 250克</g:title>
-      <g:description>顶级塔勒赫蜂蜜 250克. 塔勒蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/250/p1086532456?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/5a4uygUDnooo7GIHHeAA3eMIr76xG4R9q0HyNl6W.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>115.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">633389672</guid>
       <g:id>633389672</g:id>
@@ -2733,23 +3038,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1999644171</guid>
-      <g:id>1999644171</g:id>
-      <g:title>麦地那高地阿杰瓦椰枣 优质1公斤</g:title>
-      <g:description>麦地那高地阿杰瓦椰枣 优质1公斤. 椰枣. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p1999644171?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/xU0TvXgkeAQUDWS2AlL7faMn62GStzSnqEDD1y3s.jpeg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ApZiDJFARpaWRCoPfqBdUjMojpURmEy6M57bCeXy.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/Yx4exnPeFapP1nX9w9xonLPg94HsvWNh2lKakgsX.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>85.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>椰枣</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1516032688</guid>
       <g:id>1516032688</g:id>
       <g:title>克什米尔西德尔蜂蜜1公斤</g:title>
@@ -2950,21 +3238,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1762934428</guid>
-      <g:id>1762934428</g:id>
-      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 500克</g:title>
-      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 500克. 西德尔蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p1762934428?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1854842724</guid>
       <g:id>1854842724</g:id>
       <g:title>埃及蜂王浆 10克</g:title>
@@ -3078,22 +3351,6 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1571578210</guid>
-      <g:id>1571578210</g:id>
-      <g:title>特级塔勒蜂蜜 7公斤桶装 批发价</g:title>
-      <g:description>特级塔勒蜂蜜 7公斤桶装 批发价. 塔勒蜂蜜. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/7/p1571578210?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7Q2iWSTsxNbCX4AhQFrVXIhv6HzRY6rVwCpsrRma.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>2814.00 SAR</g:price>
-      <g:sale_price>2409.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029006</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>塔勒蜂蜜</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1883389928</guid>
       <g:id>1883389928</g:id>
       <g:title>马郁兰蜂蜜 10公斤桶装批发价</g:title>
@@ -3157,22 +3414,6 @@
       <g:item_group_id>0081010001</g:item_group_id>
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     <g:google_product_category>1529</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>藏红花</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">326726179</guid>
-      <g:id>326726179</g:id>
-      <g:title>栗子蜂蜜（Abu Farwa）250克</g:title>
-      <g:description>栗子蜂蜜（Abu Farwa）250克. 其他蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/abu-farwa-250/p326726179?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/f8WKQQnrwiSohIi6qOz5yGEZSAUqSQkqSWurQS0G.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/4ukEi7rvoFmBHQxtaCmv27uM64U0AhbtTrC5zFIE.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>53.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041027001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">560043605</guid>
       <g:id>560043605</g:id>
@@ -3285,21 +3526,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">523734598</guid>
-      <g:id>523734598</g:id>
-      <g:title>皇家山地复合蜂蜜勺</g:title>
-      <g:description>皇家山地复合蜂蜜勺. 蜂蜜混合. 0.43 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/product/p523734598?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Bj0j6qdIki45WDdoOwGKH9SODH039bjbcSJOvZ2f.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>150.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1005006</g:item_group_id>
-      <g:shipping_weight>0.43 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1605830592</guid>
       <g:id>1605830592</g:id>
       <g:title>大麦粉（先知式大麦粥 Talbina）1公斤</g:title>
@@ -3395,21 +3621,6 @@
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>600及以上</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">2144594011</guid>
-      <g:id>2144594011</g:id>
-      <g:title>洋茴香蜂蜜 250克</g:title>
-      <g:description>洋茴香蜂蜜 250克. 其他蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/250/p2144594011?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/G0u3Zy19mPdLLbgsVJqTvrkHHALJKdHuToalZT45.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">804454963</guid>
       <g:id>804454963</g:id>
       <g:title>天然巢蜜 400克</g:title>
@@ -3425,21 +3636,6 @@
       <g:shipping_weight>0.9 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>400g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">655440664</guid>
-      <g:id>655440664</g:id>
-      <g:title>天然芝麻油 580克</g:title>
-      <g:description>天然芝麻油 580克. 油类. 1.08 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/580/p655440664?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Glb3LVDT0qZ2oHuWk73JDUNAa6xgYtqn7rOYi84v.jpeg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091008</g:item_group_id>
-      <g:shipping_weight>1.08 kg</g:shipping_weight>
-    <g:google_product_category>2126</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>油类</g:custom_label_3><g:unit_pricing_measure>580g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">272226114</guid>
       <g:id>272226114</g:id>
       <g:title>马郁兰蜂蜜 250克</g:title>
@@ -3452,21 +3648,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041018001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">2000496810</guid>
-      <g:id>2000496810</g:id>
-      <g:title>黑种草籽蜂蜜 250克</g:title>
-      <g:description>黑种草籽蜂蜜 250克. 其他蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/250/p2000496810?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/g2susDQMUPWeUbqsi80iZBN6GyTG7xoMDtOAbrK2.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>49.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041004001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
@@ -3499,21 +3680,6 @@
       <g:item_group_id>0041035001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">876212657</guid>
-      <g:id>876212657</g:id>
-      <g:title>克什米尔西德尔蜂蜜500克</g:title>
-      <g:description>克什米尔西德尔蜂蜜500克. 西德尔蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p876212657?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/gXRopskEAGcQrvWFVtZSnwIpLPpR6UXOXcux771T.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>43.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">581887586</guid>
       <g:id>581887586</g:id>
@@ -3684,21 +3850,6 @@
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>蜂产品</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1819446678</guid>
-      <g:id>1819446678</g:id>
-      <g:title>阿拉伯树胶粉 500克</g:title>
-      <g:description>阿拉伯树胶粉 500克. 香料与草本. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p1819446678?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LK3NIZTE1v6h1TY2rYapgJ5jMHjA8uJQYJRGOe2C.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>29.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00610011002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>香料与草本</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1007628890</guid>
       <g:id>1007628890</g:id>
       <g:title>阿拉伯胶粉 250克</g:title>
@@ -3728,21 +3879,6 @@
       <g:item_group_id>0061007</g:item_group_id>
       <g:shipping_weight>0.53 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>蜂产品</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">988896669</guid>
-      <g:id>988896669</g:id>
-      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 250克</g:title>
-      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 250克. 西德尔蜂蜜. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/250/p988896669?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/QaOQNqcSvrNLc6Hhs3GQtkBXFvvktqtuTFclZPdf.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>29.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1123362063</guid>
       <g:id>1123362063</g:id>
@@ -3850,54 +3986,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">473047885</guid>
-      <g:id>473047885</g:id>
-      <g:title>印度木香粉（150克）</g:title>
-      <g:description>印度木香粉（150克）. 香料与草本. 0.65 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/150/p473047885?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/afxqiBpABId9tihLb7OFc1YU3bVIA87DWdMlOXvj.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/3kHLtUbfIZw5qpDeldxieBoj9bxGbkw6gOSgrFH3.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091005</g:item_group_id>
-      <g:shipping_weight>0.65 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>香料与草本</g:custom_label_3><g:unit_pricing_measure>150g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">830068410</guid>
-      <g:id>830068410</g:id>
-      <g:title>黑森林蜂蜜2公斤 + 1公斤赠品</g:title>
-      <g:description>黑森林蜂蜜2公斤 + 1公斤赠品. 礼品. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2-1/p830068410?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/A8fEyIignHWpYP5D6mIwFV4CUSM4nNuU418UEvnx.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>435.00 SAR</g:price>
-      <g:sale_price>276.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>10100033</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1774089564</guid>
-      <g:id>1774089564</g:id>
-      <g:title>两罐新西兰麦卢卡蜂蜜 UMF+15 | UMF+10</g:title>
-      <g:description>两罐新西兰麦卢卡蜂蜜 UMF+15 | UMF+10. 麦卢卡. 0.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/umf-15-umf-10/p1774089564?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/u2NURsOFjkcsCXy4bmCby5hWF3ZF0bsoBu7r1WAN.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>486.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041051007</g:item_group_id>
-      <g:shipping_weight>0.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>麦卢卡</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1113268922</guid>
       <g:id>1113268922</g:id>
       <g:title>坚果蜂蜜1公斤（杏仁、腰果、核桃、碧根果、榛子、开心果）</g:title>
@@ -3914,23 +4002,6 @@
       <g:item_group_id>0041053002</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1766152166</guid>
-      <g:id>1766152166</g:id>
-      <g:title>山地混合蜂蜜 西德尔天然配方 500克</g:title>
-      <g:description>山地混合蜂蜜 西德尔天然配方 500克. 蜂蜜混合. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p1766152166?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/OhhOYVTT0P0HJemzKeIzdj1KaoKpIoDIBBNBTXzo.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1092237227</guid>
       <g:id>1092237227</g:id>
@@ -4012,60 +4083,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">112154521</guid>
-      <g:id>112154521</g:id>
-      <g:title>阿利亚阿杰瓦特级椰枣 5公斤</g:title>
-      <g:description>阿利亚阿杰瓦特级椰枣 5公斤. 椰枣. 5.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/5/p112154521?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>455.00 SAR</g:price>
-      <g:sale_price>296.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020004</g:item_group_id>
-      <g:shipping_weight>5.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>椰枣</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1590568579</guid>
-      <g:id>1590568579</g:id>
-      <g:title>3罐姜柠檬姜黄蜂蜜饮品</g:title>
-      <g:description>3罐姜柠檬姜黄蜂蜜饮品. 蜂蜜饮品. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3/p1590568579?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/vSetQXxwOstzPlo4ZWxQKK4XNMAzveez8Pe4D0mR.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/pH1EMCxmwr1VeUbm5IIOiQmQ6gIXVzXOobMN1ePL.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/5z47kzkPgJ16ggiwnWYlk9eYZOpdGwZEnyvwe15l.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/9EvKP5BBB97jPaARPwDdKQotZPZEZNNCtWhfDUkd.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GXg3JwHQYAgC1jt4yLwICuhqSfzzOwVT3sQw5K2q.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>210.00 SAR</g:price>
-      <g:sale_price>179.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1613959166</guid>
-      <g:id>1613959166</g:id>
-      <g:title>姜柠檬姜黄天然蜂蜜饮品 470克</g:title>
-      <g:description>姜柠檬姜黄天然蜂蜜饮品 470克. 蜂蜜饮品. 0.97 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/470/p1613959166?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ooibU1gypC0TmjTtewvbIhrVQhd7wr5HkoTUC0aP.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>70.00 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041050</g:item_group_id>
-      <g:shipping_weight>0.97 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 甲</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>蜂蜜饮品</g:custom_label_3><g:unit_pricing_measure>470g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">957082464</guid>
       <g:id>957082464</g:id>
       <g:title>皇家奥西米西德尔蜂蜜特惠 - 带蜂巢皇家西德尔蜂蜜</g:title>
@@ -4098,23 +4115,6 @@
       <g:item_group_id>0081002004</g:item_group_id>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
     <g:google_product_category>1755</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>干果</g:custom_label_3><g:unit_pricing_measure>4kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1162802741</guid>
-      <g:id>1162802741</g:id>
-      <g:title>两罐1公斤混合蜂蜜 + 赠送混合蜂蜜小勺一罐</g:title>
-      <g:description>两罐1公斤混合蜂蜜 + 赠送混合蜂蜜小勺一罐. 礼品. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p1162802741?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/rlLhU0uJcq0glltU21PwSEf129sY0jQKEwfH2hol.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1200.00 SAR</g:price>
-      <g:sale_price>496.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005005</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>300至599</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1938149777</guid>
       <g:id>1938149777</g:id>

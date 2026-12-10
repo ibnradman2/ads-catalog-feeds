@@ -4,24 +4,665 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:09:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:30 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <guid isPermaLink="false">138985906</guid>
-      <g:id>138985906</g:id>
-      <g:title>Madu Salam Lokal 500 gram</g:title>
-      <g:description>Madu Salam Lokal 500 gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-salam-lokal-500-gram/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VgkGEE4A2NzCg23ff22ZuHj2XOr7yNRWX0LvxzaA.jpg</g:image_link>
+      <guid isPermaLink="false">876212657</guid>
+      <g:id>876212657</g:id>
+      <g:title>Madu Sidr Kashmir 500 g</g:title>
+      <g:description>Madu Sidr Kashmir 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-kashmir-500-g/p876212657?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/gXRopskEAGcQrvWFVtZSnwIpLPpR6UXOXcux771T.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>250.00 SAR</g:price>
+      <g:price>43.00 SAR</g:price>
       <g:brand>Asal Aljebal</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>002-10008001</g:item_group_id>
+      <g:item_group_id>0041006002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1571578210</guid>
+      <g:id>1571578210</g:id>
+      <g:title>Madu Talh Premium 7 Kg Galon Harga Grosir</g:title>
+      <g:description>Madu Talh Premium 7 Kg Galon Harga Grosir. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-talh-premium-7-kg-galon-harga-grosir/p1571578210?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7Q2iWSTsxNbCX4AhQFrVXIhv6HzRY6rVwCpsrRma.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>2814.00 SAR</g:price>
+      <g:sale_price>2409.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029006</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">655440664</guid>
+      <g:id>655440664</g:id>
+      <g:title>Minyak Wijen 580 gram</g:title>
+      <g:description>Minyak Wijen 580 gram. 1.08 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minyak-wijen-580-gram/p655440664?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Glb3LVDT0qZ2oHuWk73JDUNAa6xgYtqn7rOYi84v.jpeg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091008</g:item_group_id>
+      <g:shipping_weight>1.08 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1086532456</guid>
+      <g:id>1086532456</g:id>
+      <g:title>Madu Talh Premium 250 g</g:title>
+      <g:description>Madu Talh Premium 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-talh-premium-250-g/p1086532456?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/5a4uygUDnooo7GIHHeAA3eMIr76xG4R9q0HyNl6W.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>115.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1819634026</guid>
+      <g:id>1819634026</g:id>
+      <g:title>Madu Talh Hail 500 g</g:title>
+      <g:description>Madu Talh Hail 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-talh-hail-500-g/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2kSpTIfJmnpTHuH1Qsnsx1c0sy4gqmvOMCNwwaiR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>287.01 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021010001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1934538070</guid>
+      <g:id>1934538070</g:id>
+      <g:title>Madu Bunga Liar Selatan atau Hadramaut 2 kg</g:title>
+      <g:description>Madu Bunga Liar Selatan atau Hadramaut 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-bunga-liar-selatan-atau-hadramaut-2-kg/p1934538070?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fwGWGqEP9IjlQXUlvMaWPRT8aE2JJ8jRed3rkLBU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>459.00 SAR</g:price>
+      <g:sale_price>436.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021002004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2000496810</guid>
+      <g:id>2000496810</g:id>
+      <g:title>Madu Jintan Hitam 250 g</g:title>
+      <g:description>Madu Jintan Hitam 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-jintan-hitam-250-g/p2000496810?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/g2susDQMUPWeUbqsi80iZBN6GyTG7xoMDtOAbrK2.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>49.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041004001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2140503485</guid>
+      <g:id>2140503485</g:id>
+      <g:title>Madu Sarang Sidr Royal 5 Kg</g:title>
+      <g:description>Madu Sarang Sidr Royal 5 Kg. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-5-kg/p2140503485?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LOBFTDmAF0lKJPqwIEzcO7Qh2WtnxEL4zxM3Sugr.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/b2pdN4oTjKvhFsOneNqLhwfBiChH7RlqmOuBmTF4.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>3441.00 SAR</g:price>
+      <g:sale_price>2731.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024011</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">458800063</guid>
+      <g:id>458800063</g:id>
+      <g:title>Madu Sarang Sidr Royal 1 Kg</g:title>
+      <g:description>Madu Sarang Sidr Royal 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-1-kg/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/84o0GRMvuLx0jGrda7MfcqWDeq8OqW9E1ZHOvsrP.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>688.00 SAR</g:price>
+      <g:sale_price>550.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1965415096</guid>
+      <g:id>1965415096</g:id>
+      <g:title>Madu Sarang Sidr Royal 500 g</g:title>
+      <g:description>Madu Sarang Sidr Royal 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-500-g/p1965415096?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>344.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024008</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1191377337</guid>
+      <g:id>1191377337</g:id>
+      <g:title>Madu Sidr Kerajaan Asimi Yaman 10 kg Galon, Harga Grosir</g:title>
+      <g:description>Madu Sidr Kerajaan Asimi Yaman 10 kg Galon, Harga Grosir. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-kerajaan-asimi-yaman-10-kg-galon-harga-grosir/p1191377337?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>6883.00 SAR</g:price>
+      <g:sale_price>4818.01 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024007</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1016153732</guid>
+      <g:id>1016153732</g:id>
+      <g:title>2 Kg Madu Sidr Royal Asimi</g:title>
+      <g:description>2 Kg Madu Sidr Royal Asimi. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kg-madu-sidr-royal-asimi/p1016153732?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/WCZWVK9LDrREyBQjoPHyG4u4aEMmov5JhRB9jWQB.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1377.00 SAR</g:price>
+      <g:sale_price>996.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">706847623</guid>
+      <g:id>706847623</g:id>
+      <g:title>Madu Sidr Kerajaan Asimi Yaman 250 g</g:title>
+      <g:description>Madu Sidr Kerajaan Asimi Yaman 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-kerajaan-asimi-yaman-250-g/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1762934428</guid>
+      <g:id>1762934428</g:id>
+      <g:title>Madu Sidr Peshawari Pakistan 500 Gram</g:title>
+      <g:description>Madu Sidr Peshawari Pakistan 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-peshawari-pakistan-500-gram/p1762934428?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">988896669</guid>
+      <g:id>988896669</g:id>
+      <g:title>Madu Sidr Peshawari Pakistan 250 Gram</g:title>
+      <g:description>Madu Sidr Peshawari Pakistan 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-peshawari-pakistan-250-gram/p988896669?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/QaOQNqcSvrNLc6Hhs3GQtkBXFvvktqtuTFclZPdf.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>29.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1999644171</guid>
+      <g:id>1999644171</g:id>
+      <g:title>Kurma Ajwa Aliyah Madinah Premium 1 Kilo</g:title>
+      <g:description>Kurma Ajwa Aliyah Madinah Premium 1 Kilo. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-1-kilo/p1999644171?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/xU0TvXgkeAQUDWS2AlL7faMn62GStzSnqEDD1y3s.jpeg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ApZiDJFARpaWRCoPfqBdUjMojpURmEy6M57bCeXy.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/Yx4exnPeFapP1nX9w9xonLPg94HsvWNh2lKakgsX.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1060367261</guid>
+      <g:id>1060367261</g:id>
+      <g:title>Kurma Ajwa Aliyah Madinah Premium 3 Kilo</g:title>
+      <g:description>Kurma Ajwa Aliyah Madinah Premium 3 Kilo. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-3-kilo/p1060367261?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>255.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020003</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">112154521</guid>
+      <g:id>112154521</g:id>
+      <g:title>Kurma Ajwa Aliyah Madinah Premium (5) Kilo</g:title>
+      <g:description>Kurma Ajwa Aliyah Madinah Premium (5) Kilo. 5.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-5-kilo/p112154521?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>455.00 SAR</g:price>
+      <g:sale_price>296.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020004</g:item_group_id>
+      <g:shipping_weight>5.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">326726179</guid>
+      <g:id>326726179</g:id>
+      <g:title>Madu Abu Farwah (Kastanye) 250 gram</g:title>
+      <g:description>Madu Abu Farwah (Kastanye) 250 gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-abu-farwah-kastanye-250-gram/p326726179?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/f8WKQQnrwiSohIi6qOz5yGEZSAUqSQkqSWurQS0G.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/4ukEi7rvoFmBHQxtaCmv27uM64U0AhbtTrC5zFIE.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>53.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041027001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2024213782</guid>
+      <g:id>2024213782</g:id>
+      <g:title>Madu Akasia 2 Kilo</g:title>
+      <g:description>Madu Akasia 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-akasia-2-kilo/p2024213782?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VGaqoM6aHOf8BvEsltxmms9iFwzJ1DeVzcV2aZII.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041035004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">402261162</guid>
+      <g:id>402261162</g:id>
+      <g:title>Madu Moringa 500 Gram</g:title>
+      <g:description>Madu Moringa 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-moringa-500-gram/p402261162?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041034002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1613959166</guid>
+      <g:id>1613959166</g:id>
+      <g:title>Minuman Madu Alami dengan Jahe, Lemon, dan Kunyit 470 g</g:title>
+      <g:description>Minuman Madu Alami dengan Jahe, Lemon, dan Kunyit 470 g. 0.97 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minuman-madu-alami-dengan-jahe-lemon-dan-kunyit-470-g/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ooibU1gypC0TmjTtewvbIhrVQhd7wr5HkoTUC0aP.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>70.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041050</g:item_group_id>
+      <g:shipping_weight>0.97 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2006758939</guid>
+      <g:id>2006758939</g:id>
+      <g:title>Propolis (Lem Lebah atau Bee Glue) 15 gram</g:title>
+      <g:description>Propolis (Lem Lebah atau Bee Glue) 15 gram. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/propolis-lem-lebah-atau-bee-glue-15-gram/p2006758939?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/scgtk0VfujxdpqIcPJ1tR2zqWnRU77VApJxBSI34.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CHgtebITBwgvNKezSF2mTxFisxJMz9MM17NVosUp.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>34.99 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061041001</g:item_group_id>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2144594011</guid>
+      <g:id>2144594011</g:id>
+      <g:title>Madu Adas Manis 250 gram</g:title>
+      <g:description>Madu Adas Manis 250 gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-adas-manis-250-gram/p2144594011?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/G0u3Zy19mPdLLbgsVJqTvrkHHALJKdHuToalZT45.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1735868163</guid>
+      <g:id>1735868163</g:id>
+      <g:title>Madu Anise 2 kilo</g:title>
+      <g:description>Madu Anise 2 kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-anise-2-kilo/p1735868163?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/trawHAL7jgRgoz9ZGD0xGd6u8RErpgeG8LcmjZ0f.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1688919538</guid>
+      <g:id>1688919538</g:id>
+      <g:title>5 Kilo Madu Habbatussauda + 2 Kemasan Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda</g:title>
+      <g:description>5 Kilo Madu Habbatussauda + 2 Kemasan Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda. 6.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/5-kilo-madu-habbatussauda-2-kemasan-minuman-madu-jahe-lemon-dan-kunyit-470-g-bij/p1688919538?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2MUZPm4Ur4PSSwAsaaFig12u524ZLzqRrYZB5Zmq.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>730.00 SAR</g:price>
+      <g:sale_price>389.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101018</g:item_group_id>
+      <g:shipping_weight>6.44 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1030292422</guid>
+      <g:id>1030292422</g:id>
+      <g:title>Setengah Kilo Madu Sidr Kashmir + Setengah Kilo Madu Habbatussauda + 2 Kemasan Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda</g:title>
+      <g:description>Setengah Kilo Madu Sidr Kashmir + Setengah Kilo Madu Habbatussauda + 2 Kemasan Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda. 2.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/setengah-kilo-madu-sidr-kashmir-setengah-kilo-madu-habbatussauda-2-kemasan-madu-/p1030292422?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>226.00 SAR</g:price>
+      <g:sale_price>174.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101019</g:item_group_id>
+      <g:shipping_weight>2.44 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1250122150</guid>
+      <g:id>1250122150</g:id>
+      <g:title>5 Kg Madu Sidr Kashmiri + Kemasan Serbuk Sari (Panen Kualitas Langka, Jumlah Sangat Terbatas)</g:title>
+      <g:description>5 Kg Madu Sidr Kashmiri + Kemasan Serbuk Sari (Panen Kualitas Langka, Jumlah Sangat Terbatas). 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/5-kg-madu-sidr-kashmiri-kemasan-serbuk-sari-panen-kualitas-langka-jumlah-sangat-/p1250122150?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/4OX87IBPwZi8GRlESvjpEsaNHXOF7EXOMAD80yap.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>425.01 SAR</g:price>
+      <g:sale_price>275.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101030</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1190839815</guid>
+      <g:id>1190839815</g:id>
+      <g:title>1 Kg Sidr Pegunungan + 1 Kg Bunga Liar + 1 Kg Talh Premium</g:title>
+      <g:description>1 Kg Sidr Pegunungan + 1 Kg Bunga Liar + 1 Kg Talh Premium. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/1-kg-sidr-pegunungan-1-kg-bunga-liar-1-kg-talh-premium/p1190839815?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0uBQIWRApBR0GUA87MKLlxyP3dxcxdAhTqirE90g.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1090.00 SAR</g:price>
+      <g:sale_price>695.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101033</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">660293034</guid>
+      <g:id>660293034</g:id>
+      <g:title>Madu Sidr Hadhrami Do'an 250 gram</g:title>
+      <g:description>Madu Sidr Hadhrami Do'an 250 gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-hadhrami-do-an-250-gram/p660293034?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/oAe7RShyCRl8YvIAnT4pXFFR7J7pyguSSbGd3JrC.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>125.01 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0011222001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1829509087</guid>
+      <g:id>1829509087</g:id>
+      <g:title>3 Kemasan Madu Sidr Alami</g:title>
+      <g:description>3 Kemasan Madu Sidr Alami. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-sidr-alami/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>149.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1766152166</guid>
+      <g:id>1766152166</g:id>
+      <g:title>Madu Campuran Al Jabal dengan Sidr Alami 500 gram</g:title>
+      <g:description>Madu Campuran Al Jabal dengan Sidr Alami 500 gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-campuran-al-jabal-dengan-sidr-alami-500-gram/p1766152166?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/OhhOYVTT0P0HJemzKeIzdj1KaoKpIoDIBBNBTXzo.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1590568579</guid>
+      <g:id>1590568579</g:id>
+      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 3 Botol</g:title>
+      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 3 Botol. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-3-botol/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/vSetQXxwOstzPlo4ZWxQKK4XNMAzveez8Pe4D0mR.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/pH1EMCxmwr1VeUbm5IIOiQmQ6gIXVzXOobMN1ePL.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/5z47kzkPgJ16ggiwnWYlk9eYZOpdGwZEnyvwe15l.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/9EvKP5BBB97jPaARPwDdKQotZPZEZNNCtWhfDUkd.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GXg3JwHQYAgC1jt4yLwICuhqSfzzOwVT3sQw5K2q.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>210.00 SAR</g:price>
+      <g:sale_price>179.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1819446678</guid>
+      <g:id>1819446678</g:id>
+      <g:title>Gum Arab Giling 500 gram</g:title>
+      <g:description>Gum Arab Giling 500 gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/gum-arab-giling-500-gram/p1819446678?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LK3NIZTE1v6h1TY2rYapgJ5jMHjA8uJQYJRGOe2C.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>29.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00610011002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1531426089</guid>
+      <g:id>1531426089</g:id>
+      <g:title>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 gram</g:title>
+      <g:description>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-manuka-selandia-baru-honey-bros-premium-manuka-honey-umf-5-mgo-100-250-gram/p1531426089?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>150.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1045</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">646285546</guid>
+      <g:id>646285546</g:id>
+      <g:title>4 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram</g:title>
+      <g:description>4 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/4-kemasan-madu-manuka-selandia-baru-umf-5-mgo-100-250-gram/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>600.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041045001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">830068410</guid>
+      <g:id>830068410</g:id>
+      <g:title>2 Kilo Madu Hutan Hitam + 1 Kilo Hadiah</g:title>
+      <g:description>2 Kilo Madu Hutan Hitam + 1 Kilo Hadiah. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kilo-madu-hutan-hitam-1-kilo-hadiah/p830068410?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/A8fEyIignHWpYP5D6mIwFV4CUSM4nNuU418UEvnx.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>435.00 SAR</g:price>
+      <g:sale_price>276.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>10100033</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">425796384</guid>
+      <g:id>425796384</g:id>
+      <g:title>2 Kemasan Campuran Al Jabal Royal 500 gram + 1 Kemasan Madu Kacang Setengah Kilo</g:title>
+      <g:description>2 Kemasan Campuran Al Jabal Royal 500 gram + 1 Kemasan Madu Kacang Setengah Kilo. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kemasan-campuran-al-jabal-royal-500-gram-1-kemasan-madu-kacang-setengah-kilo/p425796384?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/oRiD5CrzcPYZdtpRznW14LrFI0Tdlv9kiQv7s62B.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>780.00 SAR</g:price>
+      <g:sale_price>349.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041005047</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">605570884</guid>
+      <g:id>605570884</g:id>
+      <g:title>2 Kemasan Madu Sidr Gunung 500 gram + Setengah Kilo Talbina Nabawi (Hadiah)</g:title>
+      <g:description>2 Kemasan Madu Sidr Gunung 500 gram + Setengah Kilo Talbina Nabawi (Hadiah). 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kemasan-madu-sidr-gunung-500-gram-setengah-kilo-talbina-nabawi-hadiah/p605570884?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/FYfdBFGHa7y6g7UwzNF2OgVPrGUnEUZKvwMbu2Pz.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>530.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410210303</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1862684535</guid>
+      <g:id>1862684535</g:id>
+      <g:title>Madu Putih Mardisia 2 Kemasan (500 gram)</g:title>
+      <g:description>Madu Putih Mardisia 2 Kemasan (500 gram). 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-putih-mardisia-2-kemasan-500-gram/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>346.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1013002</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">473047885</guid>
+      <g:id>473047885</g:id>
+      <g:title>Qusth Hindi Bubuk (150 gram)</g:title>
+      <g:description>Qusth Hindi Bubuk (150 gram). 0.65 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/qusth-hindi-bubuk-150-gram/p473047885?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/afxqiBpABId9tihLb7OFc1YU3bVIA87DWdMlOXvj.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/3kHLtUbfIZw5qpDeldxieBoj9bxGbkw6gOSgrFH3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091005</g:item_group_id>
+      <g:shipping_weight>0.65 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">472529251</guid>
@@ -37,6 +678,125 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>01088503</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">195894643</guid>
+      <g:id>195894643</g:id>
+      <g:title>Qidr Sarang Bunga Liar Lokal</g:title>
+      <g:description>Qidr Sarang Bunga Liar Lokal. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/qidr-sarang-bunga-liar-lokal/p195894643?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/qvHMgISuPS29Vkdq9ZaEJIx16ku6NtvVBEjxXCfo.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1000.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1162802741</guid>
+      <g:id>1162802741</g:id>
+      <g:title>Dua Kemasan Khulthah 1 Kg + Kemasan Sendok Khulthah Hadiah</g:title>
+      <g:description>Dua Kemasan Khulthah 1 Kg + Kemasan Sendok Khulthah Hadiah. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/dua-kemasan-khulthah-1-kg-kemasan-sendok-khulthah-hadiah/p1162802741?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/rlLhU0uJcq0glltU21PwSEf129sY0jQKEwfH2hol.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1200.00 SAR</g:price>
+      <g:sale_price>496.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005005</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1349303537</guid>
+      <g:id>1349303537</g:id>
+      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol</g:title>
+      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-6-botol/p1349303537?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2mr16twxNSP7duGeQVDIBdkext87Yb44QUac7r1c.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sPZMpQjgTByOJTPwVf4TXu7nzzNQjBNwK3g9RMaH.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GdiJqbI4GXcpuOHUmZJ9XRQH6wFzDgU5XcuXKXwt.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rtvMXMtDFVC4BHgfn4dXiybzarBdooybw8rCd0PI.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/j41bgDZhaO79v8Z3lsd0wIs6kbhftMD8U4vTsu4n.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>420.00 SAR</g:price>
+      <g:sale_price>315.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050002</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">622236865</guid>
+      <g:id>622236865</g:id>
+      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol</g:title>
+      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol. 4.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-9-botol/p622236865?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2nOryD0Pso8JzqHMML2kht5ZN9OSDNNyOZ2E8m3q.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/O8DCUOPNFW88gU7BlCYShd13Ya0Y3MuY2KaaRjWz.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CvuoLyT44OFhXDZTzuxoxCJMHY53WSKU67WhbJNi.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/7UYV28FkBsmT9K0Lmen7gu2p91O3QWRtD2ZGN9ud.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/QzAuvqDVo8VFJt1mirkrkP7FJIfV6uBKZgQNeRZI.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>630.00 SAR</g:price>
+      <g:sale_price>422.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050003</g:item_group_id>
+      <g:shipping_weight>4.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1774089564</guid>
+      <g:id>1774089564</g:id>
+      <g:title>2 Kemasan Madu Manuka Selandia Baru UMF 15+ | UMF 10+</g:title>
+      <g:description>2 Kemasan Madu Manuka Selandia Baru UMF 15+ | UMF 10+. 0.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kemasan-madu-manuka-selandia-baru-umf-15-umf-10/p1774089564?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/u2NURsOFjkcsCXy4bmCby5hWF3ZF0bsoBu7r1WAN.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>486.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041051007</g:item_group_id>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2062622663</guid>
+      <g:id>2062622663</g:id>
+      <g:title>3 Kemasan Madu Kastanye Spanyol 500 gram</g:title>
+      <g:description>3 Kemasan Madu Kastanye Spanyol 500 gram. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-kastanye-spanyol-500-gram/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fdTDNk3VeckiZuxVzorAGLjkF7nFiHRC9WnOLOrf.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>381.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>202004</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">138985906</guid>
+      <g:id>138985906</g:id>
+      <g:title>Madu Salam Lokal 500 gram</g:title>
+      <g:description>Madu Salam Lokal 500 gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-salam-lokal-500-gram/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VgkGEE4A2NzCg23ff22ZuHj2XOr7yNRWX0LvxzaA.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>250.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>002-10008001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">162134594</guid>
@@ -86,21 +846,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041046001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1819634026</guid>
-      <g:id>1819634026</g:id>
-      <g:title>Madu Talh Hail 500 g</g:title>
-      <g:description>Madu Talh Hail 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-talh-hail-500-g/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2kSpTIfJmnpTHuH1Qsnsx1c0sy4gqmvOMCNwwaiR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>287.01 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021010001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">987199113</guid>
@@ -248,22 +993,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>1005002001</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">605570884</guid>
-      <g:id>605570884</g:id>
-      <g:title>2 Kemasan Madu Sidr Gunung 500 gram + Setengah Kilo Talbina Nabawi (Hadiah)</g:title>
-      <g:description>2 Kemasan Madu Sidr Gunung 500 gram + Setengah Kilo Talbina Nabawi (Hadiah). 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kemasan-madu-sidr-gunung-500-gram-setengah-kilo-talbina-nabawi-hadiah/p605570884?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/FYfdBFGHa7y6g7UwzNF2OgVPrGUnEUZKvwMbu2Pz.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>530.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00410210303</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1281597213</guid>
@@ -501,23 +1230,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">425796384</guid>
-      <g:id>425796384</g:id>
-      <g:title>2 Kemasan Campuran Al Jabal Royal 500 gram + 1 Kemasan Madu Kacang Setengah Kilo</g:title>
-      <g:description>2 Kemasan Campuran Al Jabal Royal 500 gram + 1 Kemasan Madu Kacang Setengah Kilo. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kemasan-campuran-al-jabal-royal-500-gram-1-kemasan-madu-kacang-setengah-kilo/p425796384?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/oRiD5CrzcPYZdtpRznW14LrFI0Tdlv9kiQv7s62B.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>780.00 SAR</g:price>
-      <g:sale_price>349.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041005047</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1590017383</guid>
       <g:id>1590017383</g:id>
       <g:title>Madu Sarang Sidr Gunung 1 kilo</g:title>
@@ -549,22 +1261,6 @@
       <g:shipping_weight>1.25 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">646285546</guid>
-      <g:id>646285546</g:id>
-      <g:title>4 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram</g:title>
-      <g:description>4 Kemasan Madu Manuka Selandia Baru UMF+5, MGO 100+, 250 gram. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/4-kemasan-madu-manuka-selandia-baru-umf-5-mgo-100-250-gram/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>600.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041045001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1919160088</guid>
       <g:id>1919160088</g:id>
       <g:title>3 Kemasan Ramuan Al Jabal Royal ukuran setengah kilo</g:title>
@@ -580,21 +1276,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0140101066</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">195894643</guid>
-      <g:id>195894643</g:id>
-      <g:title>Qidr Sarang Bunga Liar Lokal</g:title>
-      <g:description>Qidr Sarang Bunga Liar Lokal. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/qidr-sarang-bunga-liar-lokal/p195894643?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/qvHMgISuPS29Vkdq9ZaEJIx16ku6NtvVBEjxXCfo.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1000.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">612621130</guid>
@@ -694,22 +1375,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1190839815</guid>
-      <g:id>1190839815</g:id>
-      <g:title>1 Kg Sidr Pegunungan + 1 Kg Bunga Liar + 1 Kg Talh Premium</g:title>
-      <g:description>1 Kg Sidr Pegunungan + 1 Kg Bunga Liar + 1 Kg Talh Premium. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/1-kg-sidr-pegunungan-1-kg-bunga-liar-1-kg-talh-premium/p1190839815?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0uBQIWRApBR0GUA87MKLlxyP3dxcxdAhTqirE90g.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1090.00 SAR</g:price>
-      <g:sale_price>695.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101033</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">464019410</guid>
       <g:id>464019410</g:id>
       <g:title>Madu Manuka Asli dari Selandia Baru UMF 20+ MGO 850+ – 3 Kemasan × 250 gram</g:title>
@@ -744,21 +1409,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">660293034</guid>
-      <g:id>660293034</g:id>
-      <g:title>Madu Sidr Hadhrami Do'an 250 gram</g:title>
-      <g:description>Madu Sidr Hadhrami Do'an 250 gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-hadhrami-do-an-250-gram/p660293034?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/oAe7RShyCRl8YvIAnT4pXFFR7J7pyguSSbGd3JrC.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>125.01 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0011222001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">640611244</guid>
       <g:id>640611244</g:id>
       <g:title>Madu Marjoram 2 Kilo</g:title>
@@ -772,108 +1422,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041018004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">402261162</guid>
-      <g:id>402261162</g:id>
-      <g:title>Madu Moringa 500 Gram</g:title>
-      <g:description>Madu Moringa 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-moringa-500-gram/p402261162?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>120.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041034002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1349303537</guid>
-      <g:id>1349303537</g:id>
-      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol</g:title>
-      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-6-botol/p1349303537?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2mr16twxNSP7duGeQVDIBdkext87Yb44QUac7r1c.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sPZMpQjgTByOJTPwVf4TXu7nzzNQjBNwK3g9RMaH.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GdiJqbI4GXcpuOHUmZJ9XRQH6wFzDgU5XcuXKXwt.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rtvMXMtDFVC4BHgfn4dXiybzarBdooybw8rCd0PI.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/j41bgDZhaO79v8Z3lsd0wIs6kbhftMD8U4vTsu4n.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>420.00 SAR</g:price>
-      <g:sale_price>315.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050002</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2024213782</guid>
-      <g:id>2024213782</g:id>
-      <g:title>Madu Akasia 2 Kilo</g:title>
-      <g:description>Madu Akasia 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-akasia-2-kilo/p2024213782?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VGaqoM6aHOf8BvEsltxmms9iFwzJ1DeVzcV2aZII.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041035004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">622236865</guid>
-      <g:id>622236865</g:id>
-      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol</g:title>
-      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 9 Botol. 4.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-9-botol/p622236865?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2nOryD0Pso8JzqHMML2kht5ZN9OSDNNyOZ2E8m3q.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/O8DCUOPNFW88gU7BlCYShd13Ya0Y3MuY2KaaRjWz.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CvuoLyT44OFhXDZTzuxoxCJMHY53WSKU67WhbJNi.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/7UYV28FkBsmT9K0Lmen7gu2p91O3QWRtD2ZGN9ud.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/QzAuvqDVo8VFJt1mirkrkP7FJIfV6uBKZgQNeRZI.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>630.00 SAR</g:price>
-      <g:sale_price>422.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050003</g:item_group_id>
-      <g:shipping_weight>4.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1016153732</guid>
-      <g:id>1016153732</g:id>
-      <g:title>2 Kg Madu Sidr Royal Asimi</g:title>
-      <g:description>2 Kg Madu Sidr Royal Asimi. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kg-madu-sidr-royal-asimi/p1016153732?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/WCZWVK9LDrREyBQjoPHyG4u4aEMmov5JhRB9jWQB.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1377.00 SAR</g:price>
-      <g:sale_price>996.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2006758939</guid>
-      <g:id>2006758939</g:id>
-      <g:title>Propolis (Lem Lebah atau Bee Glue) 15 gram</g:title>
-      <g:description>Propolis (Lem Lebah atau Bee Glue) 15 gram. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/propolis-lem-lebah-atau-bee-glue-15-gram/p2006758939?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/scgtk0VfujxdpqIcPJ1tR2zqWnRU77VApJxBSI34.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CHgtebITBwgvNKezSF2mTxFisxJMz9MM17NVosUp.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>34.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061041001</g:item_group_id>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">63390305</guid>
@@ -952,22 +1500,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0031016001</g:item_group_id>
       <g:shipping_weight>0.7 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1934538070</guid>
-      <g:id>1934538070</g:id>
-      <g:title>Madu Bunga Liar Selatan atau Hadramaut 2 kg</g:title>
-      <g:description>Madu Bunga Liar Selatan atau Hadramaut 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-bunga-liar-selatan-atau-hadramaut-2-kg/p1934538070?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fwGWGqEP9IjlQXUlvMaWPRT8aE2JJ8jRed3rkLBU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>459.00 SAR</g:price>
-      <g:sale_price>436.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021002004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">275719624</guid>
@@ -1161,21 +1693,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1829509087</guid>
-      <g:id>1829509087</g:id>
-      <g:title>3 Kemasan Madu Sidr Alami</g:title>
-      <g:description>3 Kemasan Madu Sidr Alami. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-sidr-alami/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>149.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">200318229</guid>
       <g:id>200318229</g:id>
       <g:title>Sendok Madu Sidr Alami - 50 Buah</g:title>
@@ -1206,21 +1723,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041029005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1735868163</guid>
-      <g:id>1735868163</g:id>
-      <g:title>Madu Anise 2 kilo</g:title>
-      <g:description>Madu Anise 2 kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-anise-2-kilo/p1735868163?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/trawHAL7jgRgoz9ZGD0xGd6u8RErpgeG8LcmjZ0f.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1374413185</guid>
@@ -1481,54 +1983,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">2140503485</guid>
-      <g:id>2140503485</g:id>
-      <g:title>Madu Sarang Sidr Royal 5 Kg</g:title>
-      <g:description>Madu Sarang Sidr Royal 5 Kg. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-5-kg/p2140503485?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LOBFTDmAF0lKJPqwIEzcO7Qh2WtnxEL4zxM3Sugr.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/b2pdN4oTjKvhFsOneNqLhwfBiChH7RlqmOuBmTF4.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>3441.00 SAR</g:price>
-      <g:sale_price>2731.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024011</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1191377337</guid>
-      <g:id>1191377337</g:id>
-      <g:title>Madu Sidr Kerajaan Asimi Yaman 10 kg Galon, Harga Grosir</g:title>
-      <g:description>Madu Sidr Kerajaan Asimi Yaman 10 kg Galon, Harga Grosir. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-kerajaan-asimi-yaman-10-kg-galon-harga-grosir/p1191377337?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>6883.00 SAR</g:price>
-      <g:sale_price>4818.01 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024007</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">706847623</guid>
-      <g:id>706847623</g:id>
-      <g:title>Madu Sidr Kerajaan Asimi Yaman 250 g</g:title>
-      <g:description>Madu Sidr Kerajaan Asimi Yaman 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-kerajaan-asimi-yaman-250-g/p706847623?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">2030973022</guid>
       <g:id>2030973022</g:id>
       <g:title>Paket Madu Syauka Samar - Madu Hutan Hitam - Madu Habbatussauda</g:title>
@@ -1574,22 +2028,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061009003</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2062622663</guid>
-      <g:id>2062622663</g:id>
-      <g:title>3 Kemasan Madu Kastanye Spanyol 500 gram</g:title>
-      <g:description>3 Kemasan Madu Kastanye Spanyol 500 gram. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-kastanye-spanyol-500-gram/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fdTDNk3VeckiZuxVzorAGLjkF7nFiHRC9WnOLOrf.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>381.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>202004</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">650316978</guid>
@@ -1794,22 +2232,6 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1965415096</guid>
-      <g:id>1965415096</g:id>
-      <g:title>Madu Sarang Sidr Royal 500 g</g:title>
-      <g:description>Madu Sarang Sidr Royal 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-500-g/p1965415096?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>344.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024008</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">284318205</guid>
       <g:id>284318205</g:id>
       <g:title>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+10, MGO 300+, 250 gm</g:title>
@@ -1828,25 +2250,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041047001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1060367261</guid>
-      <g:id>1060367261</g:id>
-      <g:title>Kurma Ajwa Aliyah Madinah Premium 3 Kilo</g:title>
-      <g:description>Kurma Ajwa Aliyah Madinah Premium 3 Kilo. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-3-kilo/p1060367261?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>255.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020003</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">406422116</guid>
@@ -1892,22 +2295,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041018003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1030292422</guid>
-      <g:id>1030292422</g:id>
-      <g:title>Setengah Kilo Madu Sidr Kashmir + Setengah Kilo Madu Habbatussauda + 2 Kemasan Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda</g:title>
-      <g:description>Setengah Kilo Madu Sidr Kashmir + Setengah Kilo Madu Habbatussauda + 2 Kemasan Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda. 2.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/setengah-kilo-madu-sidr-kashmir-setengah-kilo-madu-habbatussauda-2-kemasan-madu-/p1030292422?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>226.00 SAR</g:price>
-      <g:sale_price>174.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101019</g:item_group_id>
-      <g:shipping_weight>2.44 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1152618316</guid>
@@ -2069,40 +2456,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1531426089</guid>
-      <g:id>1531426089</g:id>
-      <g:title>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 gram</g:title>
-      <g:description>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-manuka-selandia-baru-honey-bros-premium-manuka-honey-umf-5-mgo-100-250-gram/p1531426089?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>150.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1045</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1862684535</guid>
-      <g:id>1862684535</g:id>
-      <g:title>Madu Putih Mardisia 2 Kemasan (500 gram)</g:title>
-      <g:description>Madu Putih Mardisia 2 Kemasan (500 gram). 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-putih-mardisia-2-kemasan-500-gram/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>346.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1013002</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1267460776</guid>
       <g:id>1267460776</g:id>
       <g:title>Madu Jintan Hitam 1 Kg</g:title>
@@ -2209,38 +2562,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041010003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">458800063</guid>
-      <g:id>458800063</g:id>
-      <g:title>Madu Sarang Sidr Royal 1 Kg</g:title>
-      <g:description>Madu Sarang Sidr Royal 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-1-kg/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/84o0GRMvuLx0jGrda7MfcqWDeq8OqW9E1ZHOvsrP.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>688.00 SAR</g:price>
-      <g:sale_price>550.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1250122150</guid>
-      <g:id>1250122150</g:id>
-      <g:title>5 Kg Madu Sidr Kashmiri + Kemasan Serbuk Sari (Panen Kualitas Langka, Jumlah Sangat Terbatas)</g:title>
-      <g:description>5 Kg Madu Sidr Kashmiri + Kemasan Serbuk Sari (Panen Kualitas Langka, Jumlah Sangat Terbatas). 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/5-kg-madu-sidr-kashmiri-kemasan-serbuk-sari-panen-kualitas-langka-jumlah-sangat-/p1250122150?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/4OX87IBPwZi8GRlESvjpEsaNHXOF7EXOMAD80yap.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>425.01 SAR</g:price>
-      <g:sale_price>275.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101030</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">577031151</guid>
@@ -2434,22 +2755,6 @@
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1688919538</guid>
-      <g:id>1688919538</g:id>
-      <g:title>5 Kilo Madu Habbatussauda + 2 Kemasan Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda</g:title>
-      <g:description>5 Kilo Madu Habbatussauda + 2 Kemasan Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Biji Habbatussauda. 6.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/5-kilo-madu-habbatussauda-2-kemasan-minuman-madu-jahe-lemon-dan-kunyit-470-g-bij/p1688919538?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2MUZPm4Ur4PSSwAsaaFig12u524ZLzqRrYZB5Zmq.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>730.00 SAR</g:price>
-      <g:sale_price>389.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101018</g:item_group_id>
-      <g:shipping_weight>6.44 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">486057126</guid>
       <g:id>486057126</g:id>
       <g:title>Madu Semanggi 1 Kg</g:title>
@@ -2482,21 +2787,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>20202020</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1086532456</guid>
-      <g:id>1086532456</g:id>
-      <g:title>Madu Talh Premium 250 g</g:title>
-      <g:description>Madu Talh Premium 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-talh-premium-250-g/p1086532456?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/5a4uygUDnooo7GIHHeAA3eMIr76xG4R9q0HyNl6W.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>115.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">633389672</guid>
@@ -2730,23 +3020,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1999644171</guid>
-      <g:id>1999644171</g:id>
-      <g:title>Kurma Ajwa Aliyah Madinah Premium 1 Kilo</g:title>
-      <g:description>Kurma Ajwa Aliyah Madinah Premium 1 Kilo. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-1-kilo/p1999644171?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/xU0TvXgkeAQUDWS2AlL7faMn62GStzSnqEDD1y3s.jpeg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ApZiDJFARpaWRCoPfqBdUjMojpURmEy6M57bCeXy.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/Yx4exnPeFapP1nX9w9xonLPg94HsvWNh2lKakgsX.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>85.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1516032688</guid>
       <g:id>1516032688</g:id>
       <g:title>Madu Sidr Kashmir 1 Kg</g:title>
@@ -2947,21 +3220,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1762934428</guid>
-      <g:id>1762934428</g:id>
-      <g:title>Madu Sidr Peshawari Pakistan 500 Gram</g:title>
-      <g:description>Madu Sidr Peshawari Pakistan 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-peshawari-pakistan-500-gram/p1762934428?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1854842724</guid>
       <g:id>1854842724</g:id>
       <g:title>Royal Jelly Mesir 10 g</g:title>
@@ -3075,22 +3333,6 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1571578210</guid>
-      <g:id>1571578210</g:id>
-      <g:title>Madu Talh Premium 7 Kg Galon Harga Grosir</g:title>
-      <g:description>Madu Talh Premium 7 Kg Galon Harga Grosir. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-talh-premium-7-kg-galon-harga-grosir/p1571578210?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7Q2iWSTsxNbCX4AhQFrVXIhv6HzRY6rVwCpsrRma.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>2814.00 SAR</g:price>
-      <g:sale_price>2409.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029006</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1883389928</guid>
       <g:id>1883389928</g:id>
       <g:title>Madu Marjoram Galon 10 Kilo Harga Grosir</g:title>
@@ -3153,22 +3395,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0081010001</g:item_group_id>
       <g:shipping_weight>0.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">326726179</guid>
-      <g:id>326726179</g:id>
-      <g:title>Madu Abu Farwah (Kastanye) 250 gram</g:title>
-      <g:description>Madu Abu Farwah (Kastanye) 250 gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-abu-farwah-kastanye-250-gram/p326726179?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/f8WKQQnrwiSohIi6qOz5yGEZSAUqSQkqSWurQS0G.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/4ukEi7rvoFmBHQxtaCmv27uM64U0AhbtTrC5zFIE.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>53.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041027001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">560043605</guid>
@@ -3377,21 +3603,6 @@
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">2144594011</guid>
-      <g:id>2144594011</g:id>
-      <g:title>Madu Adas Manis 250 gram</g:title>
-      <g:description>Madu Adas Manis 250 gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-adas-manis-250-gram/p2144594011?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/G0u3Zy19mPdLLbgsVJqTvrkHHALJKdHuToalZT45.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">804454963</guid>
       <g:id>804454963</g:id>
       <g:title>Madu Sarang Alami 400 Gram</g:title>
@@ -3407,21 +3618,6 @@
       <g:shipping_weight>0.9 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">655440664</guid>
-      <g:id>655440664</g:id>
-      <g:title>Minyak Wijen 580 gram</g:title>
-      <g:description>Minyak Wijen 580 gram. 1.08 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minyak-wijen-580-gram/p655440664?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Glb3LVDT0qZ2oHuWk73JDUNAa6xgYtqn7rOYi84v.jpeg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091008</g:item_group_id>
-      <g:shipping_weight>1.08 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">272226114</guid>
       <g:id>272226114</g:id>
       <g:title>Madu Marjoram 250 gram</g:title>
@@ -3434,21 +3630,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041018001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2000496810</guid>
-      <g:id>2000496810</g:id>
-      <g:title>Madu Jintan Hitam 250 g</g:title>
-      <g:description>Madu Jintan Hitam 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-jintan-hitam-250-g/p2000496810?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/g2susDQMUPWeUbqsi80iZBN6GyTG7xoMDtOAbrK2.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>49.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041004001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
@@ -3480,21 +3661,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041035001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">876212657</guid>
-      <g:id>876212657</g:id>
-      <g:title>Madu Sidr Kashmir 500 g</g:title>
-      <g:description>Madu Sidr Kashmir 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-kashmir-500-g/p876212657?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/gXRopskEAGcQrvWFVtZSnwIpLPpR6UXOXcux771T.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>43.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">581887586</guid>
@@ -3666,21 +3832,6 @@
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1819446678</guid>
-      <g:id>1819446678</g:id>
-      <g:title>Gum Arab Giling 500 gram</g:title>
-      <g:description>Gum Arab Giling 500 gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/gum-arab-giling-500-gram/p1819446678?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LK3NIZTE1v6h1TY2rYapgJ5jMHjA8uJQYJRGOe2C.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>29.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00610011002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1007628890</guid>
       <g:id>1007628890</g:id>
       <g:title>Gum Arabic Bubuk 250 Gram</g:title>
@@ -3709,21 +3860,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061007</g:item_group_id>
       <g:shipping_weight>0.53 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">988896669</guid>
-      <g:id>988896669</g:id>
-      <g:title>Madu Sidr Peshawari Pakistan 250 Gram</g:title>
-      <g:description>Madu Sidr Peshawari Pakistan 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-peshawari-pakistan-250-gram/p988896669?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/QaOQNqcSvrNLc6Hhs3GQtkBXFvvktqtuTFclZPdf.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>29.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1123362063</guid>
@@ -3832,54 +3968,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">473047885</guid>
-      <g:id>473047885</g:id>
-      <g:title>Qusth Hindi Bubuk (150 gram)</g:title>
-      <g:description>Qusth Hindi Bubuk (150 gram). 0.65 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/qusth-hindi-bubuk-150-gram/p473047885?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/afxqiBpABId9tihLb7OFc1YU3bVIA87DWdMlOXvj.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/3kHLtUbfIZw5qpDeldxieBoj9bxGbkw6gOSgrFH3.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091005</g:item_group_id>
-      <g:shipping_weight>0.65 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">830068410</guid>
-      <g:id>830068410</g:id>
-      <g:title>2 Kilo Madu Hutan Hitam + 1 Kilo Hadiah</g:title>
-      <g:description>2 Kilo Madu Hutan Hitam + 1 Kilo Hadiah. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kilo-madu-hutan-hitam-1-kilo-hadiah/p830068410?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/A8fEyIignHWpYP5D6mIwFV4CUSM4nNuU418UEvnx.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>435.00 SAR</g:price>
-      <g:sale_price>276.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>10100033</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1774089564</guid>
-      <g:id>1774089564</g:id>
-      <g:title>2 Kemasan Madu Manuka Selandia Baru UMF 15+ | UMF 10+</g:title>
-      <g:description>2 Kemasan Madu Manuka Selandia Baru UMF 15+ | UMF 10+. 0.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kemasan-madu-manuka-selandia-baru-umf-15-umf-10/p1774089564?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/u2NURsOFjkcsCXy4bmCby5hWF3ZF0bsoBu7r1WAN.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>486.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041051007</g:item_group_id>
-      <g:shipping_weight>0.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1113268922</guid>
       <g:id>1113268922</g:id>
       <g:title>Madu Kacang (Almond - Mete - Kenari - Pecan - Hazelnut - Pistachio) (1 Kilogram)</g:title>
@@ -3895,23 +3983,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041053002</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1766152166</guid>
-      <g:id>1766152166</g:id>
-      <g:title>Madu Campuran Al Jabal dengan Sidr Alami 500 gram</g:title>
-      <g:description>Madu Campuran Al Jabal dengan Sidr Alami 500 gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-campuran-al-jabal-dengan-sidr-alami-500-gram/p1766152166?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/OhhOYVTT0P0HJemzKeIzdj1KaoKpIoDIBBNBTXzo.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1092237227</guid>
@@ -3994,60 +4065,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">112154521</guid>
-      <g:id>112154521</g:id>
-      <g:title>Kurma Ajwa Aliyah Madinah Premium (5) Kilo</g:title>
-      <g:description>Kurma Ajwa Aliyah Madinah Premium (5) Kilo. 5.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-5-kilo/p112154521?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>455.00 SAR</g:price>
-      <g:sale_price>296.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020004</g:item_group_id>
-      <g:shipping_weight>5.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1590568579</guid>
-      <g:id>1590568579</g:id>
-      <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 3 Botol</g:title>
-      <g:description>Minuman Madu Jahe, Lemon, dan Kunyit, 3 Botol. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-3-botol/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/vSetQXxwOstzPlo4ZWxQKK4XNMAzveez8Pe4D0mR.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/pH1EMCxmwr1VeUbm5IIOiQmQ6gIXVzXOobMN1ePL.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/5z47kzkPgJ16ggiwnWYlk9eYZOpdGwZEnyvwe15l.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/9EvKP5BBB97jPaARPwDdKQotZPZEZNNCtWhfDUkd.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GXg3JwHQYAgC1jt4yLwICuhqSfzzOwVT3sQw5K2q.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>210.00 SAR</g:price>
-      <g:sale_price>179.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1613959166</guid>
-      <g:id>1613959166</g:id>
-      <g:title>Minuman Madu Alami dengan Jahe, Lemon, dan Kunyit 470 g</g:title>
-      <g:description>Minuman Madu Alami dengan Jahe, Lemon, dan Kunyit 470 g. 0.97 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/minuman-madu-alami-dengan-jahe-lemon-dan-kunyit-470-g/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ooibU1gypC0TmjTtewvbIhrVQhd7wr5HkoTUC0aP.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>70.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041050</g:item_group_id>
-      <g:shipping_weight>0.97 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">957082464</guid>
       <g:id>957082464</g:id>
       <g:title>Penawaran Madu Sidr Royal Usaimi - Madu Sidr Royal dengan Sarang</g:title>
@@ -4079,23 +4096,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0081002004</g:item_group_id>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1162802741</guid>
-      <g:id>1162802741</g:id>
-      <g:title>Dua Kemasan Khulthah 1 Kg + Kemasan Sendok Khulthah Hadiah</g:title>
-      <g:description>Dua Kemasan Khulthah 1 Kg + Kemasan Sendok Khulthah Hadiah. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/dua-kemasan-khulthah-1-kg-kemasan-sendok-khulthah-hadiah/p1162802741?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/rlLhU0uJcq0glltU21PwSEf129sY0jQKEwfH2hol.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1200.00 SAR</g:price>
-      <g:sale_price>496.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005005</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1938149777</guid>

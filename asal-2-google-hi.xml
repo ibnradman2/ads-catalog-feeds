@@ -4,25 +4,666 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:09:20 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:00:30 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <guid isPermaLink="false">138985906</guid>
-      <g:id>138985906</g:id>
-      <g:title>देसी सलम शहद 500 ग्राम</g:title>
-      <g:description>देसी सलम शहद 500 ग्राम. अन्य शहद. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p138985906?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VgkGEE4A2NzCg23ff22ZuHj2XOr7yNRWX0LvxzaA.jpg</g:image_link>
+      <guid isPermaLink="false">876212657</guid>
+      <g:id>876212657</g:id>
+      <g:title>कश्मीरी सिद्र शहद 500 ग्राम</g:title>
+      <g:description>कश्मीरी सिद्र शहद 500 ग्राम. सिदर शहद. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p876212657?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/gXRopskEAGcQrvWFVtZSnwIpLPpR6UXOXcux771T.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>250.00 SAR</g:price>
+      <g:price>43.00 SAR</g:price>
       <g:brand>असल अल-जबल</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>002-10008001</g:item_group_id>
+      <g:item_group_id>0041006002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1571578210</guid>
+      <g:id>1571578210</g:id>
+      <g:title>प्रीमियम तलह शहद 7 किलो गैलन थोक भाव पर</g:title>
+      <g:description>प्रीमियम तलह शहद 7 किलो गैलन थोक भाव पर. तलह शहद. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/7/p1571578210?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7Q2iWSTsxNbCX4AhQFrVXIhv6HzRY6rVwCpsrRma.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>2814.00 SAR</g:price>
+      <g:sale_price>2409.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029006</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">655440664</guid>
+      <g:id>655440664</g:id>
+      <g:title>तिल का तेल 580 ग्राम</g:title>
+      <g:description>तिल का तेल 580 ग्राम. तेल. 1.08 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/580/p655440664?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Glb3LVDT0qZ2oHuWk73JDUNAa6xgYtqn7rOYi84v.jpeg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091008</g:item_group_id>
+      <g:shipping_weight>1.08 kg</g:shipping_weight>
+    <g:google_product_category>2126</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>तेल</g:custom_label_3><g:unit_pricing_measure>580g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1086532456</guid>
+      <g:id>1086532456</g:id>
+      <g:title>प्रीमियम तलह शहद 250 ग्राम</g:title>
+      <g:description>प्रीमियम तलह शहद 250 ग्राम. तलह शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p1086532456?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/5a4uygUDnooo7GIHHeAA3eMIr76xG4R9q0HyNl6W.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>115.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1819634026</guid>
+      <g:id>1819634026</g:id>
+      <g:title>हाइल का तलह शहद 500 ग्राम</g:title>
+      <g:description>हाइल का तलह शहद 500 ग्राम. तलह शहद. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p1819634026?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2kSpTIfJmnpTHuH1Qsnsx1c0sy4gqmvOMCNwwaiR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>287.01 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021010001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1934538070</guid>
+      <g:id>1934538070</g:id>
+      <g:title>जंगली फूलों का शहद, दक्षिणी या हद्रमी 2 किलो</g:title>
+      <g:description>जंगली फूलों का शहद, दक्षिणी या हद्रमी 2 किलो. फूलों का शहद. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2/p1934538070?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fwGWGqEP9IjlQXUlvMaWPRT8aE2JJ8jRed3rkLBU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>459.00 SAR</g:price>
+      <g:sale_price>436.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0021002004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>फूलों का शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2000496810</guid>
+      <g:id>2000496810</g:id>
+      <g:title>कलौंजी शहद 250 ग्राम</g:title>
+      <g:description>कलौंजी शहद 250 ग्राम. अन्य शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p2000496810?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/g2susDQMUPWeUbqsi80iZBN6GyTG7xoMDtOAbrK2.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>49.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041004001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2140503485</guid>
+      <g:id>2140503485</g:id>
+      <g:title>रॉयल सिद्र मोम-छत्ता शहद 5 किलो</g:title>
+      <g:description>रॉयल सिद्र मोम-छत्ता शहद 5 किलो. सिदर शहद. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/5/p2140503485?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LOBFTDmAF0lKJPqwIEzcO7Qh2WtnxEL4zxM3Sugr.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/b2pdN4oTjKvhFsOneNqLhwfBiChH7RlqmOuBmTF4.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>3441.00 SAR</g:price>
+      <g:sale_price>2731.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024011</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">458800063</guid>
+      <g:id>458800063</g:id>
+      <g:title>रॉयल सिद्र मोम-छत्ता शहद 1 किलो</g:title>
+      <g:description>रॉयल सिद्र मोम-छत्ता शहद 1 किलो. सिदर शहद. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p458800063?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/84o0GRMvuLx0jGrda7MfcqWDeq8OqW9E1ZHOvsrP.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>688.00 SAR</g:price>
+      <g:sale_price>550.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1965415096</guid>
+      <g:id>1965415096</g:id>
+      <g:title>रॉयल सिद्र मोम-छत्ता शहद 500 ग्राम</g:title>
+      <g:description>रॉयल सिद्र मोम-छत्ता शहद 500 ग्राम. सिदर शहद. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p1965415096?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>344.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024008</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1191377337</guid>
+      <g:id>1191377337</g:id>
+      <g:title>रॉयल उसैमी सिद्र शहद 10 किलो गैलन, थोक दाम पर</g:title>
+      <g:description>रॉयल उसैमी सिद्र शहद 10 किलो गैलन, थोक दाम पर. सिदर शहद. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/10/p1191377337?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>6883.00 SAR</g:price>
+      <g:sale_price>4818.01 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024007</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1016153732</guid>
+      <g:id>1016153732</g:id>
+      <g:title>2 किलो रॉयल उसैमी सिद्र शहद</g:title>
+      <g:description>2 किलो रॉयल उसैमी सिद्र शहद. सिदर शहद. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2/p1016153732?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/WCZWVK9LDrREyBQjoPHyG4u4aEMmov5JhRB9jWQB.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1377.00 SAR</g:price>
+      <g:sale_price>996.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">706847623</guid>
+      <g:id>706847623</g:id>
+      <g:title>रॉयल उसैमी सिद्र शहद 250 ग्राम</g:title>
+      <g:description>रॉयल उसैमी सिद्र शहद 250 ग्राम. सिदर शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p706847623?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>172.99 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1762934428</guid>
+      <g:id>1762934428</g:id>
+      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 500 ग्राम</g:title>
+      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 500 ग्राम. सिदर शहद. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p1762934428?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">988896669</guid>
+      <g:id>988896669</g:id>
+      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 250 ग्राम</g:title>
+      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 250 ग्राम. सिदर शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p988896669?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/QaOQNqcSvrNLc6Hhs3GQtkBXFvvktqtuTFclZPdf.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>29.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1999644171</guid>
+      <g:id>1999644171</g:id>
+      <g:title>आलिया मदीना की प्रीमियम अजवा खजूर (1) किलो</g:title>
+      <g:description>आलिया मदीना की प्रीमियम अजवा खजूर (1) किलो. खजूर. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p1999644171?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/xU0TvXgkeAQUDWS2AlL7faMn62GStzSnqEDD1y3s.jpeg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ApZiDJFARpaWRCoPfqBdUjMojpURmEy6M57bCeXy.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/Yx4exnPeFapP1nX9w9xonLPg94HsvWNh2lKakgsX.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>खजूर</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1060367261</guid>
+      <g:id>1060367261</g:id>
+      <g:title>आलिया मदीना का प्रीमियम अजवा खजूर (3) किलो</g:title>
+      <g:description>आलिया मदीना का प्रीमियम अजवा खजूर (3) किलो. खजूर. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3/p1060367261?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>255.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020003</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>खजूर</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">112154521</guid>
+      <g:id>112154521</g:id>
+      <g:title>आलिया मदीना का प्रीमियम अजवा खजूर (5) किलो</g:title>
+      <g:description>आलिया मदीना का प्रीमियम अजवा खजूर (5) किलो. खजूर. 5.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/5/p112154521?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>455.00 SAR</g:price>
+      <g:sale_price>296.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020004</g:item_group_id>
+      <g:shipping_weight>5.0 kg</g:shipping_weight>
+    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>खजूर</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">326726179</guid>
+      <g:id>326726179</g:id>
+      <g:title>अबू फ़रवा (चेस्टनट) शहद 250 ग्राम</g:title>
+      <g:description>अबू फ़रवा (चेस्टनट) शहद 250 ग्राम. अन्य शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p326726179?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/f8WKQQnrwiSohIi6qOz5yGEZSAUqSQkqSWurQS0G.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/4ukEi7rvoFmBHQxtaCmv27uM64U0AhbtTrC5zFIE.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>53.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041027001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2024213782</guid>
+      <g:id>2024213782</g:id>
+      <g:title>अकेशिया शहद 2 किलो</g:title>
+      <g:description>अकेशिया शहद 2 किलो. अन्य शहद. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2/p2024213782?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VGaqoM6aHOf8BvEsltxmms9iFwzJ1DeVzcV2aZII.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041035004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">402261162</guid>
+      <g:id>402261162</g:id>
+      <g:title>मोरिंगा शहद 500 ग्राम</g:title>
+      <g:description>मोरिंगा शहद 500 ग्राम. अन्य शहद. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p402261162?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>120.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041034002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1613959166</guid>
+      <g:id>1613959166</g:id>
+      <g:title>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम</g:title>
+      <g:description>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम. शहद पेय. 0.97 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/470/p1613959166?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/ooibU1gypC0TmjTtewvbIhrVQhd7wr5HkoTUC0aP.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>70.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041050</g:item_group_id>
+      <g:shipping_weight>0.97 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3><g:unit_pricing_measure>470g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2006758939</guid>
+      <g:id>2006758939</g:id>
+      <g:title>प्रोपोलिस (Propolis या मधुमक्खी का गोंद Bee Glue) 15 ग्राम</g:title>
+      <g:description>प्रोपोलिस (Propolis या मधुमक्खी का गोंद Bee Glue) 15 ग्राम. मधुमक्खी उत्पाद. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/propolis-bee-glue-15/p2006758939?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/scgtk0VfujxdpqIcPJ1tR2zqWnRU77VApJxBSI34.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CHgtebITBwgvNKezSF2mTxFisxJMz9MM17NVosUp.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>34.99 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061041001</g:item_group_id>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    <g:google_product_category>422</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मधुमक्खी उत्पाद</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2144594011</guid>
+      <g:id>2144594011</g:id>
+      <g:title>ऐनीस शहद 250 ग्राम</g:title>
+      <g:description>ऐनीस शहद 250 ग्राम. अन्य शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p2144594011?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/G0u3Zy19mPdLLbgsVJqTvrkHHALJKdHuToalZT45.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1735868163</guid>
+      <g:id>1735868163</g:id>
+      <g:title>ऐनीस शहद 2 किलो</g:title>
+      <g:description>ऐनीस शहद 2 किलो. अन्य शहद. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2/p1735868163?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/trawHAL7jgRgoz9ZGD0xGd6u8RErpgeG8LcmjZ0f.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन डी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1688919538</guid>
+      <g:id>1688919538</g:id>
+      <g:title>5 किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद ड्रिंक के 2 पैक (470 ग्राम) + कलौंजी के दाने</g:title>
+      <g:description>5 किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद ड्रिंक के 2 पैक (470 ग्राम) + कलौंजी के दाने. शहद पेय. 6.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/5-2-470/p1688919538?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2MUZPm4Ur4PSSwAsaaFig12u524ZLzqRrYZB5Zmq.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>730.00 SAR</g:price>
+      <g:sale_price>389.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101018</g:item_group_id>
+      <g:shipping_weight>6.44 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1030292422</guid>
+      <g:id>1030292422</g:id>
+      <g:title>आधा किलो कश्मीरी सिद्र शहद + आधा किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद के 2 पैक (470 ग्राम) + कलौंजी के दाने</g:title>
+      <g:description>आधा किलो कश्मीरी सिद्र शहद + आधा किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद के 2 पैक (470 ग्राम) + कलौंजी के दाने. सिदर शहद. 2.44 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-470/p1030292422?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>226.00 SAR</g:price>
+      <g:sale_price>174.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101019</g:item_group_id>
+      <g:shipping_weight>2.44 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1250122150</guid>
+      <g:id>1250122150</g:id>
+      <g:title>5 किलो कश्मीरी सिद्र शहद + मधुमक्खी पराग पैक (दुर्लभ गुणवत्ता की फ़सल, बहुत कम मात्रा)</g:title>
+      <g:description>5 किलो कश्मीरी सिद्र शहद + मधुमक्खी पराग पैक (दुर्लभ गुणवत्ता की फ़सल, बहुत कम मात्रा). सिदर शहद. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/5/p1250122150?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/4OX87IBPwZi8GRlESvjpEsaNHXOF7EXOMAD80yap.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>425.01 SAR</g:price>
+      <g:sale_price>275.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101030</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1190839815</guid>
+      <g:id>1190839815</g:id>
+      <g:title>1 किलो पहाड़ी सिद्र शहद + 1 किलो जंगली फूलों का शहद + 1 किलो उम्दा तल्ह शहद</g:title>
+      <g:description>1 किलो पहाड़ी सिद्र शहद + 1 किलो जंगली फूलों का शहद + 1 किलो उम्दा तल्ह शहद. सिदर शहद. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1-1-1/p1190839815?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0uBQIWRApBR0GUA87MKLlxyP3dxcxdAhTqirE90g.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1090.00 SAR</g:price>
+      <g:sale_price>695.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101033</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">660293034</guid>
+      <g:id>660293034</g:id>
+      <g:title>हद्रामी दोअनी सिद्र शहद 250 ग्राम</g:title>
+      <g:description>हद्रामी दोअनी सिद्र शहद 250 ग्राम. सिदर शहद. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/250/p660293034?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/oAe7RShyCRl8YvIAnT4pXFFR7J7pyguSSbGd3JrC.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>125.01 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0011222001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1829509087</guid>
+      <g:id>1829509087</g:id>
+      <g:title>प्राकृतिक सिद्र शहद के 3 जार</g:title>
+      <g:description>प्राकृतिक सिद्र शहद के 3 जार. सिदर शहद. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3/p1829509087?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>149.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1766152166</guid>
+      <g:id>1766152166</g:id>
+      <g:title>अल-जबल मिश्रण शहद, प्राकृतिक सिद्र के साथ 500 ग्राम</g:title>
+      <g:description>अल-जबल मिश्रण शहद, प्राकृतिक सिद्र के साथ 500 ग्राम. शहद मिश्रण. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p1766152166?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/OhhOYVTT0P0HJemzKeIzdj1KaoKpIoDIBBNBTXzo.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>350.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1590568579</guid>
+      <g:id>1590568579</g:id>
+      <g:title>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार</g:title>
+      <g:description>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार. शहद पेय. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3/p1590568579?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/vSetQXxwOstzPlo4ZWxQKK4XNMAzveez8Pe4D0mR.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/pH1EMCxmwr1VeUbm5IIOiQmQ6gIXVzXOobMN1ePL.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/5z47kzkPgJ16ggiwnWYlk9eYZOpdGwZEnyvwe15l.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/9EvKP5BBB97jPaARPwDdKQotZPZEZNNCtWhfDUkd.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GXg3JwHQYAgC1jt4yLwICuhqSfzzOwVT3sQw5K2q.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>210.00 SAR</g:price>
+      <g:sale_price>179.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1819446678</guid>
+      <g:id>1819446678</g:id>
+      <g:title>पिसा हुआ गम अरेबिक (अरबी गोंद) 500 ग्राम</g:title>
+      <g:description>पिसा हुआ गम अरेबिक (अरबी गोंद) 500 ग्राम. मसाले और जड़ी-बूटियाँ. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p1819446678?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/LK3NIZTE1v6h1TY2rYapgJ5jMHjA8uJQYJRGOe2C.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>29.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00610011002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मसाले और जड़ी-बूटियाँ</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1531426089</guid>
+      <g:id>1531426089</g:id>
+      <g:title>न्यूज़ीलैंड मनुका शहद Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 ग्राम</g:title>
+      <g:description>न्यूज़ीलैंड मनुका शहद Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 ग्राम. मनुका. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/honey-bros-premium-manuka-honey-umf-5-mgo-100-250/p1531426089?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>150.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1045</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">646285546</guid>
+      <g:id>646285546</g:id>
+      <g:title>4 जार न्यूज़ीलैंड मनुका शहद UMF+5, MGO 100+, 250 ग्राम</g:title>
+      <g:description>4 जार न्यूज़ीलैंड मनुका शहद UMF+5, MGO 100+, 250 ग्राम. मनुका. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/4-umf-5-mgo-100-250/p646285546?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>600.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041045001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">830068410</guid>
+      <g:id>830068410</g:id>
+      <g:title>2 किलो ब्लैक फ़ॉरेस्ट शहद + 1 किलो उपहार</g:title>
+      <g:description>2 किलो ब्लैक फ़ॉरेस्ट शहद + 1 किलो उपहार. उपहार. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-1/p830068410?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/A8fEyIignHWpYP5D6mIwFV4CUSM4nNuU418UEvnx.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>435.00 SAR</g:price>
+      <g:sale_price>276.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>10100033</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    <g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">425796384</guid>
+      <g:id>425796384</g:id>
+      <g:title>रॉयल अल जबल ब्लेंड के 2 जार, वज़न 500 ग्राम + मेवों वाले शहद का आधा किलो जार</g:title>
+      <g:description>रॉयल अल जबल ब्लेंड के 2 जार, वज़न 500 ग्राम + मेवों वाले शहद का आधा किलो जार. शहद मिश्रण. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-500/p425796384?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/oRiD5CrzcPYZdtpRznW14LrFI0Tdlv9kiQv7s62B.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>780.00 SAR</g:price>
+      <g:sale_price>349.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041005047</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">605570884</guid>
+      <g:id>605570884</g:id>
+      <g:title>पहाड़ी सिद्र शहद के 2 जार, वज़न 500 ग्राम + आधा किलो नबवी तल्बीना (उपहार)</g:title>
+      <g:description>पहाड़ी सिद्र शहद के 2 जार, वज़न 500 ग्राम + आधा किलो नबवी तल्बीना (उपहार). उपहार. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-500/p605570884?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/FYfdBFGHa7y6g7UwzNF2OgVPrGUnEUZKvwMbu2Pz.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>530.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410210303</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1862684535</guid>
+      <g:id>1862684535</g:id>
+      <g:title>2 जार सफ़ेद मजरा शहद (मरडीसिया) (500 ग्राम)</g:title>
+      <g:description>2 जार सफ़ेद मजरा शहद (मरडीसिया) (500 ग्राम). सफेद मजरा शहद. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-500/p1862684535?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>346.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1013002</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सफेद मजरा शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">473047885</guid>
+      <g:id>473047885</g:id>
+      <g:title>पिसा हुआ भारतीय कुस्त (कूठ) (150 ग्राम)</g:title>
+      <g:description>पिसा हुआ भारतीय कुस्त (कूठ) (150 ग्राम). मसाले और जड़ी-बूटियाँ. 0.65 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/150/p473047885?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/afxqiBpABId9tihLb7OFc1YU3bVIA87DWdMlOXvj.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/3kHLtUbfIZw5qpDeldxieBoj9bxGbkw6gOSgrFH3.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0091005</g:item_group_id>
+      <g:shipping_weight>0.65 kg</g:shipping_weight>
+    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मसाले और जड़ी-बूटियाँ</g:custom_label_3><g:unit_pricing_measure>150g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">472529251</guid>
       <g:id>472529251</g:id>
@@ -38,6 +679,125 @@
       <g:item_group_id>01088503</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">195894643</guid>
+      <g:id>195894643</g:id>
+      <g:title>जंगली फूलों के देसी मोम-छत्ता शहद की देगची</g:title>
+      <g:description>जंगली फूलों के देसी मोम-छत्ता शहद की देगची. फूलों का शहद. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/product/p195894643?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/qvHMgISuPS29Vkdq9ZaEJIx16ku6NtvVBEjxXCfo.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1000.00 SAR</g:price>
+      <g:sale_price>399.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>फूलों का शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1162802741</guid>
+      <g:id>1162802741</g:id>
+      <g:title>ख़लता की 2 बोतलें, 1 किलो साइज़ + उपहार में ख़लता चम्मचों का पैक</g:title>
+      <g:description>ख़लता की 2 बोतलें, 1 किलो साइज़ + उपहार में ख़लता चम्मचों का पैक. उपहार. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-1/p1162802741?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/rlLhU0uJcq0glltU21PwSEf129sY0jQKEwfH2hol.png</g:image_link>
+      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1200.00 SAR</g:price>
+      <g:sale_price>496.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>1005005</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन डी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1349303537</guid>
+      <g:id>1349303537</g:id>
+      <g:title>अदरक, नींबू और हल्दी वाले शहद पेय की 6 बोतलें</g:title>
+      <g:description>अदरक, नींबू और हल्दी वाले शहद पेय की 6 बोतलें. शहद पेय. 3.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/6/p1349303537?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2mr16twxNSP7duGeQVDIBdkext87Yb44QUac7r1c.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sPZMpQjgTByOJTPwVf4TXu7nzzNQjBNwK3g9RMaH.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GdiJqbI4GXcpuOHUmZJ9XRQH6wFzDgU5XcuXKXwt.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rtvMXMtDFVC4BHgfn4dXiybzarBdooybw8rCd0PI.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/j41bgDZhaO79v8Z3lsd0wIs6kbhftMD8U4vTsu4n.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>420.00 SAR</g:price>
+      <g:sale_price>315.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050002</g:item_group_id>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">622236865</guid>
+      <g:id>622236865</g:id>
+      <g:title>अदरक, नींबू और हल्दी वाले शहद पेय की 9 बोतलें</g:title>
+      <g:description>अदरक, नींबू और हल्दी वाले शहद पेय की 9 बोतलें. शहद पेय. 4.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/9/p622236865?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/2nOryD0Pso8JzqHMML2kht5ZN9OSDNNyOZ2E8m3q.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/O8DCUOPNFW88gU7BlCYShd13Ya0Y3MuY2KaaRjWz.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CvuoLyT44OFhXDZTzuxoxCJMHY53WSKU67WhbJNi.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/7UYV28FkBsmT9K0Lmen7gu2p91O3QWRtD2ZGN9ud.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/QzAuvqDVo8VFJt1mirkrkP7FJIfV6uBKZgQNeRZI.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>630.00 SAR</g:price>
+      <g:sale_price>422.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1050003</g:item_group_id>
+      <g:shipping_weight>4.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1774089564</guid>
+      <g:id>1774089564</g:id>
+      <g:title>न्यूज़ीलैंड मनुका शहद के 2 जार UMF+15 | UMF+10</g:title>
+      <g:description>न्यूज़ीलैंड मनुका शहद के 2 जार UMF+15 | UMF+10. मनुका. 0.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/2-umf-15-umf-10/p1774089564?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/u2NURsOFjkcsCXy4bmCby5hWF3ZF0bsoBu7r1WAN.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>486.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041051007</g:item_group_id>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">2062622663</guid>
+      <g:id>2062622663</g:id>
+      <g:title>3 जार स्पेनिश चेस्टनट शहद 500 ग्राम</g:title>
+      <g:description>3 जार स्पेनिश चेस्टनट शहद 500 ग्राम. अन्य शहद. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3-500/p2062622663?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/fdTDNk3VeckiZuxVzorAGLjkF7nFiHRC9WnOLOrf.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>381.00 SAR</g:price>
+      <g:sale_price>249.00 SAR</g:sale_price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>202004</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">138985906</guid>
+      <g:id>138985906</g:id>
+      <g:title>देसी सलम शहद 500 ग्राम</g:title>
+      <g:description>देसी सलम शहद 500 ग्राम. अन्य शहद. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/500/p138985906?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/VgkGEE4A2NzCg23ff22ZuHj2XOr7yNRWX0LvxzaA.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>250.00 SAR</g:price>
+      <g:brand>असल अल-जबल</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>002-10008001</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">162134594</guid>
       <g:id>162134594</g:id>
@@ -87,21 +847,6 @@
       <g:item_group_id>0041046001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1819634026</guid>
-      <g:id>1819634026</g:id>
-      <g:title>हाइल का तलह शहद 500 ग्राम</g:title>
-      <g:description>हाइल का तलह शहद 500 ग्राम. तलह शहद. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p1819634026?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2kSpTIfJmnpTHuH1Qsnsx1c0sy4gqmvOMCNwwaiR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>287.01 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021010001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">987199113</guid>
       <g:id>987199113</g:id>
@@ -249,22 +994,6 @@
       <g:item_group_id>1005002001</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">605570884</guid>
-      <g:id>605570884</g:id>
-      <g:title>पहाड़ी सिद्र शहद के 2 जार, वज़न 500 ग्राम + आधा किलो नबवी तल्बीना (उपहार)</g:title>
-      <g:description>पहाड़ी सिद्र शहद के 2 जार, वज़न 500 ग्राम + आधा किलो नबवी तल्बीना (उपहार). उपहार. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-500/p605570884?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/FYfdBFGHa7y6g7UwzNF2OgVPrGUnEUZKvwMbu2Pz.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>530.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00410210303</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1281597213</guid>
       <g:id>1281597213</g:id>
@@ -501,23 +1230,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">425796384</guid>
-      <g:id>425796384</g:id>
-      <g:title>रॉयल अल जबल ब्लेंड के 2 जार, वज़न 500 ग्राम + मेवों वाले शहद का आधा किलो जार</g:title>
-      <g:description>रॉयल अल जबल ब्लेंड के 2 जार, वज़न 500 ग्राम + मेवों वाले शहद का आधा किलो जार. शहद मिश्रण. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-500/p425796384?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/oRiD5CrzcPYZdtpRznW14LrFI0Tdlv9kiQv7s62B.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>780.00 SAR</g:price>
-      <g:sale_price>349.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041005047</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1590017383</guid>
       <g:id>1590017383</g:id>
       <g:title>छत्ते वाला पहाड़ी सिद्र शहद 1 किलो</g:title>
@@ -549,22 +1261,6 @@
       <g:shipping_weight>1.25 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">646285546</guid>
-      <g:id>646285546</g:id>
-      <g:title>4 जार न्यूज़ीलैंड मनुका शहद UMF+5, MGO 100+, 250 ग्राम</g:title>
-      <g:description>4 जार न्यूज़ीलैंड मनुका शहद UMF+5, MGO 100+, 250 ग्राम. मनुका. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/4-umf-5-mgo-100-250/p646285546?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0d1l7ZAJeZCvnCOVOTb8vhPEe2JXbJQBuugXvNaX.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>600.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041045001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1919160088</guid>
       <g:id>1919160088</g:id>
       <g:title>3 जार अल-जबल रॉयल मिश्रण (आधा किलो का आकार)</g:title>
@@ -581,21 +1277,6 @@
       <g:item_group_id>0140101066</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">195894643</guid>
-      <g:id>195894643</g:id>
-      <g:title>जंगली फूलों के देसी मोम-छत्ता शहद की देगची</g:title>
-      <g:description>जंगली फूलों के देसी मोम-छत्ता शहद की देगची. फूलों का शहद. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/product/p195894643?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/qvHMgISuPS29Vkdq9ZaEJIx16ku6NtvVBEjxXCfo.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1000.00 SAR</g:price>
-      <g:sale_price>399.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>फूलों का शहद</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">612621130</guid>
       <g:id>612621130</g:id>
@@ -694,22 +1375,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1190839815</guid>
-      <g:id>1190839815</g:id>
-      <g:title>1 किलो पहाड़ी सिद्र शहद + 1 किलो जंगली फूलों का शहद + 1 किलो उम्दा तल्ह शहद</g:title>
-      <g:description>1 किलो पहाड़ी सिद्र शहद + 1 किलो जंगली फूलों का शहद + 1 किलो उम्दा तल्ह शहद. सिदर शहद. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1-1-1/p1190839815?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/0uBQIWRApBR0GUA87MKLlxyP3dxcxdAhTqirE90g.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1090.00 SAR</g:price>
-      <g:sale_price>695.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101033</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">464019410</guid>
       <g:id>464019410</g:id>
       <g:title>न्यूज़ीलैंड का असली मनुका शहद UMF 20+ MGO 850+ – 3 जार × 250 ग्राम</g:title>
@@ -744,21 +1409,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">660293034</guid>
-      <g:id>660293034</g:id>
-      <g:title>हद्रामी दोअनी सिद्र शहद 250 ग्राम</g:title>
-      <g:description>हद्रामी दोअनी सिद्र शहद 250 ग्राम. सिदर शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p660293034?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/oAe7RShyCRl8YvIAnT4pXFFR7J7pyguSSbGd3JrC.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>125.01 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0011222001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">640611244</guid>
       <g:id>640611244</g:id>
       <g:title>मार्जोरम शहद 2 किलो</g:title>
@@ -773,108 +1423,6 @@
       <g:item_group_id>0041018004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन डी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">402261162</guid>
-      <g:id>402261162</g:id>
-      <g:title>मोरिंगा शहद 500 ग्राम</g:title>
-      <g:description>मोरिंगा शहद 500 ग्राम. अन्य शहद. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p402261162?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/paqQaTgIgyWUKy5TbbztSfCyNbBCQHifR9WJzrbR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>120.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041034002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1349303537</guid>
-      <g:id>1349303537</g:id>
-      <g:title>अदरक, नींबू और हल्दी वाले शहद पेय की 6 बोतलें</g:title>
-      <g:description>अदरक, नींबू और हल्दी वाले शहद पेय की 6 बोतलें. शहद पेय. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/6/p1349303537?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2mr16twxNSP7duGeQVDIBdkext87Yb44QUac7r1c.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sPZMpQjgTByOJTPwVf4TXu7nzzNQjBNwK3g9RMaH.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GdiJqbI4GXcpuOHUmZJ9XRQH6wFzDgU5XcuXKXwt.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rtvMXMtDFVC4BHgfn4dXiybzarBdooybw8rCd0PI.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/j41bgDZhaO79v8Z3lsd0wIs6kbhftMD8U4vTsu4n.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>420.00 SAR</g:price>
-      <g:sale_price>315.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050002</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2024213782</guid>
-      <g:id>2024213782</g:id>
-      <g:title>अकेशिया शहद 2 किलो</g:title>
-      <g:description>अकेशिया शहद 2 किलो. अन्य शहद. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2/p2024213782?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/VGaqoM6aHOf8BvEsltxmms9iFwzJ1DeVzcV2aZII.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041035004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">622236865</guid>
-      <g:id>622236865</g:id>
-      <g:title>अदरक, नींबू और हल्दी वाले शहद पेय की 9 बोतलें</g:title>
-      <g:description>अदरक, नींबू और हल्दी वाले शहद पेय की 9 बोतलें. शहद पेय. 4.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/9/p622236865?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2nOryD0Pso8JzqHMML2kht5ZN9OSDNNyOZ2E8m3q.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/O8DCUOPNFW88gU7BlCYShd13Ya0Y3MuY2KaaRjWz.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CvuoLyT44OFhXDZTzuxoxCJMHY53WSKU67WhbJNi.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/7UYV28FkBsmT9K0Lmen7gu2p91O3QWRtD2ZGN9ud.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/QzAuvqDVo8VFJt1mirkrkP7FJIfV6uBKZgQNeRZI.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>630.00 SAR</g:price>
-      <g:sale_price>422.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050003</g:item_group_id>
-      <g:shipping_weight>4.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1016153732</guid>
-      <g:id>1016153732</g:id>
-      <g:title>2 किलो रॉयल उसैमी सिद्र शहद</g:title>
-      <g:description>2 किलो रॉयल उसैमी सिद्र शहद. सिदर शहद. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2/p1016153732?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/WCZWVK9LDrREyBQjoPHyG4u4aEMmov5JhRB9jWQB.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1377.00 SAR</g:price>
-      <g:sale_price>996.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2006758939</guid>
-      <g:id>2006758939</g:id>
-      <g:title>प्रोपोलिस (Propolis या मधुमक्खी का गोंद Bee Glue) 15 ग्राम</g:title>
-      <g:description>प्रोपोलिस (Propolis या मधुमक्खी का गोंद Bee Glue) 15 ग्राम. मधुमक्खी उत्पाद. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/propolis-bee-glue-15/p2006758939?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/scgtk0VfujxdpqIcPJ1tR2zqWnRU77VApJxBSI34.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/CHgtebITBwgvNKezSF2mTxFisxJMz9MM17NVosUp.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>34.99 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061041001</g:item_group_id>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    <g:google_product_category>422</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मधुमक्खी उत्पाद</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">63390305</guid>
       <g:id>63390305</g:id>
@@ -953,22 +1501,6 @@
       <g:item_group_id>0031016001</g:item_group_id>
       <g:shipping_weight>0.7 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>200g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1934538070</guid>
-      <g:id>1934538070</g:id>
-      <g:title>जंगली फूलों का शहद, दक्षिणी या हद्रमी 2 किलो</g:title>
-      <g:description>जंगली फूलों का शहद, दक्षिणी या हद्रमी 2 किलो. फूलों का शहद. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2/p1934538070?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fwGWGqEP9IjlQXUlvMaWPRT8aE2JJ8jRed3rkLBU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>459.00 SAR</g:price>
-      <g:sale_price>436.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0021002004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>फूलों का शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">275719624</guid>
       <g:id>275719624</g:id>
@@ -1161,21 +1693,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1829509087</guid>
-      <g:id>1829509087</g:id>
-      <g:title>प्राकृतिक सिद्र शहद के 3 जार</g:title>
-      <g:description>प्राकृतिक सिद्र शहद के 3 जार. सिदर शहद. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3/p1829509087?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>149.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">200318229</guid>
       <g:id>200318229</g:id>
       <g:title>प्राकृतिक सिद्र शहद के चम्मच - 50 पीस</g:title>
@@ -1207,21 +1724,6 @@
       <g:item_group_id>0041029005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1735868163</guid>
-      <g:id>1735868163</g:id>
-      <g:title>ऐनीस शहद 2 किलो</g:title>
-      <g:description>ऐनीस शहद 2 किलो. अन्य शहद. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2/p1735868163?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/trawHAL7jgRgoz9ZGD0xGd6u8RErpgeG8LcmjZ0f.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन डी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1374413185</guid>
       <g:id>1374413185</g:id>
@@ -1481,54 +1983,6 @@
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सफेद मजरा शहद</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">2140503485</guid>
-      <g:id>2140503485</g:id>
-      <g:title>रॉयल सिद्र मोम-छत्ता शहद 5 किलो</g:title>
-      <g:description>रॉयल सिद्र मोम-छत्ता शहद 5 किलो. सिदर शहद. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/5/p2140503485?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LOBFTDmAF0lKJPqwIEzcO7Qh2WtnxEL4zxM3Sugr.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/b2pdN4oTjKvhFsOneNqLhwfBiChH7RlqmOuBmTF4.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>3441.00 SAR</g:price>
-      <g:sale_price>2731.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024011</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1191377337</guid>
-      <g:id>1191377337</g:id>
-      <g:title>रॉयल उसैमी सिद्र शहद 10 किलो गैलन, थोक दाम पर</g:title>
-      <g:description>रॉयल उसैमी सिद्र शहद 10 किलो गैलन, थोक दाम पर. सिदर शहद. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/10/p1191377337?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ELOq8UCB1I2tRzhD4WQd4WCvpEDQlFnzeg48rAXl.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>6883.00 SAR</g:price>
-      <g:sale_price>4818.01 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024007</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">706847623</guid>
-      <g:id>706847623</g:id>
-      <g:title>रॉयल उसैमी सिद्र शहद 250 ग्राम</g:title>
-      <g:description>रॉयल उसैमी सिद्र शहद 250 ग्राम. सिदर शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p706847623?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/kXPGUdIWjLx17vIghCxRsX5XmciyTP7KEbWuF01I.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>172.99 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">35110238</guid>
       <g:id>35110238</g:id>
       <g:title>ब्लैक फ़ॉरेस्ट शहद 2 किलो (असली)</g:title>
@@ -1559,22 +2013,6 @@
       <g:item_group_id>0061009003</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मधुमक्खी उत्पाद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">2062622663</guid>
-      <g:id>2062622663</g:id>
-      <g:title>3 जार स्पेनिश चेस्टनट शहद 500 ग्राम</g:title>
-      <g:description>3 जार स्पेनिश चेस्टनट शहद 500 ग्राम. अन्य शहद. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3-500/p2062622663?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fdTDNk3VeckiZuxVzorAGLjkF7nFiHRC9WnOLOrf.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>381.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>202004</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">650316978</guid>
       <g:id>650316978</g:id>
@@ -1778,22 +2216,6 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1965415096</guid>
-      <g:id>1965415096</g:id>
-      <g:title>रॉयल सिद्र मोम-छत्ता शहद 500 ग्राम</g:title>
-      <g:description>रॉयल सिद्र मोम-छत्ता शहद 500 ग्राम. सिदर शहद. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p1965415096?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/YRpht2JBV6fmtJ3LhAQtgSZZGYoehy9TFqGXQNVH.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>344.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024008</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">284318205</guid>
       <g:id>284318205</g:id>
       <g:title>न्यूज़ीलैंड मनुका शहद Honey Bros Premium Manuka Honey UMF+10, MGO 300+, 250 ग्राम</g:title>
@@ -1813,25 +2235,6 @@
       <g:item_group_id>0041047001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1060367261</guid>
-      <g:id>1060367261</g:id>
-      <g:title>आलिया मदीना का प्रीमियम अजवा खजूर (3) किलो</g:title>
-      <g:description>आलिया मदीना का प्रीमियम अजवा खजूर (3) किलो. खजूर. 3.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3/p1060367261?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/8gnZjXtEw9q7ZBP5bto8pTcWZOIQIVHo6BoQ9RKA.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/P17h0Pnlgkd4bArgvX4GPoSrPcX0Ekh6emHtU3jH.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/rqrQ33Q77QR8YuULVmz7tmyC65XfeDNh3Kfj0zzR.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/djXmNm9ZJdy3ZEOGCU8ppq737e1U2Kc9obh8OVYe.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>255.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020003</g:item_group_id>
-      <g:shipping_weight>3.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>खजूर</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">406422116</guid>
       <g:id>406422116</g:id>
@@ -1877,22 +2280,6 @@
       <g:item_group_id>0041018003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1030292422</guid>
-      <g:id>1030292422</g:id>
-      <g:title>आधा किलो कश्मीरी सिद्र शहद + आधा किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद के 2 पैक (470 ग्राम) + कलौंजी के दाने</g:title>
-      <g:description>आधा किलो कश्मीरी सिद्र शहद + आधा किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद के 2 पैक (470 ग्राम) + कलौंजी के दाने. सिदर शहद. 2.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-470/p1030292422?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/aBbjs7mIXEvl88UzjFTskUEsMX3jnw1jVfX0obHj.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>226.00 SAR</g:price>
-      <g:sale_price>174.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101019</g:item_group_id>
-      <g:shipping_weight>2.44 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1152618316</guid>
       <g:id>1152618316</g:id>
@@ -2053,40 +2440,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1531426089</guid>
-      <g:id>1531426089</g:id>
-      <g:title>न्यूज़ीलैंड मनुका शहद Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 ग्राम</g:title>
-      <g:description>न्यूज़ीलैंड मनुका शहद Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 ग्राम. मनुका. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/honey-bros-premium-manuka-honey-umf-5-mgo-100-250/p1531426089?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7NykCZMGIpghsVwJ504t7af84AVdTNNgy2KZeiXf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/G59KKT3VqBYUvFeesYENGSOmCkimEhLBf8N8QFwc.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>150.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1045</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1862684535</guid>
-      <g:id>1862684535</g:id>
-      <g:title>2 जार सफ़ेद मजरा शहद (मरडीसिया) (500 ग्राम)</g:title>
-      <g:description>2 जार सफ़ेद मजरा शहद (मरडीसिया) (500 ग्राम). सफेद मजरा शहद. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-500/p1862684535?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/fQjWUNlJxSHE85UFltKhW3eIwZjjmTSXB0QwTONK.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/AzLliuzfHukViFZ24hqFafQwrNQ5t3d17s8gb32s.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ypcLAnH08LhsWz2JzYWF0khdMkgjgJ7VjT5nQWUc.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>346.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1013002</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सफेद मजरा शहद</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1267460776</guid>
       <g:id>1267460776</g:id>
       <g:title>काली कलौंजी शहद 1 किलो</g:title>
@@ -2194,38 +2547,6 @@
       <g:item_group_id>0041010003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">458800063</guid>
-      <g:id>458800063</g:id>
-      <g:title>रॉयल सिद्र मोम-छत्ता शहद 1 किलो</g:title>
-      <g:description>रॉयल सिद्र मोम-छत्ता शहद 1 किलो. सिदर शहद. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p458800063?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/84o0GRMvuLx0jGrda7MfcqWDeq8OqW9E1ZHOvsrP.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>688.00 SAR</g:price>
-      <g:sale_price>550.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024009</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1250122150</guid>
-      <g:id>1250122150</g:id>
-      <g:title>5 किलो कश्मीरी सिद्र शहद + मधुमक्खी पराग पैक (दुर्लभ गुणवत्ता की फ़सल, बहुत कम मात्रा)</g:title>
-      <g:description>5 किलो कश्मीरी सिद्र शहद + मधुमक्खी पराग पैक (दुर्लभ गुणवत्ता की फ़सल, बहुत कम मात्रा). सिदर शहद. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/5/p1250122150?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/4OX87IBPwZi8GRlESvjpEsaNHXOF7EXOMAD80yap.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>425.01 SAR</g:price>
-      <g:sale_price>275.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101030</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">577031151</guid>
       <g:id>577031151</g:id>
@@ -2418,22 +2739,6 @@
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1688919538</guid>
-      <g:id>1688919538</g:id>
-      <g:title>5 किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद ड्रिंक के 2 पैक (470 ग्राम) + कलौंजी के दाने</g:title>
-      <g:description>5 किलो कलौंजी शहद + अदरक, नींबू और हल्दी वाले शहद ड्रिंक के 2 पैक (470 ग्राम) + कलौंजी के दाने. शहद पेय. 6.44 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/5-2-470/p1688919538?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/2MUZPm4Ur4PSSwAsaaFig12u524ZLzqRrYZB5Zmq.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>730.00 SAR</g:price>
-      <g:sale_price>389.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101018</g:item_group_id>
-      <g:shipping_weight>6.44 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">486057126</guid>
       <g:id>486057126</g:id>
       <g:title>बरसीम शहद (क्लोवर) 1 किलो</g:title>
@@ -2467,21 +2772,6 @@
       <g:item_group_id>20202020</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1086532456</guid>
-      <g:id>1086532456</g:id>
-      <g:title>प्रीमियम तलह शहद 250 ग्राम</g:title>
-      <g:description>प्रीमियम तलह शहद 250 ग्राम. तलह शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p1086532456?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/5a4uygUDnooo7GIHHeAA3eMIr76xG4R9q0HyNl6W.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>115.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">633389672</guid>
       <g:id>633389672</g:id>
@@ -2714,23 +3004,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1999644171</guid>
-      <g:id>1999644171</g:id>
-      <g:title>आलिया मदीना की प्रीमियम अजवा खजूर (1) किलो</g:title>
-      <g:description>आलिया मदीना की प्रीमियम अजवा खजूर (1) किलो. खजूर. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p1999644171?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/xU0TvXgkeAQUDWS2AlL7faMn62GStzSnqEDD1y3s.jpeg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/ApZiDJFARpaWRCoPfqBdUjMojpURmEy6M57bCeXy.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/Yx4exnPeFapP1nX9w9xonLPg94HsvWNh2lKakgsX.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>85.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020001</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>खजूर</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1516032688</guid>
       <g:id>1516032688</g:id>
       <g:title>कश्मीरी सिद्र शहद 1 किलो</g:title>
@@ -2931,21 +3204,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>फूलों का शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1762934428</guid>
-      <g:id>1762934428</g:id>
-      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 500 ग्राम</g:title>
-      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 500 ग्राम. सिदर शहद. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p1762934428?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1854842724</guid>
       <g:id>1854842724</g:id>
       <g:title>मिस्री रॉयल जेली 10 ग्राम</g:title>
@@ -3059,22 +3317,6 @@
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>फूलों का शहद</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">1571578210</guid>
-      <g:id>1571578210</g:id>
-      <g:title>प्रीमियम तलह शहद 7 किलो गैलन थोक भाव पर</g:title>
-      <g:description>प्रीमियम तलह शहद 7 किलो गैलन थोक भाव पर. तलह शहद. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/7/p1571578210?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/7Q2iWSTsxNbCX4AhQFrVXIhv6HzRY6rVwCpsrRma.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>2814.00 SAR</g:price>
-      <g:sale_price>2409.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029006</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>तलह शहद</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1883389928</guid>
       <g:id>1883389928</g:id>
       <g:title>मार्जोरम शहद 10 किलो गैलन, थोक दाम पर</g:title>
@@ -3138,22 +3380,6 @@
       <g:item_group_id>0081010001</g:item_group_id>
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     <g:google_product_category>1529</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>केसर</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">326726179</guid>
-      <g:id>326726179</g:id>
-      <g:title>अबू फ़रवा (चेस्टनट) शहद 250 ग्राम</g:title>
-      <g:description>अबू फ़रवा (चेस्टनट) शहद 250 ग्राम. अन्य शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p326726179?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/f8WKQQnrwiSohIi6qOz5yGEZSAUqSQkqSWurQS0G.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/4ukEi7rvoFmBHQxtaCmv27uM64U0AhbtTrC5zFIE.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>53.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041027001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">560043605</guid>
       <g:id>560043605</g:id>
@@ -3361,21 +3587,6 @@
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन डी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>600 और अधिक</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">2144594011</guid>
-      <g:id>2144594011</g:id>
-      <g:title>ऐनीस शहद 250 ग्राम</g:title>
-      <g:description>ऐनीस शहद 250 ग्राम. अन्य शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p2144594011?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/G0u3Zy19mPdLLbgsVJqTvrkHHALJKdHuToalZT45.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">804454963</guid>
       <g:id>804454963</g:id>
       <g:title>प्राकृतिक छत्ते वाला शहद 400 ग्राम</g:title>
@@ -3391,21 +3602,6 @@
       <g:shipping_weight>0.9 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>400g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">655440664</guid>
-      <g:id>655440664</g:id>
-      <g:title>तिल का तेल 580 ग्राम</g:title>
-      <g:description>तिल का तेल 580 ग्राम. तेल. 1.08 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/580/p655440664?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Glb3LVDT0qZ2oHuWk73JDUNAa6xgYtqn7rOYi84v.jpeg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091008</g:item_group_id>
-      <g:shipping_weight>1.08 kg</g:shipping_weight>
-    <g:google_product_category>2126</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>तेल</g:custom_label_3><g:unit_pricing_measure>580g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">272226114</guid>
       <g:id>272226114</g:id>
       <g:title>मार्जोरम शहद 250 ग्राम</g:title>
@@ -3418,21 +3614,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041018001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">2000496810</guid>
-      <g:id>2000496810</g:id>
-      <g:title>कलौंजी शहद 250 ग्राम</g:title>
-      <g:description>कलौंजी शहद 250 ग्राम. अन्य शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p2000496810?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/g2susDQMUPWeUbqsi80iZBN6GyTG7xoMDtOAbrK2.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>49.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041004001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
@@ -3465,21 +3646,6 @@
       <g:item_group_id>0041035001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">876212657</guid>
-      <g:id>876212657</g:id>
-      <g:title>कश्मीरी सिद्र शहद 500 ग्राम</g:title>
-      <g:description>कश्मीरी सिद्र शहद 500 ग्राम. सिदर शहद. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p876212657?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/gXRopskEAGcQrvWFVtZSnwIpLPpR6UXOXcux771T.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>43.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041006002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">581887586</guid>
       <g:id>581887586</g:id>
@@ -3650,21 +3816,6 @@
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मधुमक्खी उत्पाद</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1819446678</guid>
-      <g:id>1819446678</g:id>
-      <g:title>पिसा हुआ गम अरेबिक (अरबी गोंद) 500 ग्राम</g:title>
-      <g:description>पिसा हुआ गम अरेबिक (अरबी गोंद) 500 ग्राम. मसाले और जड़ी-बूटियाँ. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p1819446678?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/LK3NIZTE1v6h1TY2rYapgJ5jMHjA8uJQYJRGOe2C.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>29.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00610011002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मसाले और जड़ी-बूटियाँ</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1007628890</guid>
       <g:id>1007628890</g:id>
       <g:title>पिसा हुआ गम अरेबिक (अरबी गोंद) 250 ग्राम</g:title>
@@ -3694,21 +3845,6 @@
       <g:item_group_id>0061007</g:item_group_id>
       <g:shipping_weight>0.53 kg</g:shipping_weight>
     <g:google_product_category>422</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मधुमक्खी उत्पाद</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">988896669</guid>
-      <g:id>988896669</g:id>
-      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 250 ग्राम</g:title>
-      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 250 ग्राम. सिदर शहद. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/250/p988896669?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/QaOQNqcSvrNLc6Hhs3GQtkBXFvvktqtuTFclZPdf.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>29.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1123362063</guid>
       <g:id>1123362063</g:id>
@@ -3816,54 +3952,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>सिदर शहद</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">473047885</guid>
-      <g:id>473047885</g:id>
-      <g:title>पिसा हुआ भारतीय कुस्त (कूठ) (150 ग्राम)</g:title>
-      <g:description>पिसा हुआ भारतीय कुस्त (कूठ) (150 ग्राम). मसाले और जड़ी-बूटियाँ. 0.65 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/150/p473047885?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/afxqiBpABId9tihLb7OFc1YU3bVIA87DWdMlOXvj.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/3kHLtUbfIZw5qpDeldxieBoj9bxGbkw6gOSgrFH3.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0091005</g:item_group_id>
-      <g:shipping_weight>0.65 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>मसाले और जड़ी-बूटियाँ</g:custom_label_3><g:unit_pricing_measure>150g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">830068410</guid>
-      <g:id>830068410</g:id>
-      <g:title>2 किलो ब्लैक फ़ॉरेस्ट शहद + 1 किलो उपहार</g:title>
-      <g:description>2 किलो ब्लैक फ़ॉरेस्ट शहद + 1 किलो उपहार. उपहार. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-1/p830068410?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/A8fEyIignHWpYP5D6mIwFV4CUSM4nNuU418UEvnx.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>435.00 SAR</g:price>
-      <g:sale_price>276.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>10100033</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1774089564</guid>
-      <g:id>1774089564</g:id>
-      <g:title>न्यूज़ीलैंड मनुका शहद के 2 जार UMF+15 | UMF+10</g:title>
-      <g:description>न्यूज़ीलैंड मनुका शहद के 2 जार UMF+15 | UMF+10. मनुका. 0.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-umf-15-umf-10/p1774089564?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/u2NURsOFjkcsCXy4bmCby5hWF3ZF0bsoBu7r1WAN.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>486.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041051007</g:item_group_id>
-      <g:shipping_weight>0.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>मनुका</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1113268922</guid>
       <g:id>1113268922</g:id>
       <g:title>शहद वाले मेवे (बादाम - काजू - अखरोट - पेकन - हेज़लनट - पिस्ता) (1 किलोग्राम)</g:title>
@@ -3880,23 +3968,6 @@
       <g:item_group_id>0041053002</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1766152166</guid>
-      <g:id>1766152166</g:id>
-      <g:title>अल-जबल मिश्रण शहद, प्राकृतिक सिद्र के साथ 500 ग्राम</g:title>
-      <g:description>अल-जबल मिश्रण शहद, प्राकृतिक सिद्र के साथ 500 ग्राम. शहद मिश्रण. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/500/p1766152166?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/OhhOYVTT0P0HJemzKeIzdj1KaoKpIoDIBBNBTXzo.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>350.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>शहद मिश्रण</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1092237227</guid>
       <g:id>1092237227</g:id>
@@ -3978,60 +4049,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">112154521</guid>
-      <g:id>112154521</g:id>
-      <g:title>आलिया मदीना का प्रीमियम अजवा खजूर (5) किलो</g:title>
-      <g:description>आलिया मदीना का प्रीमियम अजवा खजूर (5) किलो. खजूर. 5.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/5/p112154521?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>455.00 SAR</g:price>
-      <g:sale_price>296.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020004</g:item_group_id>
-      <g:shipping_weight>5.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>प्रदर्शन बी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>खजूर</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1590568579</guid>
-      <g:id>1590568579</g:id>
-      <g:title>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार</g:title>
-      <g:description>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार. शहद पेय. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3/p1590568579?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/vSetQXxwOstzPlo4ZWxQKK4XNMAzveez8Pe4D0mR.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/pH1EMCxmwr1VeUbm5IIOiQmQ6gIXVzXOobMN1ePL.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/5z47kzkPgJ16ggiwnWYlk9eYZOpdGwZEnyvwe15l.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/9EvKP5BBB97jPaARPwDdKQotZPZEZNNCtWhfDUkd.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/GXg3JwHQYAgC1jt4yLwICuhqSfzzOwVT3sQw5K2q.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>210.00 SAR</g:price>
-      <g:sale_price>179.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1050001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1613959166</guid>
-      <g:id>1613959166</g:id>
-      <g:title>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम</g:title>
-      <g:description>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम. शहद पेय. 0.97 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/470/p1613959166?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/ooibU1gypC0TmjTtewvbIhrVQhd7wr5HkoTUC0aP.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>70.00 SAR</g:price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041050</g:item_group_id>
-      <g:shipping_weight>0.97 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन ए</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>शहद पेय</g:custom_label_3><g:unit_pricing_measure>470g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">957082464</guid>
       <g:id>957082464</g:id>
       <g:title>रॉयल उसैमी सिद्र शहद - मोम-छत्ते वाला रॉयल सिद्र शहद</g:title>
@@ -4064,23 +4081,6 @@
       <g:item_group_id>0081002004</g:item_group_id>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
     <g:google_product_category>1755</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>सूखे फल</g:custom_label_3><g:unit_pricing_measure>4kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1162802741</guid>
-      <g:id>1162802741</g:id>
-      <g:title>ख़लता की 2 बोतलें, 1 किलो साइज़ + उपहार में ख़लता चम्मचों का पैक</g:title>
-      <g:description>ख़लता की 2 बोतलें, 1 किलो साइज़ + उपहार में ख़लता चम्मचों का पैक. उपहार. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/2-1/p1162802741?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/rlLhU0uJcq0glltU21PwSEf129sY0jQKEwfH2hol.png</g:image_link>
-      <g:additional_image_link>https://img.youtube.com/vi/VJnaSR4bMLY/mqdefault.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1200.00 SAR</g:price>
-      <g:sale_price>496.00 SAR</g:sale_price>
-      <g:brand>असल अल-जबल</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>1005005</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन डी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>300 से 599</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1938149777</guid>
       <g:id>1938149777</g:id>
