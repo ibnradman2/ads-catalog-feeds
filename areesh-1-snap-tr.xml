@@ -4,73 +4,10 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:45 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
-    <item>
-      <guid isPermaLink="false">311501392</guid>
-      <g:id>311501392</g:id>
-      <g:title>8 Kilo Doğal Çiçek Balı</g:title>
-      <g:description>8 Kilo Doğal Çiçek Balı. 8.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/8-kilo-do-al-i-ek-bal/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/CyMKkI0nwlnnYaMJSWErwlZnEUhGvZJfYmfV4tlh.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>320.00 SAR</g:price>
-      <g:sale_price>196.01 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041003008</g:item_group_id>
-      <g:shipping_weight>8.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2144586991</guid>
-      <g:id>2144586991</g:id>
-      <g:title>Doğal Petek Balı 1250 gram</g:title>
-      <g:description>Doğal Petek Balı 1250 gram. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-petek-bal-1250-gram/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/2oE7MWZkN5V4FxoA2iu0sOkWuo4u7CEsnfsk91BJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>87.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031017</g:item_group_id>
-      <g:shipping_weight>1.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1525447859</guid>
-      <g:id>1525447859</g:id>
-      <g:title>Doğal Petek Balı 400 gram</g:title>
-      <g:description>Doğal Petek Balı 400 gram. 0.9 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-petek-bal-400-gram/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/LuHbx4EawLh862KrdFOlfcYKLcJRoXdoMIALBG7I.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031016</g:item_group_id>
-      <g:shipping_weight>0.9 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1307810461</guid>
-      <g:id>1307810461</g:id>
-      <g:title>Doğal Petek Balı 200 gram</g:title>
-      <g:description>Doğal Petek Balı 200 gram. 0.7 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-petek-bal-200-gram/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/dDHuOwKl4ds7vFSTE5jPHY6x0IFXtVDjRRzI1LD2.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/wMO8bPjYhFzWmV3aWs6YCXwgKqW4kcXY2xCTMxCF.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/Qga6E8lCUEBkxkB33FzPrE3JMI9rgFwGP0uW5rk0.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031015</g:item_group_id>
-      <g:shipping_weight>0.7 kg</g:shipping_weight>
-    </item>
     <item>
       <guid isPermaLink="false">1921376200</guid>
       <g:id>1921376200</g:id>
@@ -237,20 +174,54 @@
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1256707703</guid>
-      <g:id>1256707703</g:id>
-      <g:title>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye</g:title>
-      <g:description>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/beyaz-mecra-bal-mardisia-ambalaj-bir-ambalaj-hediye/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/822vNmXelVdN7K67zNdIiys5VX7WYXggRx5xtkOV.png</g:image_link>
+      <guid isPermaLink="false">480738937</guid>
+      <g:id>480738937</g:id>
+      <g:title>2 Kilo Doğal Çiçek Balı</g:title>
+      <g:description>2 Kilo Doğal Çiçek Balı. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/2-kilo-do-al-i-ek-bal/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/s9b1EwZ2mMPdbMVN5ZLwUX9PH5gb22rMrE9qmQCB.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/4EhF86EQ2U7qy3zjRkBNwc7QzbbHyrzsulyhvITA.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/bUOcintV3FFgqFe3gQMeJbxpSUcRSR5AkTabAs7v.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
-      <g:price>329.99 SAR</g:price>
-      <g:sale_price>165.00 SAR</g:sale_price>
+      <g:price>79.99 SAR</g:price>
+      <g:sale_price>48.99 SAR</g:sale_price>
       <g:brand>Areesh</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00410120202</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
+      <g:item_group_id>002100200201</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1808589975</guid>
+      <g:id>1808589975</g:id>
+      <g:title>3 Paket Polen Taneleri 500 gram</g:title>
+      <g:description>3 Paket Polen Taneleri 500 gram. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/3-paket-polen-taneleri-500-gram/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/e8aff6ca-d63c-4388-96cb-71a698d3a13f-500x500-UH14KUmsFsDprPImxHhrgKBsDubAQTMu5mNy9EIm.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>270.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061007004</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">115482841</guid>
+      <g:id>115482841</g:id>
+      <g:title>Polen Taneleri - 30 g</g:title>
+      <g:description>Polen Taneleri - 30 g. 0.53 kg.</g:description>
+      <g:link>https://areesh.sa/tr/polen-taneleri-30-g/p115482841?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/putIg7IsnmqnW0uYErZEMMJqaRAe53ABOOoTffip.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/jS4d0Yi0RlJ9iFwPsqqZRBGTnF2NyDqK4ML45VUt.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>17.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061007030</g:item_group_id>
+      <g:shipping_weight>0.53 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">266726712</guid>
@@ -268,20 +239,19 @@
       <g:shipping_weight>0.53 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">146284993</guid>
-      <g:id>146284993</g:id>
-      <g:title>3 Kilo Doğal Sidr Balı</g:title>
-      <g:description>3 Kilo Doğal Sidr Balı. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/NrIYtY5Mk2GNnTxqB8QErYxprwfsSro7e191Eojp.png</g:image_link>
+      <guid isPermaLink="false">1386198566</guid>
+      <g:id>1386198566</g:id>
+      <g:title>Arı Sütü 15 g</g:title>
+      <g:description>Arı Sütü 15 g. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/tr/ar-s-t-15-g/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/GhtTU0REJiol4iTq9QEDSbUiOokF9ZejZmbg9GkH.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>299.00 SAR</g:price>
-      <g:sale_price>149.01 SAR</g:sale_price>
+      <g:price>34.99 SAR</g:price>
       <g:brand>Areesh</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>15152003</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
+      <g:item_group_id>0061009015</g:item_group_id>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">311732055</guid>
@@ -314,21 +284,6 @@
       <g:shipping_weight>0.565 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">758688219</guid>
-      <g:id>758688219</g:id>
-      <g:title>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml</g:title>
-      <g:description>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-zencefilli-limonlu-zerde-all-bal-i-ece-i-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/yPvZFfErT3hOl7CqoNElmfsAt2rElXMAs87p2r39.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>55.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041050</g:item_group_id>
-      <g:shipping_weight>0.55 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1611390490</guid>
       <g:id>1611390490</g:id>
       <g:title>3 Ambalaj Zencefilli Limonlu Zerdeçallı Bal İçeceği</g:title>
@@ -359,6 +314,21 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
+      <guid isPermaLink="false">687552137</guid>
+      <g:id>687552137</g:id>
+      <g:title>Aliye Medine Fahir Acve Hurması 5 Kilo</g:title>
+      <g:description>Aliye Medine Fahir Acve Hurması 5 Kilo. 5.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/aliye-medine-fahir-acve-hurmas-5-kilo/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/DrdxAW6Pat5tyZGYHN4fxPriXgkXU1b12C2DEVn9.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>455.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>5.0 kg</g:shipping_weight>
+    </item>
+    <item>
       <guid isPermaLink="false">957180464</guid>
       <g:id>957180464</g:id>
       <g:title>Hurma Polen Tozu</g:title>
@@ -371,6 +341,148 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       </item>
+    <item>
+      <guid isPermaLink="false">1404273996</guid>
+      <g:id>1404273996</g:id>
+      <g:title>Ginseng 15 Gram</g:title>
+      <g:description>Ginseng 15 Gram. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/tr/ginseng-15-gram/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/Qjd53H08V3SN5ZPPZkm7QcdCmRTuPPBaCo5lyPnv.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">443912774</guid>
+      <g:id>443912774</g:id>
+      <g:title>Doğal Sidr Balı 10 Kilo</g:title>
+      <g:description>Doğal Sidr Balı 10 Kilo. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-sidr-bal-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/rfrtE1euIhw3hEFBBKUf6OyjNW9MQSfTl2F7uegf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/sjT5KpObkCHGGO6NqEFedDIVpx5MY13FnrxO9MLj.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/HOGJWi6Hx6l1P7dUX7hCJkJFAu2YzjrTSXdDQKGr.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>990.00 SAR</g:price>
+      <g:sale_price>389.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0401006010</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">311501392</guid>
+      <g:id>311501392</g:id>
+      <g:title>8 Kilo Doğal Çiçek Balı</g:title>
+      <g:description>8 Kilo Doğal Çiçek Balı. 8.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/8-kilo-do-al-i-ek-bal/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/CyMKkI0nwlnnYaMJSWErwlZnEUhGvZJfYmfV4tlh.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>320.00 SAR</g:price>
+      <g:sale_price>196.01 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041003008</g:item_group_id>
+      <g:shipping_weight>8.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2144586991</guid>
+      <g:id>2144586991</g:id>
+      <g:title>Doğal Petek Balı 1250 gram</g:title>
+      <g:description>Doğal Petek Balı 1250 gram. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-petek-bal-1250-gram/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/2oE7MWZkN5V4FxoA2iu0sOkWuo4u7CEsnfsk91BJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>87.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031017</g:item_group_id>
+      <g:shipping_weight>1.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1525447859</guid>
+      <g:id>1525447859</g:id>
+      <g:title>Doğal Petek Balı 400 gram</g:title>
+      <g:description>Doğal Petek Balı 400 gram. 0.9 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-petek-bal-400-gram/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/LuHbx4EawLh862KrdFOlfcYKLcJRoXdoMIALBG7I.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031016</g:item_group_id>
+      <g:shipping_weight>0.9 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1307810461</guid>
+      <g:id>1307810461</g:id>
+      <g:title>Doğal Petek Balı 200 gram</g:title>
+      <g:description>Doğal Petek Balı 200 gram. 0.7 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-petek-bal-200-gram/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/dDHuOwKl4ds7vFSTE5jPHY6x0IFXtVDjRRzI1LD2.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/wMO8bPjYhFzWmV3aWs6YCXwgKqW4kcXY2xCTMxCF.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/Qga6E8lCUEBkxkB33FzPrE3JMI9rgFwGP0uW5rk0.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031015</g:item_group_id>
+      <g:shipping_weight>0.7 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1256707703</guid>
+      <g:id>1256707703</g:id>
+      <g:title>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye</g:title>
+      <g:description>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/beyaz-mecra-bal-mardisia-ambalaj-bir-ambalaj-hediye/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/822vNmXelVdN7K67zNdIiys5VX7WYXggRx5xtkOV.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>329.99 SAR</g:price>
+      <g:sale_price>165.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410120202</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">146284993</guid>
+      <g:id>146284993</g:id>
+      <g:title>3 Kilo Doğal Sidr Balı</g:title>
+      <g:description>3 Kilo Doğal Sidr Balı. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/NrIYtY5Mk2GNnTxqB8QErYxprwfsSro7e191Eojp.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>299.00 SAR</g:price>
+      <g:sale_price>149.01 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>15152003</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">758688219</guid>
+      <g:id>758688219</g:id>
+      <g:title>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml</g:title>
+      <g:description>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-zencefilli-limonlu-zerde-all-bal-i-ece-i-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/yPvZFfErT3hOl7CqoNElmfsAt2rElXMAs87p2r39.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>55.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041050</g:item_group_id>
+      <g:shipping_weight>0.55 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1487430420</guid>
       <g:id>1487430420</g:id>
@@ -450,22 +562,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0021092002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1808589975</guid>
-      <g:id>1808589975</g:id>
-      <g:title>3 Paket Polen Taneleri 500 gram</g:title>
-      <g:description>3 Paket Polen Taneleri 500 gram. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/3-paket-polen-taneleri-500-gram/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/e8aff6ca-d63c-4388-96cb-71a698d3a13f-500x500-UH14KUmsFsDprPImxHhrgKBsDubAQTMu5mNy9EIm.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>270.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061007004</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">699162529</guid>
@@ -558,20 +654,6 @@
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1404273996</guid>
-      <g:id>1404273996</g:id>
-      <g:title>Ginseng 15 Gram</g:title>
-      <g:description>Ginseng 15 Gram. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/tr/ginseng-15-gram/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/Qjd53H08V3SN5ZPPZkm7QcdCmRTuPPBaCo5lyPnv.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">234492327</guid>
       <g:id>234492327</g:id>
       <g:title>Çörek Otu Balı 500 Gram</g:title>
@@ -645,37 +727,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041006003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">115482841</guid>
-      <g:id>115482841</g:id>
-      <g:title>Polen Taneleri - 30 g</g:title>
-      <g:description>Polen Taneleri - 30 g. 0.53 kg.</g:description>
-      <g:link>https://areesh.sa/tr/polen-taneleri-30-g/p115482841?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/putIg7IsnmqnW0uYErZEMMJqaRAe53ABOOoTffip.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/jS4d0Yi0RlJ9iFwPsqqZRBGTnF2NyDqK4ML45VUt.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>17.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061007030</g:item_group_id>
-      <g:shipping_weight>0.53 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1386198566</guid>
-      <g:id>1386198566</g:id>
-      <g:title>Arı Sütü 15 g</g:title>
-      <g:description>Arı Sütü 15 g. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/tr/ar-s-t-15-g/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/GhtTU0REJiol4iTq9QEDSbUiOokF9ZejZmbg9GkH.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>34.99 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061009015</g:item_group_id>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">689992194</guid>
@@ -828,21 +879,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0021003003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">687552137</guid>
-      <g:id>687552137</g:id>
-      <g:title>Aliye Medine Fahir Acve Hurması 5 Kilo</g:title>
-      <g:description>Aliye Medine Fahir Acve Hurması 5 Kilo. 5.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/aliye-medine-fahir-acve-hurmas-5-kilo/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/DrdxAW6Pat5tyZGYHN4fxPriXgkXU1b12C2DEVn9.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>455.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>5.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1714475941</guid>
@@ -1540,42 +1576,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>00410031515</g:item_group_id>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">443912774</guid>
-      <g:id>443912774</g:id>
-      <g:title>Doğal Sidr Balı 10 Kilo</g:title>
-      <g:description>Doğal Sidr Balı 10 Kilo. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-sidr-bal-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/rfrtE1euIhw3hEFBBKUf6OyjNW9MQSfTl2F7uegf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/sjT5KpObkCHGGO6NqEFedDIVpx5MY13FnrxO9MLj.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/HOGJWi6Hx6l1P7dUX7hCJkJFAu2YzjrTSXdDQKGr.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>990.00 SAR</g:price>
-      <g:sale_price>389.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0401006010</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">480738937</guid>
-      <g:id>480738937</g:id>
-      <g:title>2 Kilo Doğal Çiçek Balı</g:title>
-      <g:description>2 Kilo Doğal Çiçek Balı. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/2-kilo-do-al-i-ek-bal/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/s9b1EwZ2mMPdbMVN5ZLwUX9PH5gb22rMrE9qmQCB.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/4EhF86EQ2U7qy3zjRkBNwc7QzbbHyrzsulyhvITA.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/bUOcintV3FFgqFe3gQMeJbxpSUcRSR5AkTabAs7v.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>79.99 SAR</g:price>
-      <g:sale_price>48.99 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>002100200201</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">277670775</guid>

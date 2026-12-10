@@ -4,34 +4,10 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:45 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
-    <item>
-      <g:id>311501392</g:id>
-      <g:title>8 Kilong Natural na Pulot ng Bulaklak</g:title>
-      <g:description>8 Kilong Natural na Pulot ng Bulaklak. 8.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/8-kilong-natural-na-pulot-ng-bulaklak/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2144586991</g:id>
-      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 1250 Gramo</g:title>
-      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 1250 Gramo. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-1250-gramo/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1525447859</g:id>
-      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo</g:title>
-      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo. 0.9 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-400-gramo/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1307810461</g:id>
-      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 200 Gramo</g:title>
-      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 200 Gramo. 0.7 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-200-gramo/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1921376200</g:id>
       <g:title>Pulot ng Sidr na Peshawari, 500 g</g:title>
@@ -99,10 +75,22 @@
       <g:link>https://areesh.sa/tl/pollen/p26663992?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1256707703</g:id>
-      <g:title>Pakete ng Pulot ng Puting Hungarian (Mardisia) + Libreng Pakete</g:title>
-      <g:description>Pakete ng Pulot ng Puting Hungarian (Mardisia) + Libreng Pakete. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/pakete-ng-pulot-ng-puting-hungarian-mardisia-libreng-pakete/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:id>480738937</g:id>
+      <g:title>2 Kilong Natural na Pulot ng Bulaklak</g:title>
+      <g:description>2 Kilong Natural na Pulot ng Bulaklak. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/2-kilong-natural-na-pulot-ng-bulaklak/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1808589975</g:id>
+      <g:title>3 Pakete ng Bee Pollen na 500 Gramo</g:title>
+      <g:description>3 Pakete ng Bee Pollen na 500 Gramo. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/3-pakete-ng-bee-pollen-na-500-gramo/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>115482841</g:id>
+      <g:title>Bee Pollen - 30 g</g:title>
+      <g:description>Bee Pollen - 30 g. 0.53 kg.</g:description>
+      <g:link>https://areesh.sa/tl/bee-pollen-30-g/p115482841?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>266726712</g:id>
@@ -111,10 +99,10 @@
       <g:link>https://areesh.sa/tl/pulbos-ng-royal-jelly-30-g/p266726712?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>146284993</g:id>
-      <g:title>3 Kilo Natural na Pulot ng Sidr</g:title>
-      <g:description>3 Kilo Natural na Pulot ng Sidr. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/3-kilo-natural-na-pulot-ng-sidr/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:id>1386198566</g:id>
+      <g:title>Royal Jelly 15 g</g:title>
+      <g:description>Royal Jelly 15 g. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/tl/royal-jelly-15-g/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>311732055</g:id>
@@ -129,12 +117,6 @@
       <g:link>https://areesh.sa/tl/natural-na-lokal-na-propolis-65-gramo/p283801056?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>758688219</g:id>
-      <g:title>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml</g:title>
-      <g:description>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-inuming-pulot-na-may-luya-lemon-at-turmeric-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>1611390490</g:id>
       <g:title>3 Lalagyan ng Inuming Pulot na may Luya, Lemon at Turmeric</g:title>
       <g:description>3 Lalagyan ng Inuming Pulot na may Luya, Lemon at Turmeric. 0.47 kg.</g:description>
@@ -147,10 +129,70 @@
       <g:link>https://areesh.sa/tl/premium-na-ajwa-aliyah-ng-madinah-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
+      <g:id>687552137</g:id>
+      <g:title>Premium na Ajwa Aliyah ng Madinah (5) Kilo</g:title>
+      <g:description>Premium na Ajwa Aliyah ng Madinah (5) Kilo. 5.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/premium-na-ajwa-aliyah-ng-madinah-5-kilo/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
       <g:id>957180464</g:id>
       <g:title>Pollen ng Palmera ng Datiles (Tal'a an-Nakheel)</g:title>
       <g:description>Pollen ng Palmera ng Datiles (Tal'a an-Nakheel).</g:description>
       <g:link>https://areesh.sa/tl/pollen-ng-palmera-ng-datiles-tal-a-an-nakheel/p957180464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1404273996</g:id>
+      <g:title>Ginseng 15 Gramo</g:title>
+      <g:description>Ginseng 15 Gramo. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/tl/ginseng-15-gramo/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>443912774</g:id>
+      <g:title>Natural na Sidr Honey 10 Kilo</g:title>
+      <g:description>Natural na Sidr Honey 10 Kilo. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-sidr-honey-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>311501392</g:id>
+      <g:title>8 Kilong Natural na Pulot ng Bulaklak</g:title>
+      <g:description>8 Kilong Natural na Pulot ng Bulaklak. 8.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/8-kilong-natural-na-pulot-ng-bulaklak/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>2144586991</g:id>
+      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 1250 Gramo</g:title>
+      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 1250 Gramo. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-1250-gramo/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1525447859</g:id>
+      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo</g:title>
+      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo. 0.9 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-400-gramo/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1307810461</g:id>
+      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 200 Gramo</g:title>
+      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 200 Gramo. 0.7 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-200-gramo/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1256707703</g:id>
+      <g:title>Pakete ng Pulot ng Puting Hungarian (Mardisia) + Libreng Pakete</g:title>
+      <g:description>Pakete ng Pulot ng Puting Hungarian (Mardisia) + Libreng Pakete. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/pakete-ng-pulot-ng-puting-hungarian-mardisia-libreng-pakete/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3 Kilo Natural na Pulot ng Sidr</g:title>
+      <g:description>3 Kilo Natural na Pulot ng Sidr. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/3-kilo-natural-na-pulot-ng-sidr/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>758688219</g:id>
+      <g:title>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml</g:title>
+      <g:description>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-inuming-pulot-na-may-luya-lemon-at-turmeric-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1714110187</g:id>
@@ -175,12 +217,6 @@
       <g:title>Pulot ng Shawk (Premium na Samra) 500g</g:title>
       <g:description>Pulot ng Shawk (Premium na Samra) 500g. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/tl/pulot-ng-shawk-premium-na-samra-500g/p1122433710?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1808589975</g:id>
-      <g:title>3 Pakete ng Bee Pollen na 500 Gramo</g:title>
-      <g:description>3 Pakete ng Bee Pollen na 500 Gramo. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/3-pakete-ng-bee-pollen-na-500-gramo/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>699162529</g:id>
@@ -219,12 +255,6 @@
       <g:link>https://areesh.sa/tl/galon-na-5-kg-pulot-ng-shawk-premium-na-samra/p2072608418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1404273996</g:id>
-      <g:title>Ginseng 15 Gramo</g:title>
-      <g:description>Ginseng 15 Gramo. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/tl/ginseng-15-gramo/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>234492327</g:id>
       <g:title>Pulot ng Itim na Buto (Black Seed) 500g</g:title>
       <g:description>Pulot ng Itim na Buto (Black Seed) 500g. 1.0 kg.</g:description>
@@ -253,18 +283,6 @@
       <g:title>Pulot ng Sidr na Kashmiri, 1 Kilo</g:title>
       <g:description>Pulot ng Sidr na Kashmiri, 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/pulot-ng-sidr-na-kashmiri-1-kilo/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>115482841</g:id>
-      <g:title>Bee Pollen - 30 g</g:title>
-      <g:description>Bee Pollen - 30 g. 0.53 kg.</g:description>
-      <g:link>https://areesh.sa/tl/bee-pollen-30-g/p115482841?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1386198566</g:id>
-      <g:title>Royal Jelly 15 g</g:title>
-      <g:description>Royal Jelly 15 g. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/tl/royal-jelly-15-g/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>689992194</g:id>
@@ -325,12 +343,6 @@
       <g:title>Pulot ng Athl (Saal) na 1 Kilo</g:title>
       <g:description>Pulot ng Athl (Saal) na 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/pulot-ng-athl-saal-na-1-kilo/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>687552137</g:id>
-      <g:title>Premium na Ajwa Aliyah ng Madinah (5) Kilo</g:title>
-      <g:description>Premium na Ajwa Aliyah ng Madinah (5) Kilo. 5.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/premium-na-ajwa-aliyah-ng-madinah-5-kilo/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1714475941</g:id>
@@ -601,18 +613,6 @@
       <g:title>4 Kilo ng Natural na Pulot ng Sidr + 2 Kilo ng Pulot ng Bulaklak nang Libre</g:title>
       <g:description>4 Kilo ng Natural na Pulot ng Sidr + 2 Kilo ng Pulot ng Bulaklak nang Libre. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/4-kilo-ng-natural-na-pulot-ng-sidr-2-kilo-ng-pulot-ng-bulaklak-nang-libre/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>443912774</g:id>
-      <g:title>Natural na Sidr Honey 10 Kilo</g:title>
-      <g:description>Natural na Sidr Honey 10 Kilo. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-sidr-honey-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>480738937</g:id>
-      <g:title>2 Kilong Natural na Pulot ng Bulaklak</g:title>
-      <g:description>2 Kilong Natural na Pulot ng Bulaklak. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/2-kilong-natural-na-pulot-ng-bulaklak/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>277670775</g:id>

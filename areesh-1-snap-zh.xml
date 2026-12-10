@@ -4,73 +4,10 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 05:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 09:00:45 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
-    <item>
-      <guid isPermaLink="false">311501392</guid>
-      <g:id>311501392</g:id>
-      <g:title>天然百花蜜 8公斤</g:title>
-      <g:description>天然百花蜜 8公斤. 8.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/8/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/CyMKkI0nwlnnYaMJSWErwlZnEUhGvZJfYmfV4tlh.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>320.00 SAR</g:price>
-      <g:sale_price>196.01 SAR</g:sale_price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041003008</g:item_group_id>
-      <g:shipping_weight>8.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2144586991</guid>
-      <g:id>2144586991</g:id>
-      <g:title>天然蜂巢蜜 1250克</g:title>
-      <g:description>天然蜂巢蜜 1250克. 1.75 kg.</g:description>
-      <g:link>https://areesh.sa/zh/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/2oE7MWZkN5V4FxoA2iu0sOkWuo4u7CEsnfsk91BJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>87.00 SAR</g:price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031017</g:item_group_id>
-      <g:shipping_weight>1.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1525447859</guid>
-      <g:id>1525447859</g:id>
-      <g:title>天然蜂巢蜜 400克</g:title>
-      <g:description>天然蜂巢蜜 400克. 0.9 kg.</g:description>
-      <g:link>https://areesh.sa/zh/400/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/LuHbx4EawLh862KrdFOlfcYKLcJRoXdoMIALBG7I.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031016</g:item_group_id>
-      <g:shipping_weight>0.9 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1307810461</guid>
-      <g:id>1307810461</g:id>
-      <g:title>天然蜂巢蜜 200克</g:title>
-      <g:description>天然蜂巢蜜 200克. 0.7 kg.</g:description>
-      <g:link>https://areesh.sa/zh/200/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/dDHuOwKl4ds7vFSTE5jPHY6x0IFXtVDjRRzI1LD2.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/wMO8bPjYhFzWmV3aWs6YCXwgKqW4kcXY2xCTMxCF.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/Qga6E8lCUEBkxkB33FzPrE3JMI9rgFwGP0uW5rk0.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031015</g:item_group_id>
-      <g:shipping_weight>0.7 kg</g:shipping_weight>
-    </item>
     <item>
       <guid isPermaLink="false">1921376200</guid>
       <g:id>1921376200</g:id>
@@ -237,20 +174,54 @@
       <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1256707703</guid>
-      <g:id>1256707703</g:id>
-      <g:title>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶</g:title>
-      <g:description>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/mardisia/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/822vNmXelVdN7K67zNdIiys5VX7WYXggRx5xtkOV.png</g:image_link>
+      <guid isPermaLink="false">480738937</guid>
+      <g:id>480738937</g:id>
+      <g:title>天然百花蜜 2公斤</g:title>
+      <g:description>天然百花蜜 2公斤. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/s9b1EwZ2mMPdbMVN5ZLwUX9PH5gb22rMrE9qmQCB.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/4EhF86EQ2U7qy3zjRkBNwc7QzbbHyrzsulyhvITA.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/bUOcintV3FFgqFe3gQMeJbxpSUcRSR5AkTabAs7v.jpg</g:additional_image_link>
       <g:availability>in stock</g:availability>
-      <g:price>329.99 SAR</g:price>
-      <g:sale_price>165.00 SAR</g:sale_price>
+      <g:price>79.99 SAR</g:price>
+      <g:sale_price>48.99 SAR</g:sale_price>
       <g:brand>阿里什</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>00410120202</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
+      <g:item_group_id>002100200201</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1808589975</guid>
+      <g:id>1808589975</g:id>
+      <g:title>蜂花粉 500克 3瓶装</g:title>
+      <g:description>蜂花粉 500克 3瓶装. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/500-3/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/e8aff6ca-d63c-4388-96cb-71a698d3a13f-500x500-UH14KUmsFsDprPImxHhrgKBsDubAQTMu5mNy9EIm.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>270.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061007004</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">115482841</guid>
+      <g:id>115482841</g:id>
+      <g:title>蜂花粉 30克</g:title>
+      <g:description>蜂花粉 30克. 0.53 kg.</g:description>
+      <g:link>https://areesh.sa/zh/30/p115482841?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/putIg7IsnmqnW0uYErZEMMJqaRAe53ABOOoTffip.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/jS4d0Yi0RlJ9iFwPsqqZRBGTnF2NyDqK4ML45VUt.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>17.00 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061007030</g:item_group_id>
+      <g:shipping_weight>0.53 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">266726712</guid>
@@ -268,20 +239,19 @@
       <g:shipping_weight>0.53 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">146284993</guid>
-      <g:id>146284993</g:id>
-      <g:title>3公斤天然西德尔蜜</g:title>
-      <g:description>3公斤天然西德尔蜜. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/NrIYtY5Mk2GNnTxqB8QErYxprwfsSro7e191Eojp.png</g:image_link>
+      <guid isPermaLink="false">1386198566</guid>
+      <g:id>1386198566</g:id>
+      <g:title>蜂王浆（蜂王食物）15克</g:title>
+      <g:description>蜂王浆（蜂王食物）15克. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/zh/15/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/GhtTU0REJiol4iTq9QEDSbUiOokF9ZejZmbg9GkH.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>299.00 SAR</g:price>
-      <g:sale_price>149.01 SAR</g:sale_price>
+      <g:price>34.99 SAR</g:price>
       <g:brand>阿里什</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>15152003</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
+      <g:item_group_id>0061009015</g:item_group_id>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">311732055</guid>
@@ -314,21 +284,6 @@
       <g:shipping_weight>0.565 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">758688219</guid>
-      <g:id>758688219</g:id>
-      <g:title>天然姜黄柠檬生姜蜂蜜饮品550毫升</g:title>
-      <g:description>天然姜黄柠檬生姜蜂蜜饮品550毫升. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/zh/550/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/yPvZFfErT3hOl7CqoNElmfsAt2rElXMAs87p2r39.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>55.00 SAR</g:price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041050</g:item_group_id>
-      <g:shipping_weight>0.55 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1611390490</guid>
       <g:id>1611390490</g:id>
       <g:title>3瓶姜黄柠檬生姜蜂蜜饮品</g:title>
@@ -359,6 +314,21 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
+      <guid isPermaLink="false">687552137</guid>
+      <g:id>687552137</g:id>
+      <g:title>阿利亚麦地那阿杰瓦精选椰枣5公斤</g:title>
+      <g:description>阿利亚麦地那阿杰瓦精选椰枣5公斤. 5.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/5/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/DrdxAW6Pat5tyZGYHN4fxPriXgkXU1b12C2DEVn9.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>455.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>5.0 kg</g:shipping_weight>
+    </item>
+    <item>
       <guid isPermaLink="false">957180464</guid>
       <g:id>957180464</g:id>
       <g:title>椰枣花粉</g:title>
@@ -371,6 +341,134 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       </item>
+    <item>
+      <guid isPermaLink="false">443912774</guid>
+      <g:id>443912774</g:id>
+      <g:title>天然西德尔蜂蜜 10公斤</g:title>
+      <g:description>天然西德尔蜂蜜 10公斤. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/10/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/rfrtE1euIhw3hEFBBKUf6OyjNW9MQSfTl2F7uegf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/sjT5KpObkCHGGO6NqEFedDIVpx5MY13FnrxO9MLj.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/HOGJWi6Hx6l1P7dUX7hCJkJFAu2YzjrTSXdDQKGr.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>990.00 SAR</g:price>
+      <g:sale_price>389.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0401006010</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">311501392</guid>
+      <g:id>311501392</g:id>
+      <g:title>天然百花蜜 8公斤</g:title>
+      <g:description>天然百花蜜 8公斤. 8.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/8/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/CyMKkI0nwlnnYaMJSWErwlZnEUhGvZJfYmfV4tlh.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>320.00 SAR</g:price>
+      <g:sale_price>196.01 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041003008</g:item_group_id>
+      <g:shipping_weight>8.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2144586991</guid>
+      <g:id>2144586991</g:id>
+      <g:title>天然蜂巢蜜 1250克</g:title>
+      <g:description>天然蜂巢蜜 1250克. 1.75 kg.</g:description>
+      <g:link>https://areesh.sa/zh/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/2oE7MWZkN5V4FxoA2iu0sOkWuo4u7CEsnfsk91BJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>87.00 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031017</g:item_group_id>
+      <g:shipping_weight>1.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1525447859</guid>
+      <g:id>1525447859</g:id>
+      <g:title>天然蜂巢蜜 400克</g:title>
+      <g:description>天然蜂巢蜜 400克. 0.9 kg.</g:description>
+      <g:link>https://areesh.sa/zh/400/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/LuHbx4EawLh862KrdFOlfcYKLcJRoXdoMIALBG7I.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031016</g:item_group_id>
+      <g:shipping_weight>0.9 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1307810461</guid>
+      <g:id>1307810461</g:id>
+      <g:title>天然蜂巢蜜 200克</g:title>
+      <g:description>天然蜂巢蜜 200克. 0.7 kg.</g:description>
+      <g:link>https://areesh.sa/zh/200/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/dDHuOwKl4ds7vFSTE5jPHY6x0IFXtVDjRRzI1LD2.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/wMO8bPjYhFzWmV3aWs6YCXwgKqW4kcXY2xCTMxCF.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/KPEvG/Qga6E8lCUEBkxkB33FzPrE3JMI9rgFwGP0uW5rk0.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031015</g:item_group_id>
+      <g:shipping_weight>0.7 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1256707703</guid>
+      <g:id>1256707703</g:id>
+      <g:title>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶</g:title>
+      <g:description>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/mardisia/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/822vNmXelVdN7K67zNdIiys5VX7WYXggRx5xtkOV.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>329.99 SAR</g:price>
+      <g:sale_price>165.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410120202</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">146284993</guid>
+      <g:id>146284993</g:id>
+      <g:title>3公斤天然西德尔蜜</g:title>
+      <g:description>3公斤天然西德尔蜜. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/NrIYtY5Mk2GNnTxqB8QErYxprwfsSro7e191Eojp.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>299.00 SAR</g:price>
+      <g:sale_price>149.01 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>15152003</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">758688219</guid>
+      <g:id>758688219</g:id>
+      <g:title>天然姜黄柠檬生姜蜂蜜饮品550毫升</g:title>
+      <g:description>天然姜黄柠檬生姜蜂蜜饮品550毫升. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/zh/550/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/yPvZFfErT3hOl7CqoNElmfsAt2rElXMAs87p2r39.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>55.00 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041050</g:item_group_id>
+      <g:shipping_weight>0.55 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1714110187</guid>
       <g:id>1714110187</g:id>
@@ -430,22 +528,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0021092002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1808589975</guid>
-      <g:id>1808589975</g:id>
-      <g:title>蜂花粉 500克 3瓶装</g:title>
-      <g:description>蜂花粉 500克 3瓶装. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/500-3/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/e8aff6ca-d63c-4388-96cb-71a698d3a13f-500x500-UH14KUmsFsDprPImxHhrgKBsDubAQTMu5mNy9EIm.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>270.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061007004</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">699162529</guid>
@@ -613,37 +695,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">115482841</guid>
-      <g:id>115482841</g:id>
-      <g:title>蜂花粉 30克</g:title>
-      <g:description>蜂花粉 30克. 0.53 kg.</g:description>
-      <g:link>https://areesh.sa/zh/30/p115482841?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/putIg7IsnmqnW0uYErZEMMJqaRAe53ABOOoTffip.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/jS4d0Yi0RlJ9iFwPsqqZRBGTnF2NyDqK4ML45VUt.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>17.00 SAR</g:price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061007030</g:item_group_id>
-      <g:shipping_weight>0.53 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1386198566</guid>
-      <g:id>1386198566</g:id>
-      <g:title>蜂王浆（蜂王食物）15克</g:title>
-      <g:description>蜂王浆（蜂王食物）15克. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/zh/15/p1386198566?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/GhtTU0REJiol4iTq9QEDSbUiOokF9ZejZmbg9GkH.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>34.99 SAR</g:price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061009015</g:item_group_id>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">689992194</guid>
       <g:id>689992194</g:id>
       <g:title>白色马吉拉蜂蜜 500克</g:title>
@@ -794,21 +845,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0021003003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">687552137</guid>
-      <g:id>687552137</g:id>
-      <g:title>阿利亚麦地那阿杰瓦精选椰枣5公斤</g:title>
-      <g:description>阿利亚麦地那阿杰瓦精选椰枣5公斤. 5.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/5/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/DrdxAW6Pat5tyZGYHN4fxPriXgkXU1b12C2DEVn9.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>455.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>5.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1714475941</guid>
@@ -1506,42 +1542,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>00410031515</g:item_group_id>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">443912774</guid>
-      <g:id>443912774</g:id>
-      <g:title>天然西德尔蜂蜜 10公斤</g:title>
-      <g:description>天然西德尔蜂蜜 10公斤. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/10/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/rfrtE1euIhw3hEFBBKUf6OyjNW9MQSfTl2F7uegf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/sjT5KpObkCHGGO6NqEFedDIVpx5MY13FnrxO9MLj.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/HOGJWi6Hx6l1P7dUX7hCJkJFAu2YzjrTSXdDQKGr.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>990.00 SAR</g:price>
-      <g:sale_price>389.00 SAR</g:sale_price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0401006010</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">480738937</guid>
-      <g:id>480738937</g:id>
-      <g:title>天然百花蜜 2公斤</g:title>
-      <g:description>天然百花蜜 2公斤. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/2/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/s9b1EwZ2mMPdbMVN5ZLwUX9PH5gb22rMrE9qmQCB.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/4EhF86EQ2U7qy3zjRkBNwc7QzbbHyrzsulyhvITA.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/KPEvG/bUOcintV3FFgqFe3gQMeJbxpSUcRSR5AkTabAs7v.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>79.99 SAR</g:price>
-      <g:sale_price>48.99 SAR</g:sale_price>
-      <g:brand>阿里什</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>002100200201</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">277670775</guid>
