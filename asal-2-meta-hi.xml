@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:00:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>244975038</g:id>
+      <g:title>देसी गाय का घी 680 ग्राम</g:title>
+      <g:description>देसी गाय का घी 680 ग्राम. 1.18 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/680/p244975038?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>696442397</g:id>
       <g:title>प्रोपोलिस पाउडर (Propolis या मधुमक्खी का गोंद Bee Glue) 15 ग्राम</g:title>
@@ -1183,12 +1189,6 @@
       <g:title>जॉर्डन का मधुमक्खी पराग 100 ग्राम</g:title>
       <g:description>जॉर्डन का मधुमक्खी पराग 100 ग्राम. 0.6 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/100/p577031151?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>244975038</g:id>
-      <g:title>देसी गाय का घी 680 ग्राम</g:title>
-      <g:description>देसी गाय का घी 680 ग्राम. 1.18 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/680/p244975038?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>879350052</g:id>

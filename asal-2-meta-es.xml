@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:00:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>244975038</g:id>
+      <g:title>Ghee baladí de vaca 680 g</g:title>
+      <g:description>Ghee baladí de vaca 680 g. 1.18 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/ghee-balad-de-vaca-680-g/p244975038?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1005020989</g:id>
+      <g:title>Olla de miel de sidr en panal real de la región de Asir</g:title>
+      <g:description>Olla de miel de sidr en panal real de la región de Asir. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/olla-de-miel-de-sidr-en-panal-real-de-la-regi-n-de-asir/p1005020989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>696442397</g:id>
       <g:title>Propóleo en polvo (resina de abeja) 15 g</g:title>
@@ -403,12 +415,6 @@
       <g:title>3 envases de miel de bosque negro española de 500 g</g:title>
       <g:description>3 envases de miel de bosque negro española de 500 g. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/3-envases-de-miel-de-bosque-negro-espa-ola-de-500-g/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1005020989</g:id>
-      <g:title>Olla de miel de sidr en panal real de la región de Asir</g:title>
-      <g:description>Olla de miel de sidr en panal real de la región de Asir. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/olla-de-miel-de-sidr-en-panal-real-de-la-regi-n-de-asir/p1005020989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>472529251</g:id>
@@ -1195,12 +1201,6 @@
       <g:title>Polen de Abeja Jordano 100 g</g:title>
       <g:description>Polen de Abeja Jordano 100 g. 0.6 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/polen-de-abeja-jordano-100-g/p577031151?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>244975038</g:id>
-      <g:title>Ghee baladí de vaca 680 g</g:title>
-      <g:description>Ghee baladí de vaca 680 g. 1.18 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/ghee-balad-de-vaca-680-g/p244975038?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>879350052</g:id>

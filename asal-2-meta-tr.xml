@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:00:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:00:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>244975038</g:id>
+      <g:title>Yerli İnek Sadeyağı 680 gram</g:title>
+      <g:description>Yerli İnek Sadeyağı 680 gram. 1.18 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/yerli-i-nek-sadeya-680-gram/p244975038?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1005020989</g:id>
+      <g:title>Petekli Sidr Balı Kazanı, Asir Bölgesinden Kraliyet</g:title>
+      <g:description>Petekli Sidr Balı Kazanı, Asir Bölgesinden Kraliyet. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/petekli-sidr-bal-kazan-asir-b-lgesinden-kraliyet/p1005020989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>696442397</g:id>
       <g:title>Propolis Tozu (Propolis veya Arı Zamkı) 15 gr</g:title>
@@ -403,12 +415,6 @@
       <g:title>3 Kavanoz İspanyol Kara Orman Balı 500 g</g:title>
       <g:description>3 Kavanoz İspanyol Kara Orman Balı 500 g. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/3-kavanoz-i-spanyol-kara-orman-bal-500-g/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1005020989</g:id>
-      <g:title>Petekli Sidr Balı Kazanı, Asir Bölgesinden Kraliyet</g:title>
-      <g:description>Petekli Sidr Balı Kazanı, Asir Bölgesinden Kraliyet. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/petekli-sidr-bal-kazan-asir-b-lgesinden-kraliyet/p1005020989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>472529251</g:id>
@@ -1201,12 +1207,6 @@
       <g:title>Ürdün Arı Poleni 100 gram</g:title>
       <g:description>Ürdün Arı Poleni 100 gram. 0.6 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/rd-n-ar-poleni-100-gram/p577031151?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>244975038</g:id>
-      <g:title>Yerli İnek Sadeyağı 680 gram</g:title>
-      <g:description>Yerli İnek Sadeyağı 680 gram. 1.18 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/yerli-i-nek-sadeya-680-gram/p244975038?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>879350052</g:id>
