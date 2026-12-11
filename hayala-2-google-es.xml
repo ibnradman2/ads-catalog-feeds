@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 10:16:42 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:22:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -254,71 +254,145 @@
       <g:link>https://hayala.co/es/especias-variadas-molidas-500-g/p1732878396?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/DnGQb/bzbOxKnhJ7grJC7KJSZ1tcA5GKpJB7q2APnP0AwI.jpg</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
+      <g:price>25.30 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1755</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutas secas</g:custom_label_3></item>
+    <g:mpn>1732878396</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">897901817</guid>
-      <g:id>897901817</g:id>
-      <g:title>Papaya deshidratada 500 g</g:title>
-      <g:description>Papaya deshidratada 500 g. Frutas secas. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/atWf5BznZq0jlX10AqKL5b235MF4nsM6uZFFet8E.jpg</g:image_link>
+      <guid isPermaLink="false">2106298714</guid>
+      <g:id>2106298714</g:id>
+      <g:title>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg</g:title>
+      <g:description>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg. Cardamomo. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/mlspMiIAJtk9xs5VKMJE7ZLSRtxDL4OCmqQU9M7i.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/641gmRgctZgkb3l3eYJDOxPCx7wqKcXnJZptne0Q.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/CkBjlNAz5XdAeuTSBTlz4ySsq6MA4iXu5NsWKxaL.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZISdGRltnGr0SxRHMRVbWarNHTlj6O6oWelPzt6R.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
+      <g:price>1149.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1755</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutas secas</g:custom_label_3></item>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:mpn>2106298714</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1053775856</guid>
-      <g:id>1053775856</g:id>
-      <g:title>12 envases de azafrán súper negin 12 gramos</g:title>
-      <g:description>12 envases de azafrán súper negin 12 gramos. Azafrán. 0.512 kg.</g:description>
-      <g:link>https://hayala.co/es/12-envases-de-azafr-n-s-per-negin-12-gramos/p1053775856?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/G6XHbbo1OcxnshhB2keetuQZQyp5WC5PZ3WYHUMl.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/DJMyKgxWmLtKWA4uOCXEzkzItKBnsjRp5bMcL6vz.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/esaYgNocyvqKVcuPzvayotWkDw5A6xjT1OwZsTxq.png</g:additional_image_link>
+      <guid isPermaLink="false">1300632420</guid>
+      <g:id>1300632420</g:id>
+      <g:title>Jalea real 15 g</g:title>
+      <g:description>Jalea real 15 g. Productos de la colmena. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/jalea-real-15-g/p1300632420?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/muP7fWDTRXRSzOWbM6qQ0pDn9UdjUezE2UALfu1G.jpg</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>240.01 SAR</g:price>
-      <g:sale_price>169.00 SAR</g:sale_price>
+      <g:price>35.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.512 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    <g:mpn>1300632420</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">441888257</guid>
-      <g:id>441888257</g:id>
-      <g:title>Aguacate deshidratado 500 g</g:title>
-      <g:description>Aguacate deshidratado 500 g. Frutas secas. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/aguacate-deshidratado-500-g/p441888257?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/eWjKQE3bgY6oCYRKoi1LcOEp0ntg6A2EAiybnsXI.jpg</g:image_link>
+      <guid isPermaLink="false">638751991</guid>
+      <g:id>638751991</g:id>
+      <g:title>Ghee de oveja tradicional 680 g</g:title>
+      <g:description>Ghee de oveja tradicional 680 g. Ghee. 1.18 kg.</g:description>
+      <g:link>https://hayala.co/es/ghee-de-oveja-tradicional-680-g/p638751991?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/DDGs1Jbk4Z51IMXT1S0NYuIozZyfMogktAbi7cK3.jpg</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
+      <g:price>148.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1755</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutas secas</g:custom_label_3></item>
+      <g:shipping_weight>1.18 kg</g:shipping_weight>
+    <g:mpn>638751991</g:mpn><g:google_product_category>5827</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Ghee</g:custom_label_3><g:unit_pricing_measure>680g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1073244520</guid>
-      <g:id>1073244520</g:id>
-      <g:title>Kiwi deshidratado 500 g</g:title>
-      <g:description>Kiwi deshidratado 500 g. Frutas secas. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/5S2FsiO8ycfhCP85Qdm1upPM6iHPnRdsCqA4A1Lb.jpg</g:image_link>
+      <guid isPermaLink="false">1071630418</guid>
+      <g:id>1071630418</g:id>
+      <g:title>Sal gema rosada (450 g)</g:title>
+      <g:description>Sal gema rosada (450 g). 0.95 kg.</g:description>
+      <g:link>https://hayala.co/es/sal-gema-rosada-450-g/p1071630418?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/ID9cRahSjdtbcjMTO8nQII1J0FwuM8mPhXuZj4py.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>42.00 SAR</g:price>
+      <g:price>9.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1755</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutas secas</g:custom_label_3></item>
+      <g:shipping_weight>0.95 kg</g:shipping_weight>
+    <g:mpn>1071630418</g:mpn><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:unit_pricing_measure>450g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1701109911</guid>
+      <g:id>1701109911</g:id>
+      <g:title>Salvia 1 kilo</g:title>
+      <g:description>Salvia 1 kilo. Frutos secos y semillas. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Dz5hl7jddRs2wGOLpK512YLyrwidFUUKLmf08qiB.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>28.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>1701109911</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">811285941</guid>
+      <g:id>811285941</g:id>
+      <g:title>Hibisco 250 g</g:title>
+      <g:description>Hibisco 250 g. Frutos secos y semillas. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/hibisco-250-g/p811285941?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/GmYzcNUHCTJMGpwWUZRnf6AagjTLF8x992D0WjHn.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>18.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>811285941</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2139954028</guid>
+      <g:id>2139954028</g:id>
+      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
+      <g:description>Semillas de katuna (psilio) - 250 g. Frutos secos y semillas. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/jshmOrZtkb30SAiZwAAUFcNBRRBLyVThyPwweHKT.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>30.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>2139954028</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1434036849</guid>
+      <g:id>1434036849</g:id>
+      <g:title>Cardamomo americano de primera calidad número 3, 6 mm, caja de 5 kg</g:title>
+      <g:description>Cardamomo americano de primera calidad número 3, 6 mm, caja de 5 kg. Cardamomo. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-caja-de-5-kg/p1434036849?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/tdtaXPnMvAj4Ln1eVmsaMZCEfhpZCCzblRum1g37.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/YfgFFiTXSfM2OHrb0tcTCauFyRa2Atw226lnIiqc.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/uaKyiGVTL1yKe9zBfeqT98BTtw6VdE20lSlbxIlo.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZM0Zzh3Z4tMnwmLlDbXKCMzteVivA3AFC9xrwAuW.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1096.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:mpn>1434036849</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1270839426</guid>
+      <g:id>1270839426</g:id>
+      <g:title>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, caja de 5 kg</g:title>
+      <g:description>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, caja de 5 kg. Cardamomo. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-extra-jumbo-n-mero-1-8-mm-caja-de-5-kg/p1270839426?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/456wzja72cCnhIOymmoimB1D9rfDk64m1aem3Z6E.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1199.00 SAR</g:price>
+      <g:sale_price>1196.00 SAR</g:sale_price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:mpn>1270839426</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
       <guid isPermaLink="false">1567920614</guid>
       <g:id>1567920614</g:id>
@@ -327,7 +401,8 @@
       <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/DnGQb/KHkrqM65dUzJ5ofOb2TMU6t1mgwL3RDsHA9zpXcY.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>550.00 SAR</g:price>
+      <g:price>207.79 SAR</g:price>
+      <g:sale_price>152.00 SAR</g:sale_price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
@@ -1280,260 +1355,68 @@
       <g:link>https://hayala.co/es/c-scara-de-granada-molida-500-g/p158190096?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/DnGQb/iQ4sINAJILrTGRPMsh4T1Eodqk4tFJ057tNuNdqh.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>45.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">282374221</guid>
-      <g:id>282374221</g:id>
-      <g:title>4 kg de miel de sidr natural + 2 kg gratis</g:title>
-      <g:description>4 kg de miel de sidr natural + 2 kg gratis. Miel de Sidr. 6.5 kg.</g:description>
-      <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/1bKd9uS10LBHDOOYvklVlDcnSTldQHbdCJx3PSoc.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>590.00 SAR</g:price>
-      <g:sale_price>249.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>6.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">895361493</guid>
-      <g:id>895361493</g:id>
-      <g:title>Azafrán súper negin 28 g (onza)</g:title>
-      <g:description>Azafrán súper negin 28 g (onza). Azafrán. 0.528 kg.</g:description>
-      <g:link>https://hayala.co/es/azafr-n-s-per-negin-28-g-onza/p895361493?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/uYbhu8TRtjK4t1Yut8A9M4HUxoNSp78oBYhN4dTw.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>560.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.528 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
-    <item>
-      <guid isPermaLink="false">1468610802</guid>
-      <g:id>1468610802</g:id>
-      <g:title>Nueces (americanas) - 500 g</g:title>
-      <g:description>Nueces (americanas) - 500 g. Frutos secos y semillas. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/nueces-americanas-500-g/p1468610802?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/ROjCz2Anqu4E7xS4aYkxHaIyLt7toDXIK6mAVgVs.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
+      <g:price>20.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3></item>
+    <g:mpn>158190096</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">528140923</guid>
-      <g:id>528140923</g:id>
-      <g:title>Especias básicas: 12 envases + medio kilo de cebolla frita</g:title>
-      <g:description>Especias básicas: 12 envases + medio kilo de cebolla frita. Especias y hierbas. 1.6 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-b-sicas-12-envases-medio-kilo-de-cebolla-frita/p528140923?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/uGkHQpTjguSoGQEgxudT5RaW3gKPvY7xWq9jblMd.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>216.00 SAR</g:price>
-      <g:sale_price>149.01 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.6 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1632683015</guid>
-      <g:id>1632683015</g:id>
-      <g:title>Flores de manzanilla 1 kilo</g:title>
-      <g:description>Flores de manzanilla 1 kilo. Frutos secos y semillas. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/flores-de-manzanilla-1-kilo/p1632683015?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/TKjfUXES3TvUoVbKFJIrWjoTSWYVK497nZpCRbPE.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">868577170</guid>
-      <g:id>868577170</g:id>
-      <g:title>Bebida de miel natural con jengibre, limón y cúrcuma 470 g</g:title>
-      <g:description>Bebida de miel natural con jengibre, limón y cúrcuma 470 g. Bebida de miel. 0.97 kg.</g:description>
-      <g:link>https://hayala.co/es/bebida-de-miel-natural-con-jengibre-lim-n-y-c-rcuma-470-g/p868577170?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/924df781-5b4f-44cf-963d-0993b36b3873-500x500-MPul1L03QfidfutCjIWZol8lAbcsRoA7smyXfArO.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>55.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.97 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Bebida de miel</g:custom_label_3><g:unit_pricing_measure>470g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1051236094</guid>
-      <g:id>1051236094</g:id>
-      <g:title>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg</g:title>
-      <g:description>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg. Cardamomo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-1-kg/p1051236094?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/1H0b2DFIlfX8eL0PovfnGGf2KAxSlODLG8u8eWiK.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>260.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1732878396</guid>
-      <g:id>1732878396</g:id>
-      <g:title>Especias variadas molidas 500 g</g:title>
-      <g:description>Especias variadas molidas 500 g. Especias y hierbas. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-variadas-molidas-500-g/p1732878396?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/bzbOxKnhJ7grJC7KJSZ1tcA5GKpJB7q2APnP0AwI.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.30 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">2106298714</guid>
-      <g:id>2106298714</g:id>
-      <g:title>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg</g:title>
-      <g:description>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg. Cardamomo. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/mlspMiIAJtk9xs5VKMJE7ZLSRtxDL4OCmqQU9M7i.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/641gmRgctZgkb3l3eYJDOxPCx7wqKcXnJZptne0Q.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/CkBjlNAz5XdAeuTSBTlz4ySsq6MA4iXu5NsWKxaL.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZISdGRltnGr0SxRHMRVbWarNHTlj6O6oWelPzt6R.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1149.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1300632420</guid>
-      <g:id>1300632420</g:id>
-      <g:title>Jalea real 15 g</g:title>
-      <g:description>Jalea real 15 g. Productos de la colmena. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/jalea-real-15-g/p1300632420?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/muP7fWDTRXRSzOWbM6qQ0pDn9UdjUezE2UALfu1G.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    <g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">638751991</guid>
-      <g:id>638751991</g:id>
-      <g:title>Ghee de oveja tradicional 680 g</g:title>
-      <g:description>Ghee de oveja tradicional 680 g. Ghee. 1.18 kg.</g:description>
-      <g:link>https://hayala.co/es/ghee-de-oveja-tradicional-680-g/p638751991?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/DDGs1Jbk4Z51IMXT1S0NYuIozZyfMogktAbi7cK3.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>148.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.18 kg</g:shipping_weight>
-    <g:google_product_category>5827</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Ghee</g:custom_label_3><g:unit_pricing_measure>680g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1071630418</guid>
-      <g:id>1071630418</g:id>
-      <g:title>Sal gema rosada (450 g)</g:title>
-      <g:description>Sal gema rosada (450 g). 0.95 kg.</g:description>
-      <g:link>https://hayala.co/es/sal-gema-rosada-450-g/p1071630418?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/ID9cRahSjdtbcjMTO8nQII1J0FwuM8mPhXuZj4py.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>9.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.95 kg</g:shipping_weight>
-    <g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:unit_pricing_measure>450g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1701109911</guid>
-      <g:id>1701109911</g:id>
-      <g:title>Salvia 1 kilo</g:title>
-      <g:description>Salvia 1 kilo. Frutos secos y semillas. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Dz5hl7jddRs2wGOLpK512YLyrwidFUUKLmf08qiB.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>28.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">811285941</guid>
-      <g:id>811285941</g:id>
-      <g:title>Hibisco 250 g</g:title>
-      <g:description>Hibisco 250 g. Frutos secos y semillas. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/hibisco-250-g/p811285941?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/GmYzcNUHCTJMGpwWUZRnf6AagjTLF8x992D0WjHn.jpg</g:image_link>
+      <guid isPermaLink="false">863440747</guid>
+      <g:id>863440747</g:id>
+      <g:title>Raíz de regaliz molida (500 g)</g:title>
+      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>18.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>863440747</g:mpn><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">2139954028</guid>
-      <g:id>2139954028</g:id>
-      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
-      <g:description>Semillas de katuna (psilio) - 250 g. Frutos secos y semillas. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/jshmOrZtkb30SAiZwAAUFcNBRRBLyVThyPwweHKT.jpg</g:image_link>
+      <guid isPermaLink="false">656732927</guid>
+      <g:id>656732927</g:id>
+      <g:title>Incienso luban dhakar hojari (50 g)</g:title>
+      <g:description>Incienso luban dhakar hojari (50 g). Frutos secos y semillas. 0.55 kg.</g:description>
+      <g:link>https://hayala.co/es/incienso-luban-dhakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Ef5u57IlxyTfwhblGX9FrfHu5Wb61mkw64VfdMuK.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.55 kg</g:shipping_weight>
+    <g:mpn>656732927</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>50g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2023441167</guid>
+      <g:id>2023441167</g:id>
+      <g:title>Hinojo en grano 1 kg</g:title>
+      <g:description>Hinojo en grano 1 kg. Frutos secos y semillas. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/hinojo-en-grano-1-kg/p2023441167?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/pM8GuDbWkxAF8VTF1u2KseYsU2A90IwmvFRWs82W.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>30.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3></item>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>2023441167</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1434036849</guid>
-      <g:id>1434036849</g:id>
-      <g:title>Cardamomo americano de primera calidad número 3, 6 mm, caja de 5 kg</g:title>
-      <g:description>Cardamomo americano de primera calidad número 3, 6 mm, caja de 5 kg. Cardamomo. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-caja-de-5-kg/p1434036849?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/tdtaXPnMvAj4Ln1eVmsaMZCEfhpZCCzblRum1g37.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/YfgFFiTXSfM2OHrb0tcTCauFyRa2Atw226lnIiqc.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/uaKyiGVTL1yKe9zBfeqT98BTtw6VdE20lSlbxIlo.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZM0Zzh3Z4tMnwmLlDbXKCMzteVivA3AFC9xrwAuW.png</g:additional_image_link>
+      <guid isPermaLink="false">2006358433</guid>
+      <g:id>2006358433</g:id>
+      <g:title>Ajo molido 500 g</g:title>
+      <g:description>Ajo molido 500 g. Especias y hierbas. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ajo-molido-500-g/p2006358433?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/c5Camb1y9hc5mAGUwMJLVSoa7kOZOEH3QNLk4wrB.jpg</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>1096.00 SAR</g:price>
+      <g:price>17.25 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1270839426</guid>
-      <g:id>1270839426</g:id>
-      <g:title>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, caja de 5 kg</g:title>
-      <g:description>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, caja de 5 kg. Cardamomo. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-extra-jumbo-n-mero-1-8-mm-caja-de-5-kg/p1270839426?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/456wzja72cCnhIOymmoimB1D9rfDk64m1aem3Z6E.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1199.00 SAR</g:price>
-      <g:sale_price>1196.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>2006358433</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">2069148014</guid>
       <g:id>2069148014</g:id>
@@ -1547,7 +1430,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3></item>
+    <g:mpn>2069148014</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1939267679</guid>
       <g:id>1939267679</g:id>
@@ -1561,8 +1444,8 @@
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3></item>
+      <g:shipping_weight>0.524 kg</g:shipping_weight>
+    <g:mpn>1939267679</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:shipping_label>free</g:shipping_label></item>
     <item>
       <guid isPermaLink="false">655013926</guid>
       <g:id>655013926</g:id>
@@ -1576,7 +1459,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>655013926</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">398016781</guid>
       <g:id>398016781</g:id>
@@ -1590,7 +1473,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.505 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:unit_pricing_measure>5g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>398016781</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:unit_pricing_measure>5g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">2080319034</guid>
       <g:id>2080319034</g:id>
@@ -1604,7 +1487,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>2080319034</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1218370784</guid>
       <g:id>1218370784</g:id>
@@ -1618,7 +1501,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
+    <g:mpn>1218370784</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">757548514</guid>
       <g:id>757548514</g:id>
@@ -1632,7 +1515,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.506 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3></item>
+    <g:mpn>757548514</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1087629233</guid>
       <g:id>1087629233</g:id>
@@ -1647,7 +1530,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.04 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3></item>
+    <g:mpn>1087629233</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">373779673</guid>
       <g:id>373779673</g:id>
@@ -1661,7 +1544,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>373779673</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1474254823</guid>
       <g:id>1474254823</g:id>
@@ -1675,7 +1558,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>1474254823</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">74605069</guid>
       <g:id>74605069</g:id>
@@ -1689,7 +1572,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>74605069</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">816858337</guid>
       <g:id>816858337</g:id>
@@ -1703,7 +1586,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>816858337</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">692080584</guid>
       <g:id>692080584</g:id>
@@ -1717,7 +1600,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>692080584</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">521440913</guid>
       <g:id>521440913</g:id>
@@ -1732,7 +1615,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.01 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
+    <g:mpn>521440913</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">578517759</guid>
       <g:id>578517759</g:id>
@@ -1746,7 +1629,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>578517759</g:mpn><g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">2133906442</guid>
       <g:id>2133906442</g:id>
@@ -1760,7 +1643,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>2133906442</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Frutos secos y semillas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">758738089</guid>
       <g:id>758738089</g:id>
@@ -1774,7 +1657,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.502 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:unit_pricing_measure>1.75g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>758738089</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3><g:unit_pricing_measure>1.75g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1376854197</guid>
       <g:id>1376854197</g:id>
@@ -1790,7 +1673,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.55 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3><g:unit_pricing_measure>50g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>1376854197</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3><g:unit_pricing_measure>50g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">351659116</guid>
       <g:id>351659116</g:id>
@@ -1804,7 +1687,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>351659116</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1959531644</guid>
       <g:id>1959531644</g:id>
@@ -1818,7 +1701,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>1959531644</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1091901970</guid>
       <g:id>1091901970</g:id>
@@ -1833,7 +1716,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.2 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>1091901970</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1932133262</guid>
       <g:id>1932133262</g:id>
@@ -1847,7 +1730,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>1932133262</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1303028575</guid>
       <g:id>1303028575</g:id>
@@ -1876,7 +1759,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
+    <g:mpn>1832849003</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Especias y hierbas</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1854428382</guid>
       <g:id>1854428382</g:id>
@@ -1890,7 +1773,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>1854428382</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1588483287</guid>
       <g:id>1588483287</g:id>
@@ -1905,7 +1788,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.47 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Bebida de miel</g:custom_label_3></item>
+    <g:mpn>1588483287</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Bebida de miel</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1033561560</guid>
       <g:id>1033561560</g:id>
@@ -1919,7 +1802,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>1033561560</g:mpn><g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1837829247</guid>
       <g:id>1837829247</g:id>
@@ -1934,7 +1817,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de Samra</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>1837829247</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de Samra</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1038697929</guid>
       <g:id>1038697929</g:id>
@@ -1950,7 +1833,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.031 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
+    <g:mpn>1038697929</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">946188382</guid>
       <g:id>946188382</g:id>
@@ -1964,7 +1847,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Dátiles</g:custom_label_3></item>
+    <g:mpn>946188382</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Dátiles</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1718132750</guid>
       <g:id>1718132750</g:id>
@@ -1979,7 +1862,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>3.0 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
+    <g:mpn>1718132750</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">172198759</guid>
       <g:id>172198759</g:id>
@@ -1994,7 +1877,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
+    <g:mpn>172198759</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1843875892</guid>
       <g:id>1843875892</g:id>
@@ -2010,7 +1893,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3></item>
+    <g:mpn>1843875892</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">834579494</guid>
       <g:id>834579494</g:id>
@@ -2024,7 +1907,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>834579494</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1992072436</guid>
       <g:id>1992072436</g:id>
@@ -2038,7 +1921,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de Samra</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>1992072436</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de Samra</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1533464823</guid>
       <g:id>1533464823</g:id>
@@ -2053,7 +1936,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.0 kg</g:shipping_weight>
-    <g:google_product_category>6812</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Dátiles</g:custom_label_3></item>
+    <g:mpn>1533464823</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Dátiles</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">115531510</guid>
       <g:id>115531510</g:id>
@@ -2068,7 +1951,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3></item>
+    <g:mpn>115531510</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">497613295</guid>
       <g:id>497613295</g:id>
@@ -2083,7 +1966,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>497613295</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">999818845</guid>
       <g:id>999818845</g:id>
@@ -2097,7 +1980,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>999818845</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">323557872</guid>
       <g:id>323557872</g:id>
@@ -2111,7 +1994,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>323557872</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1666723060</guid>
       <g:id>1666723060</g:id>
@@ -2126,7 +2009,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
+    <g:mpn>1666723060</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1147148756</guid>
       <g:id>1147148756</g:id>
@@ -2141,7 +2024,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
+    <g:mpn>1147148756</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">291133519</guid>
       <g:id>291133519</g:id>
@@ -2169,7 +2052,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>2038336306</g:mpn><g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1232653674</guid>
       <g:id>1232653674</g:id>
@@ -2184,7 +2067,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.51 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3></item>
+    <g:mpn>1232653674</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Azafrán</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1621826523</guid>
       <g:id>1621826523</g:id>
@@ -2198,7 +2081,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>1621826523</g:mpn><g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">669353113</guid>
       <g:id>669353113</g:id>
@@ -2212,7 +2095,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>669353113</g:mpn><g:google_product_category>1868</g:google_product_category><g:custom_label_0>Rendimiento A</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Café</g:custom_label_3><g:unit_pricing_measure>10kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1643632887</guid>
       <g:id>1643632887</g:id>
@@ -2226,7 +2109,7 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>1643632887</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Cardamomo</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">360158781</guid>
       <g:id>360158781</g:id>
