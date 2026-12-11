@@ -45,13 +45,18 @@ def sh(args, cwd=REPO, check=True):
 
 
 def count_products(path_or_bytes):
-    """عدد عناصر <item> في ملف منتجات."""
+    """عدد المنتجات المختلفة في ملف منتجات: المعرّفات بلا تكرار، وإلا عدد عناصر <item>.
+    P-2729: كان الملف المنشور لإنصاف سناب فيه 12 منتجًا مكررًا (50 عنصرًا لـ38 معرّفًا)، فلما ولّد
+    المولّد الملف بلا تكرار (38) حسبه شرط القبول نزولًا تحت 80%، وأوقف النشر في كل المتاجر."""
     if isinstance(path_or_bytes, bytes):
         data = path_or_bytes
     else:
         if not os.path.exists(path_or_bytes):
             return None
         data = open(path_or_bytes, "rb").read()
+    ids = re.findall(rb"<(?:g:)?id>\s*(?:<!\[CDATA\[)?\s*([^<\]]+?)\s*(?:\]\]>)?\s*</(?:g:)?id>", data)
+    if ids:
+        return len(set(ids))
     return len(re.findall(rb"<item[\s>]", data))
 
 
