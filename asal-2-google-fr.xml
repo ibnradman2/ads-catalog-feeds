@@ -4,10 +4,45 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:15:40 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1726967627</guid>
+      <g:id>1726967627</g:id>
+      <g:title>Deux pots de miel aux noix et fruits secs, 500 g</g:title>
+      <g:description>Deux pots de miel aux noix et fruits secs, 500 g. Autres miels. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/deux-pots-de-miel-aux-noix-et-fruits-secs-500-g/p1726967627?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/qp9nI4biERorlpJ4iFyELZBosNVEjR5h0lFWqPrh.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>250.00 SAR</g:price>
+      <g:sale_price>149.01 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>004-1053001</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>1726967627</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>100 à 299</g:custom_label_2><g:custom_label_3>Autres miels</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">112154521</guid>
+      <g:id>112154521</g:id>
+      <g:title>Dattes Ajwa de luxe d’Al Aliya Médine (5) kg</g:title>
+      <g:description>Dattes Ajwa de luxe d’Al Aliya Médine (5) kg. Dattes. 5.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/dattes-ajwa-de-luxe-d-al-aliya-m-dine-5-kg/p112154521?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>455.00 SAR</g:price>
+      <g:sale_price>296.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0051020004</g:item_group_id>
+      <g:shipping_weight>5.0 kg</g:shipping_weight>
+    <g:mpn>112154521</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>100 à 299</g:custom_label_2><g:custom_label_3>Dattes</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1862684535</guid>
       <g:id>1862684535</g:id>
@@ -1632,25 +1667,6 @@
       <g:item_group_id>0051020003</g:item_group_id>
       <g:shipping_weight>3.0 kg</g:shipping_weight>
     <g:mpn>1060367261</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance A</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>100 à 299</g:custom_label_2><g:custom_label_3>Dattes</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">112154521</guid>
-      <g:id>112154521</g:id>
-      <g:title>Dattes Ajwa de luxe d’Al Aliya Médine (5) kg</g:title>
-      <g:description>Dattes Ajwa de luxe d’Al Aliya Médine (5) kg. Dattes. 5.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/dattes-ajwa-de-luxe-d-al-aliya-m-dine-5-kg/p112154521?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/XaEKRVfIzKqdiE38L5ZYC7YOzgLkhOEoTpNZrIRf.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sZu0jyvSBJ65HJvqfKzX5fa4k92t23a1Mhm2IoZ4.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RoSKSj0E4F7Hs2siHj8uAIaNiommpCmsFvxs42z6.jpeg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/zhXX5m2PKnUEHItJ8NWJecq9jWFjdfJCpooXNOgW.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>455.00 SAR</g:price>
-      <g:sale_price>296.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0051020004</g:item_group_id>
-      <g:shipping_weight>5.0 kg</g:shipping_weight>
-    <g:mpn>112154521</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>100 à 299</g:custom_label_2><g:custom_label_3>Dattes</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1688919538</guid>
       <g:id>1688919538</g:id>
@@ -4132,21 +4148,5 @@
       <g:item_group_id>0140101036</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:mpn>216808863</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>100 à 299</g:custom_label_2><g:custom_label_3>Autres miels</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1726967627</guid>
-      <g:id>1726967627</g:id>
-      <g:title>Deux pots de miel aux noix et fruits secs, 500 g</g:title>
-      <g:description>Deux pots de miel aux noix et fruits secs, 500 g. Autres miels. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/deux-pots-de-miel-aux-noix-et-fruits-secs-500-g/p1726967627?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/qp9nI4biERorlpJ4iFyELZBosNVEjR5h0lFWqPrh.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>250.00 SAR</g:price>
-      <g:sale_price>149.01 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>004-1053001</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>1726967627</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>100 à 299</g:custom_label_2><g:custom_label_3>Autres miels</g:custom_label_3></item>
   </channel>
 </rss>

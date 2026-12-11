@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:15:38 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>311501392</g:id>
+      <g:title>8 Kilo Madu Bunga Alami</g:title>
+      <g:description>8 Kilo Madu Bunga Alami. 8.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/8-kilo-madu-bunga-alami/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1256707703</g:id>
       <g:title>Satu Kemasan Madu Majra Putih (Mardisia) + Satu Kemasan Gratis</g:title>
@@ -199,12 +205,6 @@
       <g:title>Ginseng 15 Gram</g:title>
       <g:description>Ginseng 15 Gram. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/ind/ginseng-15-gram/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>311501392</g:id>
-      <g:title>8 Kilo Madu Bunga Alami</g:title>
-      <g:description>8 Kilo Madu Bunga Alami. 8.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/8-kilo-madu-bunga-alami/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>2144586991</g:id>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:15:40 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1726967627</g:id>
+      <g:title>Dalawang Pakete ng Pulot na may Mani, 500 Gramo</g:title>
+      <g:description>Dalawang Pakete ng Pulot na may Mani, 500 Gramo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/dalawang-pakete-ng-pulot-na-may-mani-500-gramo/p1726967627?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>112154521</g:id>
+      <g:title>Premium na Ajwa Dates ng Aliyah Madinah 5 Kilo</g:title>
+      <g:description>Premium na Ajwa Dates ng Aliyah Madinah 5 Kilo. 5.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/premium-na-ajwa-dates-ng-aliyah-madinah-5-kilo/p112154521?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1862684535</g:id>
       <g:title>Dalawang Pakete ng Puting Pulot ng Hungary (Mardisia) (500 gramo)</g:title>
@@ -619,12 +631,6 @@
       <g:title>Ajwa na Datiles ng Aliyah ng Madinah, Premium, 3 Kilo</g:title>
       <g:description>Ajwa na Datiles ng Aliyah ng Madinah, Premium, 3 Kilo. 3.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/ajwa-na-datiles-ng-aliyah-ng-madinah-premium-3-kilo/p1060367261?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>112154521</g:id>
-      <g:title>Premium na Ajwa Dates ng Aliyah Madinah 5 Kilo</g:title>
-      <g:description>Premium na Ajwa Dates ng Aliyah Madinah 5 Kilo. 5.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/premium-na-ajwa-dates-ng-aliyah-madinah-5-kilo/p112154521?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1688919538</g:id>
@@ -1573,12 +1579,6 @@
       <g:title>Pulot na Black Seed 5 Kilo</g:title>
       <g:description>Pulot na Black Seed 5 Kilo. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/pulot-na-black-seed-5-kilo/p216808863?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1726967627</g:id>
-      <g:title>Dalawang Pakete ng Pulot na may Mani, 500 Gramo</g:title>
-      <g:description>Dalawang Pakete ng Pulot na may Mani, 500 Gramo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/dalawang-pakete-ng-pulot-na-may-mani-500-gramo/p1726967627?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
   </channel>
 </rss>
