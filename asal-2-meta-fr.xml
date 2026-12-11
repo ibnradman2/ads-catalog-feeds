@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:19:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:15:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1934538070</g:id>
+      <g:title>Miel de fleurs sauvages du Sud ou du Hadramaout 2 kg</g:title>
+      <g:description>Miel de fleurs sauvages du Sud ou du Hadramaout 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-fleurs-sauvages-du-sud-ou-du-hadramaout-2-kg/p1934538070?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>821410085</g:id>
+      <g:title>10 kg de miel de sidr cachemiri + un quart de kilo de pollen (récolte de qualité rare, quantité très limitée)</g:title>
+      <g:description>10 kg de miel de sidr cachemiri + un quart de kilo de pollen (récolte de qualité rare, quantité très limitée). 10.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/10-kg-de-miel-de-sidr-cachemiri-un-quart-de-kilo-de-pollen-r-colte-de-qualit-rar/p821410085?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1480885382</g:id>
+      <g:title>Miel de Sidr royal Asimi 500 g</g:title>
+      <g:description>Miel de Sidr royal Asimi 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-sidr-royal-asimi-500-g/p1480885382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>312187437</g:id>
+      <g:title>Miel de sidr de montagne de Peshawar 3 kg</g:title>
+      <g:description>Miel de sidr de montagne de Peshawar 3 kg. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-sidr-de-montagne-de-peshawar-3-kg/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>458800063</g:id>
+      <g:title>Miel en rayon de Sidr royal 1 kg</g:title>
+      <g:description>Miel en rayon de Sidr royal 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-en-rayon-de-sidr-royal-1-kg/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>200318229</g:id>
       <g:title>Cuillères de miel de sidr naturel - 50 pièces</g:title>
@@ -231,12 +261,6 @@
       <g:link>https://asalaljebal.sa/fr/miel-de-fleurs-sauvages-du-sud-ou-du-hadramaout-7-kg-bidon-prix-de-gros/p204409672?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>1934538070</g:id>
-      <g:title>Miel de fleurs sauvages du Sud ou du Hadramaout 2 kg</g:title>
-      <g:description>Miel de fleurs sauvages du Sud ou du Hadramaout 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-fleurs-sauvages-du-sud-ou-du-hadramaout-2-kg/p1934538070?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>810196573</g:id>
       <g:title>Miel de la Forêt-Noire authentique, bidon de 5 kg en gros</g:title>
       <g:description>Miel de la Forêt-Noire authentique, bidon de 5 kg en gros. 5.5 kg.</g:description>
@@ -265,12 +289,6 @@
       <g:title>Miel de Sidr du Cachemire 250 g</g:title>
       <g:description>Miel de Sidr du Cachemire 250 g. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-sidr-du-cachemire-250-g/p101060786?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1480885382</g:id>
-      <g:title>Miel de Sidr royal Asimi 500 g</g:title>
-      <g:description>Miel de Sidr royal Asimi 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-sidr-royal-asimi-500-g/p1480885382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1158327183</g:id>
@@ -597,12 +615,6 @@
       <g:link>https://asalaljebal.sa/fr/miel-en-rayon-de-sidr-royal-5-kg/p2140503485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>458800063</g:id>
-      <g:title>Miel en rayon de Sidr royal 1 kg</g:title>
-      <g:description>Miel en rayon de Sidr royal 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-en-rayon-de-sidr-royal-1-kg/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>1191377337</g:id>
       <g:title>Miel de Sidr royal Asimi, bidon de 10 kg, prix de gros</g:title>
       <g:description>Miel de Sidr royal Asimi, bidon de 10 kg, prix de gros. 10.5 kg.</g:description>
@@ -903,12 +915,6 @@
       <g:link>https://asalaljebal.sa/fr/3-pots-de-miel-de-manuka-n-o-z-landais-umf-15-mgo-550-250-g/p1050095293?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>821410085</g:id>
-      <g:title>10 kg de miel de sidr cachemiri + un quart de kilo de pollen (récolte de qualité rare, quantité très limitée)</g:title>
-      <g:description>10 kg de miel de sidr cachemiri + un quart de kilo de pollen (récolte de qualité rare, quantité très limitée). 10.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/10-kg-de-miel-de-sidr-cachemiri-un-quart-de-kilo-de-pollen-r-colte-de-qualit-rar/p821410085?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>565752464</g:id>
       <g:title>Miel de sidr de Peshawar du Pakistan, bidon de 7 kg au prix de gros</g:title>
       <g:description>Miel de sidr de Peshawar du Pakistan, bidon de 7 kg au prix de gros. 7.5 kg.</g:description>
@@ -997,12 +1003,6 @@
       <g:title>Miel de samar épineux premium 5 kg, bidon à prix de gros</g:title>
       <g:description>Miel de samar épineux premium 5 kg, bidon à prix de gros. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-samar-pineux-premium-5-kg-bidon-prix-de-gros/p1327702593?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>312187437</g:id>
-      <g:title>Miel de sidr de montagne de Peshawar 3 kg</g:title>
-      <g:description>Miel de sidr de montagne de Peshawar 3 kg. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-sidr-de-montagne-de-peshawar-3-kg/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1333415564</g:id>

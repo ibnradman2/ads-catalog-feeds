@@ -4,10 +4,38 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 14:19:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 18:29:11 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1809311902</guid>
+      <g:id>1809311902</g:id>
+      <g:title>Propóleo en polvo (propóleo o pegamento de abejas) 15 g</g:title>
+      <g:description>Propóleo en polvo (propóleo o pegamento de abejas) 15 g. Productos de la colmena. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/prop-leo-en-polvo-prop-leo-o-pegamento-de-abejas-15-g/p1809311902?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Kyv8XNOIBoXi7f4ep1LDmYPDCmBJtIIpsCLsBaSi.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    <g:mpn>1809311902</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1285757989</guid>
+      <g:id>1285757989</g:id>
+      <g:title>Ginseng 15 g</g:title>
+      <g:description>Ginseng 15 g. Otras mieles. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/ginseng-15-g/p1285757989?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/tM5IhcWlNIH9nL5wkziO0ij07hWq8xz7w3KpiLdt.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    <g:mpn>1285757989</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">65975421</guid>
       <g:id>65975421</g:id>
@@ -1306,20 +1334,6 @@
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     <g:mpn>1387194813</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1809311902</guid>
-      <g:id>1809311902</g:id>
-      <g:title>Propóleo en polvo (propóleo o pegamento de abejas) 15 g</g:title>
-      <g:description>Propóleo en polvo (propóleo o pegamento de abejas) 15 g. Productos de la colmena. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/prop-leo-en-polvo-prop-leo-o-pegamento-de-abejas-15-g/p1809311902?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Kyv8XNOIBoXi7f4ep1LDmYPDCmBJtIIpsCLsBaSi.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    <g:mpn>1809311902</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">331895065</guid>
       <g:id>331895065</g:id>
       <g:title>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g)</g:title>
@@ -1334,20 +1348,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>331895065</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1285757989</guid>
-      <g:id>1285757989</g:id>
-      <g:title>Ginseng 15 g</g:title>
-      <g:description>Ginseng 15 g. Otras mieles. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/ginseng-15-g/p1285757989?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/tM5IhcWlNIH9nL5wkziO0ij07hWq8xz7w3KpiLdt.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    <g:mpn>1285757989</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">576004363</guid>
       <g:id>576004363</g:id>
