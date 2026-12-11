@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:15:40 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:19:27 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>200318229</g:id>
+      <g:title>Sendok Madu Sidr Alami - 50 Buah</g:title>
+      <g:description>Sendok Madu Sidr Alami - 50 Buah. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-50-buah/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>216808863</g:id>
+      <g:title>Madu Habbatussauda Hitam 5 Kilo</g:title>
+      <g:description>Madu Habbatussauda Hitam 5 Kilo. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-habbatussauda-hitam-5-kilo/p216808863?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1726967627</g:id>
       <g:title>Dua Kemasan Madu dengan Kacang-kacangan 500 Gram</g:title>
@@ -1011,12 +1023,6 @@
       <g:link>https://asalaljebal.sa/ind/madu-abu-farwah-kastanye-galon-5-kilo-harga-grosir/p340956813?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>200318229</g:id>
-      <g:title>Sendok Madu Sidr Alami - 50 Buah</g:title>
-      <g:description>Sendok Madu Sidr Alami - 50 Buah. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-50-buah/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>797605987</g:id>
       <g:title>Madu Talh Premium 5 Kg Galon Harga Grosir</g:title>
       <g:description>Madu Talh Premium 5 Kg Galon Harga Grosir. 5.5 kg.</g:description>
@@ -1573,12 +1579,6 @@
       <g:title>Madu Sidr Royal Asimi 1 Kg</g:title>
       <g:description>Madu Sidr Royal Asimi 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-sidr-royal-asimi-1-kg/p243164549?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>216808863</g:id>
-      <g:title>Madu Habbatussauda Hitam 5 Kilo</g:title>
-      <g:description>Madu Habbatussauda Hitam 5 Kilo. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-habbatussauda-hitam-5-kilo/p216808863?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
   </channel>
 </rss>

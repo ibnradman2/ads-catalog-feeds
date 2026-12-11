@@ -4,10 +4,56 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:15:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:19:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">266726712</guid>
+      <g:id>266726712</g:id>
+      <g:title>Royal Jelly Bubuk - 30 g</g:title>
+      <g:description>Royal Jelly Bubuk - 30 g. 0.53 kg.</g:description>
+      <g:link>https://areesh.sa/ind/royal-jelly-bubuk-30-g/p266726712?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/nYO6ApIfK3rgwGYtzbpVCy2E7tvk0ypFvHb7UA3r.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>90.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061009002</g:item_group_id>
+      <g:shipping_weight>0.53 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">557058910</guid>
+      <g:id>557058910</g:id>
+      <g:title>Madu bunga semanggi 1 kg</g:title>
+      <g:description>Madu bunga semanggi 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-bunga-semanggi-1-kg/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/7lgRrpd6mpAr2aWL2FwDYcKoO1Trp7LwPTEvtP1K.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>115.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041003003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">717865418</guid>
+      <g:id>717865418</g:id>
+      <g:title>Box Hadiah 8 Kemasan Madu Sidr Alami</g:title>
+      <g:description>Box Hadiah 8 Kemasan Madu Sidr Alami. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/box-hadiah-8-kemasan-madu-sidr-alami/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/mNSfL2DRK7kfe0TsYP2qbzNVTmbjSQXfZa9bjdQG.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>330.00 SAR</g:price>
+      <g:sale_price>169.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0151007006</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">311501392</guid>
       <g:id>311501392</g:id>
@@ -306,21 +352,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">557058910</guid>
-      <g:id>557058910</g:id>
-      <g:title>Madu bunga semanggi 1 kg</g:title>
-      <g:description>Madu bunga semanggi 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-bunga-semanggi-1-kg/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/7lgRrpd6mpAr2aWL2FwDYcKoO1Trp7LwPTEvtP1K.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>115.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041003003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1930504799</guid>
       <g:id>1930504799</g:id>
       <g:title>Madu bunga semanggi 500 g</g:title>
@@ -398,21 +429,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061007030</g:item_group_id>
-      <g:shipping_weight>0.53 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">266726712</guid>
-      <g:id>266726712</g:id>
-      <g:title>Royal Jelly Bubuk - 30 g</g:title>
-      <g:description>Royal Jelly Bubuk - 30 g. 0.53 kg.</g:description>
-      <g:link>https://areesh.sa/ind/royal-jelly-bubuk-30-g/p266726712?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/nYO6ApIfK3rgwGYtzbpVCy2E7tvk0ypFvHb7UA3r.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>90.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061009002</g:item_group_id>
       <g:shipping_weight>0.53 kg</g:shipping_weight>
     </item>
     <item>
@@ -1540,22 +1556,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041029003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">717865418</guid>
-      <g:id>717865418</g:id>
-      <g:title>Box Hadiah 8 Kemasan Madu Sidr Alami</g:title>
-      <g:description>Box Hadiah 8 Kemasan Madu Sidr Alami. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/box-hadiah-8-kemasan-madu-sidr-alami/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/mNSfL2DRK7kfe0TsYP2qbzNVTmbjSQXfZa9bjdQG.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>330.00 SAR</g:price>
-      <g:sale_price>169.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0151007006</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">190273304</guid>

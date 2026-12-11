@@ -4,10 +4,56 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 13:15:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:19:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">266726712</guid>
+      <g:id>266726712</g:id>
+      <g:title>Jalea real en polvo - 30 g</g:title>
+      <g:description>Jalea real en polvo - 30 g. Productos de la colmena. 0.53 kg.</g:description>
+      <g:link>https://areesh.sa/es/jalea-real-en-polvo-30-g/p266726712?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/nYO6ApIfK3rgwGYtzbpVCy2E7tvk0ypFvHb7UA3r.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>90.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061009002</g:item_group_id>
+      <g:shipping_weight>0.53 kg</g:shipping_weight>
+    <g:mpn>0061009002</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">557058910</guid>
+      <g:id>557058910</g:id>
+      <g:title>Miel de flor de trébol 1 kilo</g:title>
+      <g:description>Miel de flor de trébol 1 kilo. Miel de flores. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-1-kilo/p557058910?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/7lgRrpd6mpAr2aWL2FwDYcKoO1Trp7LwPTEvtP1K.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>115.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041003003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>0041003003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">717865418</guid>
+      <g:id>717865418</g:id>
+      <g:title>Caja de regalo con 8 envases de miel de Sidr natural</g:title>
+      <g:description>Caja de regalo con 8 envases de miel de Sidr natural. Regalos. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/caja-de-regalo-con-8-envases-de-miel-de-sidr-natural/p717865418?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/mNSfL2DRK7kfe0TsYP2qbzNVTmbjSQXfZa9bjdQG.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>330.00 SAR</g:price>
+      <g:sale_price>169.00 SAR</g:sale_price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0151007006</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:mpn>0151007006</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">311501392</guid>
       <g:id>311501392</g:id>
@@ -306,21 +352,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>0021002001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">557058910</guid>
-      <g:id>557058910</g:id>
-      <g:title>Miel de flor de trébol 1 kilo</g:title>
-      <g:description>Miel de flor de trébol 1 kilo. Miel de flores. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-1-kilo/p557058910?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/7lgRrpd6mpAr2aWL2FwDYcKoO1Trp7LwPTEvtP1K.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>115.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041003003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>0041003003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Miel de flores</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1930504799</guid>
       <g:id>1930504799</g:id>
       <g:title>Miel de flor de trébol 500 g</g:title>
@@ -400,21 +431,6 @@
       <g:item_group_id>0061007030</g:item_group_id>
       <g:shipping_weight>0.53 kg</g:shipping_weight>
     <g:mpn>0061007030</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">266726712</guid>
-      <g:id>266726712</g:id>
-      <g:title>Jalea real en polvo - 30 g</g:title>
-      <g:description>Jalea real en polvo - 30 g. Productos de la colmena. 0.53 kg.</g:description>
-      <g:link>https://areesh.sa/es/jalea-real-en-polvo-30-g/p266726712?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/nYO6ApIfK3rgwGYtzbpVCy2E7tvk0ypFvHb7UA3r.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>90.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061009002</g:item_group_id>
-      <g:shipping_weight>0.53 kg</g:shipping_weight>
-    <g:mpn>0061009002</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1386198566</guid>
       <g:id>1386198566</g:id>
@@ -1540,22 +1556,6 @@
       <g:item_group_id>0041029003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>0041029003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Miel de Talh</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">717865418</guid>
-      <g:id>717865418</g:id>
-      <g:title>Caja de regalo con 8 envases de miel de Sidr natural</g:title>
-      <g:description>Caja de regalo con 8 envases de miel de Sidr natural. Regalos. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/caja-de-regalo-con-8-envases-de-miel-de-sidr-natural/p717865418?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/mNSfL2DRK7kfe0TsYP2qbzNVTmbjSQXfZa9bjdQG.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>330.00 SAR</g:price>
-      <g:sale_price>169.00 SAR</g:sale_price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0151007006</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:mpn>0151007006</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Regalos</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">190273304</guid>
       <g:id>190273304</g:id>
