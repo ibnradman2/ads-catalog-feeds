@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 11:00:21 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:27:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2048957687</g:id>
+      <g:title>Offre d'hiver : 10 kg de miel de fleurs naturel + pollen d'abeille en cadeau</g:title>
+      <g:description>Offre d'hiver : 10 kg de miel de fleurs naturel + pollen d'abeille en cadeau. 10.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/fr/offre-d-hiver-10-kg-de-miel-de-fleurs-naturel-pollen-d-abeille-en-cadeau/p2048957687?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>423215357</g:id>
       <g:title>Offre d'hiver : 6 kg de miel de Sidr naturel premium + pollen d'abeille en cadeau</g:title>
@@ -121,12 +127,6 @@
       <g:title>Offre d'hiver : 6 kg de miel de Sidr naturel + 4 kg de miel de fleurs naturel + pollen d'abeille en cadeau</g:title>
       <g:description>Offre d'hiver : 6 kg de miel de Sidr naturel + 4 kg de miel de fleurs naturel + pollen d'abeille en cadeau. 10.5 kg.</g:description>
       <g:link>https://insafcompany.sa/fr/offre-d-hiver-6-kg-de-miel-de-sidr-naturel-4-kg-de-miel-de-fleurs-naturel-pollen/p1419760550?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>2048957687</g:id>
-      <g:title>Offre d'hiver : 10 kg de miel de fleurs naturel + pollen d'abeille en cadeau</g:title>
-      <g:description>Offre d'hiver : 10 kg de miel de fleurs naturel + pollen d'abeille en cadeau. 10.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/fr/offre-d-hiver-10-kg-de-miel-de-fleurs-naturel-pollen-d-abeille-en-cadeau/p2048957687?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1004145752</g:id>

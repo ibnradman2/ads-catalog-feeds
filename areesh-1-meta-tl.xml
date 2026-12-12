@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 11:25:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1425604290</g:id>
+      <g:title>2 Kilong Natural na Pulot ng Sidr + 2 Kilong Natural na Pulot ng Bulaklak</g:title>
+      <g:description>2 Kilong Natural na Pulot ng Sidr + 2 Kilong Natural na Pulot ng Bulaklak. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/2-kilong-natural-na-pulot-ng-sidr-2-kilong-natural-na-pulot-ng-bulaklak/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>480738937</g:id>
+      <g:title>2 Kilong Natural na Pulot ng Bulaklak</g:title>
+      <g:description>2 Kilong Natural na Pulot ng Bulaklak. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/2-kilong-natural-na-pulot-ng-bulaklak/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1930504799</g:id>
       <g:title>Pulot ng Bulaklak ng Klouber 500g</g:title>
@@ -181,12 +193,6 @@
       <g:title>Natural na Sidr Honey 10 Kilo</g:title>
       <g:description>Natural na Sidr Honey 10 Kilo. 10.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/natural-na-sidr-honey-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>480738937</g:id>
-      <g:title>2 Kilong Natural na Pulot ng Bulaklak</g:title>
-      <g:description>2 Kilong Natural na Pulot ng Bulaklak. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/2-kilong-natural-na-pulot-ng-bulaklak/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1808589975</g:id>
@@ -493,12 +499,6 @@
       <g:title>Royal Sidr Honeycomb Pot mula sa Asir</g:title>
       <g:description>Royal Sidr Honeycomb Pot mula sa Asir. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/royal-sidr-honeycomb-pot-mula-sa-asir/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1425604290</g:id>
-      <g:title>2 Kilong Natural na Pulot ng Sidr + 2 Kilong Natural na Pulot ng Bulaklak</g:title>
-      <g:description>2 Kilong Natural na Pulot ng Sidr + 2 Kilong Natural na Pulot ng Bulaklak. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/2-kilong-natural-na-pulot-ng-sidr-2-kilong-natural-na-pulot-ng-bulaklak/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>515879663</g:id>

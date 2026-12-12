@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 11:25:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 15:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1425604290</g:id>
+      <g:title>天然西德尔蜂蜜 2公斤 + 天然百花蜜 2公斤</g:title>
+      <g:description>天然西德尔蜂蜜 2公斤 + 天然百花蜜 2公斤. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2-2/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>480738937</g:id>
+      <g:title>天然百花蜜 2公斤</g:title>
+      <g:description>天然百花蜜 2公斤. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1930504799</g:id>
       <g:title>三叶草花蜜500克</g:title>
@@ -181,12 +193,6 @@
       <g:title>天然西德尔蜂蜜 10公斤</g:title>
       <g:description>天然西德尔蜂蜜 10公斤. 10.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/10/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>480738937</g:id>
-      <g:title>天然百花蜜 2公斤</g:title>
-      <g:description>天然百花蜜 2公斤. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/2/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1808589975</g:id>
@@ -493,12 +499,6 @@
       <g:title>阿西尔皇家西德尔蜂巢蜜罐 2.5公斤</g:title>
       <g:description>阿西尔皇家西德尔蜂巢蜜罐 2.5公斤. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/2-5/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1425604290</g:id>
-      <g:title>天然西德尔蜂蜜 2公斤 + 天然百花蜜 2公斤</g:title>
-      <g:description>天然西德尔蜂蜜 2公斤 + 天然百花蜜 2公斤. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/2-2/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>515879663</g:id>
