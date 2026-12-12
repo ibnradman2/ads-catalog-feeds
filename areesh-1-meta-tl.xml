@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 02:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:09:41 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>682371662</g:id>
+      <g:title>Premium na Ajwa Aliyah ng Madinah (1) Kilo</g:title>
+      <g:description>Premium na Ajwa Aliyah ng Madinah (1) Kilo. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/premium-na-ajwa-aliyah-ng-madinah-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>758688219</g:id>
       <g:title>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml</g:title>
@@ -205,12 +211,6 @@
       <g:title>Propolis na Pulbos (Propolis o Bee Glue) 15 g</g:title>
       <g:description>Propolis na Pulbos (Propolis o Bee Glue) 15 g. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/tl/propolis-na-pulbos-propolis-o-bee-glue-15-g/p311732055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>682371662</g:id>
-      <g:title>Premium na Ajwa Aliyah ng Madinah (1) Kilo</g:title>
-      <g:description>Premium na Ajwa Aliyah ng Madinah (1) Kilo. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/premium-na-ajwa-aliyah-ng-madinah-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>687552137</g:id>

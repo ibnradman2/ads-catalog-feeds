@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:07:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:08:58 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>472529251</g:id>
+      <g:title>沙漠黄芪蜂蜜（1公斤）</g:title>
+      <g:description>沙漠黄芪蜂蜜（1公斤）. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1092237227</g:id>
+      <g:title>克什米尔西德尔蜂蜜10公斤大桶，附赠蜂花粉</g:title>
+      <g:description>克什米尔西德尔蜂蜜10公斤大桶，附赠蜂花粉. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/10/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>646285546</g:id>
+      <g:title>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克</g:title>
+      <g:description>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/4-umf-5-mgo-100-250/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜</g:title>
+      <g:description>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/product/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>622236865</g:id>
       <g:title>9罐姜柠檬姜黄蜂蜜饮品</g:title>
@@ -585,12 +609,6 @@
       <g:link>https://asalaljebal.sa/zh/3-500/p991857534?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>472529251</g:id>
-      <g:title>沙漠黄芪蜂蜜（1公斤）</g:title>
-      <g:description>沙漠黄芪蜂蜜（1公斤）. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p472529251?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1349303537</g:id>
       <g:title>6罐姜柠檬姜黄蜂蜜饮品</g:title>
       <g:description>6罐姜柠檬姜黄蜂蜜饮品. 3.0 kg.</g:description>
@@ -717,12 +735,6 @@
       <g:link>https://asalaljebal.sa/zh/honey-bros-umf-5-mgo-100-250/p1531426089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>646285546</g:id>
-      <g:title>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克</g:title>
-      <g:description>4罐新西兰麦卢卡蜂蜜 UMF+5, MGO 100+, 250克. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/4-umf-5-mgo-100-250/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>425796384</g:id>
       <g:title>两罐皇家山地混合蜜500克 + 一罐半公斤坚果蜂蜜</g:title>
       <g:description>两罐皇家山地混合蜜500克 + 一罐半公斤坚果蜂蜜. 2.0 kg.</g:description>
@@ -805,12 +817,6 @@
       <g:title>高级萨姆拉刺树蜂蜜 2公斤</g:title>
       <g:description>高级萨姆拉刺树蜂蜜 2公斤. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/2/p419971394?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜</g:title>
-      <g:description>蜂蜜套装：也门皇家阿西米西德尔 + 南部山地西德尔 + 南部萨姆拉刺蜂蜜 + 南部优质塔勒蜂蜜. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/product/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>149216914</g:id>
@@ -1585,12 +1591,6 @@
       <g:title>坚果蜂蜜1公斤（杏仁、腰果、核桃、碧根果、榛子、开心果）</g:title>
       <g:description>坚果蜂蜜1公斤（杏仁、腰果、核桃、碧根果、榛子、开心果）. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/1/p1113268922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1092237227</g:id>
-      <g:title>克什米尔西德尔蜂蜜10公斤大桶，附赠蜂花粉</g:title>
-      <g:description>克什米尔西德尔蜂蜜10公斤大桶，附赠蜂花粉. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/10/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
   </channel>
 </rss>

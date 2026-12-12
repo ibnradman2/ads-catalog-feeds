@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 02:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:09:41 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>682371662</g:id>
+      <g:title>Aliye Medine Fahir Acve Hurması 1 Kilo</g:title>
+      <g:description>Aliye Medine Fahir Acve Hurması 1 Kilo. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/aliye-medine-fahir-acve-hurmas-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>758688219</g:id>
       <g:title>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml</g:title>
@@ -211,12 +217,6 @@
       <g:title>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g</g:title>
       <g:description>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/tr/toz-propolis-propolis-veya-ar-zamk-bee-glue-15-g/p311732055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>682371662</g:id>
-      <g:title>Aliye Medine Fahir Acve Hurması 1 Kilo</g:title>
-      <g:description>Aliye Medine Fahir Acve Hurması 1 Kilo. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/aliye-medine-fahir-acve-hurmas-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>687552137</g:id>
