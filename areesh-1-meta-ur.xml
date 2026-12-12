@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 03:09:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:09:52 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1774315670</g:id>
+      <g:title>جنگلی پھولوں کا شہد 250 گرام</g:title>
+      <g:description>جنگلی پھولوں کا شہد 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/ur/250/p1774315670?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1991696573</g:id>
+      <g:title>میوہ جات والا شہد</g:title>
+      <g:description>میوہ جات والا شہد. 0.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/product/p1991696573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1339577181</g:id>
+      <g:title>بلیک فاریسٹ شہد 500 گرام</g:title>
+      <g:description>بلیک فاریسٹ شہد 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ur/500/p1339577181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>682371662</g:id>
       <g:title>عالیہ مدینہ کی پریمیم عجوہ کھجور (1) کلو</g:title>
@@ -207,22 +225,10 @@
       <g:link>https://areesh.sa/ur/500/p1921376200?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
-      <g:id>1774315670</g:id>
-      <g:title>جنگلی پھولوں کا شہد 250 گرام</g:title>
-      <g:description>جنگلی پھولوں کا شہد 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/ur/250/p1774315670?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
       <g:id>1930504799</g:id>
       <g:title>برسیم کے پھول کا شہد 500 گرام</g:title>
       <g:description>برسیم کے پھول کا شہد 500 گرام. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/ur/500/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1339577181</g:id>
-      <g:title>بلیک فاریسٹ شہد 500 گرام</g:title>
-      <g:description>بلیک فاریسٹ شہد 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/ur/500/p1339577181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>480738937</g:id>
@@ -271,12 +277,6 @@
       <g:title>جنسنگ (جنسنغ) 15 گرام</g:title>
       <g:description>جنسنگ (جنسنغ) 15 گرام. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/ur/15/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1991696573</g:id>
-      <g:title>میوہ جات والا شہد</g:title>
-      <g:description>میوہ جات والا شہد. 0.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/product/p1991696573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>2144586991</g:id>
