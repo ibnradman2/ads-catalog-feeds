@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:07:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:00:15 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>758688219</g:id>
+      <g:title>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml</g:title>
+      <g:description>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-zencefilli-limonlu-zerde-all-bal-i-ece-i-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>283801056</g:id>
       <g:title>Doğal Yerli Propolis - 65 g</g:title>
@@ -247,12 +253,6 @@
       <g:title>Doğal Petek Balı 200 gram</g:title>
       <g:description>Doğal Petek Balı 200 gram. 0.7 kg.</g:description>
       <g:link>https://areesh.sa/tr/do-al-petek-bal-200-gram/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>758688219</g:id>
-      <g:title>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml</g:title>
-      <g:description>Doğal Zencefilli Limonlu Zerdeçallı Bal İçeceği 550 ml. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-zencefilli-limonlu-zerde-all-bal-i-ece-i-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1714110187</g:id>

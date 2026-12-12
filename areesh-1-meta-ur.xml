@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:07:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:00:15 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>758688219</g:id>
+      <g:title>ادرک، لیموں اور ہلدی والا قدرتی شہد مشروب 550 ملی لیٹر</g:title>
+      <g:description>ادرک، لیموں اور ہلدی والا قدرتی شہد مشروب 550 ملی لیٹر. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/ur/550/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>283801056</g:id>
       <g:title>قدرتی دیسی پروپولس (عکبر) - 65 گرام</g:title>
@@ -289,12 +295,6 @@
       <g:title>2 کلو قدرتی سدر شہد کا پیک</g:title>
       <g:description>2 کلو قدرتی سدر شہد کا پیک. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/2/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>758688219</g:id>
-      <g:title>ادرک، لیموں اور ہلدی والا قدرتی شہد مشروب 550 ملی لیٹر</g:title>
-      <g:description>ادرک، لیموں اور ہلدی والا قدرتی شہد مشروب 550 ملی لیٹر. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/ur/550/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>2097645574</g:id>

@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:07:33 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:00:15 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>758688219</g:id>
+      <g:title>Boisson au miel naturel, gingembre, citron et curcuma 550 ml</g:title>
+      <g:description>Boisson au miel naturel, gingembre, citron et curcuma 550 ml. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/fr/boisson-au-miel-naturel-gingembre-citron-et-curcuma-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>283801056</g:id>
       <g:title>Propolis naturel local - 65 grammes</g:title>
@@ -241,12 +247,6 @@
       <g:title>Miel en rayon naturel 200 grammes</g:title>
       <g:description>Miel en rayon naturel 200 grammes. 0.7 kg.</g:description>
       <g:link>https://areesh.sa/fr/miel-en-rayon-naturel-200-grammes/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>758688219</g:id>
-      <g:title>Boisson au miel naturel, gingembre, citron et curcuma 550 ml</g:title>
-      <g:description>Boisson au miel naturel, gingembre, citron et curcuma 550 ml. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/fr/boisson-au-miel-naturel-gingembre-citron-et-curcuma-550-ml/p758688219?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1714110187</g:id>
