@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 15:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:27:03 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>957180464</g:id>
+      <g:title>Pollen ng Palmera ng Datiles (Tal'a an-Nakheel)</g:title>
+      <g:description>Pollen ng Palmera ng Datiles (Tal'a an-Nakheel).</g:description>
+      <g:link>https://areesh.sa/tl/pollen-ng-palmera-ng-datiles-tal-a-an-nakheel/p957180464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1425604290</g:id>
       <g:title>2 Kilong Natural na Pulot ng Sidr + 2 Kilong Natural na Pulot ng Bulaklak</g:title>
@@ -223,12 +229,6 @@
       <g:title>Premium na Ajwa Aliyah ng Madinah (5) Kilo</g:title>
       <g:description>Premium na Ajwa Aliyah ng Madinah (5) Kilo. 5.0 kg.</g:description>
       <g:link>https://areesh.sa/tl/premium-na-ajwa-aliyah-ng-madinah-5-kilo/p687552137?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>957180464</g:id>
-      <g:title>Pollen ng Palmera ng Datiles (Tal'a an-Nakheel)</g:title>
-      <g:description>Pollen ng Palmera ng Datiles (Tal'a an-Nakheel).</g:description>
-      <g:link>https://areesh.sa/tl/pollen-ng-palmera-ng-datiles-tal-a-an-nakheel/p957180464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1404273996</g:id>

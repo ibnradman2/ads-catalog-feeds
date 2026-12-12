@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 15:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:27:06 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>150479264</g:id>
+      <g:title>خشک کیوی 250 گرام، میٹھے اور نرم قتلے</g:title>
+      <g:description>خشک کیوی 250 گرام، میٹھے اور نرم قتلے. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/ur/250/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>257201169</g:id>
       <g:title>اجوائن (نخوہ) 1 کلو کفایتی پیک</g:title>
@@ -559,12 +565,6 @@
       <g:title>خشک آم 1 کلو، نرم قتلے مہمان نوازی اور بیکنگ کے لیے</g:title>
       <g:description>خشک آم 1 کلو، نرم قتلے مہمان نوازی اور بیکنگ کے لیے. 1.5 kg.</g:description>
       <g:link>https://hayala.co/ur/1/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>150479264</g:id>
-      <g:title>خشک کیوی 250 گرام، میٹھے اور نرم قتلے</g:title>
-      <g:description>خشک کیوی 250 گرام، میٹھے اور نرم قتلے. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/ur/250/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>801044632</g:id>
