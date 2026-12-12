@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 08:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:56 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1407401907</g:id>
+      <g:title>मोम-छत्ते वाला रॉयल सिद्र शहद 10 किलो</g:title>
+      <g:description>मोम-छत्ते वाला रॉयल सिद्र शहद 10 किलो. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/10/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1113268922</g:id>
       <g:title>शहद वाले मेवे (बादाम - काजू - अखरोट - पेकन - हेज़लनट - पिस्ता) (1 किलोग्राम)</g:title>
@@ -1405,12 +1411,6 @@
       <g:title>बरसीम शहद (क्लोवर) 500 ग्राम</g:title>
       <g:description>बरसीम शहद (क्लोवर) 500 ग्राम. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/500/p950198944?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1407401907</g:id>
-      <g:title>मोम-छत्ते वाला रॉयल सिद्र शहद 10 किलो</g:title>
-      <g:description>मोम-छत्ते वाला रॉयल सिद्र शहद 10 किलो. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/10/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>661149787</g:id>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 03:16:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:58 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1079475470</g:id>
+      <g:title>亚麻籽 500克</g:title>
+      <g:description>亚麻籽 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1232653674</g:id>
+      <g:title>2包特级Negin藏红花 10克</g:title>
+      <g:description>2包特级Negin藏红花 10克. 0.51 kg.</g:description>
+      <g:link>https://hayala.co/zh/2-negin-10/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1300632420</g:id>
       <g:title>蜂王浆15克</g:title>
@@ -295,12 +307,6 @@
       <g:title>亚麻籽 250克</g:title>
       <g:description>亚麻籽 250克. 0.75 kg.</g:description>
       <g:link>https://hayala.co/zh/250/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1079475470</g:id>
-      <g:title>亚麻籽 500克</g:title>
-      <g:description>亚麻籽 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1297784385</g:id>
@@ -902,11 +908,5 @@
       <g:description>天然本地蜂胶液65克. 0.565 kg.</g:description>
       <g:link>https://hayala.co/zh/65/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1232653674</g:id>
-      <g:title>2包特级Negin藏红花 10克</g:title>
-      <g:description>2包特级Negin藏红花 10克. 0.51 kg.</g:description>
-      <g:link>https://hayala.co/zh/2-negin-10/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    </channel>
+  </channel>
 </rss>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 08:09:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1930504799</g:id>
+      <g:title>Pulot ng Bulaklak ng Klouber 500g</g:title>
+      <g:description>Pulot ng Bulaklak ng Klouber 500g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/pulot-ng-bulaklak-ng-klouber-500g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1921376200</g:id>
+      <g:title>Pulot ng Sidr na Peshawari, 500 g</g:title>
+      <g:description>Pulot ng Sidr na Peshawari, 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tl/pulot-ng-sidr-na-peshawari-500-g/p1921376200?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1774315670</g:id>
       <g:title>Pulot ng Ligaw na Bulaklak, 250 g</g:title>
@@ -169,18 +181,6 @@
       <g:title>Natural na Sidr Honey 10 Kilo</g:title>
       <g:description>Natural na Sidr Honey 10 Kilo. 10.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/natural-na-sidr-honey-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1921376200</g:id>
-      <g:title>Pulot ng Sidr na Peshawari, 500 g</g:title>
-      <g:description>Pulot ng Sidr na Peshawari, 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/pulot-ng-sidr-na-peshawari-500-g/p1921376200?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1930504799</g:id>
-      <g:title>Pulot ng Bulaklak ng Klouber 500g</g:title>
-      <g:description>Pulot ng Bulaklak ng Klouber 500g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tl/pulot-ng-bulaklak-ng-klouber-500g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>480738937</g:id>

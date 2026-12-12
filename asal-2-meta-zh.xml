@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 08:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:56 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1407401907</g:id>
+      <g:title>带蜂巢的皇家西德尔蜂蜜10公斤</g:title>
+      <g:description>带蜂巢的皇家西德尔蜂蜜10公斤. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/10/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1113268922</g:id>
       <g:title>坚果蜂蜜1公斤（杏仁、腰果、核桃、碧根果、榛子、开心果）</g:title>
@@ -1417,12 +1423,6 @@
       <g:title>三叶草蜂蜜 500克</g:title>
       <g:description>三叶草蜂蜜 500克. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/500/p950198944?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1407401907</g:id>
-      <g:title>带蜂巢的皇家西德尔蜂蜜10公斤</g:title>
-      <g:description>带蜂巢的皇家西德尔蜂蜜10公斤. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/10/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>661149787</g:id>

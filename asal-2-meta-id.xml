@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 08:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:56 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1407401907</g:id>
+      <g:title>Madu Sarang Sidr Royal 10 Kg</g:title>
+      <g:description>Madu Sarang Sidr Royal 10 Kg. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-10-kg/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1113268922</g:id>
       <g:title>Madu Kacang (Almond - Mete - Kenari - Pecan - Hazelnut - Pistachio) (1 Kilogram)</g:title>
@@ -1405,12 +1411,6 @@
       <g:title>Madu Semanggi 500 g</g:title>
       <g:description>Madu Semanggi 500 g. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-semanggi-500-g/p950198944?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1407401907</g:id>
-      <g:title>Madu Sarang Sidr Royal 10 Kg</g:title>
-      <g:description>Madu Sarang Sidr Royal 10 Kg. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sarang-sidr-royal-10-kg/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>661149787</g:id>

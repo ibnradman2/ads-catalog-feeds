@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 03:16:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:58 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1079475470</g:id>
+      <g:title>السی کے بیج - 500 گرام</g:title>
+      <g:description>السی کے بیج - 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ur/500/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1232653674</g:id>
+      <g:title>دو پیکٹ سپر نقیل زعفران 10 گرام</g:title>
+      <g:description>دو پیکٹ سپر نقیل زعفران 10 گرام. 0.51 kg.</g:description>
+      <g:link>https://hayala.co/ur/10/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1300632420</g:id>
       <g:title>ملکہ مکھیوں کی غذا (رائل جیلی) 15 گرام</g:title>
@@ -295,12 +307,6 @@
       <g:title>السی کے بیج - 250 گرام</g:title>
       <g:description>السی کے بیج - 250 گرام. 0.75 kg.</g:description>
       <g:link>https://hayala.co/ur/250/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1079475470</g:id>
-      <g:title>السی کے بیج - 500 گرام</g:title>
-      <g:description>السی کے بیج - 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ur/500/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1297784385</g:id>
@@ -902,11 +908,5 @@
       <g:description>قدرتی مقامی مائع عکبر - 65 گرام. 0.565 kg.</g:description>
       <g:link>https://hayala.co/ur/65/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1232653674</g:id>
-      <g:title>دو پیکٹ سپر نقیل زعفران 10 گرام</g:title>
-      <g:description>دو پیکٹ سپر نقیل زعفران 10 گرام. 0.51 kg.</g:description>
-      <g:link>https://hayala.co/ur/10/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    </channel>
+  </channel>
 </rss>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 12 Dec 2026 03:16:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:25:58 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1079475470</g:id>
+      <g:title>Keten Tohumu - 500 g</g:title>
+      <g:description>Keten Tohumu - 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/keten-tohumu-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1232653674</g:id>
+      <g:title>2 Paket Süper Negin Safran 10 Gram</g:title>
+      <g:description>2 Paket Süper Negin Safran 10 Gram. 0.51 kg.</g:description>
+      <g:link>https://hayala.co/tr/2-paket-s-per-negin-safran-10-gram/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1300632420</g:id>
       <g:title>Arı Sütü (Ana Arı Gıdası) 15 g</g:title>
@@ -295,12 +307,6 @@
       <g:title>Keten Tohumu - 250 g</g:title>
       <g:description>Keten Tohumu - 250 g. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tr/keten-tohumu-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1079475470</g:id>
-      <g:title>Keten Tohumu - 500 g</g:title>
-      <g:description>Keten Tohumu - 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/keten-tohumu-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1297784385</g:id>
@@ -902,11 +908,5 @@
       <g:description>Doğal Yerli Sıvı Propolis - 65 gram. 0.565 kg.</g:description>
       <g:link>https://hayala.co/tr/do-al-yerli-s-v-propolis-65-gram/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1232653674</g:id>
-      <g:title>2 Paket Süper Negin Safran 10 Gram</g:title>
-      <g:description>2 Paket Süper Negin Safran 10 Gram. 0.51 kg.</g:description>
-      <g:link>https://hayala.co/tr/2-paket-s-per-negin-safran-10-gram/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    </channel>
+  </channel>
 </rss>
