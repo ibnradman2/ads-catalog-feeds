@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 00:01:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:02:11 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1870910750</g:id>
+      <g:title>黑葡萄干1公斤 + 天然西德尔蜂蜜600克</g:title>
+      <g:description>黑葡萄干1公斤 + 天然西德尔蜂蜜600克. 2.1 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1-600/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1086532456</g:id>
       <g:title>顶级塔勒赫蜂蜜 250克</g:title>
@@ -601,12 +607,6 @@
       <g:title>蜜蜂花粉 250克</g:title>
       <g:description>蜜蜂花粉 250克. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/250/p633389672?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1870910750</g:id>
-      <g:title>黑葡萄干1公斤 + 天然西德尔蜂蜜600克</g:title>
-      <g:description>黑葡萄干1公斤 + 天然西德尔蜂蜜600克. 2.1 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1-600/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1698035471</g:id>
