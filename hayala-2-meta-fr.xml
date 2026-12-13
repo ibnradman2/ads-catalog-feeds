@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 12:11:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:12:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1759502471</g:id>
+      <g:title>Fenugrec en grains 250 g</g:title>
+      <g:description>Fenugrec en grains 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/fenugrec-en-grains-250-g/p1759502471?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>2065623105</g:id>
+      <g:title>Farine d'orge 250 g</g:title>
+      <g:description>Farine d'orge 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/farine-d-orge-250-g/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1071630418</g:id>
+      <g:title>Sel gemme rose (450 g)</g:title>
+      <g:description>Sel gemme rose (450 g). 0.95 kg.</g:description>
+      <g:link>https://hayala.co/fr/sel-gemme-rose-450-g/p1071630418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1718132750</g:id>
       <g:title>L’assortiment économique (cardamome + safran + miel + épices + épices pour soupe)</g:title>
@@ -285,12 +303,6 @@
       <g:link>https://hayala.co/fr/ghee-de-brebis-traditionnel-680-g/p638751991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>1071630418</g:id>
-      <g:title>Sel gemme rose (450 g)</g:title>
-      <g:description>Sel gemme rose (450 g). 0.95 kg.</g:description>
-      <g:link>https://hayala.co/fr/sel-gemme-rose-450-g/p1071630418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>1701109911</g:id>
       <g:title>Sauge séchée 1 kg</g:title>
       <g:description>Sauge séchée 1 kg. 1.5 kg.</g:description>
@@ -543,12 +555,6 @@
       <g:link>https://hayala.co/fr/anis-en-grains-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>1759502471</g:id>
-      <g:title>Fenugrec en grains 250 g</g:title>
-      <g:description>Fenugrec en grains 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/fenugrec-en-grains-250-g/p1759502471?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>190195544</g:id>
       <g:title>Fenugrec en grains 500 g</g:title>
       <g:description>Fenugrec en grains 500 g. 1.0 kg.</g:description>
@@ -571,12 +577,6 @@
       <g:title>Gomme arabique moulue 500 g</g:title>
       <g:description>Gomme arabique moulue 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/fr/gomme-arabique-moulue-500-g/p1665411110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>2065623105</g:id>
-      <g:title>Farine d'orge 250 g</g:title>
-      <g:description>Farine d'orge 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/farine-d-orge-250-g/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1171722381</g:id>
