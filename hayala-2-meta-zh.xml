@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 04:16:53 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:12:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>704453922</g:id>
+      <g:title>蜂花粉30克</g:title>
+      <g:description>蜂花粉30克. 0.53 kg.</g:description>
+      <g:link>https://hayala.co/zh/30/p704453922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>863440747</g:id>
+      <g:title>甘草粉（500克）</g:title>
+      <g:description>甘草粉（500克）. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1841971411</g:id>
+      <g:title>亚麻籽 250克</g:title>
+      <g:description>亚麻籽 250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>158190096</g:id>
       <g:title>石榴皮粉（500克）纯粉无添加</g:title>
@@ -345,12 +363,6 @@
       <g:link>https://hayala.co/zh/1/p1408049071?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1841971411</g:id>
-      <g:title>亚麻籽 250克</g:title>
-      <g:description>亚麻籽 250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1297784385</g:id>
       <g:title>卡图纳籽 500克</g:title>
       <g:description>卡图纳籽 500克. 1.0 kg.</g:description>
@@ -633,22 +645,10 @@
       <g:link>https://hayala.co/zh/1/p1072059977?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>704453922</g:id>
-      <g:title>蜂花粉30克</g:title>
-      <g:description>蜂花粉30克. 0.53 kg.</g:description>
-      <g:link>https://hayala.co/zh/30/p704453922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>331895065</g:id>
       <g:title>什锦坚果蜂蜜（杏仁、腰果、核桃仁、碧根果、榛子、开心果）500克</g:title>
       <g:description>什锦坚果蜂蜜（杏仁、腰果、核桃仁、碧根果、榛子、开心果）500克. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p331895065?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>863440747</g:id>
-      <g:title>甘草粉（500克）</g:title>
-      <g:description>甘草粉（500克）. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>2023441167</g:id>

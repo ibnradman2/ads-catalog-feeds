@@ -4,10 +4,52 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 08:00:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:12:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">704453922</guid>
+      <g:id>704453922</g:id>
+      <g:title>Bee Pollen (Pollen Grains) 30 gramo</g:title>
+      <g:description>Bee Pollen (Pollen Grains) 30 gramo. Produkto ng Bubuyog. 0.53 kg.</g:description>
+      <g:link>https://hayala.co/tl/bee-pollen-pollen-grains-30-gramo/p704453922?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/luAz8haYuH801JS4SHB0lADbNunFzdWhPIxMYoYm.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>17.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.53 kg</g:shipping_weight>
+    <g:mpn>704453922</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Pagganap D</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Produkto ng Bubuyog</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">863440747</guid>
+      <g:id>863440747</g:id>
+      <g:title>Licorice Root Powder (500 g)</g:title>
+      <g:description>Licorice Root Powder (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/licorice-root-powder-500-g/p863440747?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>18.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>863440747</g:mpn><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1841971411</guid>
+      <g:id>1841971411</g:id>
+      <g:title>Buto ng Flaxseed - 250gm</g:title>
+      <g:description>Buto ng Flaxseed - 250gm. Mani at Buto. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/buto-ng-flaxseed-250gm/p1841971411?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/eoZBMN8bjIUHnEZ2S8m9fZT0xTLIT6q4zV8ogRbJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>20.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>1841971411</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Pagganap D</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Mani at Buto</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">158190096</guid>
       <g:id>158190096</g:id>
@@ -824,20 +866,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>1408049071</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>100 hanggang 299</g:custom_label_2><g:custom_label_3>Mani at Buto</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1841971411</guid>
-      <g:id>1841971411</g:id>
-      <g:title>Buto ng Flaxseed - 250gm</g:title>
-      <g:description>Buto ng Flaxseed - 250gm. Mani at Buto. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/buto-ng-flaxseed-250gm/p1841971411?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/eoZBMN8bjIUHnEZ2S8m9fZT0xTLIT6q4zV8ogRbJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>20.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>1841971411</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>Pagganap D</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Mani at Buto</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">1297784385</guid>
       <g:id>1297784385</g:id>
       <g:title>Buto ng Qatuna - 500gm</g:title>
@@ -1496,20 +1524,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>1072059977</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Pinatuyong Prutas</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">704453922</guid>
-      <g:id>704453922</g:id>
-      <g:title>Bee Pollen (Pollen Grains) 30 gramo</g:title>
-      <g:description>Bee Pollen (Pollen Grains) 30 gramo. Produkto ng Bubuyog. 0.53 kg.</g:description>
-      <g:link>https://hayala.co/tl/bee-pollen-pollen-grains-30-gramo/p704453922?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/luAz8haYuH801JS4SHB0lADbNunFzdWhPIxMYoYm.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>17.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.53 kg</g:shipping_weight>
-    <g:mpn>704453922</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Pagganap D</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Produkto ng Bubuyog</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">331895065</guid>
       <g:id>331895065</g:id>
       <g:title>Honey na may Nuts (Almond - Cashew - Walnut - Pecan - Hazelnut - Pistachio) (500 gramo)</g:title>
@@ -1524,20 +1538,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>331895065</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Ibang Pulot-pukyutan</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">863440747</guid>
-      <g:id>863440747</g:id>
-      <g:title>Licorice Root Powder (500 g)</g:title>
-      <g:description>Licorice Root Powder (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/licorice-root-powder-500-g/p863440747?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>18.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>863440747</g:mpn><g:custom_label_0>Pagganap C</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">2023441167</guid>
       <g:id>2023441167</g:id>
