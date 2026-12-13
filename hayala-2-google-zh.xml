@@ -4,10 +4,38 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 00:27:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:16:53 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">158190096</guid>
+      <g:id>158190096</g:id>
+      <g:title>石榴皮粉（500克）纯粉无添加</g:title>
+      <g:description>石榴皮粉（500克）纯粉无添加. 坚果与种子. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p158190096?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/iQ4sINAJILrTGRPMsh4T1Eodqk4tFJ057tNuNdqh.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>20.00 SAR</g:price>
+      <g:brand>哈亚拉</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>158190096</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>坚果与种子</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">533576722</guid>
+      <g:id>533576722</g:id>
+      <g:title>干木瓜片 250克</g:title>
+      <g:description>干木瓜片 250克. 干果. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p533576722?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/sP6fUgdDMJRKFBifcJfmvb6TQHs3NcrlC0lPoWl1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>哈亚拉</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>533576722</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>干果</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">576004363</guid>
       <g:id>576004363</g:id>
@@ -1412,20 +1440,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>428797377</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>干果</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">533576722</guid>
-      <g:id>533576722</g:id>
-      <g:title>干木瓜片 250克</g:title>
-      <g:description>干木瓜片 250克. 干果. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p533576722?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/sP6fUgdDMJRKFBifcJfmvb6TQHs3NcrlC0lPoWl1.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>哈亚拉</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>533576722</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>干果</g:custom_label_3></item>
-    <item>
       <guid isPermaLink="false">94425611</guid>
       <g:id>94425611</g:id>
       <g:title>干木瓜 1公斤</g:title>
@@ -1496,20 +1510,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>331895065</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">158190096</guid>
-      <g:id>158190096</g:id>
-      <g:title>石榴皮粉（500克）纯粉无添加</g:title>
-      <g:description>石榴皮粉（500克）纯粉无添加. 坚果与种子. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p158190096?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/iQ4sINAJILrTGRPMsh4T1Eodqk4tFJ057tNuNdqh.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>20.00 SAR</g:price>
-      <g:brand>哈亚拉</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>158190096</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>坚果与种子</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">863440747</guid>
       <g:id>863440747</g:id>

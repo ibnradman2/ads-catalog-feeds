@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 00:27:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:16:53 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>158190096</g:id>
+      <g:title>石榴皮粉（500克）纯粉无添加</g:title>
+      <g:description>石榴皮粉（500克）纯粉无添加. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p158190096?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>533576722</g:id>
+      <g:title>干木瓜片 250克</g:title>
+      <g:description>干木瓜片 250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>576004363</g:id>
       <g:title>红色玛沙特（500克）</g:title>
@@ -603,12 +615,6 @@
       <g:link>https://hayala.co/zh/1/p428797377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>533576722</g:id>
-      <g:title>干木瓜片 250克</g:title>
-      <g:description>干木瓜片 250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>94425611</g:id>
       <g:title>干木瓜 1公斤</g:title>
       <g:description>干木瓜 1公斤. 1.5 kg.</g:description>
@@ -637,12 +643,6 @@
       <g:title>什锦坚果蜂蜜（杏仁、腰果、核桃仁、碧根果、榛子、开心果）500克</g:title>
       <g:description>什锦坚果蜂蜜（杏仁、腰果、核桃仁、碧根果、榛子、开心果）500克. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p331895065?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>158190096</g:id>
-      <g:title>石榴皮粉（500克）纯粉无添加</g:title>
-      <g:description>石榴皮粉（500克）纯粉无添加. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p158190096?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>863440747</g:id>
