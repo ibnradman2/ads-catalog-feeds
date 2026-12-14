@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 13:12:08 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:21:39 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1038697929</g:id>
+      <g:title>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी</g:title>
+      <g:description>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी. 0.031 kg.</g:description>
+      <g:link>https://hayala.co/hi/product/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1759502471</g:id>
       <g:title>मेथी दाना 250 ग्राम</g:title>
@@ -823,12 +829,6 @@
       <g:title>प्रीमियम समर (कांटेदार) शहद 500 ग्राम</g:title>
       <g:description>प्रीमियम समर (कांटेदार) शहद 500 ग्राम. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500/p1837829247?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1038697929</g:id>
-      <g:title>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी</g:title>
-      <g:description>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी. 0.031 kg.</g:description>
-      <g:link>https://hayala.co/hi/product/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>946188382</g:id>
