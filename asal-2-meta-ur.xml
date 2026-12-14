@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 01:25:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:08:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1766572873</g:id>
+      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 10 گرام</g:title>
+      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 10 گرام. 0.51 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/10/p1766572873?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>633389672</g:id>
+      <g:title>بی پولن (شہد کی مکھی کا زرِ گل) 250 گرام</g:title>
+      <g:description>بی پولن (شہد کی مکھی کا زرِ گل) 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/250/p633389672?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>381563450</g:id>
+      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام</g:title>
+      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام. 0.53 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1165273283</g:id>
+      <g:title>جنسنگ کی جڑیں (پوری جڑ)</g:title>
+      <g:description>جنسنگ کی جڑیں (پوری جڑ). 0.025 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/product/p1165273283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>625331805</g:id>
+      <g:title>کشمیری سدر شہد (600 گرام)</g:title>
+      <g:description>کشمیری سدر شہد (600 گرام). 1.1 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/600/p625331805?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>84471662</g:id>
       <g:title>قدرتی پروپولس (شہد کی مکھی کا گوند) - 65 گرام</g:title>
@@ -199,12 +229,6 @@
       <g:title>1 کلو کالی کشمش + 600 گرام قدرتی سدر شہد</g:title>
       <g:description>1 کلو کالی کشمش + 600 گرام قدرتی سدر شہد. 2.1 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/1-600/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>625331805</g:id>
-      <g:title>کشمیری سدر شہد (600 گرام)</g:title>
-      <g:description>کشمیری سدر شہد (600 گرام). 1.1 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/600/p625331805?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1349303537</g:id>
@@ -505,30 +529,6 @@
       <g:title>نیوزی لینڈ کا مانوکا شہد Honey Bros Premium Manuka Honey UMF+20, MGO 850+, 250 gm</g:title>
       <g:description>نیوزی لینڈ کا مانوکا شہد Honey Bros Premium Manuka Honey UMF+20, MGO 850+, 250 gm. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/honey-bros-premium-manuka-honey-umf-20-mgo-850-250-gm/p36619997?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1165273283</g:id>
-      <g:title>جنسنگ کی جڑیں (پوری جڑ)</g:title>
-      <g:description>جنسنگ کی جڑیں (پوری جڑ). 0.025 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/product/p1165273283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>381563450</g:id>
-      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام</g:title>
-      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام. 0.53 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1766572873</g:id>
-      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 10 گرام</g:title>
-      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 10 گرام. 0.51 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/10/p1766572873?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>633389672</g:id>
-      <g:title>بی پولن (شہد کی مکھی کا زرِ گل) 250 گرام</g:title>
-      <g:description>بی پولن (شہد کی مکھی کا زرِ گل) 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/250/p633389672?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>858223421</g:id>
