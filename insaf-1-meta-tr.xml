@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 14:25:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:00:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -85,6 +85,12 @@
       <g:title>Kış Fırsatı: 2 kg Doğal Sidr Balı + 2 kg Doğal Çiçek Balı + 2 kg Çörek Otlu Bal + Hediye Arı Poleni</g:title>
       <g:description>Kış Fırsatı: 2 kg Doğal Sidr Balı + 2 kg Doğal Çiçek Balı + 2 kg Çörek Otlu Bal + Hediye Arı Poleni. 6.5 kg.</g:description>
       <g:link>https://insafcompany.sa/tr/k-f-rsat-2-kg-do-al-sidr-bal-2-kg-do-al-i-ek-bal-2-kg-rek-otlu-bal-hediye-ar-pol/p1463543429?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1000220080</g:id>
+      <g:title>Kış Fırsatı: 3 kg Doğal Sidr Balı + 3 kg Doğal Çiçek Balı</g:title>
+      <g:description>Kış Fırsatı: 3 kg Doğal Sidr Balı + 3 kg Doğal Çiçek Balı. 6.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/tr/k-f-rsat-3-kg-do-al-sidr-bal-3-kg-do-al-i-ek-bal/p1000220080?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1518558086</g:id>

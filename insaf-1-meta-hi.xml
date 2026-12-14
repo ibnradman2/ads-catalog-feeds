@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 14:25:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:00:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -85,6 +85,12 @@
       <g:title>2 किलो प्राकृतिक सिद्र शहद + 2 किलो प्राकृतिक फूलों का शहद + 2 किलो कलौंजी शहद + उपहार में मधुमक्खी परागकण</g:title>
       <g:description>2 किलो प्राकृतिक सिद्र शहद + 2 किलो प्राकृतिक फूलों का शहद + 2 किलो कलौंजी शहद + उपहार में मधुमक्खी परागकण. 6.5 kg.</g:description>
       <g:link>https://insafcompany.sa/hi/2-2-2/p1463543429?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1000220080</g:id>
+      <g:title>3 किलो प्राकृतिक सिद्र शहद + 3 किलो प्राकृतिक फूलों का शहद</g:title>
+      <g:description>3 किलो प्राकृतिक सिद्र शहद + 3 किलो प्राकृतिक फूलों का शहद. 6.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/hi/3-3/p1000220080?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1518558086</g:id>

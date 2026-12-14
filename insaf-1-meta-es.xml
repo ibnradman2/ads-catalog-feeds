@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 14:25:30 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:00:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -85,6 +85,12 @@
       <g:title>Oferta de invierno: 2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel de comino negro + polen de abeja de regalo</g:title>
       <g:description>Oferta de invierno: 2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel de comino negro + polen de abeja de regalo. 6.5 kg.</g:description>
       <g:link>https://insafcompany.sa/es/oferta-de-invierno-2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-2/p1463543429?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1000220080</g:id>
+      <g:title>Oferta de invierno: 3 kg de miel de Sidr natural + 3 kg de miel de flores natural</g:title>
+      <g:description>Oferta de invierno: 3 kg de miel de Sidr natural + 3 kg de miel de flores natural. 6.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/es/oferta-de-invierno-3-kg-de-miel-de-sidr-natural-3-kg-de-miel-de-flores-natural/p1000220080?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1518558086</g:id>
