@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 13 Dec 2026 00:09:41 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:09:12 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2047975632</g:id>
+      <g:title>12 Kilong Natural na Pulot ng Bulaklak</g:title>
+      <g:description>12 Kilong Natural na Pulot ng Bulaklak. 12.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/12-kilong-natural-na-pulot-ng-bulaklak/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>311732055</g:id>
       <g:title>Propolis na Pulbos (Propolis o Bee Glue) 15 g</g:title>
@@ -145,12 +151,6 @@
       <g:title>6 Kilo Pulot ng Habbat al-Barakah</g:title>
       <g:description>6 Kilo Pulot ng Habbat al-Barakah. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/tl/6-kilo-pulot-ng-habbat-al-barakah/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2047975632</g:id>
-      <g:title>12 Kilong Natural na Pulot ng Bulaklak</g:title>
-      <g:description>12 Kilong Natural na Pulot ng Bulaklak. 12.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/12-kilong-natural-na-pulot-ng-bulaklak/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>547643097</g:id>

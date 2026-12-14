@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 18:08:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:08:41 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>220790277</g:id>
+      <g:title>ترکی اکیشیا شہد 500 گرام</g:title>
+      <g:description>ترکی اکیشیا شہد 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p220790277?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>162134594</g:id>
+      <g:title>قتاد شہد (500 گرام)</g:title>
+      <g:description>قتاد شہد (500 گرام). 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p162134594?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>988896669</g:id>
       <g:title>پاکستانی پشاوری سدر شہد 250 گرام</g:title>
@@ -687,12 +699,6 @@
       <g:link>https://asalaljebal.sa/ur/500/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
-      <g:id>162134594</g:id>
-      <g:title>قتاد شہد (500 گرام)</g:title>
-      <g:description>قتاد شہد (500 گرام). 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p162134594?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
       <g:id>1798147214</g:id>
       <g:title>پہاڑی سدر شہد 500 گرام، الباحہ سے</g:title>
       <g:description>پہاڑی سدر شہد 500 گرام، الباحہ سے. 1.0 kg.</g:description>
@@ -1141,12 +1147,6 @@
       <g:title>ادرک لیموں ہلدی شہد مشروب (470 گرام) + ایک چوتھائی کلو کشمیری سدر شہد + ایک چوتھائی کلو کالے دانے کا شہد + کلونجی کے دانے</g:title>
       <g:description>ادرک لیموں ہلدی شہد مشروب (470 گرام) + ایک چوتھائی کلو کشمیری سدر شہد + ایک چوتھائی کلو کالے دانے کا شہد + کلونجی کے دانے. 1.47 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/470/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>220790277</g:id>
-      <g:title>ترکی اکیشیا شہد 500 گرام</g:title>
-      <g:description>ترکی اکیشیا شہد 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p220790277?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>645419491</g:id>
