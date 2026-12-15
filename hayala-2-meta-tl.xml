@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 12:21:39 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1218370784</g:id>
+      <g:title>1 Kilo ng Natural na Pulot ng Sidr</g:title>
+      <g:description>1 Kilo ng Natural na Pulot ng Sidr. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/1-kilo-ng-natural-na-pulot-ng-sidr/p1218370784?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1038697929</g:id>
       <g:title>Mga Gift Box - Premium na American Cardamom + Super Negin Saffron + Regalong Grater</g:title>
@@ -697,12 +703,6 @@
       <g:title>Premium na Clove ng Sri Lanka 1 Kilo</g:title>
       <g:description>Premium na Clove ng Sri Lanka 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/premium-na-clove-ng-sri-lanka-1-kilo/p2080319034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1218370784</g:id>
-      <g:title>1 Kilo ng Natural na Pulot ng Sidr</g:title>
-      <g:description>1 Kilo ng Natural na Pulot ng Sidr. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/1-kilo-ng-natural-na-pulot-ng-sidr/p1218370784?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>757548514</g:id>

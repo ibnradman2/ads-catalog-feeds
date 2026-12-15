@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 23:15:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:12 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>138985906</g:id>
+      <g:title>Lokal na Pulot ng Salam 500 Gramo</g:title>
+      <g:description>Lokal na Pulot ng Salam 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/lokal-na-pulot-ng-salam-500-gramo/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1829509087</g:id>
       <g:title>3 Pakete ng Natural na Pulot na Sidr</g:title>
@@ -793,12 +799,6 @@
       <g:title>3 Pakete ng Pulot ng Kastanyas mula sa Espanya, 500 Gramo</g:title>
       <g:description>3 Pakete ng Pulot ng Kastanyas mula sa Espanya, 500 Gramo. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/3-pakete-ng-pulot-ng-kastanyas-mula-sa-espanya-500-gramo/p2062622663?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>138985906</g:id>
-      <g:title>Lokal na Pulot ng Salam 500 Gramo</g:title>
-      <g:description>Lokal na Pulot ng Salam 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/lokal-na-pulot-ng-salam-500-gramo/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1798147214</g:id>
