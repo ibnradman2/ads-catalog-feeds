@@ -4,10 +4,25 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 14 Dec 2026 19:09:12 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:10:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1525447859</guid>
+      <g:id>1525447859</g:id>
+      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo</g:title>
+      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo. 0.9 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-400-gramo/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/LuHbx4EawLh862KrdFOlfcYKLcJRoXdoMIALBG7I.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031016</g:item_group_id>
+      <g:shipping_weight>0.9 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">2047975632</guid>
       <g:id>2047975632</g:id>
@@ -609,21 +624,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0031017</g:item_group_id>
       <g:shipping_weight>1.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1525447859</guid>
-      <g:id>1525447859</g:id>
-      <g:title>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo</g:title>
-      <g:description>Natural na Pulot-pukyutan na may Suklay mula Turkey, 400 Gramo. 0.9 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-pulot-pukyutan-na-may-suklay-mula-turkey-400-gramo/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/LuHbx4EawLh862KrdFOlfcYKLcJRoXdoMIALBG7I.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031016</g:item_group_id>
-      <g:shipping_weight>0.9 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1307810461</guid>
