@@ -337,6 +337,11 @@ def _numbers(text):
     return set(re.findall(r"\d+(?:\.\d+)?", text))
 
 
+# الاسم الإنجليزي الشائع لعشبة العنز فيه كلمة يقرؤها جوجل محتوى جنسيًّا، فقيّد منتجات الخلطة في إعلانات العرض
+# (sexual_interests وrestricted_nfs، P-1760، 2026-12-17). والبديل اسمها العلمي Epimedium، وهو العشبة نفسها.
+GOAT_WEED_RE = re.compile(r"horny[\s-]+goat[\s-]+weed(?:\s*[(（]\s*epimedium\s*[)）])?", re.I)
+
+
 def clean_desc(body_html, title):
     """نص الوصف الإنجليزي بلا HTML، بلا جمل ترويجية أو ادّعاءات صحية، و40 عامًا بدل 36 أو 38."""
     t = re.sub(r"</(p|li|h\d|div)>|<br\s*/?>", "\n", body_html or "", flags=re.I)
@@ -345,6 +350,7 @@ def clean_desc(body_html, title):
     kept = [p for p in parts if len(re.sub(r"\W", "", p)) >= 3
             and not EN_PROMO_RE.search(p) and not EN_CLAIM_RE.search(p)]
     new = YEARS_RE.sub(r"40\1years", " ".join(kept)).strip()
+    new = GOAT_WEED_RE.sub("Epimedium", new)
     return new if len(new) >= 40 else title
 
 
