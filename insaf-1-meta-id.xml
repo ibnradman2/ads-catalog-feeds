@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:27:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:06:03 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -55,6 +55,12 @@
       <g:title>Madu dengan Sarang Lebah 500 g</g:title>
       <g:description>Madu dengan Sarang Lebah 500 g. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/ind/madu-dengan-sarang-lebah-500-g/p476216439?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>2140538899</g:id>
+      <g:title>Penawaran Musim Dingin: 6 Toples Madu dengan Sarang Lebah + Gratis Serbuk Sari Lebah</g:title>
+      <g:description>Penawaran Musim Dingin: 6 Toples Madu dengan Sarang Lebah + Gratis Serbuk Sari Lebah. 3.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/ind/penawaran-musim-dingin-6-toples-madu-dengan-sarang-lebah-gratis-serbuk-sari-leba/p2140538899?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>592690627</g:id>

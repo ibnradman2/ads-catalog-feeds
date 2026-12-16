@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:27:05 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 11:06:03 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -128,6 +128,21 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>476216439</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>पूरे साल</g:custom_label_1><g:custom_label_2>100 से कम</g:custom_label_2><g:custom_label_3>अन्य शहद</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">2140538899</guid>
+      <g:id>2140538899</g:id>
+      <g:title>छत्ते वाले शहद के 6 जार + मुफ़्त मधुमक्खी पराग</g:title>
+      <g:description>छत्ते वाले शहद के 6 जार + मुफ़्त मधुमक्खी पराग. उपहार. 3.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/hi/6/p2140538899?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/qbqyN/MB23W25FsE2FdhuKP48sLpr337q4NZoXPKKyGTus.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>420.00 SAR</g:price>
+      <g:sale_price>229.00 SAR</g:sale_price>
+      <g:brand>इंसाफ़</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>3.0 kg</g:shipping_weight>
+    <g:mpn>2140538899</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>प्रदर्शन सी</g:custom_label_0><g:custom_label_1>सर्दी</g:custom_label_1><g:custom_label_2>100 से 299</g:custom_label_2><g:custom_label_3>उपहार</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">592690627</guid>
       <g:id>592690627</g:id>
