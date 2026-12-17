@@ -4,10 +4,58 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 17 Dec 2026 08:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:08:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>482548143</g:id>
+      <g:title>Miel d'épines (Samar premium) 250 g</g:title>
+      <g:description>Miel d'épines (Samar premium) 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-d-pines-samar-premium-250-g/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>940145162</g:id>
+      <g:title>Miel d’Athel (Sal) 250 g</g:title>
+      <g:description>Miel d’Athel (Sal) 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-d-athel-sal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1753534952</g:id>
+      <g:title>Miel de sidr du Cachemire 1 kg</g:title>
+      <g:description>Miel de sidr du Cachemire 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-1-kg/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1115299087</g:id>
+      <g:title>Miel d’Athel (Sal) 500 g</g:title>
+      <g:description>Miel d’Athel (Sal) 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-d-athel-sal-500-g/p1115299087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>226374656</g:id>
+      <g:title>Miel de Talh premium 250 g</g:title>
+      <g:description>Miel de Talh premium 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-talh-premium-250-g/p226374656?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>234492327</g:id>
+      <g:title>Miel de nigelle noire 500 g</g:title>
+      <g:description>Miel de nigelle noire 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-nigelle-noire-500-g/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>689992194</g:id>
+      <g:title>Miel Majra blanc 500 g</g:title>
+      <g:description>Miel Majra blanc 500 g. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-majra-blanc-500-g/p689992194?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>2072608418</g:id>
+      <g:title>Jerrican de 5 kg de miel d'épines (Samar premium)</g:title>
+      <g:description>Jerrican de 5 kg de miel d'épines (Samar premium). 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/jerrican-de-5-kg-de-miel-d-pines-samar-premium/p2072608418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>548974799</g:id>
       <g:title>Miel de Sidr de Peshawar 1 kg</g:title>
@@ -307,54 +355,6 @@
       <g:title>Miel de sidr naturel 10 kg</g:title>
       <g:description>Miel de sidr naturel 10 kg. 10.5 kg.</g:description>
       <g:link>https://areesh.sa/fr/miel-de-sidr-naturel-10-kg/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>2072608418</g:id>
-      <g:title>Jerrican de 5 kg de miel d'épines (Samar premium)</g:title>
-      <g:description>Jerrican de 5 kg de miel d'épines (Samar premium). 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/jerrican-de-5-kg-de-miel-d-pines-samar-premium/p2072608418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>234492327</g:id>
-      <g:title>Miel de nigelle noire 500 g</g:title>
-      <g:description>Miel de nigelle noire 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-nigelle-noire-500-g/p234492327?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>482548143</g:id>
-      <g:title>Miel d'épines (Samar premium) 250 g</g:title>
-      <g:description>Miel d'épines (Samar premium) 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-d-pines-samar-premium-250-g/p482548143?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>940145162</g:id>
-      <g:title>Miel d’Athel (Sal) 250 g</g:title>
-      <g:description>Miel d’Athel (Sal) 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-d-athel-sal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>226374656</g:id>
-      <g:title>Miel de Talh premium 250 g</g:title>
-      <g:description>Miel de Talh premium 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-talh-premium-250-g/p226374656?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1753534952</g:id>
-      <g:title>Miel de sidr du Cachemire 1 kg</g:title>
-      <g:description>Miel de sidr du Cachemire 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-du-cachemire-1-kg/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>689992194</g:id>
-      <g:title>Miel Majra blanc 500 g</g:title>
-      <g:description>Miel Majra blanc 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-majra-blanc-500-g/p689992194?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1115299087</g:id>
-      <g:title>Miel d’Athel (Sal) 500 g</g:title>
-      <g:description>Miel d’Athel (Sal) 500 g. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-d-athel-sal-500-g/p1115299087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>381216167</g:id>
