@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 16 Dec 2026 11:06:03 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:19:07 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1659176580</g:id>
+      <g:title>Handog sa Taglamig: 4 kg Natural na Sidr Honey + 2 kg Natural na Pulot ng Bulaklak + Regalong Bee Pollen</g:title>
+      <g:description>Handog sa Taglamig: 4 kg Natural na Sidr Honey + 2 kg Natural na Pulot ng Bulaklak + Regalong Bee Pollen. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/tl/handog-sa-taglamig-4-kg-natural-na-sidr-honey-2-kg-natural-na-pulot-ng-bulaklak-/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>673263980</g:id>
       <g:title>Natural na Pulot ng Bulaklak 500 g</g:title>
@@ -97,12 +103,6 @@
       <g:title>Handog sa Taglamig: 8 kg Premium Natural na Sidr Honey + Regalong Honeycomb</g:title>
       <g:description>Handog sa Taglamig: 8 kg Premium Natural na Sidr Honey + Regalong Honeycomb. 8.5 kg.</g:description>
       <g:link>https://insafcompany.sa/tl/handog-sa-taglamig-8-kg-premium-natural-na-sidr-honey-regalong-honeycomb/p1041174705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1659176580</g:id>
-      <g:title>Handog sa Taglamig: 4 kg Natural na Sidr Honey + 2 kg Natural na Pulot ng Bulaklak + Regalong Bee Pollen</g:title>
-      <g:description>Handog sa Taglamig: 4 kg Natural na Sidr Honey + 2 kg Natural na Pulot ng Bulaklak + Regalong Bee Pollen. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/tl/handog-sa-taglamig-4-kg-natural-na-sidr-honey-2-kg-natural-na-pulot-ng-bulaklak-/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1419760550</g:id>
