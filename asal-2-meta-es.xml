@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 17 Dec 2026 03:08:13 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:12:23 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>830068410</g:id>
+      <g:title>2 kg de miel del Bosque Negro + 1 kg de regalo</g:title>
+      <g:description>2 kg de miel del Bosque Negro + 1 kg de regalo. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/2-kg-de-miel-del-bosque-negro-1-kg-de-regalo/p830068410?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>658342130</g:id>
       <g:title>Vinagre de manzana ecológico, 500 ml</g:title>
@@ -1405,12 +1411,6 @@
       <g:title>9 botes de bebida de miel con jengibre, limón y cúrcuma</g:title>
       <g:description>9 botes de bebida de miel con jengibre, limón y cúrcuma. 4.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/9-botes-de-bebida-de-miel-con-jengibre-lim-n-y-c-rcuma/p622236865?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>830068410</g:id>
-      <g:title>2 kg de miel del Bosque Negro + 1 kg de regalo</g:title>
-      <g:description>2 kg de miel del Bosque Negro + 1 kg de regalo. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/2-kg-de-miel-del-bosque-negro-1-kg-de-regalo/p830068410?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1774089564</g:id>
