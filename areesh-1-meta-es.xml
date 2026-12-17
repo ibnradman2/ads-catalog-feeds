@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 17 Dec 2026 15:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:07:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>732821654</g:id>
+      <g:title>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 15+, MGO 550+, 250 g</g:title>
+      <g:description>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 15+, MGO 550+, 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-manuka-de-nueva-zelanda-homeland-premium-umf-15-mgo-550-250-g/p732821654?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2132981371</g:id>
+      <g:title>5 kilos de miel de Sidr de montaña</g:title>
+      <g:description>5 kilos de miel de Sidr de montaña. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/5-kilos-de-miel-de-sidr-de-monta-a/p2132981371?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1897520045</g:id>
+      <g:title>Miel de Shawka Samra premium 1 kg</g:title>
+      <g:description>Miel de Shawka Samra premium 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-shawka-samra-premium-1-kg/p1897520045?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>162309629</g:id>
+      <g:title>Miel de Sidr de montaña en panal 1 kg</g:title>
+      <g:description>Miel de Sidr de montaña en panal 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-monta-a-en-panal-1-kg/p162309629?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1225774404</g:id>
       <g:title>2 kilos de miel de Sidr de montaña</g:title>
@@ -21,12 +45,6 @@
       <g:link>https://areesh.sa/es/olla-de-panal-de-sidr-real-de-la-regi-n-de-asir/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>2132981371</g:id>
-      <g:title>5 kilos de miel de Sidr de montaña</g:title>
-      <g:description>5 kilos de miel de Sidr de montaña. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/5-kilos-de-miel-de-sidr-de-monta-a/p2132981371?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>450163781</g:id>
       <g:title>Miel de Sidr de montaña 1 kilo</g:title>
       <g:description>Miel de Sidr de montaña 1 kilo. 1.5 kg.</g:description>
@@ -37,12 +55,6 @@
       <g:title>Box de Lujo (dos envases de miel de Sidr natural)</g:title>
       <g:description>Box de Lujo (dos envases de miel de Sidr natural). 1.0 kg.</g:description>
       <g:link>https://areesh.sa/es/box-de-lujo-dos-envases-de-miel-de-sidr-natural/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>162309629</g:id>
-      <g:title>Miel de Sidr de montaña en panal 1 kg</g:title>
-      <g:description>Miel de Sidr de montaña en panal 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-monta-a-en-panal-1-kg/p162309629?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1400408185</g:id>
@@ -105,12 +117,6 @@
       <g:link>https://areesh.sa/es/miel-de-sidr-de-peshawar-2-kg/p1456705998?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1897520045</g:id>
-      <g:title>Miel de Shawka Samra premium 1 kg</g:title>
-      <g:description>Miel de Shawka Samra premium 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-shawka-samra-premium-1-kg/p1897520045?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1206195242</g:id>
       <g:title>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 5+, MGO 100+, 250 g</g:title>
       <g:description>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 5+, MGO 100+, 250 g. 0.75 kg.</g:description>
@@ -121,12 +127,6 @@
       <g:title>Miel de athl (salal) 1 kg</g:title>
       <g:description>Miel de athl (salal) 1 kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-athl-salal-1-kg/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>732821654</g:id>
-      <g:title>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 15+, MGO 550+, 250 g</g:title>
-      <g:description>Miel de Manuka de Nueva Zelanda Homeland Premium UMF 15+, MGO 550+, 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-manuka-de-nueva-zelanda-homeland-premium-umf-15-mgo-550-250-g/p732821654?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1700113743</g:id>
