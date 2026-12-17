@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:12:14 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1511230577</g:id>
+      <g:title>Mangga Kering 500 Gram</g:title>
+      <g:description>Mangga Kering 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ind/mangga-kering-500-gram/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>65975421</g:id>
+      <g:title>Serbuk Sari Kurma 15 g</g:title>
+      <g:description>Serbuk Sari Kurma 15 g. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/ind/serbuk-sari-kurma-15-g/p65975421?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1387194813</g:id>
+      <g:title>Propolis Butiran (Perekat Lebah / Bee Glue) 15 gram</g:title>
+      <g:description>Propolis Butiran (Perekat Lebah / Bee Glue) 15 gram. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/ind/propolis-butiran-perekat-lebah-bee-glue-15-gram/p1387194813?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>150479264</g:id>
+      <g:title>Kiwi Kering 250 Gram</g:title>
+      <g:description>Kiwi Kering 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/ind/kiwi-kering-250-gram/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1218370784</g:id>
       <g:title>1 Kilo Madu Sidr Alami</g:title>
@@ -87,12 +111,6 @@
       <g:link>https://hayala.co/ind/kemenyan-dzakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>150479264</g:id>
-      <g:title>Kiwi Kering 250 Gram</g:title>
-      <g:description>Kiwi Kering 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/ind/kiwi-kering-250-gram/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>257201169</g:id>
       <g:title>Biji Ajwain (Nakhwa) 1 Kilo</g:title>
       <g:description>Biji Ajwain (Nakhwa) 1 Kilo. 1.5 kg.</g:description>
@@ -153,12 +171,6 @@
       <g:link>https://hayala.co/ind/kapulaga-amerika-grade-satu-jumbo-no-2-ketebalan-7-mm-1-kilo/p1643632887?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>1387194813</g:id>
-      <g:title>Propolis Butiran (Perekat Lebah / Bee Glue) 15 gram</g:title>
-      <g:description>Propolis Butiran (Perekat Lebah / Bee Glue) 15 gram. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/ind/propolis-butiran-perekat-lebah-bee-glue-15-gram/p1387194813?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>2038336306</g:id>
       <g:title>Kopi Lugmati Bashinfer 10 Kilo - Kopi Ethiopia Al-Khair Kelas Satu untuk Kopi Arab</g:title>
       <g:description>Kopi Lugmati Bashinfer 10 Kilo - Kopi Ethiopia Al-Khair Kelas Satu untuk Kopi Arab. 10.5 kg.</g:description>
@@ -189,12 +201,6 @@
       <g:link>https://hayala.co/ind/kapulaga-amerika-kelas-satu-nomor-2-ketebalan-7-mm-kardus-2-5-kilo/p10846494?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>65975421</g:id>
-      <g:title>Serbuk Sari Kurma 15 g</g:title>
-      <g:description>Serbuk Sari Kurma 15 g. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/ind/serbuk-sari-kurma-15-g/p65975421?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>360158781</g:id>
       <g:title>18 kemasan saffron Super Negin 18 gram + parutan saffron hadiah</g:title>
       <g:description>18 kemasan saffron Super Negin 18 gram + parutan saffron hadiah. 0.518 kg.</g:description>
@@ -211,12 +217,6 @@
       <g:title>Kapulaga Amerika Kelas Satu Nomor 1 Ketebalan 8 mm Kardus 2,5 Kilo</g:title>
       <g:description>Kapulaga Amerika Kelas Satu Nomor 1 Ketebalan 8 mm Kardus 2,5 Kilo. 3.0 kg.</g:description>
       <g:link>https://hayala.co/ind/kapulaga-amerika-kelas-satu-nomor-1-ketebalan-8-mm-kardus-2-5-kilo/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1511230577</g:id>
-      <g:title>Mangga Kering 500 Gram</g:title>
-      <g:description>Mangga Kering 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ind/mangga-kering-500-gram/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>897901817</g:id>
