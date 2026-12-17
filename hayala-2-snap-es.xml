@@ -4,10 +4,179 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 17 Dec 2026 18:15:29 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:12:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1567920614</guid>
+      <g:id>1567920614</g:id>
+      <g:title>Café Shadhiliyya, 4 envases</g:title>
+      <g:description>Café Shadhiliyya, 4 envases. 2.0 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/KHkrqM65dUzJ5ofOb2TMU6t1mgwL3RDsHA9zpXcY.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>207.79 SAR</g:price>
+      <g:sale_price>152.00 SAR</g:sale_price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">572967102</guid>
+      <g:id>572967102</g:id>
+      <g:title>Café Shadhiliyya</g:title>
+      <g:description>Café Shadhiliyya. 0.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-shadhiliyya/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/HSOgdJEPvRvojLcFtBS6toVW6tRxK8tgxvmEgDRU.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>54.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1635363747</guid>
+      <g:id>1635363747</g:id>
+      <g:title>Piñones de Pakistán - 250 g</g:title>
+      <g:description>Piñones de Pakistán - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/pi-ones-de-pakist-n-250-g/p1635363747?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/CCg4sUBthZdmAzvGOasUUj1njhCOQLv0s6DmTLzI.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>85.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1732878396</guid>
+      <g:id>1732878396</g:id>
+      <g:title>Especias variadas molidas 500 g</g:title>
+      <g:description>Especias variadas molidas 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/especias-variadas-molidas-500-g/p1732878396?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/bzbOxKnhJ7grJC7KJSZ1tcA5GKpJB7q2APnP0AwI.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.30 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1468610802</guid>
+      <g:id>1468610802</g:id>
+      <g:title>Nueces (americanas) - 500 g</g:title>
+      <g:description>Nueces (americanas) - 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/nueces-americanas-500-g/p1468610802?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/ROjCz2Anqu4E7xS4aYkxHaIyLt7toDXIK6mAVgVs.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>50.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1002050183</guid>
+      <g:id>1002050183</g:id>
+      <g:title>Semillas de lino - 1 kg</g:title>
+      <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-1-kg/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/ryaiDu4nxYiiVUA0YVsLA89VsFCTiJ6pu99sclmk.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>45.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">868577170</guid>
+      <g:id>868577170</g:id>
+      <g:title>Bebida de miel natural con jengibre, limón y cúrcuma 470 g</g:title>
+      <g:description>Bebida de miel natural con jengibre, limón y cúrcuma 470 g. 0.97 kg.</g:description>
+      <g:link>https://hayala.co/es/bebida-de-miel-natural-con-jengibre-lim-n-y-c-rcuma-470-g/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/924df781-5b4f-44cf-963d-0993b36b3873-500x500-MPul1L03QfidfutCjIWZol8lAbcsRoA7smyXfArO.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>55.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.97 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1632683015</guid>
+      <g:id>1632683015</g:id>
+      <g:title>Flores de manzanilla 1 kilo</g:title>
+      <g:description>Flores de manzanilla 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/flores-de-manzanilla-1-kilo/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/TKjfUXES3TvUoVbKFJIrWjoTSWYVK497nZpCRbPE.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">897901817</guid>
+      <g:id>897901817</g:id>
+      <g:title>Papaya deshidratada 500 g</g:title>
+      <g:description>Papaya deshidratada 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/atWf5BznZq0jlX10AqKL5b235MF4nsM6uZFFet8E.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">441888257</guid>
+      <g:id>441888257</g:id>
+      <g:title>Aguacate deshidratado 500 g</g:title>
+      <g:description>Aguacate deshidratado 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/aguacate-deshidratado-500-g/p441888257?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/eWjKQE3bgY6oCYRKoi1LcOEp0ntg6A2EAiybnsXI.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1126381181</guid>
+      <g:id>1126381181</g:id>
+      <g:title>Moringa molida (500 g)</g:title>
+      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/2PsFu0wYMxuUqG3yRbiID5l4m8iTUceq5dXETKZA.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>42.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1073244520</guid>
+      <g:id>1073244520</g:id>
+      <g:title>Kiwi deshidratado 500 g</g:title>
+      <g:description>Kiwi deshidratado 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/5S2FsiO8ycfhCP85Qdm1upPM6iHPnRdsCqA4A1Lb.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>42.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">432604828</guid>
       <g:id>432604828</g:id>
@@ -74,35 +243,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1567920614</guid>
-      <g:id>1567920614</g:id>
-      <g:title>Café Shadhiliyya, 4 envases</g:title>
-      <g:description>Café Shadhiliyya, 4 envases. 2.0 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/KHkrqM65dUzJ5ofOb2TMU6t1mgwL3RDsHA9zpXcY.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>207.79 SAR</g:price>
-      <g:sale_price>152.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">572967102</guid>
-      <g:id>572967102</g:id>
-      <g:title>Café Shadhiliyya</g:title>
-      <g:description>Café Shadhiliyya. 0.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-shadhiliyya/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/HSOgdJEPvRvojLcFtBS6toVW6tRxK8tgxvmEgDRU.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>54.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1643632887</guid>
@@ -270,20 +410,6 @@
       <g:image_link>https://cdn.salla.sa/DnGQb/hTUOi6MwjZEYDjH2I2hKIfHAAERsqXLsEr7yvf0z.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>20.70 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1732878396</guid>
-      <g:id>1732878396</g:id>
-      <g:title>Especias variadas molidas 500 g</g:title>
-      <g:description>Especias variadas molidas 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-variadas-molidas-500-g/p1732878396?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/bzbOxKnhJ7grJC7KJSZ1tcA5GKpJB7q2APnP0AwI.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.30 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
@@ -520,20 +646,6 @@
       <g:shipping_weight>0.528 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1635363747</guid>
-      <g:id>1635363747</g:id>
-      <g:title>Piñones de Pakistán - 250 g</g:title>
-      <g:description>Piñones de Pakistán - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/pi-ones-de-pakist-n-250-g/p1635363747?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/CCg4sUBthZdmAzvGOasUUj1njhCOQLv0s6DmTLzI.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>85.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1565509631</guid>
       <g:id>1565509631</g:id>
       <g:title>Piñones de Pakistán - 500 g</g:title>
@@ -574,20 +686,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1468610802</guid>
-      <g:id>1468610802</g:id>
-      <g:title>Nueces (americanas) - 500 g</g:title>
-      <g:description>Nueces (americanas) - 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/nueces-americanas-500-g/p1468610802?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/ROjCz2Anqu4E7xS4aYkxHaIyLt7toDXIK6mAVgVs.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>50.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">348925444</guid>
@@ -672,20 +770,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1002050183</guid>
-      <g:id>1002050183</g:id>
-      <g:title>Semillas de lino - 1 kg</g:title>
-      <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-1-kg/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/ryaiDu4nxYiiVUA0YVsLA89VsFCTiJ6pu99sclmk.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>45.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">2139954028</guid>
@@ -897,20 +981,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1632683015</guid>
-      <g:id>1632683015</g:id>
-      <g:title>Flores de manzanilla 1 kilo</g:title>
-      <g:description>Flores de manzanilla 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/flores-de-manzanilla-1-kilo/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/TKjfUXES3TvUoVbKFJIrWjoTSWYVK497nZpCRbPE.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">482971108</guid>
@@ -1430,7 +1500,7 @@
       <g:additional_image_link>https://cdn.salla.sa/DnGQb/Yd1hWzGTAMLd8vGqSnvgIDD4VDTVynICH7ng5hsp.png</g:additional_image_link>
       <g:additional_image_link>https://cdn.salla.sa/DnGQb/ExT6FZ4lf4B2bQvJDuK50m8wuh15Zfcm1hwqKUTz.png</g:additional_image_link>
       <g:additional_image_link>https://cdn.salla.sa/DnGQb/i4EJChNxgAr36f9nwSS9i0FAXez2XH2MaoDwucO0.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/11d15f14-e522-45a5-8d01-90ebd86c5024-1000x1000-vyyGAYw9GlhLqIpui6oORlKSRwSGszTTG278jFQ1.png</g:additional_image_link><g:availability>in stock</g:availability>
+      <g:availability>in stock</g:availability>
       <g:price>550.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
@@ -1492,20 +1562,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1073244520</guid>
-      <g:id>1073244520</g:id>
-      <g:title>Kiwi deshidratado 500 g</g:title>
-      <g:description>Kiwi deshidratado 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/5S2FsiO8ycfhCP85Qdm1upPM6iHPnRdsCqA4A1Lb.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>42.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">801044632</guid>
@@ -1578,20 +1634,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">897901817</guid>
-      <g:id>897901817</g:id>
-      <g:title>Papaya deshidratada 500 g</g:title>
-      <g:description>Papaya deshidratada 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/atWf5BznZq0jlX10AqKL5b235MF4nsM6uZFFet8E.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">94425611</guid>
       <g:id>94425611</g:id>
       <g:title>Papaya deshidratada 1 kg</g:title>
@@ -1618,20 +1660,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">441888257</guid>
-      <g:id>441888257</g:id>
-      <g:title>Aguacate deshidratado 500 g</g:title>
-      <g:description>Aguacate deshidratado 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/aguacate-deshidratado-500-g/p441888257?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/eWjKQE3bgY6oCYRKoi1LcOEp0ntg6A2EAiybnsXI.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1072059977</guid>
@@ -1661,20 +1689,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>3.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">868577170</guid>
-      <g:id>868577170</g:id>
-      <g:title>Bebida de miel natural con jengibre, limón y cúrcuma 470 g</g:title>
-      <g:description>Bebida de miel natural con jengibre, limón y cúrcuma 470 g. 0.97 kg.</g:description>
-      <g:link>https://hayala.co/es/bebida-de-miel-natural-con-jengibre-lim-n-y-c-rcuma-470-g/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/924df781-5b4f-44cf-963d-0993b36b3873-500x500-MPul1L03QfidfutCjIWZol8lAbcsRoA7smyXfArO.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>55.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.97 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">497613295</guid>
@@ -2036,20 +2050,6 @@
       <g:image_link>https://cdn.salla.sa/DnGQb/6oqdPzwcnoiK6EvlXkbbxExp53GP477c6oW32w6C.png</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>25.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1126381181</guid>
-      <g:id>1126381181</g:id>
-      <g:title>Moringa molida (500 g)</g:title>
-      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/2PsFu0wYMxuUqG3yRbiID5l4m8iTUceq5dXETKZA.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>42.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
