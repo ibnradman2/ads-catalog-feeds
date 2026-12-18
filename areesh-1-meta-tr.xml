@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 05:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:11:53 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>443912774</g:id>
+      <g:title>Doğal Sidr Balı 10 Kilo</g:title>
+      <g:description>Doğal Sidr Balı 10 Kilo. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-sidr-bal-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1753534952</g:id>
       <g:title>Keşmir Sidr Balı 1 Kilo</g:title>
@@ -601,12 +607,6 @@
       <g:title>6 Kilo Çörek Otu Balı</g:title>
       <g:description>6 Kilo Çörek Otu Balı. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/6-kilo-rek-otu-bal/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>443912774</g:id>
-      <g:title>Doğal Sidr Balı 10 Kilo</g:title>
-      <g:description>Doğal Sidr Balı 10 Kilo. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-sidr-bal-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>957180464</g:id>

@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 16:06:50 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:11:53 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>443912774</g:id>
+      <g:title>Miel de sidr naturel 10 kg</g:title>
+      <g:description>Miel de sidr naturel 10 kg. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/fr/miel-de-sidr-naturel-10-kg/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1753534952</g:id>
       <g:title>Miel de sidr du Cachemire 1 kg</g:title>
@@ -595,12 +601,6 @@
       <g:title>Miel de nigelle 6 kg</g:title>
       <g:description>Miel de nigelle 6 kg. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/fr/miel-de-nigelle-6-kg/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>443912774</g:id>
-      <g:title>Miel de sidr naturel 10 kg</g:title>
-      <g:description>Miel de sidr naturel 10 kg. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/fr/miel-de-sidr-naturel-10-kg/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>957180464</g:id>
