@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 17 Dec 2026 22:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:00:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1753534952</g:id>
+      <g:title>Keşmir Sidr Balı 1 Kilo</g:title>
+      <g:description>Keşmir Sidr Balı 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/ke-mir-sidr-bal-1-kilo/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>83194573</g:id>
       <g:title>5 kg Peşaver Sidr Balı</g:title>
@@ -301,12 +307,6 @@
       <g:title>Doğal Petek Balı 200 gram</g:title>
       <g:description>Doğal Petek Balı 200 gram. 0.7 kg.</g:description>
       <g:link>https://areesh.sa/tr/do-al-petek-bal-200-gram/p1307810461?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1753534952</g:id>
-      <g:title>Keşmir Sidr Balı 1 Kilo</g:title>
-      <g:description>Keşmir Sidr Balı 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/ke-mir-sidr-bal-1-kilo/p1753534952?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>979497193</g:id>
