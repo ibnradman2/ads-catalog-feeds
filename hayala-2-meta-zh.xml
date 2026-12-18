@@ -4,10 +4,64 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 14:10:35 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:00:23 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1565509631</g:id>
+      <g:title>巴基斯坦松子 - 500gm</g:title>
+      <g:description>巴基斯坦松子 - 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500gm/p1565509631?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1293815972</g:id>
+      <g:title>洛神花干 1公斤</g:title>
+      <g:description>洛神花干 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p1293815972?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>863172740</g:id>
+      <g:title>洋甘菊花500克</g:title>
+      <g:description>洋甘菊花500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p863172740?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1313413261</g:id>
+      <g:title>洛神花干 500克</g:title>
+      <g:description>洛神花干 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1313413261?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>130562279</g:id>
+      <g:title>洋甘菊花250克</g:title>
+      <g:description>洋甘菊花250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p130562279?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>770458728</g:id>
+      <g:title>也门黑葡萄干 - 500克</g:title>
+      <g:description>也门黑葡萄干 - 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p770458728?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1381474212</g:id>
+      <g:title>也门黑葡萄干 - 1公斤</g:title>
+      <g:description>也门黑葡萄干 - 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p1381474212?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>597312706</g:id>
+      <g:title>有机苹果醋 500毫升</g:title>
+      <g:description>有机苹果醋 500毫升. 0.6 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p597312706?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1669542650</g:id>
+      <g:title>奇亚籽 - 1公斤</g:title>
+      <g:description>奇亚籽 - 1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1038697929</g:id>
       <g:title>礼盒 - 优质美国小豆蔻 + 超级Negin藏红花 + 赠送研磨器</g:title>
@@ -175,12 +229,6 @@
       <g:title>核桃（美国）- 250gm</g:title>
       <g:description>核桃（美国）- 250gm. 0.75 kg.</g:description>
       <g:link>https://hayala.co/zh/250gm/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1565509631</g:id>
-      <g:title>巴基斯坦松子 - 500gm</g:title>
-      <g:description>巴基斯坦松子 - 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500gm/p1565509631?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1053775856</g:id>
@@ -363,30 +411,6 @@
       <g:link>https://hayala.co/zh/250/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1669542650</g:id>
-      <g:title>奇亚籽 - 1公斤</g:title>
-      <g:description>奇亚籽 - 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>597312706</g:id>
-      <g:title>有机苹果醋 500毫升</g:title>
-      <g:description>有机苹果醋 500毫升. 0.6 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p597312706?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>770458728</g:id>
-      <g:title>也门黑葡萄干 - 500克</g:title>
-      <g:description>也门黑葡萄干 - 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p770458728?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1381474212</g:id>
-      <g:title>也门黑葡萄干 - 1公斤</g:title>
-      <g:description>也门黑葡萄干 - 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p1381474212?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1939267679</g:id>
       <g:title>24包超级Negin藏红花 24克</g:title>
       <g:description>24包超级Negin藏红花 24克. 0.524 kg.</g:description>
@@ -397,30 +421,6 @@
       <g:title>洛神花干 250克</g:title>
       <g:description>洛神花干 250克. 0.75 kg.</g:description>
       <g:link>https://hayala.co/zh/250/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1313413261</g:id>
-      <g:title>洛神花干 500克</g:title>
-      <g:description>洛神花干 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1313413261?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1293815972</g:id>
-      <g:title>洛神花干 1公斤</g:title>
-      <g:description>洛神花干 1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p1293815972?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>130562279</g:id>
-      <g:title>洋甘菊花250克</g:title>
-      <g:description>洋甘菊花250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p130562279?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>863172740</g:id>
-      <g:title>洋甘菊花500克</g:title>
-      <g:description>洋甘菊花500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p863172740?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>482971108</g:id>
