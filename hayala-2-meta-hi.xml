@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 06:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:00:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1091901970</g:id>
+      <g:title>सूप मसाला</g:title>
+      <g:description>सूप मसाला. 0.2 kg.</g:description>
+      <g:link>https://hayala.co/hi/product/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1932133262</g:id>
       <g:title>पिसी काली मिर्च 500 ग्राम</g:title>
@@ -37,12 +43,6 @@
       <g:title>लुक़मती बाशनफ़र कॉफ़ी 5 किलो - अल-खैर इथियोपियाई प्रथम श्रेणी, अरबी कॉफ़ी के लिए</g:title>
       <g:description>लुक़मती बाशनफ़र कॉफ़ी 5 किलो - अल-खैर इथियोपियाई प्रथम श्रेणी, अरबी कॉफ़ी के लिए. 5.5 kg.</g:description>
       <g:link>https://hayala.co/hi/5/p578517759?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1091901970</g:id>
-      <g:title>सूप मसाला</g:title>
-      <g:description>सूप मसाला. 0.2 kg.</g:description>
-      <g:link>https://hayala.co/hi/product/p1091901970?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>2069148014</g:id>
