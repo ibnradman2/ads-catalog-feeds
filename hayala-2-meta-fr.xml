@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 19:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1467466677</g:id>
+      <g:title>Sauge séchée 250 g</g:title>
+      <g:description>Sauge séchée 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/sauge-s-ch-e-250-g/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1559719230</g:id>
+      <g:title>Romarin séché 500 g</g:title>
+      <g:description>Romarin séché 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/romarin-s-ch-500-g/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>522208565</g:id>
+      <g:title>Romarin séché 1 kg</g:title>
+      <g:description>Romarin séché 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/romarin-s-ch-1-kg/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>482971108</g:id>
+      <g:title>Romarin séché 250 g</g:title>
+      <g:description>Romarin séché 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/romarin-s-ch-250-g/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1565509631</g:id>
       <g:title>Pignons de pin pakistanais - 500 g</g:title>
@@ -421,30 +445,6 @@
       <g:title>Hibiscus séché (karkadé) 250 g</g:title>
       <g:description>Hibiscus séché (karkadé) 250 g. 0.75 kg.</g:description>
       <g:link>https://hayala.co/fr/hibiscus-s-ch-karkad-250-g/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>482971108</g:id>
-      <g:title>Romarin séché 250 g</g:title>
-      <g:description>Romarin séché 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/romarin-s-ch-250-g/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1559719230</g:id>
-      <g:title>Romarin séché 500 g</g:title>
-      <g:description>Romarin séché 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/romarin-s-ch-500-g/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>522208565</g:id>
-      <g:title>Romarin séché 1 kg</g:title>
-      <g:description>Romarin séché 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/romarin-s-ch-1-kg/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1467466677</g:id>
-      <g:title>Sauge séchée 250 g</g:title>
-      <g:description>Sauge séchée 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/sauge-s-ch-e-250-g/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>403725985</g:id>

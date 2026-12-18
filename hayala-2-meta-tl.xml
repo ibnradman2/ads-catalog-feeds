@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 19:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1467466677</g:id>
+      <g:title>Sage (Maramiyah) 250 Gramo</g:title>
+      <g:description>Sage (Maramiyah) 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/sage-maramiyah-250-gramo/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1559719230</g:id>
+      <g:title>Rosemary (Iklil al-Jabal) 500 Gramo</g:title>
+      <g:description>Rosemary (Iklil al-Jabal) 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-500-gramo/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>522208565</g:id>
+      <g:title>Rosemary (Iklil al-Jabal) 1 Kilo</g:title>
+      <g:description>Rosemary (Iklil al-Jabal) 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>482971108</g:id>
+      <g:title>Rosemary (Iklil al-Jabal) 250 Gramo</g:title>
+      <g:description>Rosemary (Iklil al-Jabal) 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-250-gramo/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1565509631</g:id>
       <g:title>Pine Nuts na Pakistani - 500 Gramo</g:title>
@@ -421,30 +445,6 @@
       <g:title>Hibiscus 250 Gramo</g:title>
       <g:description>Hibiscus 250 Gramo. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tl/hibiscus-250-gramo/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>482971108</g:id>
-      <g:title>Rosemary (Iklil al-Jabal) 250 Gramo</g:title>
-      <g:description>Rosemary (Iklil al-Jabal) 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-250-gramo/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1559719230</g:id>
-      <g:title>Rosemary (Iklil al-Jabal) 500 Gramo</g:title>
-      <g:description>Rosemary (Iklil al-Jabal) 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-500-gramo/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>522208565</g:id>
-      <g:title>Rosemary (Iklil al-Jabal) 1 Kilo</g:title>
-      <g:description>Rosemary (Iklil al-Jabal) 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tl/rosemary-iklil-al-jabal-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1467466677</g:id>
-      <g:title>Sage (Maramiyah) 250 Gramo</g:title>
-      <g:description>Sage (Maramiyah) 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/sage-maramiyah-250-gramo/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>403725985</g:id>

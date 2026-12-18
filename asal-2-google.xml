@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 20:00:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:02:05 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -97,7 +97,7 @@
       <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>0051020002</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:mpn>327789971</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>تمور</g:custom_label_3></item>
+    <g:mpn>327789971</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>تمور</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1060367261</guid>
       <g:id>1060367261</g:id>
@@ -276,7 +276,7 @@
       <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>0041027005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:mpn>340956813</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
+    <g:mpn>340956813</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1715451278</guid>
       <g:id>1715451278</g:id>
@@ -491,7 +491,7 @@
       <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>0140101050</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:mpn>1632997500</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>زهور</g:custom_label_3></item>
+    <g:mpn>1632997500</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>زهور</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">2037297617</guid>
       <g:id>2037297617</g:id>
@@ -714,7 +714,7 @@
       <g:product_type>ربع كيلو</g:product_type>
       <g:item_group_id>0041049001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>2144594011</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>2144594011</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">715471592</guid>
       <g:id>715471592</g:id>
@@ -963,7 +963,7 @@
       <g:product_type>عسل سدر بالزنجبيل والليمون والكركم</g:product_type>
       <g:item_group_id>0140101015</g:item_group_id>
       <g:shipping_weight>1.47 kg</g:shipping_weight>
-    <g:mpn>275181506</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>مشروب عسل</g:custom_label_3></item>
+    <g:mpn>275181506</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>مشروب عسل</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1741453097</guid>
       <g:id>1741453097</g:id>
@@ -1083,7 +1083,7 @@
       <g:product_type>مكسرات مشكلة</g:product_type>
       <g:item_group_id>0041053002</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>1113268922</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>1113268922</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">756867072</guid>
       <g:id>756867072</g:id>
@@ -1149,7 +1149,7 @@
       <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>0031003001</g:item_group_id>
       <g:shipping_weight>1.75 kg</g:shipping_weight>
-    <g:mpn>645419491</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>1.25kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>645419491</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>1.25kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1250122150</guid>
       <g:id>1250122150</g:id>
@@ -1317,7 +1317,7 @@
       <g:product_type>عسل سدر حضرمي</g:product_type>
       <g:item_group_id>0011222002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>520040245</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>520040245</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1298738551</guid>
       <g:id>1298738551</g:id>
@@ -1429,7 +1429,7 @@
       <g:product_type>غذاء ملكات النحل</g:product_type>
       <g:item_group_id>0061009001</g:item_group_id>
       <g:shipping_weight>0.51 kg</g:shipping_weight>
-    <g:mpn>1766572873</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>مشتقات النحل</g:custom_label_3><g:unit_pricing_measure>10g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>1766572873</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>مشتقات النحل</g:custom_label_3><g:unit_pricing_measure>10g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">633389672</guid>
       <g:id>633389672</g:id>
@@ -2038,7 +2038,7 @@
       <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>0021002006</g:item_group_id>
       <g:shipping_weight>7.5 kg</g:shipping_weight>
-    <g:mpn>204409672</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>زهور</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>204409672</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>زهور</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">560043605</guid>
       <g:id>560043605</g:id>
@@ -2614,7 +2614,7 @@
     <item>
       <guid isPermaLink="false">1965415096</guid>
       <g:id>1965415096</g:id>
-      <g:title>عسل شمع سدر ملكي 500جم</g:title>
+      <g:title>عسل شمع سدر ملكي طبيعي 500 جرام - عسل الجبال</g:title>
       <g:description>🏆 طلبه العملاء أكثر من 300 مرة ⭐ تقييمه 5.0 من 5 في 11 تقييمًا عسل شمع سدر ملكي بوزن 500 جرام، من زهر السدر في جبال عسير، عسل بالشمع في قرصه الطبيعي كما صنعه النحل. يصلك في الرياض خلال 24 ساعة، وفي المدن الأخرى خلال 1 إلى 3 أيام عمل. قطع من القرص ممتلئة بعسل كثيف لونه كهرماني ذهبي، وطعمه غني دافئ يبقى في الفم، والشمع طري يُمضغ معه. ونصف الكيلو حجم مناسب لمن يجرب العسل بالشمع أول مرة. 📋 حقائق سريعة الصنف: سدر ملكي من زهر السدر الجبلي بقوام كثيف ولون كهرماني. الشكل: عسل بالشمع، قطع من القرص الطبيعي. المصدر: زهر السدر في جبال عسير. الوزن: 500 جرام، نحو 25 ملعقة كبيرة. الشمع: طبيعي من صنع النحل، يؤكل مع العسل. المواصفة التفاصيل النوع عسل سدر ملكي بالشمع المنشأ جبال عسير الوزن 500 جرام الشمع طبيعي من صنع النحل الحفظ حرارة الغرفة، بعيدًا عن الثلاجة 🔪 كيف تأكل العسل بالشمع اقطع قطعة صغيرة من القرص بملعقة جافة. كُلها كما هي بشمعها، أو ضعها على الخبز الحار. امضغ الشمع حتى يذوب العسل، ثم أخرجه إن أردت. 🥘 على مائدتك العريكة والمعصوب والقرص تصير أطيب بقطعة من الشمع فوقها. وجرّبه مع القشطة في فطور العطلة، أو قدّمه مع القهوة السعودية للضيوف. 🏺 التخزين احفظه مغلقًا في حرارة الغرفة، بعيدًا عن الشمس والثلاجة، واستعمل ملعقة جافة في كل مرة. ❓ أسئلة شائعة لماذا يسمى السدر الملكي ملكيًّا؟ لأنه سدر جبال عسير المنتقى، بقوام كثيف ولون كهرماني ذهبي وطعم غني. هل يؤكل شمع العسل؟ نعم، الشمع طبيعي من صنع النحل، ويُمضغ مع العسل ثم يُخرج إن أردت. كم يكفي نصف الكيلو؟ نحو 25 ملعقة كبيرة. هل يوجد بوزن أكبر؟ نعم، تجد أوزانًا أكبر في تصنيف عسل سدر ملكي. هل يناسب الأطفال الرضع؟ لا يُقدَّم العسل للأطفال دون عمر السنة. 🔥 الأكثر طلبًا في متجر عسل الجبال العرض الخصم عسل شمع سدر ملكي 500جم 📍 أنت هنا سعر ثابت عسل سدر ملكي عصيمي 250جم اطلبه ← سعر ثابت عسل سدر ملكي عصيمي 10 كيلو جالون بسعر الجملة اطلبه ← 🔻 30% عسل شمع سدر ملكي 5 كيلو اطلبه ← 🔻 21% عسل شمع سدر ملكي 1 كيلو اطلبه ← 🔻 20% 💡 اختر الكمية التي تناسبك: الأصغر للتجربة، والأكبر للتوفير. نسبة الخصم من سعر المنتج قبل العرض. 💬 عندك سؤال قبل الطلب؟ 🚚 يصل الرياض خلال 24 ساعة، والمدن الأخرى خلال 1 إلى 3 أيام عمل.</g:description>
       <g:link>https://asalaljebal.sa/ar/عسل-شمع-سدر-ملكي-500-جم-من-جبال-عسير-عسل-الجبال/p1965415096?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/mgEBE/t3u2EeMppPXmXG5D6FNBQa62TVH9NeG6cth4MzFQ.png</g:image_link>
@@ -2627,7 +2627,7 @@
       <g:product_type>عسل سدر ملكي</g:product_type>
       <g:item_group_id>0031024008</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>1965415096</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء أ</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>1965415096</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1191377337</guid>
       <g:id>1191377337</g:id>
@@ -2794,7 +2794,7 @@
       <g:product_type>5 كيلو</g:product_type>
       <g:item_group_id>0041021012</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:mpn>2107453315</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
+    <g:mpn>2107453315</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1333415564</guid>
       <g:id>1333415564</g:id>
@@ -2827,7 +2827,7 @@
       <g:product_type>أعسال بلدية محلية</g:product_type>
       <g:item_group_id>0041021010</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>424111501</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>424111501</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1798147214</guid>
       <g:id>1798147214</g:id>
@@ -2843,7 +2843,7 @@
       <g:product_type>أعسال بلدية محلية</g:product_type>
       <g:item_group_id>0041021009</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>1798147214</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>1798147214</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1158327183</guid>
       <g:id>1158327183</g:id>
@@ -3137,7 +3137,7 @@
     <item>
       <guid isPermaLink="false">200318229</guid>
       <g:id>200318229</g:id>
-      <g:title>ملاعق عسل سدر طبيعي - 50 حبة</g:title>
+      <g:title>ملاعق عسل سدر طبيعي - 50 حبة - عسل الجبال</g:title>
       <g:description>🏆 طلبه العملاء أكثر من 500 مرة ملاعق عسل سدر طبيعي مغلفة، 50 ملعقة في عبوتين تضم كل منهما 25 ملعقة. منشأ العسل كشمير في باكستان. هذه ملاعق عسل جاهزة للأكل مباشرة: تفتح الملعقة المغلقة وتأكل حصتها بقوام السدر الكثيف وطعمه الغني، بلا وعاء ولا تقطير. 🍯 حقائق سريعة الصنف: عسل سدر طبيعي في ملاعق مفردة مغلفة. العدد: 50 ملعقة، عبوتان في كل منهما 25 ملعقة. المنشأ: كشمير، باكستان. الحصة: ملعقة واحدة لكل استعمال بلا قياس. المواصفة التفصيل الصنف عسل سدر طبيعي الشكل ملاعق مفردة مغلفة العدد عبوتان × 25 ملعقة = 50 ملعقة المنشأ كشمير، باكستان مع القهوة والتمر في الضيافة، ملعقة لكل ضيف. في حقيبة العمل أو المدرسة، فلا تحتاج وعاءً. في السفر والرحلات، حصة نظيفة جاهزة. مع الشاي أو الكرك، تذوب فيه مباشرة. في التوزيعات والمناسبات، فالعبوتان تكفيان عددًا كبيرًا. 👅 الطعم والقوام عسل السدر معروف بقوامه الكثيف وطعمه الغني الهادئ الحلاوة. وتحفظ الملعقة المغلقة هذا القوام حتى لحظة فتحها. 🌿 من أين يأتي؟ هذا عسل سدر منشؤه كشمير في باكستان، معبأ في ملاعق مفردة مغلقة، فتبقى كل حصة نظيفة حتى تفتحها. 📦 التخزين احفظ العبوتين في حرارة الغرفة بعيدًا عن الشمس والرطوبة. لا تحتاج الملاعق إلى الثلاجة. ❓ أسئلة شائعة كم ملعقة في هذا العرض؟ 50 ملعقة، في عبوتين، في كل عبوة 25 ملعقة. ما منشأ عسل السدر في هذه الملاعق؟ منشؤه كشمير في باكستان. ما الذي يميز ملاعق العسل المغلفة؟ سهولتها: حصة جاهزة من عسل سدر كثيف القوام، تؤكل مباشرة أو تذوب في الشاي، بلا وعاء ولا قياس. هل تصلح الملاعق للرضع؟ لا يعطى العسل للرضع دون 12 شهرًا. 🏪 لماذا من عسل الجبال؟ 🔥 الأكثر طلبًا في متجر عسل الجبال العرض الخصم ملاعق عسل سدر طبيعي - 50 حبة 📍 أنت هنا 🔻 22% 3 عبوات عسل سدر طبيعي اطلبه ← سعر ثابت 3 كيلو عسل سدر جبلي بيشاوري اطلبه ← 🔻 13% عسل مانوكا أصلي من نيوزيلندا UMF 20+ MGO 850+ – 3 عبوات × 250 جم اطلبه ← 🔻 47% 3 عبوات عسل مانوكا نيوزلندي UMF+15, MGO 550+, 250 gm اطلبه ← 🔻 34% 1 كيلو عسل شوكة (سمرة) + 1 كيلو اطلبه ← 🔻 27% 💡 اختر الكمية التي تناسبك: الأصغر للتجربة، والأكبر للتوفير. نسبة الخصم من سعر المنتج قبل العرض.</g:description>
       <g:link>https://asalaljebal.sa/ar/ملاعق-عسل-سدر-طبيعي---50حبة/p200318229?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/mgEBE/e133kv25skuJbgd54mkYGaAEGCqrxVleZxBd13VY.png</g:image_link>
@@ -3150,7 +3150,7 @@
       <g:product_type>ملاعق عسل</g:product_type>
       <g:item_group_id>0041036002</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:mpn>200318229</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء أ</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
+    <g:mpn>200318229</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">863586339</guid>
       <g:id>863586339</g:id>
@@ -3664,7 +3664,7 @@
       <g:product_type>عسل سدر كشميري</g:product_type>
       <g:item_group_id>1006002002</g:item_group_id>
       <g:shipping_weight>4.0 kg</g:shipping_weight>
-    <g:mpn>200955964</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
+    <g:mpn>200955964</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1531426089</guid>
       <g:id>1531426089</g:id>
@@ -3854,7 +3854,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0304010703</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>1376557630</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
+    <g:mpn>1376557630</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">425796384</guid>
       <g:id>425796384</g:id>
@@ -4033,7 +4033,7 @@
       <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>202004</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:mpn>2062622663</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
+    <g:mpn>2062622663</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">2138516999</guid>
       <g:id>2138516999</g:id>
@@ -4054,7 +4054,7 @@
     <item>
       <guid isPermaLink="false">1281597213</guid>
       <g:id>1281597213</g:id>
-      <g:title>عبوتين عسل طلح فاخر بلدي</g:title>
+      <g:title>عبوتين عسل طلح فاخر بلدي طبيعي - عسل الجبال</g:title>
       <g:description>عبوتان من عسل الطلح الفاخر البلدي من جبال الباحة. حاصل على المركز الأول لعسل الطلح في مسابقة لندن الدولية 2025. قطفة نادرة، لونها غامق، ورائحتها فوّاحة، وطعمها قوي مع حموضة خفيفة يعرفها أهل الذوق. عبوة لبيتك وعبوة تهديها. مفحوص مخبريًّا للتأكّد أنه خالٍ من الإضافات. ضمان ذهبي: تسترجع مبلغك كاملًا إن لم يعجبك. طريقة الحفظ: في درجة حرارة الغرفة (25 درجة) بعيدًا عن الشمس، وبملعقة خشب أو ستيل جافّة. عسل الجبال منذ 40 عامًا.</g:description>
       <g:link>https://asalaljebal.sa/ar/عبوتين-عسل-الطلح-الفاخر/p1281597213?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/mgEBE/IrAYtZTmO9NWeHBW82P8OTHot9K9TIfPb4nitVCF.png</g:image_link>
@@ -4067,7 +4067,7 @@
       <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>00410290002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>1281597213</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء أ</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>طلح</g:custom_label_3></item>
+    <g:mpn>1281597213</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>طلح</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">473047885</guid>
       <g:id>473047885</g:id>
@@ -4374,7 +4374,7 @@
       <g:product_type>أعسال بالوزن</g:product_type>
       <g:item_group_id>0021003005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    <g:mpn>190696604</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>190696604</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>600 فأكثر</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>5kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">957703845</guid>
       <g:id>957703845</g:id>
@@ -4423,7 +4423,7 @@
       <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>009-1004</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>2132768220</g:mpn><g:google_product_category>2126</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>زيوت</g:custom_label_3></item>
+    <g:mpn>2132768220</g:mpn><g:google_product_category>2126</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>زيوت</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">394421153</guid>
       <g:id>394421153</g:id>
@@ -4497,7 +4497,7 @@
       <g:product_type>أصناف العسل</g:product_type>
       <g:item_group_id>004-1044</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>1452920454</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>مانوكا</g:custom_label_3></item>
+    <g:mpn>1452920454</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>مانوكا</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">999629050</guid>
       <g:id>999629050</g:id>
@@ -4628,7 +4628,7 @@
       <g:product_type>عسل شوكة سمرة جنوبي</g:product_type>
       <g:item_group_id>0031009002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>653909050</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ب</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سمرة</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>653909050</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سمرة</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1372377871</guid>
       <g:id>1372377871</g:id>

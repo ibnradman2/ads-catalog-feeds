@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 19:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1467466677</g:id>
+      <g:title>Sage (Maramiyah) Kering 250 Gram</g:title>
+      <g:description>Sage (Maramiyah) Kering 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/ind/sage-maramiyah-kering-250-gram/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1559719230</g:id>
+      <g:title>Rosemary Kering 500 Gram</g:title>
+      <g:description>Rosemary Kering 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ind/rosemary-kering-500-gram/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>522208565</g:id>
+      <g:title>Rosemary Kering 1 Kilo</g:title>
+      <g:description>Rosemary Kering 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/ind/rosemary-kering-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>482971108</g:id>
+      <g:title>Rosemary Kering 250 Gram</g:title>
+      <g:description>Rosemary Kering 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/ind/rosemary-kering-250-gram/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1565509631</g:id>
       <g:title>Kacang Pinus Pakistan 500 gram</g:title>
@@ -421,30 +445,6 @@
       <g:title>Rosella 250 Gram</g:title>
       <g:description>Rosella 250 Gram. 0.75 kg.</g:description>
       <g:link>https://hayala.co/ind/rosella-250-gram/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>482971108</g:id>
-      <g:title>Rosemary Kering 250 Gram</g:title>
-      <g:description>Rosemary Kering 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/ind/rosemary-kering-250-gram/p482971108?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1559719230</g:id>
-      <g:title>Rosemary Kering 500 Gram</g:title>
-      <g:description>Rosemary Kering 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ind/rosemary-kering-500-gram/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>522208565</g:id>
-      <g:title>Rosemary Kering 1 Kilo</g:title>
-      <g:description>Rosemary Kering 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/ind/rosemary-kering-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1467466677</g:id>
-      <g:title>Sage (Maramiyah) Kering 250 Gram</g:title>
-      <g:description>Sage (Maramiyah) Kering 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/ind/sage-maramiyah-kering-250-gram/p1467466677?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>403725985</g:id>
