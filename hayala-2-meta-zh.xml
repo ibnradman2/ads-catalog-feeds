@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>999780142</g:id>
+      <g:title>阿育旺籽500克</g:title>
+      <g:description>阿育旺籽500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>196436999</g:id>
+      <g:title>茴香籽250克</g:title>
+      <g:description>茴香籽250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1859497066</g:id>
+      <g:title>阿育魏籽（纳赫瓦）250克</g:title>
+      <g:description>阿育魏籽（纳赫瓦）250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>403725985</g:id>
+      <g:title>鼠尾草500克</g:title>
+      <g:description>鼠尾草500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1467466677</g:id>
       <g:title>鼠尾草250克</g:title>
@@ -447,40 +471,16 @@
       <g:link>https://hayala.co/zh/250/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>403725985</g:id>
-      <g:title>鼠尾草500克</g:title>
-      <g:description>鼠尾草500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1701109911</g:id>
       <g:title>鼠尾草1公斤</g:title>
       <g:description>鼠尾草1公斤. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1859497066</g:id>
-      <g:title>阿育魏籽（纳赫瓦）250克</g:title>
-      <g:description>阿育魏籽（纳赫瓦）250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>999780142</g:id>
-      <g:title>阿育旺籽500克</g:title>
-      <g:description>阿育旺籽500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>257201169</g:id>
       <g:title>阿育旺籽1公斤</g:title>
       <g:description>阿育旺籽1公斤. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>196436999</g:id>
-      <g:title>茴香籽250克</g:title>
-      <g:description>茴香籽250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1666335790</g:id>

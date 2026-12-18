@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>999780142</g:id>
+      <g:title>Ajowán (nanjá) 500 g</g:title>
+      <g:description>Ajowán (nanjá) 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ajow-n-nanj-500-g/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>196436999</g:id>
+      <g:title>Hinojo 250 g</g:title>
+      <g:description>Hinojo 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/hinojo-250-g/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1859497066</g:id>
+      <g:title>Ajowan (nanjá) 250 gramos</g:title>
+      <g:description>Ajowan (nanjá) 250 gramos. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/ajowan-nanj-250-gramos/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>403725985</g:id>
+      <g:title>Salvia 500 gramos</g:title>
+      <g:description>Salvia 500 gramos. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/salvia-500-gramos/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1467466677</g:id>
       <g:title>Salvia 250 gramos</g:title>
@@ -447,40 +471,16 @@
       <g:link>https://hayala.co/es/hibisco-250-g/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>403725985</g:id>
-      <g:title>Salvia 500 gramos</g:title>
-      <g:description>Salvia 500 gramos. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/salvia-500-gramos/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1701109911</g:id>
       <g:title>Salvia 1 kilo</g:title>
       <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1859497066</g:id>
-      <g:title>Ajowan (nanjá) 250 gramos</g:title>
-      <g:description>Ajowan (nanjá) 250 gramos. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/ajowan-nanj-250-gramos/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>999780142</g:id>
-      <g:title>Ajowán (nanjá) 500 g</g:title>
-      <g:description>Ajowán (nanjá) 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/ajow-n-nanj-500-g/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>257201169</g:id>
       <g:title>Ajowán (nanjá) 1 kg</g:title>
       <g:description>Ajowán (nanjá) 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/ajow-n-nanj-1-kg/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>196436999</g:id>
-      <g:title>Hinojo 250 g</g:title>
-      <g:description>Hinojo 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/hinojo-250-g/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1666335790</g:id>

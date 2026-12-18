@@ -4,10 +4,66 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">999780142</guid>
+      <g:id>999780142</g:id>
+      <g:title>阿育旺籽500克</g:title>
+      <g:description>阿育旺籽500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/PbbwBakbVzybr54rE6Ue20K8ARomjsU5m1X1u3Kw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>15.00 SAR</g:price>
+      <g:brand>哈亚拉</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">196436999</guid>
+      <g:id>196436999</g:id>
+      <g:title>茴香籽250克</g:title>
+      <g:description>茴香籽250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/QvAm3REx9SlfnCV8E8aW6O88yoLMnbKy3bNGyy33.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>13.00 SAR</g:price>
+      <g:brand>哈亚拉</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1859497066</guid>
+      <g:id>1859497066</g:id>
+      <g:title>阿育魏籽（纳赫瓦）250克</g:title>
+      <g:description>阿育魏籽（纳赫瓦）250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/krTYFlklGQi1f8iI5z7OrDWDNsg1zrgy4PoFyffd.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>10.00 SAR</g:price>
+      <g:brand>哈亚拉</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">403725985</guid>
+      <g:id>403725985</g:id>
+      <g:title>鼠尾草500克</g:title>
+      <g:description>鼠尾草500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/hajVBswhDqPPrXmrQWI7pd2z7tSwUWabMsCxL9LS.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>15.00 SAR</g:price>
+      <g:brand>哈亚拉</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1467466677</guid>
       <g:id>1467466677</g:id>
@@ -1055,20 +1111,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">403725985</guid>
-      <g:id>403725985</g:id>
-      <g:title>鼠尾草500克</g:title>
-      <g:description>鼠尾草500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/hajVBswhDqPPrXmrQWI7pd2z7tSwUWabMsCxL9LS.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>15.00 SAR</g:price>
-      <g:brand>哈亚拉</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1701109911</guid>
       <g:id>1701109911</g:id>
       <g:title>鼠尾草1公斤</g:title>
@@ -1083,34 +1125,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1859497066</guid>
-      <g:id>1859497066</g:id>
-      <g:title>阿育魏籽（纳赫瓦）250克</g:title>
-      <g:description>阿育魏籽（纳赫瓦）250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/krTYFlklGQi1f8iI5z7OrDWDNsg1zrgy4PoFyffd.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>10.00 SAR</g:price>
-      <g:brand>哈亚拉</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">999780142</guid>
-      <g:id>999780142</g:id>
-      <g:title>阿育旺籽500克</g:title>
-      <g:description>阿育旺籽500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/PbbwBakbVzybr54rE6Ue20K8ARomjsU5m1X1u3Kw.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>15.00 SAR</g:price>
-      <g:brand>哈亚拉</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">257201169</guid>
       <g:id>257201169</g:id>
       <g:title>阿育旺籽1公斤</g:title>
@@ -1123,20 +1137,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">196436999</guid>
-      <g:id>196436999</g:id>
-      <g:title>茴香籽250克</g:title>
-      <g:description>茴香籽250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/QvAm3REx9SlfnCV8E8aW6O88yoLMnbKy3bNGyy33.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>13.00 SAR</g:price>
-      <g:brand>哈亚拉</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1666335790</guid>

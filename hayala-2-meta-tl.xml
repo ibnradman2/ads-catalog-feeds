@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>999780142</g:id>
+      <g:title>Nakhwa (Nankhah) 500 Gramo</g:title>
+      <g:description>Nakhwa (Nankhah) 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/nakhwa-nankhah-500-gramo/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>196436999</g:id>
+      <g:title>Fennel 250 Gramo</g:title>
+      <g:description>Fennel 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/fennel-250-gramo/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1859497066</g:id>
+      <g:title>Nakhwa (Nankhah) 250 Gramo</g:title>
+      <g:description>Nakhwa (Nankhah) 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/nakhwa-nankhah-250-gramo/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>403725985</g:id>
+      <g:title>Sage (Maramiyah) 500 Gramo</g:title>
+      <g:description>Sage (Maramiyah) 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/sage-maramiyah-500-gramo/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1467466677</g:id>
       <g:title>Sage (Maramiyah) 250 Gramo</g:title>
@@ -447,40 +471,16 @@
       <g:link>https://hayala.co/tl/hibiscus-250-gramo/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>403725985</g:id>
-      <g:title>Sage (Maramiyah) 500 Gramo</g:title>
-      <g:description>Sage (Maramiyah) 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/sage-maramiyah-500-gramo/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>1701109911</g:id>
       <g:title>Sage (Maramiyah) 1 Kilo</g:title>
       <g:description>Sage (Maramiyah) 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/sage-maramiyah-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1859497066</g:id>
-      <g:title>Nakhwa (Nankhah) 250 Gramo</g:title>
-      <g:description>Nakhwa (Nankhah) 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/nakhwa-nankhah-250-gramo/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>999780142</g:id>
-      <g:title>Nakhwa (Nankhah) 500 Gramo</g:title>
-      <g:description>Nakhwa (Nankhah) 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/nakhwa-nankhah-500-gramo/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>257201169</g:id>
       <g:title>Nakhwa (Nankhah) 1 Kilo</g:title>
       <g:description>Nakhwa (Nankhah) 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/nakhwa-nankhah-1-kilo/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>196436999</g:id>
-      <g:title>Fennel 250 Gramo</g:title>
-      <g:description>Fennel 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/fennel-250-gramo/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1666335790</g:id>

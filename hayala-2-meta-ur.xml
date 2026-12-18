@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:06:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>999780142</g:id>
+      <g:title>اجوائن (نخوہ) 500 گرام</g:title>
+      <g:description>اجوائن (نخوہ) 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ur/500/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>196436999</g:id>
+      <g:title>سونف 250 گرام، سالم بیج، چائے اور بیکنگ کے لیے</g:title>
+      <g:description>سونف 250 گرام، سالم بیج، چائے اور بیکنگ کے لیے. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/ur/250/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1859497066</g:id>
+      <g:title>اجوائن (نخوہ) 250 گرام</g:title>
+      <g:description>اجوائن (نخوہ) 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/ur/250/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>403725985</g:id>
+      <g:title>مریمیہ (سیج) 500 گرام</g:title>
+      <g:description>مریمیہ (سیج) 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/ur/500/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1467466677</g:id>
       <g:title>مریمیہ (سیج) 250 گرام</g:title>
@@ -447,40 +471,16 @@
       <g:link>https://hayala.co/ur/250/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
-      <g:id>403725985</g:id>
-      <g:title>مریمیہ (سیج) 500 گرام</g:title>
-      <g:description>مریمیہ (سیج) 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ur/500/p403725985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
       <g:id>1701109911</g:id>
       <g:title>مریمیہ (سیج) 1 کلو</g:title>
       <g:description>مریمیہ (سیج) 1 کلو. 1.5 kg.</g:description>
       <g:link>https://hayala.co/ur/1/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
-      <g:id>1859497066</g:id>
-      <g:title>اجوائن (نخوہ) 250 گرام</g:title>
-      <g:description>اجوائن (نخوہ) 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/ur/250/p1859497066?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>999780142</g:id>
-      <g:title>اجوائن (نخوہ) 500 گرام</g:title>
-      <g:description>اجوائن (نخوہ) 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/ur/500/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
       <g:id>257201169</g:id>
       <g:title>اجوائن (نخوہ) 1 کلو کفایتی پیک</g:title>
       <g:description>اجوائن (نخوہ) 1 کلو کفایتی پیک. 1.5 kg.</g:description>
       <g:link>https://hayala.co/ur/1/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>196436999</g:id>
-      <g:title>سونف 250 گرام، سالم بیج، چائے اور بیکنگ کے لیے</g:title>
-      <g:description>سونف 250 گرام، سالم بیج، چائے اور بیکنگ کے لیے. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/ur/250/p196436999?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1666335790</g:id>
