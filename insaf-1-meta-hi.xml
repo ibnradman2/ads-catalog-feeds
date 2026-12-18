@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 17 Dec 2026 19:16:11 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:10:55 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>504364220</g:id>
+      <g:title>पहाड़ी छत्ते वाला शहद 400 ग्राम</g:title>
+      <g:description>पहाड़ी छत्ते वाला शहद 400 ग्राम. 0.9 kg.</g:description>
+      <g:link>https://insafcompany.sa/hi/400/p504364220?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1419760550</g:id>
       <g:title>6 किलो प्राकृतिक सिद्र शहद + 4 किलो प्राकृतिक फूलों का शहद + उपहार में मधुमक्खी परागकण</g:title>
@@ -43,12 +49,6 @@
       <g:title>पहाड़ी छत्ते वाला शहद 200 ग्राम</g:title>
       <g:description>पहाड़ी छत्ते वाला शहद 200 ग्राम. 0.7 kg.</g:description>
       <g:link>https://insafcompany.sa/hi/200/p850933620?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>504364220</g:id>
-      <g:title>पहाड़ी छत्ते वाला शहद 400 ग्राम</g:title>
-      <g:description>पहाड़ी छत्ते वाला शहद 400 ग्राम. 0.9 kg.</g:description>
-      <g:link>https://insafcompany.sa/hi/400/p504364220?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1395738330</g:id>
