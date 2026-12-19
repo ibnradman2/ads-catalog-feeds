@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:15:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>583414674</g:id>
+      <g:title>Dahon ng Ligaw na Thyme 250 Gramo</g:title>
+      <g:description>Dahon ng Ligaw na Thyme 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-250-gramo/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>518818921</g:id>
+      <g:title>Dahon ng Ligaw na Thyme 500 Gramo</g:title>
+      <g:description>Dahon ng Ligaw na Thyme 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-500-gramo/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>2082144846</g:id>
+      <g:title>Giniling na Thyme 1 Kilo</g:title>
+      <g:description>Giniling na Thyme 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-thyme-1-kilo/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>140660040</g:id>
+      <g:title>Dahon ng Ligaw na Thyme 1 Kilo</g:title>
+      <g:description>Dahon ng Ligaw na Thyme 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-1-kilo/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>2023441167</g:id>
+      <g:title>Fennel 1 Kilo</g:title>
+      <g:description>Fennel 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tl/fennel-1-kilo/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1466026704</g:id>
+      <g:title>Giniling na Thyme 250 Gramo</g:title>
+      <g:description>Giniling na Thyme 250 Gramo. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-thyme-250-gramo/p1466026704?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>351659116</g:id>
+      <g:title>Giniling na Thyme 500 Gramo</g:title>
+      <g:description>Giniling na Thyme 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-thyme-500-gramo/p351659116?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1666335790</g:id>
+      <g:title>Fennel 500 Gramo</g:title>
+      <g:description>Fennel 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/fennel-500-gramo/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>999780142</g:id>
       <g:title>Nakhwa (Nankhah) 500 Gramo</g:title>
@@ -481,54 +529,6 @@
       <g:title>Nakhwa (Nankhah) 1 Kilo</g:title>
       <g:description>Nakhwa (Nankhah) 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/nakhwa-nankhah-1-kilo/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1666335790</g:id>
-      <g:title>Fennel 500 Gramo</g:title>
-      <g:description>Fennel 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/fennel-500-gramo/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2023441167</g:id>
-      <g:title>Fennel 1 Kilo</g:title>
-      <g:description>Fennel 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tl/fennel-1-kilo/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1466026704</g:id>
-      <g:title>Giniling na Thyme 250 Gramo</g:title>
-      <g:description>Giniling na Thyme 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-thyme-250-gramo/p1466026704?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>351659116</g:id>
-      <g:title>Giniling na Thyme 500 Gramo</g:title>
-      <g:description>Giniling na Thyme 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-thyme-500-gramo/p351659116?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2082144846</g:id>
-      <g:title>Giniling na Thyme 1 Kilo</g:title>
-      <g:description>Giniling na Thyme 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-thyme-1-kilo/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>583414674</g:id>
-      <g:title>Dahon ng Ligaw na Thyme 250 Gramo</g:title>
-      <g:description>Dahon ng Ligaw na Thyme 250 Gramo. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-250-gramo/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>518818921</g:id>
-      <g:title>Dahon ng Ligaw na Thyme 500 Gramo</g:title>
-      <g:description>Dahon ng Ligaw na Thyme 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-500-gramo/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>140660040</g:id>
-      <g:title>Dahon ng Ligaw na Thyme 1 Kilo</g:title>
-      <g:description>Dahon ng Ligaw na Thyme 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-1-kilo/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>222295925</g:id>

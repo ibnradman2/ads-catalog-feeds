@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:15:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>583414674</g:id>
+      <g:title>野生百里香叶250克</g:title>
+      <g:description>野生百里香叶250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>518818921</g:id>
+      <g:title>野生百里香叶500克</g:title>
+      <g:description>野生百里香叶500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>2082144846</g:id>
+      <g:title>百里香粉1公斤</g:title>
+      <g:description>百里香粉1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>140660040</g:id>
+      <g:title>野生百里香叶1公斤</g:title>
+      <g:description>野生百里香叶1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>2023441167</g:id>
+      <g:title>茴香籽1公斤</g:title>
+      <g:description>茴香籽1公斤. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/zh/1/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1466026704</g:id>
+      <g:title>百里香粉250克</g:title>
+      <g:description>百里香粉250克. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/zh/250/p1466026704?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>351659116</g:id>
+      <g:title>百里香粉500克</g:title>
+      <g:description>百里香粉500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p351659116?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1666335790</g:id>
+      <g:title>茴香籽500克</g:title>
+      <g:description>茴香籽500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>999780142</g:id>
       <g:title>阿育旺籽500克</g:title>
@@ -481,54 +529,6 @@
       <g:title>阿育旺籽1公斤</g:title>
       <g:description>阿育旺籽1公斤. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1666335790</g:id>
-      <g:title>茴香籽500克</g:title>
-      <g:description>茴香籽500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2023441167</g:id>
-      <g:title>茴香籽1公斤</g:title>
-      <g:description>茴香籽1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1466026704</g:id>
-      <g:title>百里香粉250克</g:title>
-      <g:description>百里香粉250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p1466026704?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>351659116</g:id>
-      <g:title>百里香粉500克</g:title>
-      <g:description>百里香粉500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p351659116?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2082144846</g:id>
-      <g:title>百里香粉1公斤</g:title>
-      <g:description>百里香粉1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>583414674</g:id>
-      <g:title>野生百里香叶250克</g:title>
-      <g:description>野生百里香叶250克. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/zh/250/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>518818921</g:id>
-      <g:title>野生百里香叶500克</g:title>
-      <g:description>野生百里香叶500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>140660040</g:id>
-      <g:title>野生百里香叶1公斤</g:title>
-      <g:description>野生百里香叶1公斤. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/zh/1/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>222295925</g:id>

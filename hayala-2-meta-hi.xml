@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 22:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:15:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>583414674</g:id>
+      <g:title>जंगली ज़ातर की पत्तियाँ 250 ग्राम</g:title>
+      <g:description>जंगली ज़ातर की पत्तियाँ 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>518818921</g:id>
+      <g:title>जंगली ज़ातर की पत्तियाँ 500 ग्राम</g:title>
+      <g:description>जंगली ज़ातर की पत्तियाँ 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>2082144846</g:id>
+      <g:title>पिसा ज़ातर 1 किलो</g:title>
+      <g:description>पिसा ज़ातर 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>140660040</g:id>
+      <g:title>जंगली ज़ातर की पत्तियाँ 1 किलो</g:title>
+      <g:description>जंगली ज़ातर की पत्तियाँ 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>2023441167</g:id>
+      <g:title>सौंफ 1 किलो</g:title>
+      <g:description>सौंफ 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1466026704</g:id>
+      <g:title>पिसा ज़ातर 250 ग्राम</g:title>
+      <g:description>पिसा ज़ातर 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p1466026704?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>351659116</g:id>
+      <g:title>पिसा ज़ातर 500 ग्राम</g:title>
+      <g:description>पिसा ज़ातर 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p351659116?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1666335790</g:id>
+      <g:title>सौंफ 500 ग्राम</g:title>
+      <g:description>सौंफ 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>999780142</g:id>
       <g:title>नख़वा (नानख़ा) 500 ग्राम</g:title>
@@ -481,54 +529,6 @@
       <g:title>नख़वा (नानख़ा) 1 किलो</g:title>
       <g:description>नख़वा (नानख़ा) 1 किलो. 1.5 kg.</g:description>
       <g:link>https://hayala.co/hi/1/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1666335790</g:id>
-      <g:title>सौंफ 500 ग्राम</g:title>
-      <g:description>सौंफ 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2023441167</g:id>
-      <g:title>सौंफ 1 किलो</g:title>
-      <g:description>सौंफ 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1466026704</g:id>
-      <g:title>पिसा ज़ातर 250 ग्राम</g:title>
-      <g:description>पिसा ज़ातर 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p1466026704?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>351659116</g:id>
-      <g:title>पिसा ज़ातर 500 ग्राम</g:title>
-      <g:description>पिसा ज़ातर 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p351659116?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2082144846</g:id>
-      <g:title>पिसा ज़ातर 1 किलो</g:title>
-      <g:description>पिसा ज़ातर 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>583414674</g:id>
-      <g:title>जंगली ज़ातर की पत्तियाँ 250 ग्राम</g:title>
-      <g:description>जंगली ज़ातर की पत्तियाँ 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>518818921</g:id>
-      <g:title>जंगली ज़ातर की पत्तियाँ 500 ग्राम</g:title>
-      <g:description>जंगली ज़ातर की पत्तियाँ 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>140660040</g:id>
-      <g:title>जंगली ज़ातर की पत्तियाँ 1 किलो</g:title>
-      <g:description>जंगली ज़ातर की पत्तियाँ 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>222295925</g:id>
