@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 00:27:03 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:12:31 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -1266,6 +1266,35 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
+      <guid isPermaLink="false">1797099055</guid>
+      <g:id>1797099055</g:id>
+      <g:title>1 किलो प्राकृतिक सिद्र शहद</g:title>
+      <g:description>1 किलो प्राकृतिक सिद्र शहद. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/hi/1/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/UwGLX2BxIoQrMgdos0yBqbwfSgrmmICH8SgRseuS.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>98.99 SAR</g:price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">681687163</guid>
+      <g:id>681687163</g:id>
+      <g:title>2 किलो प्राकृतिक सिद्र शहद</g:title>
+      <g:description>2 किलो प्राकृतिक सिद्र शहद. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/2/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/f32ba8ae-733b-44de-8822-8b1f26969708-500x500-s4Dl90idFG9O0O5kiQOLUCvGKji1AoaPeFhpqgEz.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>198.00 SAR</g:price>
+      <g:sale_price>138.00 SAR</g:sale_price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
       <guid isPermaLink="false">311501392</guid>
       <g:id>311501392</g:id>
       <g:title>8 किलो प्राकृतिक फूलों का शहद</g:title>
@@ -1362,6 +1391,21 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061007004</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">973829037</guid>
+      <g:id>973829037</g:id>
+      <g:title>12 जार प्राकृतिक सिद्र शहद</g:title>
+      <g:description>12 जार प्राकृतिक सिद्र शहद. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/hi/12/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/r1yH8aLt8F5In2bJf9mZE2d6tryNdZnJKr8iXr7Q.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>249.00 SAR</g:price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410060012</g:item_group_id>
+      <g:shipping_weight>6.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">916755779</guid>
@@ -1603,6 +1647,21 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1991696573</guid>
+      <g:id>1991696573</g:id>
+      <g:title>मेवों वाला शहद 500 ग्राम</g:title>
+      <g:description>मेवों वाला शहद 500 ग्राम. 0.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/500/p1991696573?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/d9SxgYTNDyILLAYSi8VBFFQk9EGRVzW34vAZwUCb.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>99.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
     </item>
     </channel>
 </rss>

@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 14:00:31 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:11:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>331895065</g:id>
+      <g:title>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g)</g:title>
+      <g:description>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/miel-con-frutos-secos-almendras-anacardos-nueces-nueces-pecanas-avellanas-pistac/p331895065?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1666723060</g:id>
+      <g:title>Dos envases de miel con frutos secos (500 g) + un envase (500 g) de regalo</g:title>
+      <g:description>Dos envases de miel con frutos secos (500 g) + un envase (500 g) de regalo. 2.0 kg.</g:description>
+      <g:link>https://hayala.co/es/dos-envases-de-miel-con-frutos-secos-500-g-un-envase-500-g-de-regalo/p1666723060?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>946188382</g:id>
+      <g:title>Dátiles ajwa Aliyat Al Madinah premium de 1 kg</g:title>
+      <g:description>Dátiles ajwa Aliyat Al Madinah premium de 1 kg. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/d-tiles-ajwa-aliyat-al-madinah-premium-de-1-kg/p946188382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1837829247</g:id>
+      <g:title>Miel de samra (espinos) premium de 500 g</g:title>
+      <g:description>Miel de samra (espinos) premium de 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/miel-de-samra-espinos-premium-de-500-g/p1837829247?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>291133519</g:id>
+      <g:title>Propóleo líquido baladí natural - 65 g</g:title>
+      <g:description>Propóleo líquido baladí natural - 65 g. 0.565 kg.</g:description>
+      <g:link>https://hayala.co/es/prop-leo-l-quido-balad-natural-65-g/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>497613295</g:id>
+      <g:title>Garrafa de miel de comino negro 5 kg</g:title>
+      <g:description>Garrafa de miel de comino negro 5 kg. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/garrafa-de-miel-de-comino-negro-5-kg/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1072059977</g:id>
+      <g:title>Aguacate deshidratado 1 kg</g:title>
+      <g:description>Aguacate deshidratado 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/aguacate-deshidratado-1-kg/p1072059977?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2059144227</g:id>
+      <g:title>Aguacate deshidratado 250 g</g:title>
+      <g:description>Aguacate deshidratado 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/aguacate-deshidratado-250-g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1433640019</g:id>
       <g:title>Piña deshidratada 500 g</g:title>
@@ -705,28 +753,10 @@
       <g:link>https://hayala.co/es/papaya-deshidratada-250-g/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>2059144227</g:id>
-      <g:title>Aguacate deshidratado 250 g</g:title>
-      <g:description>Aguacate deshidratado 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/aguacate-deshidratado-250-g/p2059144227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1072059977</g:id>
-      <g:title>Aguacate deshidratado 1 kg</g:title>
-      <g:description>Aguacate deshidratado 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/aguacate-deshidratado-1-kg/p1072059977?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1718132750</g:id>
       <g:title>Surtido económico (cardamomo + azafrán + miel + especias + especias para sopa)</g:title>
       <g:description>Surtido económico (cardamomo + azafrán + miel + especias + especias para sopa). 3.0 kg.</g:description>
       <g:link>https://hayala.co/es/surtido-econ-mico-cardamomo-azafr-n-miel-especias-especias-para-sopa/p1718132750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>497613295</g:id>
-      <g:title>Garrafa de miel de comino negro 5 kg</g:title>
-      <g:description>Garrafa de miel de comino negro 5 kg. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/garrafa-de-miel-de-comino-negro-5-kg/p497613295?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>704453922</g:id>
@@ -741,12 +771,6 @@
       <g:link>https://hayala.co/es/jalea-real-15-g/p1300632420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>291133519</g:id>
-      <g:title>Propóleo líquido baladí natural - 65 g</g:title>
-      <g:description>Propóleo líquido baladí natural - 65 g. 0.565 kg.</g:description>
-      <g:link>https://hayala.co/es/prop-leo-l-quido-balad-natural-65-g/p291133519?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1387194813</g:id>
       <g:title>Propóleo en granos (propóleo o pegamento de abejas) 15 g</g:title>
       <g:description>Propóleo en granos (propóleo o pegamento de abejas) 15 g. 0.515 kg.</g:description>
@@ -757,30 +781,6 @@
       <g:title>Propóleo en polvo (propóleo o pegamento de abejas) 15 g</g:title>
       <g:description>Propóleo en polvo (propóleo o pegamento de abejas) 15 g. 0.515 kg.</g:description>
       <g:link>https://hayala.co/es/prop-leo-en-polvo-prop-leo-o-pegamento-de-abejas-15-g/p1809311902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1837829247</g:id>
-      <g:title>Miel de samra (espinos) premium de 500 g</g:title>
-      <g:description>Miel de samra (espinos) premium de 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/miel-de-samra-espinos-premium-de-500-g/p1837829247?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>331895065</g:id>
-      <g:title>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g)</g:title>
-      <g:description>Miel con frutos secos (almendras, anacardos, nueces, nueces pecanas, avellanas, pistachos) (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/miel-con-frutos-secos-almendras-anacardos-nueces-nueces-pecanas-avellanas-pistac/p331895065?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1666723060</g:id>
-      <g:title>Dos envases de miel con frutos secos (500 g) + un envase (500 g) de regalo</g:title>
-      <g:description>Dos envases de miel con frutos secos (500 g) + un envase (500 g) de regalo. 2.0 kg.</g:description>
-      <g:link>https://hayala.co/es/dos-envases-de-miel-con-frutos-secos-500-g-un-envase-500-g-de-regalo/p1666723060?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>946188382</g:id>
-      <g:title>Dátiles ajwa Aliyat Al Madinah premium de 1 kg</g:title>
-      <g:description>Dátiles ajwa Aliyat Al Madinah premium de 1 kg. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/d-tiles-ajwa-aliyat-al-madinah-premium-de-1-kg/p946188382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1588483287</g:id>
