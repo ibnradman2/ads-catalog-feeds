@@ -4,21 +4,33 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 06:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:00:42 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <g:id>861941121</g:id>
-      <g:title>मेथी दाना 1 किलो</g:title>
-      <g:description>मेथी दाना 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:id>2045612049</g:id>
+      <g:title>अनीसून 500 ग्राम</g:title>
+      <g:description>अनीसून 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p2045612049?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>357854595</g:id>
+      <g:title>अनीसून 1 किलो</g:title>
+      <g:description>अनीसून 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1087629233</g:id>
       <g:title>केसर खरल</g:title>
       <g:description>केसर खरल. 0.04 kg.</g:description>
       <g:link>https://hayala.co/hi/product/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>861941121</g:id>
+      <g:title>मेथी दाना 1 किलो</g:title>
+      <g:description>मेथी दाना 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1017600485</g:id>
@@ -31,18 +43,6 @@
       <g:title>पिसा हुआ गोंद अरबी 500 ग्राम</g:title>
       <g:description>पिसा हुआ गोंद अरबी 500 ग्राम. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500/p1665411110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2045612049</g:id>
-      <g:title>अनीसून 500 ग्राम</g:title>
-      <g:description>अनीसून 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p2045612049?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>357854595</g:id>
-      <g:title>अनीसून 1 किलो</g:title>
-      <g:description>अनीसून 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>190195544</g:id>
