@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 02:15:28 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:00:26 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>861941121</g:id>
+      <g:title>Fenugrec en grains 1 kg</g:title>
+      <g:description>Fenugrec en grains 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/fenugrec-en-grains-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1087629233</g:id>
+      <g:title>Râpe à safran</g:title>
+      <g:description>Râpe à safran. 0.04 kg.</g:description>
+      <g:link>https://hayala.co/fr/r-pe-safran/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1017600485</g:id>
+      <g:title>Gomme arabique moulue 250 g</g:title>
+      <g:description>Gomme arabique moulue 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/gomme-arabique-moulue-250-g/p1017600485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1665411110</g:id>
+      <g:title>Gomme arabique moulue 500 g</g:title>
+      <g:description>Gomme arabique moulue 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/gomme-arabique-moulue-500-g/p1665411110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>2045612049</g:id>
+      <g:title>Anis 500 g</g:title>
+      <g:description>Anis 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/anis-500-g/p2045612049?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>357854595</g:id>
+      <g:title>Anis en grains 1 kg</g:title>
+      <g:description>Anis en grains 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/anis-en-grains-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>190195544</g:id>
+      <g:title>Fenugrec en grains 500 g</g:title>
+      <g:description>Fenugrec en grains 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/fenugrec-en-grains-500-g/p190195544?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>222295925</g:id>
+      <g:title>Anis 250 g</g:title>
+      <g:description>Anis 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/fr/anis-250-g/p222295925?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>583414674</g:id>
       <g:title>Feuilles de thym sauvage 250 g</g:title>
@@ -531,58 +579,10 @@
       <g:link>https://hayala.co/fr/ajwain-nanakha-1-kg/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>222295925</g:id>
-      <g:title>Anis 250 g</g:title>
-      <g:description>Anis 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/anis-250-g/p222295925?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>2045612049</g:id>
-      <g:title>Anis 500 g</g:title>
-      <g:description>Anis 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/anis-500-g/p2045612049?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>357854595</g:id>
-      <g:title>Anis en grains 1 kg</g:title>
-      <g:description>Anis en grains 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/anis-en-grains-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>1759502471</g:id>
       <g:title>Fenugrec en grains 250 g</g:title>
       <g:description>Fenugrec en grains 250 g. 0.75 kg.</g:description>
       <g:link>https://hayala.co/fr/fenugrec-en-grains-250-g/p1759502471?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>190195544</g:id>
-      <g:title>Fenugrec en grains 500 g</g:title>
-      <g:description>Fenugrec en grains 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/fenugrec-en-grains-500-g/p190195544?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>861941121</g:id>
-      <g:title>Fenugrec en grains 1 kg</g:title>
-      <g:description>Fenugrec en grains 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/fenugrec-en-grains-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1017600485</g:id>
-      <g:title>Gomme arabique moulue 250 g</g:title>
-      <g:description>Gomme arabique moulue 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/fr/gomme-arabique-moulue-250-g/p1017600485?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1665411110</g:id>
-      <g:title>Gomme arabique moulue 500 g</g:title>
-      <g:description>Gomme arabique moulue 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/gomme-arabique-moulue-500-g/p1665411110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1087629233</g:id>
-      <g:title>Râpe à safran</g:title>
-      <g:description>Râpe à safran. 0.04 kg.</g:description>
-      <g:link>https://hayala.co/fr/r-pe-safran/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>2065623105</g:id>
