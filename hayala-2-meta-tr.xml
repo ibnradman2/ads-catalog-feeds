@@ -4,10 +4,34 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 07:00:42 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 09:12:50 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>5849117</g:id>
+      <g:title>Kuru İncir 500 g</g:title>
+      <g:description>Kuru İncir 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/kuru-i-ncir-500-g/p5849117?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1854428382</g:id>
+      <g:title>2 kg Doğal Sidr Balı</g:title>
+      <g:description>2 kg Doğal Sidr Balı. 2.5 kg.</g:description>
+      <g:link>https://hayala.co/tr/2-kg-do-al-sidr-bal/p1854428382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1171722381</g:id>
+      <g:title>Arpa Unu 500 g</g:title>
+      <g:description>Arpa Unu 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/arpa-unu-500-g/p1171722381?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1833333665</g:id>
+      <g:title>Kuru İncir 1 kg</g:title>
+      <g:description>Kuru İncir 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tr/kuru-i-ncir-1-kg/p1833333665?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2045612049</g:id>
       <g:title>Anason 500 Gram</g:title>
@@ -591,40 +615,16 @@
       <g:link>https://hayala.co/tr/arpa-unu-250-g/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1171722381</g:id>
-      <g:title>Arpa Unu 500 g</g:title>
-      <g:description>Arpa Unu 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/arpa-unu-500-g/p1171722381?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>638751991</g:id>
       <g:title>Yerli Koyun Sadeyağı 680 g</g:title>
       <g:description>Yerli Koyun Sadeyağı 680 g. 1.18 kg.</g:description>
       <g:link>https://hayala.co/tr/yerli-koyun-sadeya-680-g/p638751991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>5849117</g:id>
-      <g:title>Kuru İncir 500 g</g:title>
-      <g:description>Kuru İncir 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/kuru-i-ncir-500-g/p5849117?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1833333665</g:id>
-      <g:title>Kuru İncir 1 kg</g:title>
-      <g:description>Kuru İncir 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tr/kuru-i-ncir-1-kg/p1833333665?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1218370784</g:id>
       <g:title>1 kg Doğal Sidr Balı</g:title>
       <g:description>1 kg Doğal Sidr Balı. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tr/1-kg-do-al-sidr-bal/p1218370784?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1854428382</g:id>
-      <g:title>2 kg Doğal Sidr Balı</g:title>
-      <g:description>2 kg Doğal Sidr Balı. 2.5 kg.</g:description>
-      <g:link>https://hayala.co/tr/2-kg-do-al-sidr-bal/p1854428382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1147148756</g:id>
