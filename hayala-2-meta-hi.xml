@@ -4,10 +4,58 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 09:12:50 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 14:00:31 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1433640019</g:id>
+      <g:title>सूखा अनानास 500 ग्राम</g:title>
+      <g:description>सूखा अनानास 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p1433640019?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>94425611</g:id>
+      <g:title>सूखा पपीता 1 किलो</g:title>
+      <g:description>सूखा पपीता 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p94425611?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>428797377</g:id>
+      <g:title>सूखा अनानास 1 किलो</g:title>
+      <g:description>सूखा अनानास 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p428797377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1730613591</g:id>
+      <g:title>सूखा अनानास 250 ग्राम</g:title>
+      <g:description>सूखा अनानास 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p1730613591?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1147148756</g:id>
+      <g:title>2 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त</g:title>
+      <g:description>2 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त. 4.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/2-2/p1147148756?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1956516321</g:id>
+      <g:title>सूखा आम 250 ग्राम</g:title>
+      <g:description>सूखा आम 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p1956516321?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>801044632</g:id>
+      <g:title>सूखा कीवी 1 किलो</g:title>
+      <g:description>सूखा कीवी 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p801044632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>176539565</g:id>
+      <g:title>सूखा आम 1 किलो</g:title>
+      <g:description>सूखा आम 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>5849117</g:id>
       <g:title>सुखाया हुआ अंजीर 500 ग्राम</g:title>
@@ -627,12 +675,6 @@
       <g:link>https://hayala.co/hi/1/p1218370784?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>1147148756</g:id>
-      <g:title>2 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त</g:title>
-      <g:description>2 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त. 4.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/2-2/p1147148756?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>282374221</g:id>
       <g:title>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त</g:title>
       <g:description>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त. 6.5 kg.</g:description>
@@ -657,22 +699,10 @@
       <g:link>https://hayala.co/hi/1-8-2-5/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>1956516321</g:id>
-      <g:title>सूखा आम 250 ग्राम</g:title>
-      <g:description>सूखा आम 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p1956516321?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1511230577</g:id>
       <g:title>सूखा आम 500 ग्राम</g:title>
       <g:description>सूखा आम 500 ग्राम. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>176539565</g:id>
-      <g:title>सूखा आम 1 किलो</g:title>
-      <g:description>सूखा आम 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>150479264</g:id>
@@ -681,40 +711,10 @@
       <g:link>https://hayala.co/hi/250/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>801044632</g:id>
-      <g:title>सूखा कीवी 1 किलो</g:title>
-      <g:description>सूखा कीवी 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p801044632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1730613591</g:id>
-      <g:title>सूखा अनानास 250 ग्राम</g:title>
-      <g:description>सूखा अनानास 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p1730613591?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1433640019</g:id>
-      <g:title>सूखा अनानास 500 ग्राम</g:title>
-      <g:description>सूखा अनानास 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p1433640019?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>428797377</g:id>
-      <g:title>सूखा अनानास 1 किलो</g:title>
-      <g:description>सूखा अनानास 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p428797377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>533576722</g:id>
       <g:title>सूखा पपीता 250 ग्राम</g:title>
       <g:description>सूखा पपीता 250 ग्राम. 0.75 kg.</g:description>
       <g:link>https://hayala.co/hi/250/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>94425611</g:id>
-      <g:title>सूखा पपीता 1 किलो</g:title>
-      <g:description>सूखा पपीता 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p94425611?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>2059144227</g:id>
