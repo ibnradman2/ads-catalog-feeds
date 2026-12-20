@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:15:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:16:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1632683015</g:id>
+      <g:title>Papatya Çiçeği 1 kg</g:title>
+      <g:description>Papatya Çiçeği 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tr/papatya-i-e-i-1-kg/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1038697929</g:id>
+      <g:title>Hediye Kutusu - Birinci Sınıf Amerikan Kakule + Süper Negin Safran + Rende Hediyesi</g:title>
+      <g:description>Hediye Kutusu - Birinci Sınıf Amerikan Kakule + Süper Negin Safran + Rende Hediyesi. 0.031 kg.</g:description>
+      <g:link>https://hayala.co/tr/hediye-kutusu-birinci-s-n-f-amerikan-kakule-s-per-negin-safran-rende-hediyesi/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>816858337</g:id>
       <g:title>Öğütülmüş Köri 500 Gram</g:title>
@@ -447,12 +459,6 @@
       <g:link>https://hayala.co/tr/chia-tohumu-1-kg/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1038697929</g:id>
-      <g:title>Hediye Kutusu - Birinci Sınıf Amerikan Kakule + Süper Negin Safran + Rende Hediyesi</g:title>
-      <g:description>Hediye Kutusu - Birinci Sınıf Amerikan Kakule + Süper Negin Safran + Rende Hediyesi. 0.031 kg.</g:description>
-      <g:link>https://hayala.co/tr/hediye-kutusu-birinci-s-n-f-amerikan-kakule-s-per-negin-safran-rende-hediyesi/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>540081798</g:id>
       <g:title>Chia Tohumu - 500 g</g:title>
       <g:description>Chia Tohumu - 500 g. 1.0 kg.</g:description>
@@ -649,12 +655,6 @@
       <g:title>Zencefilli, Limonlu ve Zerdeçallı Doğal Bal İçeceği 470 g</g:title>
       <g:description>Zencefilli, Limonlu ve Zerdeçallı Doğal Bal İçeceği 470 g. 0.97 kg.</g:description>
       <g:link>https://hayala.co/tr/zencefilli-limonlu-ve-zerde-all-do-al-bal-i-ece-i-470-g/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1632683015</g:id>
-      <g:title>Papatya Çiçeği 1 kg</g:title>
-      <g:description>Papatya Çiçeği 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tr/papatya-i-e-i-1-kg/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>897901817</g:id>

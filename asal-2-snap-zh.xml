@@ -4,10 +4,57 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 13:06:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:16:06 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1941051716</guid>
+      <g:id>1941051716</g:id>
+      <g:title>本地野花蜂巢蜜（1公斤）</g:title>
+      <g:description>本地野花蜂巢蜜（1公斤）. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p1941051716?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/srpwU7E0y0BzFtxUeBGuUc2lmzRZKzhESXd5SOjQ.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>400.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">768106172</guid>
+      <g:id>768106172</g:id>
+      <g:title>带蜂巢的皇家西德尔蜂蜜7公斤</g:title>
+      <g:description>带蜂巢的皇家西德尔蜂蜜7公斤. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/7/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/6RSkUUMgTVRJeGlU3pmb6PUpWIsa1V615yBxoUgS.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/1DePzNStmErgm8tnYuF0lSqScWGesDDZnIoCj0L2.jpeg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>4818.01 SAR</g:price>
+      <g:sale_price>4015.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0031024012</g:item_group_id>
+      <g:shipping_weight>7.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1762934428</guid>
+      <g:id>1762934428</g:id>
+      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 500克</g:title>
+      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 500克. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/500/p1762934428?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>57.99 SAR</g:price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007002</g:item_group_id>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">1613959166</guid>
       <g:id>1613959166</g:id>
@@ -402,23 +449,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041029005</g:item_group_id>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">768106172</guid>
-      <g:id>768106172</g:id>
-      <g:title>带蜂巢的皇家西德尔蜂蜜7公斤</g:title>
-      <g:description>带蜂巢的皇家西德尔蜂蜜7公斤. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/7/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/6RSkUUMgTVRJeGlU3pmb6PUpWIsa1V615yBxoUgS.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/1DePzNStmErgm8tnYuF0lSqScWGesDDZnIoCj0L2.jpeg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>4818.01 SAR</g:price>
-      <g:sale_price>4015.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0031024012</g:item_group_id>
-      <g:shipping_weight>7.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">756867072</guid>
@@ -1508,21 +1538,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1941051716</guid>
-      <g:id>1941051716</g:id>
-      <g:title>本地野花蜂巢蜜（1公斤）</g:title>
-      <g:description>本地野花蜂巢蜜（1公斤）. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p1941051716?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/srpwU7E0y0BzFtxUeBGuUc2lmzRZKzhESXd5SOjQ.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>400.00 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1934538070</guid>
       <g:id>1934538070</g:id>
       <g:title>南部或哈德拉毛野花蜂蜜 2公斤</g:title>
@@ -1768,21 +1783,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>1005002</g:item_group_id>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1762934428</guid>
-      <g:id>1762934428</g:id>
-      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 500克</g:title>
-      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 500克. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/500/p1762934428?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/dMUHlXjB536wG4lMdJtlWXlvDAFL8PGS6NyLuZMv.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>57.99 SAR</g:price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>

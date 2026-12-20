@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:15:09 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:16:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1632683015</g:id>
+      <g:title>कैमोमाइल के फूल 1 किलो</g:title>
+      <g:description>कैमोमाइल के फूल 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1038697929</g:id>
+      <g:title>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी</g:title>
+      <g:description>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी. 0.031 kg.</g:description>
+      <g:link>https://hayala.co/hi/product/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>816858337</g:id>
       <g:title>पिसी करी 500 ग्राम</g:title>
@@ -447,12 +459,6 @@
       <g:link>https://hayala.co/hi/1/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>1038697929</g:id>
-      <g:title>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी</g:title>
-      <g:description>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी. 0.031 kg.</g:description>
-      <g:link>https://hayala.co/hi/product/p1038697929?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>540081798</g:id>
       <g:title>चिया बीज - 500 ग्राम</g:title>
       <g:description>चिया बीज - 500 ग्राम. 1.0 kg.</g:description>
@@ -649,12 +655,6 @@
       <g:title>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम</g:title>
       <g:description>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम. 0.97 kg.</g:description>
       <g:link>https://hayala.co/hi/470/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1632683015</g:id>
-      <g:title>कैमोमाइल के फूल 1 किलो</g:title>
-      <g:description>कैमोमाइल के फूल 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>897901817</g:id>

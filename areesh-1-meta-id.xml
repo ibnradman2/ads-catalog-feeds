@@ -4,10 +4,28 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 13:06:35 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:16:04 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>26663992</g:id>
+      <g:title>Serbuk Sari Lebah</g:title>
+      <g:description>Serbuk Sari Lebah. 0.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/serbuk-sari-lebah/p26663992?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>527688141</g:id>
+      <g:title>Satu Kilo Sarang Madu Bunga Liar Lokal</g:title>
+      <g:description>Satu Kilo Sarang Madu Bunga Liar Lokal. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/satu-kilo-sarang-madu-bunga-liar-lokal/p527688141?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1001322391</g:id>
+      <g:title>Galon 7 kg madu bunga liar</g:title>
+      <g:description>Galon 7 kg madu bunga liar. 7.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/galon-7-kg-madu-bunga-liar/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1036170524</g:id>
       <g:title>Paket 2 Kilo Madu Sidr Alami + Gratis 2 Kilo</g:title>
@@ -139,12 +157,6 @@
       <g:title>4 Kemasan Madu Jintan Hitam</g:title>
       <g:description>4 Kemasan Madu Jintan Hitam. 2.0 kg.</g:description>
       <g:link>https://areesh.sa/ind/4-kemasan-madu-jintan-hitam/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1001322391</g:id>
-      <g:title>Galon 7 kg madu bunga liar</g:title>
-      <g:description>Galon 7 kg madu bunga liar. 7.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/galon-7-kg-madu-bunga-liar/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1927503162</g:id>
@@ -507,12 +519,6 @@
       <g:link>https://areesh.sa/ind/madu-black-forest-1-kg/p547643097?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>26663992</g:id>
-      <g:title>Serbuk Sari Lebah</g:title>
-      <g:description>Serbuk Sari Lebah. 0.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/serbuk-sari-lebah/p26663992?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>311501392</g:id>
       <g:title>8 Kilo Madu Bunga Alami</g:title>
       <g:description>8 Kilo Madu Bunga Alami. 8.5 kg.</g:description>
@@ -613,12 +619,6 @@
       <g:title>Ginseng 15 Gram</g:title>
       <g:description>Ginseng 15 Gram. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/ind/ginseng-15-gram/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>527688141</g:id>
-      <g:title>Satu Kilo Sarang Madu Bunga Liar Lokal</g:title>
-      <g:description>Satu Kilo Sarang Madu Bunga Liar Lokal. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/satu-kilo-sarang-madu-bunga-liar-lokal/p527688141?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     </channel>
 </rss>
