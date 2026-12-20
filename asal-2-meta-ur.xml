@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 03:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:13:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>381563450</g:id>
+      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام</g:title>
+      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام. 0.53 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>312187437</g:id>
       <g:title>3 کلو پہاڑی پشاوری سدر شہد</g:title>
@@ -547,12 +553,6 @@
       <g:title>جنسنگ کی جڑیں (پوری جڑ)</g:title>
       <g:description>جنسنگ کی جڑیں (پوری جڑ). 0.025 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/product/p1165273283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>381563450</g:id>
-      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام</g:title>
-      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام. 0.53 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1766572873</g:id>

@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 03:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:13:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>381563450</g:id>
+      <g:title>蜂王浆干粉 30克 大包装</g:title>
+      <g:description>蜂王浆干粉 30克 大包装. 0.53 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>200318229</g:id>
       <g:title>天然西德尔蜂蜜便携小勺 50支</g:title>
@@ -559,12 +565,6 @@
       <g:title>整根人参</g:title>
       <g:description>整根人参. 0.025 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/product/p1165273283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>381563450</g:id>
-      <g:title>蜂王浆干粉 30克 大包装</g:title>
-      <g:description>蜂王浆干粉 30克 大包装. 0.53 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1766572873</g:id>
