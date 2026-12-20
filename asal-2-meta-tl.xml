@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 07:18:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:06:36 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1262276205</g:id>
+      <g:title>Premium Talh Honey 2 Kilo</g:title>
+      <g:description>Premium Talh Honey 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/premium-talh-honey-2-kilo/p1262276205?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1152618316</g:id>
+      <g:title>Premium Samra Thorn Honey, 500 Gramo</g:title>
+      <g:description>Premium Samra Thorn Honey, 500 Gramo. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-500-gramo/p1152618316?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>625331805</g:id>
+      <g:title>Kashmiri Sidr Honey (600 Gramo)</g:title>
+      <g:description>Kashmiri Sidr Honey (600 Gramo). 1.1 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/kashmiri-sidr-honey-600-gramo/p625331805?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1750448135</g:id>
+      <g:title>Pulot na Sidr ng Hadhramaut na Doani 7 Kilo</g:title>
+      <g:description>Pulot na Sidr ng Hadhramaut na Doani 7 Kilo. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-7-kilo/p1750448135?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>646285546</g:id>
+      <g:title>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g</g:title>
+      <g:description>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/4-na-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1506173115</g:id>
       <g:title>Pulot ng Abu Farwa (Chestnut) 1 Kilo</g:title>
@@ -171,12 +201,6 @@
       <g:link>https://asalaljebal.sa/tl/pulot-ng-moringa-1-kilo/p650316978?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>646285546</g:id>
-      <g:title>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g</g:title>
-      <g:description>4 na Pakete ng Pulot ng Manuka mula New Zealand UMF+5, MGO 100+, 250 g. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/4-na-pakete-ng-pulot-ng-manuka-mula-new-zealand-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>645419491</g:id>
       <g:title>Natural na Pulot na may Pagkit 1250 Gramo</g:title>
       <g:description>Natural na Pulot na may Pagkit 1250 Gramo. 1.75 kg.</g:description>
@@ -199,12 +223,6 @@
       <g:title>Black Seed Honey (Pulot ng Habbat al-Barakah) 500 g</g:title>
       <g:description>Black Seed Honey (Pulot ng Habbat al-Barakah) 500 g. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/black-seed-honey-pulot-ng-habbat-al-barakah-500-g/p626002345?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>625331805</g:id>
-      <g:title>Kashmiri Sidr Honey (600 Gramo)</g:title>
-      <g:description>Kashmiri Sidr Honey (600 Gramo). 1.1 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/kashmiri-sidr-honey-600-gramo/p625331805?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>623445940</g:id>
@@ -1167,12 +1185,6 @@
       <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-5-kilo/p1445425444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1750448135</g:id>
-      <g:title>Pulot na Sidr ng Hadhramaut na Doani 7 Kilo</g:title>
-      <g:description>Pulot na Sidr ng Hadhramaut na Doani 7 Kilo. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-na-sidr-ng-hadhramaut-na-doani-7-kilo/p1750448135?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>1165273283</g:id>
       <g:title>Mga Ugat ng Ginseng</g:title>
       <g:description>Mga Ugat ng Ginseng. 0.025 kg.</g:description>
@@ -1195,12 +1207,6 @@
       <g:title>Premium Talh Honey 10 Kilo Galon sa Presyong Pakyawan</g:title>
       <g:description>Premium Talh Honey 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/premium-talh-honey-10-kilo-galon-sa-presyong-pakyawan/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1262276205</g:id>
-      <g:title>Premium Talh Honey 2 Kilo</g:title>
-      <g:description>Premium Talh Honey 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/premium-talh-honey-2-kilo/p1262276205?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1994787951</g:id>
@@ -1255,12 +1261,6 @@
       <g:title>Premium Samra Thorn Honey, 1 Kilo</g:title>
       <g:description>Premium Samra Thorn Honey, 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-1-kilo/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1152618316</g:id>
-      <g:title>Premium Samra Thorn Honey, 500 Gramo</g:title>
-      <g:description>Premium Samra Thorn Honey, 500 Gramo. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-500-gramo/p1152618316?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>843246671</g:id>

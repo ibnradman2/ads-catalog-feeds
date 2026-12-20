@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 07:18:58 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:06:36 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1262276205</g:id>
+      <g:title>Premium Talh Balı 2 Kilo</g:title>
+      <g:description>Premium Talh Balı 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-2-kilo/p1262276205?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1152618316</g:id>
+      <g:title>Premium Dikenli Semure Balı 500 g</g:title>
+      <g:description>Premium Dikenli Semure Balı 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/premium-dikenli-semure-bal-500-g/p1152618316?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>625331805</g:id>
+      <g:title>Keşmir Sidr Balı (600 Gram)</g:title>
+      <g:description>Keşmir Sidr Balı (600 Gram). 1.1 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/ke-mir-sidr-bal-600-gram/p625331805?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1750448135</g:id>
+      <g:title>Hadramut Dû'an Sidr Balı 7 kg</g:title>
+      <g:description>Hadramut Dû'an Sidr Balı 7 kg. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/hadramut-d-an-sidr-bal-7-kg/p1750448135?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>646285546</g:id>
+      <g:title>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
+      <g:description>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/4-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1506173115</g:id>
       <g:title>Abu Farwa Kestane Balı 1 Kilo</g:title>
@@ -177,12 +207,6 @@
       <g:link>https://asalaljebal.sa/tr/moringa-bal-1-kilo/p650316978?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>646285546</g:id>
-      <g:title>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g</g:title>
-      <g:description>4 Adet Yeni Zelanda Manuka Balı UMF+5, MGO 100+, 250 g. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/4-adet-yeni-zelanda-manuka-bal-umf-5-mgo-100-250-g/p646285546?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>645419491</g:id>
       <g:title>Doğal Petek Bal 1250 Gram</g:title>
       <g:description>Doğal Petek Bal 1250 Gram. 1.75 kg.</g:description>
@@ -205,12 +229,6 @@
       <g:title>Çörek Otu Balı 500 Gram</g:title>
       <g:description>Çörek Otu Balı 500 Gram. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/rek-otu-bal-500-gram/p626002345?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>625331805</g:id>
-      <g:title>Keşmir Sidr Balı (600 Gram)</g:title>
-      <g:description>Keşmir Sidr Balı (600 Gram). 1.1 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/ke-mir-sidr-bal-600-gram/p625331805?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>623445940</g:id>
@@ -1185,12 +1203,6 @@
       <g:link>https://asalaljebal.sa/tr/hadramut-d-an-sidr-bal-5-kg/p1445425444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1750448135</g:id>
-      <g:title>Hadramut Dû'an Sidr Balı 7 kg</g:title>
-      <g:description>Hadramut Dû'an Sidr Balı 7 kg. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/hadramut-d-an-sidr-bal-7-kg/p1750448135?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1165273283</g:id>
       <g:title>Ginseng Kökleri</g:title>
       <g:description>Ginseng Kökleri. 0.025 kg.</g:description>
@@ -1213,12 +1225,6 @@
       <g:title>Premium Talh Balı 10 Kilo Toptan Bidon</g:title>
       <g:description>Premium Talh Balı 10 Kilo Toptan Bidon. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/premium-talh-bal-10-kilo-toptan-bidon/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1262276205</g:id>
-      <g:title>Premium Talh Balı 2 Kilo</g:title>
-      <g:description>Premium Talh Balı 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-2-kilo/p1262276205?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1994787951</g:id>
@@ -1273,12 +1279,6 @@
       <g:title>Premium Dikenli Semure Balı 1 kg</g:title>
       <g:description>Premium Dikenli Semure Balı 1 kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/premium-dikenli-semure-bal-1-kg/p1792368707?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1152618316</g:id>
-      <g:title>Premium Dikenli Semure Balı 500 g</g:title>
-      <g:description>Premium Dikenli Semure Balı 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/premium-dikenli-semure-bal-500-g/p1152618316?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>843246671</g:id>
