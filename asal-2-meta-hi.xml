@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 11:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:06:37 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1613959166</g:id>
+      <g:title>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम</g:title>
+      <g:description>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम. 0.97 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/470/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>957082464</g:id>
+      <g:title>रॉयल उसैमी सिद्र शहद - मोम-छत्ते वाला रॉयल सिद्र शहद</g:title>
+      <g:description>रॉयल उसैमी सिद्र शहद - मोम-छत्ते वाला रॉयल सिद्र शहद. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1303334119</g:id>
+      <g:title>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो</g:title>
+      <g:description>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो. 6.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3-3/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1961576516</g:id>
+      <g:title>3 जार न्यूज़ीलैंड मनुका शहद UMF+10, MGO 300+, 250 ग्राम</g:title>
+      <g:description>3 जार न्यूज़ीलैंड मनुका शहद UMF+10, MGO 300+, 250 ग्राम. 1.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3-umf-10-mgo-300-250/p1961576516?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>625331805</g:id>
       <g:title>कश्मीरी सिद्र शहद (600 ग्राम)</g:title>
@@ -1107,18 +1131,6 @@
       <g:link>https://asalaljebal.sa/hi/10/p24757641?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>1613959166</g:id>
-      <g:title>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम</g:title>
-      <g:description>अदरक, नींबू और हल्दी वाला प्राकृतिक शहद पेय 470 ग्राम. 0.97 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/470/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>957082464</g:id>
-      <g:title>रॉयल उसैमी सिद्र शहद - मोम-छत्ते वाला रॉयल सिद्र शहद</g:title>
-      <g:description>रॉयल उसैमी सिद्र शहद - मोम-छत्ते वाला रॉयल सिद्र शहद. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1500398965</g:id>
       <g:title>ऐनीस शहद 5 किलो गैलन, थोक दाम पर</g:title>
       <g:description>ऐनीस शहद 5 किलो गैलन, थोक दाम पर. 5.5 kg.</g:description>
@@ -1141,12 +1153,6 @@
       <g:title>मोम सहित पहाड़ी देसी सिद्र शहद 1 किलो</g:title>
       <g:description>मोम सहित पहाड़ी देसी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/1/p1293030213?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1303334119</g:id>
-      <g:title>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो</g:title>
-      <g:description>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो. 6.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3-3/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1741453097</g:id>
@@ -1501,12 +1507,6 @@
       <g:title>जॉर्डन का मधुमक्खी पराग 100 ग्राम</g:title>
       <g:description>जॉर्डन का मधुमक्खी पराग 100 ग्राम. 0.6 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/100/p577031151?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1961576516</g:id>
-      <g:title>3 जार न्यूज़ीलैंड मनुका शहद UMF+10, MGO 300+, 250 ग्राम</g:title>
-      <g:description>3 जार न्यूज़ीलैंड मनुका शहद UMF+10, MGO 300+, 250 ग्राम. 1.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3-umf-10-mgo-300-250/p1961576516?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1050095293</g:id>

@@ -4,10 +4,52 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 11:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:06:39 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>528140923</g:id>
+      <g:title>Especias básicas: 12 envases + medio kilo de cebolla frita</g:title>
+      <g:description>Especias básicas: 12 envases + medio kilo de cebolla frita. 1.6 kg.</g:description>
+      <g:link>https://hayala.co/es/especias-b-sicas-12-envases-medio-kilo-de-cebolla-frita/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1053775856</g:id>
+      <g:title>12 envases de azafrán súper negin 12 gramos</g:title>
+      <g:description>12 envases de azafrán súper negin 12 gramos. 0.512 kg.</g:description>
+      <g:link>https://hayala.co/es/12-envases-de-azafr-n-s-per-negin-12-gramos/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2139954028</g:id>
+      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
+      <g:description>Semillas de katuna (psilio) - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>811285941</g:id>
+      <g:title>Hibisco 250 g</g:title>
+      <g:description>Hibisco 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/hibisco-250-g/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1701109911</g:id>
+      <g:title>Salvia 1 kilo</g:title>
+      <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>638751991</g:id>
+      <g:title>Ghee de oveja tradicional 680 g</g:title>
+      <g:description>Ghee de oveja tradicional 680 g. 1.18 kg.</g:description>
+      <g:link>https://hayala.co/es/ghee-de-oveja-tradicional-680-g/p638751991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>282374221</g:id>
+      <g:title>4 kg de miel de sidr natural + 2 kg gratis</g:title>
+      <g:description>4 kg de miel de sidr natural + 2 kg gratis. 6.5 kg.</g:description>
+      <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1303028575</g:id>
       <g:title>4 envases de especias para sopa</g:title>
@@ -567,12 +609,6 @@
       <g:link>https://hayala.co/es/nueces-americanas-250-g/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1053775856</g:id>
-      <g:title>12 envases de azafrán súper negin 12 gramos</g:title>
-      <g:description>12 envases de azafrán súper negin 12 gramos. 0.512 kg.</g:description>
-      <g:link>https://hayala.co/es/12-envases-de-azafr-n-s-per-negin-12-gramos/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1002050183</g:id>
       <g:title>Semillas de lino - 1 kg</g:title>
       <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
@@ -675,12 +711,6 @@
       <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-jumbo-n-mero-2-7-mm-1-kg/p1643632887?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>528140923</g:id>
-      <g:title>Especias básicas: 12 envases + medio kilo de cebolla frita</g:title>
-      <g:description>Especias básicas: 12 envases + medio kilo de cebolla frita. 1.6 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-b-sicas-12-envases-medio-kilo-de-cebolla-frita/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1051236094</g:id>
       <g:title>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg</g:title>
       <g:description>Cardamomo americano de primera calidad número 3, 6 mm, 1 kg. 1.5 kg.</g:description>
@@ -735,28 +765,10 @@
       <g:link>https://hayala.co/es/semillas-de-lino-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>2139954028</g:id>
-      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
-      <g:description>Semillas de katuna (psilio) - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1939267679</g:id>
       <g:title>24 sobres de azafrán Super Negin de 24 g</g:title>
       <g:description>24 sobres de azafrán Super Negin de 24 g. 0.524 kg.</g:description>
       <g:link>https://hayala.co/es/24-sobres-de-azafr-n-super-negin-de-24-g/p1939267679?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>811285941</g:id>
-      <g:title>Hibisco 250 g</g:title>
-      <g:description>Hibisco 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/hibisco-250-g/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1701109911</g:id>
-      <g:title>Salvia 1 kilo</g:title>
-      <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>257201169</g:id>
@@ -777,22 +789,10 @@
       <g:link>https://hayala.co/es/harina-de-cebada-250-g/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>638751991</g:id>
-      <g:title>Ghee de oveja tradicional 680 g</g:title>
-      <g:description>Ghee de oveja tradicional 680 g. 1.18 kg.</g:description>
-      <g:link>https://hayala.co/es/ghee-de-oveja-tradicional-680-g/p638751991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1218370784</g:id>
       <g:title>1 kg de miel de sidr natural</g:title>
       <g:description>1 kg de miel de sidr natural. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/1-kg-de-miel-de-sidr-natural/p1218370784?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>282374221</g:id>
-      <g:title>4 kg de miel de sidr natural + 2 kg gratis</g:title>
-      <g:description>4 kg de miel de sidr natural + 2 kg gratis. 6.5 kg.</g:description>
-      <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1111478955</g:id>
