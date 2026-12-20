@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 15:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:14:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1759318609</g:id>
+      <g:title>Miel de flores silvestres del sur o de Hadramaut 500 g</g:title>
+      <g:description>Miel de flores silvestres del sur o de Hadramaut 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-500-g/p1759318609?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1941051716</g:id>
       <g:title>Panal de cera de flores silvestres del país, 1 kg</g:title>
@@ -679,12 +685,6 @@
       <g:title>Mezcla de miel de Al Jabal con sidr natural, 500 g</g:title>
       <g:description>Mezcla de miel de Al Jabal con sidr natural, 500 g. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/mezcla-de-miel-de-al-jabal-con-sidr-natural-500-g/p1766152166?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1759318609</g:id>
-      <g:title>Miel de flores silvestres del sur o de Hadramaut 500 g</g:title>
-      <g:description>Miel de flores silvestres del sur o de Hadramaut 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-500-g/p1759318609?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1758124226</g:id>

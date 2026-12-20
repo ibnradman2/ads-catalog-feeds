@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 15:16:06 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:14:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1759318609</g:id>
+      <g:title>جنگلی پھولوں کا شہد جنوبی یا حضرمی 500 گرام</g:title>
+      <g:description>جنگلی پھولوں کا شہد جنوبی یا حضرمی 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/500/p1759318609?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1941051716</g:id>
       <g:title>ایک کلو دیسی جنگلی پھولوں کا شہد کا چھتہ</g:title>
@@ -577,12 +583,6 @@
       <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 10 گرام</g:title>
       <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 10 گرام. 0.51 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/10/p1766572873?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1759318609</g:id>
-      <g:title>جنگلی پھولوں کا شہد جنوبی یا حضرمی 500 گرام</g:title>
-      <g:description>جنگلی پھولوں کا شہد جنوبی یا حضرمی 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/500/p1759318609?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1758124226</g:id>
