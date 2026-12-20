@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 07:00:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:06:36 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>803494818</g:id>
+      <g:title>Aneka Kacang Campur (Campuran Kurma - Almond - Pinus - Kurma Muda - Pistachio - Walnut - Kelapa - Habbatussauda - Jintan - Kacang Tanah - Ain Al-Jamal</g:title>
+      <g:description>Aneka Kacang Campur (Campuran Kurma - Almond - Pinus - Kurma Muda - Pistachio - Walnut - Kelapa - Habbatussauda - Jintan - Kacang Tanah - Ain Al-Jamal). 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/aneka-kacang-campur-campuran-kurma-almond-pinus-kurma-muda-pistachio-walnut-kela/p803494818?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1349303537</g:id>
       <g:title>Minuman Madu Jahe, Lemon, dan Kunyit, 6 Botol</g:title>
@@ -205,12 +211,6 @@
       <g:title>Propolis (Lem Lebah atau Bee Glue) 15 gram</g:title>
       <g:description>Propolis (Lem Lebah atau Bee Glue) 15 gram. 0.515 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/propolis-lem-lebah-atau-bee-glue-15-gram/p2006758939?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>803494818</g:id>
-      <g:title>Aneka Kacang Campur (Campuran Kurma - Almond - Pinus - Kurma Muda - Pistachio - Walnut - Kelapa - Habbatussauda - Jintan - Kacang Tanah - Ain Al-Jamal</g:title>
-      <g:description>Aneka Kacang Campur (Campuran Kurma - Almond - Pinus - Kurma Muda - Pistachio - Walnut - Kelapa - Habbatussauda - Jintan - Kacang Tanah - Ain Al-Jamal). 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/aneka-kacang-campur-campuran-kurma-almond-pinus-kurma-muda-pistachio-walnut-kela/p803494818?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>957082464</g:id>

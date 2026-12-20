@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 19 Dec 2026 07:00:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:06:36 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>803494818</g:id>
+      <g:title>Frutos secos variados (mezcla de dátiles, almendras, piñones, dátiles frescos, pistachos, nueces, coco, comino negro, alcaravea, cacahuetes y ain al-j</g:title>
+      <g:description>Frutos secos variados (mezcla de dátiles, almendras, piñones, dátiles frescos, pistachos, nueces, coco, comino negro, alcaravea, cacahuetes y ain al-jamal). 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/frutos-secos-variados-mezcla-de-d-tiles-almendras-pi-ones-d-tiles-frescos-pistac/p803494818?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1349303537</g:id>
       <g:title>6 botes de bebida de miel con jengibre, limón y cúrcuma</g:title>
@@ -205,12 +211,6 @@
       <g:title>Propóleo (propolis o pegamento de abejas Bee Glue) 15 g</g:title>
       <g:description>Propóleo (propolis o pegamento de abejas Bee Glue) 15 g. 0.515 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/prop-leo-propolis-o-pegamento-de-abejas-bee-glue-15-g/p2006758939?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>803494818</g:id>
-      <g:title>Frutos secos variados (mezcla de dátiles, almendras, piñones, dátiles frescos, pistachos, nueces, coco, comino negro, alcaravea, cacahuetes y ain al-j</g:title>
-      <g:description>Frutos secos variados (mezcla de dátiles, almendras, piñones, dátiles frescos, pistachos, nueces, coco, comino negro, alcaravea, cacahuetes y ain al-jamal). 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/frutos-secos-variados-mezcla-de-d-tiles-almendras-pi-ones-d-tiles-frescos-pistac/p803494818?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>957082464</g:id>
