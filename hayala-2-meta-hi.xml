@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 13:06:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:15:09 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>816858337</g:id>
+      <g:title>पिसी करी 500 ग्राम</g:title>
+      <g:description>पिसी करी 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>528140923</g:id>
       <g:title>बुनियादी मसाले - 12 पैक + आधा किलो तले हुए प्याज़</g:title>
@@ -487,12 +493,6 @@
       <g:title>सुपर नेगिन केसर 5 ग्राम</g:title>
       <g:description>सुपर नेगिन केसर 5 ग्राम. 0.505 kg.</g:description>
       <g:link>https://hayala.co/hi/5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>816858337</g:id>
-      <g:title>पिसी करी 500 ग्राम</g:title>
-      <g:description>पिसी करी 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>655013926</g:id>

@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 13:06:39 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:15:09 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>816858337</g:id>
+      <g:title>Curry molido 500 g</g:title>
+      <g:description>Curry molido 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/curry-molido-500-g/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>528140923</g:id>
       <g:title>Especias básicas: 12 envases + medio kilo de cebolla frita</g:title>
@@ -487,12 +493,6 @@
       <g:title>Azafrán súper negin 5 gramos</g:title>
       <g:description>Azafrán súper negin 5 gramos. 0.505 kg.</g:description>
       <g:link>https://hayala.co/es/azafr-n-s-per-negin-5-gramos/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>816858337</g:id>
-      <g:title>Curry molido 500 g</g:title>
-      <g:description>Curry molido 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/curry-molido-500-g/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>655013926</g:id>
