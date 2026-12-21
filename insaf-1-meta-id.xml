@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 18 Dec 2026 14:10:55 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:16:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1004145752</g:id>
+      <g:title>Penawaran Musim Dingin: 2 Toples Madu dengan Sarang Lebah, Ukuran Besar</g:title>
+      <g:description>Penawaran Musim Dingin: 2 Toples Madu dengan Sarang Lebah, Ukuran Besar. 2.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/ind/penawaran-musim-dingin-2-toples-madu-dengan-sarang-lebah-ukuran-besar/p1004145752?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>504364220</g:id>
       <g:title>Madu Gunung dengan Sarang Lebah 400 g</g:title>
@@ -55,12 +61,6 @@
       <g:title>Madu Gunung dengan Sarang Lebah 1250 g</g:title>
       <g:description>Madu Gunung dengan Sarang Lebah 1250 g. 1.75 kg.</g:description>
       <g:link>https://insafcompany.sa/ind/madu-gunung-dengan-sarang-lebah-1250-g/p1395738330?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1004145752</g:id>
-      <g:title>Penawaran Musim Dingin: 2 Toples Madu dengan Sarang Lebah, Ukuran Besar</g:title>
-      <g:description>Penawaran Musim Dingin: 2 Toples Madu dengan Sarang Lebah, Ukuran Besar. 2.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/ind/penawaran-musim-dingin-2-toples-madu-dengan-sarang-lebah-ukuran-besar/p1004145752?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>476216439</g:id>
