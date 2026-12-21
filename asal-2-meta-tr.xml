@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 19:14:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:12:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1597532260</g:id>
+      <g:title>6 Galon Doğal Arı Balı</g:title>
+      <g:description>6 Galon Doğal Arı Balı. 6.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/6-galon-do-al-ar-bal/p1597532260?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1759318609</g:id>
       <g:title>Yabani Çiçek Balı, Güney veya Hadramut, 500 g</g:title>
@@ -1561,12 +1567,6 @@
       <g:title>Yerli Yabani Çiçek Petek Balı Kabı</g:title>
       <g:description>Yerli Yabani Çiçek Petek Balı Kabı. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/yerli-yabani-i-ek-petek-bal-kab/p195894643?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1597532260</g:id>
-      <g:title>6 Galon Doğal Arı Balı</g:title>
-      <g:description>6 Galon Doğal Arı Balı. 6.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/6-galon-do-al-ar-bal/p1597532260?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>394421153</g:id>

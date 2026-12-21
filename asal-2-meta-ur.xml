@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 19:14:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:12:08 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1597532260</g:id>
+      <g:title>6 گیلن قدرتی شہد</g:title>
+      <g:description>6 گیلن قدرتی شہد. 6.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/6/p1597532260?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1759318609</g:id>
       <g:title>جنگلی پھولوں کا شہد جنوبی یا حضرمی 500 گرام</g:title>
@@ -1327,12 +1333,6 @@
       <g:title>2.5 کلو دیسی جنگلی پھولوں کے شہد کا چھتہ (دیگچی)</g:title>
       <g:description>2.5 کلو دیسی جنگلی پھولوں کے شہد کا چھتہ (دیگچی). 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/2-5/p195894643?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1597532260</g:id>
-      <g:title>6 گیلن قدرتی شہد</g:title>
-      <g:description>6 گیلن قدرتی شہد. 6.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/6/p1597532260?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>394421153</g:id>
