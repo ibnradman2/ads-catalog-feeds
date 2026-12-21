@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 21 Dec 2026 13:16:22 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 20:13:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1041174705</g:id>
+      <g:title>Kış Fırsatı: 8 kg Premium Doğal Sidr Balı + Hediye Bal Peteği</g:title>
+      <g:description>Kış Fırsatı: 8 kg Premium Doğal Sidr Balı + Hediye Bal Peteği. 8.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/tr/k-f-rsat-8-kg-premium-do-al-sidr-bal-hediye-bal-pete-i/p1041174705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1004145752</g:id>
       <g:title>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy</g:title>
@@ -103,12 +109,6 @@
       <g:title>Kış Fırsatı: 4 kg Doğal Sidr Balı + Bal Peteği 400 g + Hediye Arı Poleni</g:title>
       <g:description>Kış Fırsatı: 4 kg Doğal Sidr Balı + Bal Peteği 400 g + Hediye Arı Poleni. 4.9 kg.</g:description>
       <g:link>https://insafcompany.sa/tr/k-f-rsat-4-kg-do-al-sidr-bal-bal-pete-i-400-g-hediye-ar-poleni/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1041174705</g:id>
-      <g:title>Kış Fırsatı: 8 kg Premium Doğal Sidr Balı + Hediye Bal Peteği</g:title>
-      <g:description>Kış Fırsatı: 8 kg Premium Doğal Sidr Balı + Hediye Bal Peteği. 8.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/tr/k-f-rsat-8-kg-premium-do-al-sidr-bal-hediye-bal-pete-i/p1041174705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1403683377</g:id>

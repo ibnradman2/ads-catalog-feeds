@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 20 Dec 2026 17:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:00:40 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>360158781</g:id>
+      <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
+      <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
+      <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>441888257</g:id>
       <g:title>Aguacate deshidratado 500 g</g:title>
@@ -37,12 +43,6 @@
       <g:title>Especias básicas: 12 envases + medio kilo de cebolla frita</g:title>
       <g:description>Especias básicas: 12 envases + medio kilo de cebolla frita. 1.6 kg.</g:description>
       <g:link>https://hayala.co/es/especias-b-sicas-12-envases-medio-kilo-de-cebolla-frita/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1053775856</g:id>
-      <g:title>12 envases de azafrán súper negin 12 gramos</g:title>
-      <g:description>12 envases de azafrán súper negin 12 gramos. 0.512 kg.</g:description>
-      <g:link>https://hayala.co/es/12-envases-de-azafr-n-s-per-negin-12-gramos/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>2139954028</g:id>
@@ -489,12 +489,6 @@
       <g:link>https://hayala.co/es/cebolla-frita-kashna-de-primera-calidad-500-g/p692080584?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>757548514</g:id>
-      <g:title>6 envases de azafrán súper negin 6 gramos</g:title>
-      <g:description>6 envases de azafrán súper negin 6 gramos. 0.506 kg.</g:description>
-      <g:link>https://hayala.co/es/6-envases-de-azafr-n-s-per-negin-6-gramos/p757548514?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>758738089</g:id>
       <g:title>Azafrán súper negin 1,75 g</g:title>
       <g:description>Azafrán súper negin 1,75 g. 0.502 kg.</g:description>
@@ -729,22 +723,10 @@
       <g:link>https://hayala.co/es/caf-harari-bashenfer-5-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p1621826523?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1232653674</g:id>
-      <g:title>2 envases de azafrán súper negin 10 gramos</g:title>
-      <g:description>2 envases de azafrán súper negin 10 gramos. 0.51 kg.</g:description>
-      <g:link>https://hayala.co/es/2-envases-de-azafr-n-s-per-negin-10-gramos/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>669353113</g:id>
       <g:title>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe</g:title>
       <g:description>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe. 10.5 kg.</g:description>
       <g:link>https://hayala.co/es/caf-harari-bashanfer-10-kg-caf-et-ope-al-khair-de-primera-calidad-para-caf-rabe/p669353113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>360158781</g:id>
-      <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
-      <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
-      <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>895361493</g:id>
@@ -763,12 +745,6 @@
       <g:title>Semillas de lino - 500 g</g:title>
       <g:description>Semillas de lino - 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/semillas-de-lino-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1939267679</g:id>
-      <g:title>24 sobres de azafrán Super Negin de 24 g</g:title>
-      <g:description>24 sobres de azafrán Super Negin de 24 g. 0.524 kg.</g:description>
-      <g:link>https://hayala.co/es/24-sobres-de-azafr-n-super-negin-de-24-g/p1939267679?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>257201169</g:id>
