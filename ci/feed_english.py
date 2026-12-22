@@ -14,7 +14,7 @@ Merchant Center عسل الجبال. فنأخذ ملف جوجل العربي ب�
 140 صفحة في كل تشغيل؛ لأن واجهة سلة تردّ 429 بعد نحو 300 طلب سريع. عند 429 يتوقف التحديث
 ويبقى النص المحفوظ.
 """
-import json, os, re, sys, time, html, datetime as dt
+import json, os, re, sys, time, html, threading, datetime as dt
 import xml.etree.ElementTree as ET
 from defusedxml.ElementTree import fromstring as safe_fromstring
 import requests
@@ -175,25 +175,40 @@ def load_cache(lang="en", strict=False):
     return {}
 
 
+_SAVE = threading.RLock()   # القراءة والدمج والكتابة خطوة واحدة بين خيوط المتاجر الأربعة
+
+
 def save_cache(cache, lang="en"):
+    """يكتب ملف اللغة كاملًا ثم يضعه مكان القديم. الاسم المؤقت لكل عملية وخيط وحده، والاستبدال يُعاد:
+    ويندوز يرفضه وعملية أخرى تقرأ الملف، فكان ملف اللغة لا يُبنى تلك الساعة (129 مرة حتى 2026-12-22)."""
     path = cache_path(lang)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    tmp = path + ".tmp"
-    json.dump(cache, open(tmp, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
-    os.replace(tmp, path)
+    tmp = f"{path}.{os.getpid()}.{threading.get_ident()}.tmp"
+    with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
+    for i in range(12):
+        try:
+            os.replace(tmp, path)
+            return
+        except PermissionError:
+            if i == 11:
+                os.remove(tmp)
+                raise
+            time.sleep(0.1 * (i + 1))
 
 
 def merge_save(cache, store, before, lang="en"):
     """يحفظ ما جلبته الدفعة وحده (ما تغيّر عن before) فوق نسخة القرص الحالية، ويعيد النسخة المدموجة.
     الحفظ الكامل كان يمسح تعديلًا يدويًّا للكاش جرى أثناء الجلب (P-1623، 2026-11-29)."""
     got = {p: e for p, e in cache.get(store, {}).items() if before.get(p) != e}
-    try:
-        disk = load_cache(lang, strict=True)
-    except RuntimeError as e:   # لا حفظ فوق ملف لم يُقرأ: الدفعة تضيع وتُجلب في الجولة التالية
-        print("⚠️ لم يُحفظ الكاش:", e, file=sys.stderr)
-        return cache
-    disk.setdefault(store, {}).update(got)
-    save_cache(disk, lang)
+    with _SAVE:
+        try:
+            disk = load_cache(lang, strict=True)
+        except RuntimeError as e:   # لا حفظ فوق ملف لم يُقرأ: الدفعة تضيع وتُجلب في الجولة التالية
+            print("⚠️ لم يُحفظ الكاش:", e, file=sys.stderr)
+            return cache
+        disk.setdefault(store, {}).update(got)
+        save_cache(disk, lang)
     return disk
 
 
