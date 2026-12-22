@@ -4,24 +4,66 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 21 Dec 2026 21:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:01:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <guid isPermaLink="false">360158781</guid>
-      <g:id>360158781</g:id>
-      <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
-      <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
-      <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/MyIYz9CFenfXivzMx0yS1fuVLtTDRWW3DcxYNyXw.png</g:image_link>
+      <guid isPermaLink="false">1303028575</guid>
+      <g:id>1303028575</g:id>
+      <g:title>4 envases de especias para sopa</g:title>
+      <g:description>4 envases de especias para sopa. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/4-envases-de-especias-para-sopa/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/LWC8WrEVBYE2oenpE2LOC01V5PJsNdqXbnBYqo0Q.png</g:image_link>
       <g:availability>in stock</g:availability>
-      <g:price>360.00 SAR</g:price>
-      <g:sale_price>240.01 SAR</g:sale_price>
+      <g:price>160.00 SAR</g:price>
+      <g:sale_price>120.00 SAR</g:sale_price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.518 kg</g:shipping_weight>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1832849003</guid>
+      <g:id>1832849003</g:id>
+      <g:title>Especias enteras 500 g</g:title>
+      <g:description>Especias enteras 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/especias-enteras-500-g/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/FBKUae5HoTXVYh2hpHYu74noaQn8J4vHRcKzYeJ5.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>19.55 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1841971411</guid>
+      <g:id>1841971411</g:id>
+      <g:title>Semillas de lino - 250 g</g:title>
+      <g:description>Semillas de lino - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/eoZBMN8bjIUHnEZ2S8m9fZT0xTLIT6q4zV8ogRbJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>20.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">533576722</guid>
+      <g:id>533576722</g:id>
+      <g:title>Papaya deshidratada 250 g</g:title>
+      <g:description>Papaya deshidratada 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/papaya-deshidratada-250-g/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/sP6fUgdDMJRKFBifcJfmvb6TQHs3NcrlC0lPoWl1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">441888257</guid>
@@ -36,6 +78,446 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">897901817</guid>
+      <g:id>897901817</g:id>
+      <g:title>Papaya deshidratada 500 g</g:title>
+      <g:description>Papaya deshidratada 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/atWf5BznZq0jlX10AqKL5b235MF4nsM6uZFFet8E.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1126381181</guid>
+      <g:id>1126381181</g:id>
+      <g:title>Moringa molida (500 g)</g:title>
+      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/2PsFu0wYMxuUqG3yRbiID5l4m8iTUceq5dXETKZA.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>42.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">158190096</guid>
+      <g:id>158190096</g:id>
+      <g:title>Cáscara de granada molida (500 g)</g:title>
+      <g:description>Cáscara de granada molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/c-scara-de-granada-molida-500-g/p158190096?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/iQ4sINAJILrTGRPMsh4T1Eodqk4tFJ057tNuNdqh.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>20.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">150479264</guid>
+      <g:id>150479264</g:id>
+      <g:title>Kiwi deshidratado 250 g</g:title>
+      <g:description>Kiwi deshidratado 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/kiwi-deshidratado-250-g/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/qPl8J9T6cpTn849yO1lqELeT8BQBnxQDMxHEKu2n.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>27.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1073244520</guid>
+      <g:id>1073244520</g:id>
+      <g:title>Kiwi deshidratado 500 g</g:title>
+      <g:description>Kiwi deshidratado 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/5S2FsiO8ycfhCP85Qdm1upPM6iHPnRdsCqA4A1Lb.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>42.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1285757989</guid>
+      <g:id>1285757989</g:id>
+      <g:title>Ginseng 15 g</g:title>
+      <g:description>Ginseng 15 g. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/ginseng-15-g/p1285757989?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/tM5IhcWlNIH9nL5wkziO0ij07hWq8xz7w3KpiLdt.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">257201169</guid>
+      <g:id>257201169</g:id>
+      <g:title>Ajowán (nanjá) 1 kg</g:title>
+      <g:description>Ajowán (nanjá) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/ajow-n-nanj-1-kg/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/RlMS1sYmokfiBjZXKJEHHSkBnsbzoYStZ9O3J8sX.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>28.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">704453922</guid>
+      <g:id>704453922</g:id>
+      <g:title>Polen de abeja (granos de polen) 30 g</g:title>
+      <g:description>Polen de abeja (granos de polen) 30 g. 0.53 kg.</g:description>
+      <g:link>https://hayala.co/es/polen-de-abeja-granos-de-polen-30-g/p704453922?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/luAz8haYuH801JS4SHB0lADbNunFzdWhPIxMYoYm.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>17.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.53 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">522208565</guid>
+      <g:id>522208565</g:id>
+      <g:title>Romero 1 kilo</g:title>
+      <g:description>Romero 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/romero-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/KMcpcDhrEad78MZ8ZPnzOJZ0whJv1oChZkrumckE.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>28.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2139954028</guid>
+      <g:id>2139954028</g:id>
+      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
+      <g:description>Semillas de katuna (psilio) - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/jshmOrZtkb30SAiZwAAUFcNBRRBLyVThyPwweHKT.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>30.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1669542650</guid>
+      <g:id>1669542650</g:id>
+      <g:title>Semillas de chía - 1 kg</g:title>
+      <g:description>Semillas de chía - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-ch-a-1-kg/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/An13FEjcEaCvxxJZpaOkQKFmU2bD0lG4iPNh8tXT.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>70.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1002050183</guid>
+      <g:id>1002050183</g:id>
+      <g:title>Semillas de lino - 1 kg</g:title>
+      <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-1-kg/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/ryaiDu4nxYiiVUA0YVsLA89VsFCTiJ6pu99sclmk.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>45.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2106298714</guid>
+      <g:id>2106298714</g:id>
+      <g:title>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg</g:title>
+      <g:description>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/mlspMiIAJtk9xs5VKMJE7ZLSRtxDL4OCmqQU9M7i.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/641gmRgctZgkb3l3eYJDOxPCx7wqKcXnJZptne0Q.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/CkBjlNAz5XdAeuTSBTlz4ySsq6MA4iXu5NsWKxaL.png</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZISdGRltnGr0SxRHMRVbWarNHTlj6O6oWelPzt6R.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1149.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">65975421</guid>
+      <g:id>65975421</g:id>
+      <g:title>Polen de palmera datilera 15 g</g:title>
+      <g:description>Polen de palmera datilera 15 g. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/polen-de-palmera-datilera-15-g/p65975421?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/NxLhyBor96SwiLGzmjhzhgPJCOdGm75FYR4V4tti.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>35.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.515 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">999780142</guid>
+      <g:id>999780142</g:id>
+      <g:title>Ajowán (nanjá) 500 g</g:title>
+      <g:description>Ajowán (nanjá) 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ajow-n-nanj-500-g/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/PbbwBakbVzybr54rE6Ue20K8ARomjsU5m1X1u3Kw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>15.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">895361493</guid>
+      <g:id>895361493</g:id>
+      <g:title>Azafrán súper negin 28 g (onza)</g:title>
+      <g:description>Azafrán súper negin 28 g (onza). 0.528 kg.</g:description>
+      <g:link>https://hayala.co/es/azafr-n-s-per-negin-28-g-onza/p895361493?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/uYbhu8TRtjK4t1Yut8A9M4HUxoNSp78oBYhN4dTw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>560.00 SAR</g:price>
+      <g:sale_price>299.00 SAR</g:sale_price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.528 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2023441167</guid>
+      <g:id>2023441167</g:id>
+      <g:title>Hinojo en grano 1 kg</g:title>
+      <g:description>Hinojo en grano 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/hinojo-en-grano-1-kg/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/pM8GuDbWkxAF8VTF1u2KseYsU2A90IwmvFRWs82W.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>30.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">2038336306</guid>
+      <g:id>2038336306</g:id>
+      <g:title>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
+      <g:description>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe. 10.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-lokmati-bashenfer-10-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p2038336306?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/GgCXve5lFnpSkUBfsHZxaJ8M9xaQOuqydTM2qL62.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>380.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1567920614</guid>
+      <g:id>1567920614</g:id>
+      <g:title>Café Shadhiliyya, 4 envases</g:title>
+      <g:description>Café Shadhiliyya, 4 envases. 2.0 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/KHkrqM65dUzJ5ofOb2TMU6t1mgwL3RDsHA9zpXcY.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>207.79 SAR</g:price>
+      <g:sale_price>152.00 SAR</g:sale_price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">669353113</guid>
+      <g:id>669353113</g:id>
+      <g:title>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe</g:title>
+      <g:description>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe. 10.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-harari-bashanfer-10-kg-caf-et-ope-al-khair-de-primera-calidad-para-caf-rabe/p669353113?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Q2YrrfgyTVv1Mp8rWqg61Fp6QcRmzguH1pJX2LDn.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>520.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">861941121</guid>
+      <g:id>861941121</g:id>
+      <g:title>Fenogreco en grano 1 kg</g:title>
+      <g:description>Fenogreco en grano 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/fenogreco-en-grano-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/vgAGnDx93Y1WZmFJEVdxh1vkKryWasGvlPvzPdSj.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>26.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">572967102</guid>
+      <g:id>572967102</g:id>
+      <g:title>Café Shadhiliyya</g:title>
+      <g:description>Café Shadhiliyya. 0.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-shadhiliyya/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/HSOgdJEPvRvojLcFtBS6toVW6tRxK8tgxvmEgDRU.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>54.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1701109911</guid>
+      <g:id>1701109911</g:id>
+      <g:title>Salvia 1 kilo</g:title>
+      <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Dz5hl7jddRs2wGOLpK512YLyrwidFUUKLmf08qiB.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>28.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">140660040</guid>
+      <g:id>140660040</g:id>
+      <g:title>Hojas de tomillo silvestre 1 kg</g:title>
+      <g:description>Hojas de tomillo silvestre 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-1-kg/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/WDYgzF4EMp11bCQ96EZf6QMpL5auwWlWAwzv3sLY.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>30.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">398016781</guid>
+      <g:id>398016781</g:id>
+      <g:title>Azafrán súper negin 5 gramos</g:title>
+      <g:description>Azafrán súper negin 5 gramos. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/es/azafr-n-s-per-negin-5-gramos/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Z9iu6HON8RbUVuJN2yiTjbCKeiVGQZoQ6tY468Un.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>67.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.505 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1079475470</guid>
+      <g:id>1079475470</g:id>
+      <g:title>Semillas de lino - 500 g</g:title>
+      <g:description>Semillas de lino - 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/b1NgHQubQDjEpQsNZ10TT6rCHWYgtJGxdN2UopYt.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>30.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">988412748</guid>
+      <g:id>988412748</g:id>
+      <g:title>Semillas de katuna (psilio) - 1 kg</g:title>
+      <g:description>Semillas de katuna (psilio) - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/m57yU8GKmq8fRJFPYKwvH7matdCcL3HDnNjkJPUS.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>80.01 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">576004363</guid>
+      <g:id>576004363</g:id>
+      <g:title>Mushat rojo (500 g)</g:title>
+      <g:description>Mushat rojo (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/mushat-rojo-500-g/p576004363?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/6oqdPzwcnoiK6EvlXkbbxExp53GP477c6oW32w6C.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">863440747</guid>
+      <g:id>863440747</g:id>
+      <g:title>Raíz de regaliz molida (500 g)</g:title>
+      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>18.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">656732927</guid>
+      <g:id>656732927</g:id>
+      <g:title>Incienso luban dhakar hojari (50 g)</g:title>
+      <g:description>Incienso luban dhakar hojari (50 g). 0.55 kg.</g:description>
+      <g:link>https://hayala.co/es/incienso-luban-dhakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/Ef5u57IlxyTfwhblGX9FrfHu5Wb61mkw64VfdMuK.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>25.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.55 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">360158781</guid>
+      <g:id>360158781</g:id>
+      <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
+      <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
+      <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/MyIYz9CFenfXivzMx0yS1fuVLtTDRWW3DcxYNyXw.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>360.00 SAR</g:price>
+      <g:sale_price>240.01 SAR</g:sale_price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.518 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1632683015</guid>
@@ -97,20 +579,6 @@
       <g:shipping_weight>1.6 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">2139954028</guid>
-      <g:id>2139954028</g:id>
-      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
-      <g:description>Semillas de katuna (psilio) - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/jshmOrZtkb30SAiZwAAUFcNBRRBLyVThyPwweHKT.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>30.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">811285941</guid>
       <g:id>811285941</g:id>
       <g:title>Hibisco 250 g</g:title>
@@ -123,20 +591,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1701109911</guid>
-      <g:id>1701109911</g:id>
-      <g:title>Salvia 1 kilo</g:title>
-      <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Dz5hl7jddRs2wGOLpK512YLyrwidFUUKLmf08qiB.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>28.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">638751991</guid>
@@ -166,21 +620,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1303028575</guid>
-      <g:id>1303028575</g:id>
-      <g:title>4 envases de especias para sopa</g:title>
-      <g:description>4 envases de especias para sopa. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/4-envases-de-especias-para-sopa/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/LWC8WrEVBYE2oenpE2LOC01V5PJsNdqXbnBYqo0Q.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>160.00 SAR</g:price>
-      <g:sale_price>120.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">323557872</guid>
@@ -674,20 +1113,6 @@
       <g:shipping_weight>0.04 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">861941121</guid>
-      <g:id>861941121</g:id>
-      <g:title>Fenogreco en grano 1 kg</g:title>
-      <g:description>Fenogreco en grano 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/fenogreco-en-grano-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/vgAGnDx93Y1WZmFJEVdxh1vkKryWasGvlPvzPdSj.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>26.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1017600485</guid>
       <g:id>1017600485</g:id>
       <g:title>Goma arábiga molida 250 g</g:title>
@@ -786,34 +1211,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">140660040</guid>
-      <g:id>140660040</g:id>
-      <g:title>Hojas de tomillo silvestre 1 kg</g:title>
-      <g:description>Hojas de tomillo silvestre 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-1-kg/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/WDYgzF4EMp11bCQ96EZf6QMpL5auwWlWAwzv3sLY.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>30.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2023441167</guid>
-      <g:id>2023441167</g:id>
-      <g:title>Hinojo en grano 1 kg</g:title>
-      <g:description>Hinojo en grano 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/hinojo-en-grano-1-kg/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/pM8GuDbWkxAF8VTF1u2KseYsU2A90IwmvFRWs82W.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>30.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1466026704</guid>
       <g:id>1466026704</g:id>
       <g:title>Za'atar molido 250 g</g:title>
@@ -850,20 +1247,6 @@
       <g:image_link>https://cdn.salla.sa/DnGQb/wneeC4pOR9istASoVycMQum3gwm1EioJBQlYAeZq.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>18.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">999780142</guid>
-      <g:id>999780142</g:id>
-      <g:title>Ajowán (nanjá) 500 g</g:title>
-      <g:description>Ajowán (nanjá) 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/ajow-n-nanj-500-g/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/PbbwBakbVzybr54rE6Ue20K8ARomjsU5m1X1u3Kw.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>15.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
@@ -938,20 +1321,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">522208565</guid>
-      <g:id>522208565</g:id>
-      <g:title>Romero 1 kilo</g:title>
-      <g:description>Romero 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/romero-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/KMcpcDhrEad78MZ8ZPnzOJZ0whJv1oChZkrumckE.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>28.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">482971108</guid>
@@ -1080,20 +1449,6 @@
       <g:shipping_weight>0.6 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1669542650</guid>
-      <g:id>1669542650</g:id>
-      <g:title>Semillas de chía - 1 kg</g:title>
-      <g:description>Semillas de chía - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-ch-a-1-kg/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/An13FEjcEaCvxxJZpaOkQKFmU2bD0lG4iPNh8tXT.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>70.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">540081798</guid>
       <g:id>540081798</g:id>
       <g:title>Semillas de chía - 500 g</g:title>
@@ -1164,20 +1519,6 @@
       <g:shipping_weight>0.502 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">398016781</guid>
-      <g:id>398016781</g:id>
-      <g:title>Azafrán súper negin 5 gramos</g:title>
-      <g:description>Azafrán súper negin 5 gramos. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/es/azafr-n-s-per-negin-5-gramos/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Z9iu6HON8RbUVuJN2yiTjbCKeiVGQZoQ6tY468Un.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>67.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.505 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">655013926</guid>
       <g:id>655013926</g:id>
       <g:title>Cilantro molido 500 g</g:title>
@@ -1186,20 +1527,6 @@
       <g:image_link>https://cdn.salla.sa/DnGQb/6XWNagbvgI7EbEWFMuBcaaiEWCKtEISLiStBER0J.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>18.40 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1832849003</guid>
-      <g:id>1832849003</g:id>
-      <g:title>Especias enteras 500 g</g:title>
-      <g:description>Especias enteras 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-enteras-500-g/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/FBKUae5HoTXVYh2hpHYu74noaQn8J4vHRcKzYeJ5.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>19.55 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
@@ -1361,20 +1688,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">988412748</guid>
-      <g:id>988412748</g:id>
-      <g:title>Semillas de katuna (psilio) - 1 kg</g:title>
-      <g:description>Semillas de katuna (psilio) - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/m57yU8GKmq8fRJFPYKwvH7matdCcL3HDnNjkJPUS.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>80.01 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1408049071</guid>
       <g:id>1408049071</g:id>
       <g:title>Nuez pecana - 1 kg</g:title>
@@ -1445,49 +1758,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1002050183</guid>
-      <g:id>1002050183</g:id>
-      <g:title>Semillas de lino - 1 kg</g:title>
-      <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-1-kg/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/ryaiDu4nxYiiVUA0YVsLA89VsFCTiJ6pu99sclmk.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>45.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1567920614</guid>
-      <g:id>1567920614</g:id>
-      <g:title>Café Shadhiliyya, 4 envases</g:title>
-      <g:description>Café Shadhiliyya, 4 envases. 2.0 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/KHkrqM65dUzJ5ofOb2TMU6t1mgwL3RDsHA9zpXcY.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>207.79 SAR</g:price>
-      <g:sale_price>152.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">572967102</guid>
-      <g:id>572967102</g:id>
-      <g:title>Café Shadhiliyya</g:title>
-      <g:description>Café Shadhiliyya. 0.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-shadhiliyya/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/HSOgdJEPvRvojLcFtBS6toVW6tRxK8tgxvmEgDRU.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>54.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1635363747</guid>
       <g:id>1635363747</g:id>
       <g:title>Piñones de Pakistán - 250 g</g:title>
@@ -1544,48 +1814,6 @@
       <g:shipping_weight>0.97 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">897901817</guid>
-      <g:id>897901817</g:id>
-      <g:title>Papaya deshidratada 500 g</g:title>
-      <g:description>Papaya deshidratada 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/atWf5BznZq0jlX10AqKL5b235MF4nsM6uZFFet8E.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>40.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1126381181</guid>
-      <g:id>1126381181</g:id>
-      <g:title>Moringa molida (500 g)</g:title>
-      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/2PsFu0wYMxuUqG3yRbiID5l4m8iTUceq5dXETKZA.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>42.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1073244520</guid>
-      <g:id>1073244520</g:id>
-      <g:title>Kiwi deshidratado 500 g</g:title>
-      <g:description>Kiwi deshidratado 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/5S2FsiO8ycfhCP85Qdm1upPM6iHPnRdsCqA4A1Lb.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>42.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">432604828</guid>
       <g:id>432604828</g:id>
       <g:title>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, 1 kg</g:title>
@@ -1615,23 +1843,6 @@
       <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZM0Zzh3Z4tMnwmLlDbXKCMzteVivA3AFC9xrwAuW.png</g:additional_image_link>
       <g:availability>in stock</g:availability>
       <g:price>1096.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">2106298714</guid>
-      <g:id>2106298714</g:id>
-      <g:title>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg</g:title>
-      <g:description>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/mlspMiIAJtk9xs5VKMJE7ZLSRtxDL4OCmqQU9M7i.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/641gmRgctZgkb3l3eYJDOxPCx7wqKcXnJZptne0Q.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/CkBjlNAz5XdAeuTSBTlz4ySsq6MA4iXu5NsWKxaL.png</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/DnGQb/ZISdGRltnGr0SxRHMRVbWarNHTlj6O6oWelPzt6R.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1149.00 SAR</g:price>
       <g:brand>Hayala</g:brand>
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
@@ -1681,20 +1892,6 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">2038336306</guid>
-      <g:id>2038336306</g:id>
-      <g:title>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
-      <g:description>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe. 10.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-lokmati-bashenfer-10-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p2038336306?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/GgCXve5lFnpSkUBfsHZxaJ8M9xaQOuqydTM2qL62.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>380.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1621826523</guid>
       <g:id>1621826523</g:id>
       <g:title>Café Harari Bashenfer 5 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
@@ -1707,77 +1904,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>5.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">669353113</guid>
-      <g:id>669353113</g:id>
-      <g:title>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe</g:title>
-      <g:description>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe. 10.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-harari-bashanfer-10-kg-caf-et-ope-al-khair-de-primera-calidad-para-caf-rabe/p669353113?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Q2YrrfgyTVv1Mp8rWqg61Fp6QcRmzguH1pJX2LDn.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>520.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">895361493</guid>
-      <g:id>895361493</g:id>
-      <g:title>Azafrán súper negin 28 g (onza)</g:title>
-      <g:description>Azafrán súper negin 28 g (onza). 0.528 kg.</g:description>
-      <g:link>https://hayala.co/es/azafr-n-s-per-negin-28-g-onza/p895361493?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/uYbhu8TRtjK4t1Yut8A9M4HUxoNSp78oBYhN4dTw.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>560.00 SAR</g:price>
-      <g:sale_price>299.00 SAR</g:sale_price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.528 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1841971411</guid>
-      <g:id>1841971411</g:id>
-      <g:title>Semillas de lino - 250 g</g:title>
-      <g:description>Semillas de lino - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/eoZBMN8bjIUHnEZ2S8m9fZT0xTLIT6q4zV8ogRbJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>20.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1079475470</guid>
-      <g:id>1079475470</g:id>
-      <g:title>Semillas de lino - 500 g</g:title>
-      <g:description>Semillas de lino - 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/b1NgHQubQDjEpQsNZ10TT6rCHWYgtJGxdN2UopYt.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>30.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">257201169</guid>
-      <g:id>257201169</g:id>
-      <g:title>Ajowán (nanjá) 1 kg</g:title>
-      <g:description>Ajowán (nanjá) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/ajow-n-nanj-1-kg/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/RlMS1sYmokfiBjZXKJEHHSkBnsbzoYStZ9O3J8sX.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>28.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1759502471</guid>
@@ -1854,34 +1980,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">150479264</guid>
-      <g:id>150479264</g:id>
-      <g:title>Kiwi deshidratado 250 g</g:title>
-      <g:description>Kiwi deshidratado 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-250-g/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/qPl8J9T6cpTn849yO1lqELeT8BQBnxQDMxHEKu2n.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>27.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">533576722</guid>
-      <g:id>533576722</g:id>
-      <g:title>Papaya deshidratada 250 g</g:title>
-      <g:description>Papaya deshidratada 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/papaya-deshidratada-250-g/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/sP6fUgdDMJRKFBifcJfmvb6TQHs3NcrlC0lPoWl1.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1718132750</guid>
       <g:id>1718132750</g:id>
       <g:title>Surtido económico (cardamomo + azafrán + miel + especias + especias para sopa)</g:title>
@@ -1895,20 +1993,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>3.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">704453922</guid>
-      <g:id>704453922</g:id>
-      <g:title>Polen de abeja (granos de polen) 30 g</g:title>
-      <g:description>Polen de abeja (granos de polen) 30 g. 0.53 kg.</g:description>
-      <g:link>https://hayala.co/es/polen-de-abeja-granos-de-polen-30-g/p704453922?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/luAz8haYuH801JS4SHB0lADbNunFzdWhPIxMYoYm.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>17.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.53 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1300632420</guid>
@@ -1953,76 +2037,6 @@
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     </item>
     <item>
-      <guid isPermaLink="false">1285757989</guid>
-      <g:id>1285757989</g:id>
-      <g:title>Ginseng 15 g</g:title>
-      <g:description>Ginseng 15 g. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/ginseng-15-g/p1285757989?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/tM5IhcWlNIH9nL5wkziO0ij07hWq8xz7w3KpiLdt.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">65975421</guid>
-      <g:id>65975421</g:id>
-      <g:title>Polen de palmera datilera 15 g</g:title>
-      <g:description>Polen de palmera datilera 15 g. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/polen-de-palmera-datilera-15-g/p65975421?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/NxLhyBor96SwiLGzmjhzhgPJCOdGm75FYR4V4tti.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>35.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.515 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">576004363</guid>
-      <g:id>576004363</g:id>
-      <g:title>Mushat rojo (500 g)</g:title>
-      <g:description>Mushat rojo (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/mushat-rojo-500-g/p576004363?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/6oqdPzwcnoiK6EvlXkbbxExp53GP477c6oW32w6C.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">158190096</guid>
-      <g:id>158190096</g:id>
-      <g:title>Cáscara de granada molida (500 g)</g:title>
-      <g:description>Cáscara de granada molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/c-scara-de-granada-molida-500-g/p158190096?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/iQ4sINAJILrTGRPMsh4T1Eodqk4tFJ057tNuNdqh.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>20.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">863440747</guid>
-      <g:id>863440747</g:id>
-      <g:title>Raíz de regaliz molida (500 g)</g:title>
-      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/8FEic2h5is946jVNjIQEAvvqrP9ys01zMin4OMkE.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>18.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
       <guid isPermaLink="false">1071630418</guid>
       <g:id>1071630418</g:id>
       <g:title>Sal gema rosada (450 g)</g:title>
@@ -2035,20 +2049,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.95 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">656732927</guid>
-      <g:id>656732927</g:id>
-      <g:title>Incienso luban dhakar hojari (50 g)</g:title>
-      <g:description>Incienso luban dhakar hojari (50 g). 0.55 kg.</g:description>
-      <g:link>https://hayala.co/es/incienso-luban-dhakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/Ef5u57IlxyTfwhblGX9FrfHu5Wb61mkw64VfdMuK.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>25.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>0.55 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1033561560</guid>

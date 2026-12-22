@@ -4,21 +4,225 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 21 Dec 2026 21:00:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:01:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <g:id>360158781</g:id>
-      <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
-      <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
-      <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:id>1303028575</g:id>
+      <g:title>4 envases de especias para sopa</g:title>
+      <g:description>4 envases de especias para sopa. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/4-envases-de-especias-para-sopa/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1832849003</g:id>
+      <g:title>Especias enteras 500 g</g:title>
+      <g:description>Especias enteras 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/especias-enteras-500-g/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1841971411</g:id>
+      <g:title>Semillas de lino - 250 g</g:title>
+      <g:description>Semillas de lino - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>533576722</g:id>
+      <g:title>Papaya deshidratada 250 g</g:title>
+      <g:description>Papaya deshidratada 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/papaya-deshidratada-250-g/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>441888257</g:id>
       <g:title>Aguacate deshidratado 500 g</g:title>
       <g:description>Aguacate deshidratado 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/aguacate-deshidratado-500-g/p441888257?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>897901817</g:id>
+      <g:title>Papaya deshidratada 500 g</g:title>
+      <g:description>Papaya deshidratada 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1126381181</g:id>
+      <g:title>Moringa molida (500 g)</g:title>
+      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>158190096</g:id>
+      <g:title>Cáscara de granada molida (500 g)</g:title>
+      <g:description>Cáscara de granada molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/c-scara-de-granada-molida-500-g/p158190096?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>150479264</g:id>
+      <g:title>Kiwi deshidratado 250 g</g:title>
+      <g:description>Kiwi deshidratado 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/kiwi-deshidratado-250-g/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1073244520</g:id>
+      <g:title>Kiwi deshidratado 500 g</g:title>
+      <g:description>Kiwi deshidratado 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1285757989</g:id>
+      <g:title>Ginseng 15 g</g:title>
+      <g:description>Ginseng 15 g. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/ginseng-15-g/p1285757989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>257201169</g:id>
+      <g:title>Ajowán (nanjá) 1 kg</g:title>
+      <g:description>Ajowán (nanjá) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/ajow-n-nanj-1-kg/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>704453922</g:id>
+      <g:title>Polen de abeja (granos de polen) 30 g</g:title>
+      <g:description>Polen de abeja (granos de polen) 30 g. 0.53 kg.</g:description>
+      <g:link>https://hayala.co/es/polen-de-abeja-granos-de-polen-30-g/p704453922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>522208565</g:id>
+      <g:title>Romero 1 kilo</g:title>
+      <g:description>Romero 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/romero-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2139954028</g:id>
+      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
+      <g:description>Semillas de katuna (psilio) - 250 g. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1669542650</g:id>
+      <g:title>Semillas de chía - 1 kg</g:title>
+      <g:description>Semillas de chía - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-ch-a-1-kg/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1002050183</g:id>
+      <g:title>Semillas de lino - 1 kg</g:title>
+      <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-1-kg/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2106298714</g:id>
+      <g:title>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg</g:title>
+      <g:description>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>65975421</g:id>
+      <g:title>Polen de palmera datilera 15 g</g:title>
+      <g:description>Polen de palmera datilera 15 g. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/es/polen-de-palmera-datilera-15-g/p65975421?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>999780142</g:id>
+      <g:title>Ajowán (nanjá) 500 g</g:title>
+      <g:description>Ajowán (nanjá) 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ajow-n-nanj-500-g/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>895361493</g:id>
+      <g:title>Azafrán súper negin 28 g (onza)</g:title>
+      <g:description>Azafrán súper negin 28 g (onza). 0.528 kg.</g:description>
+      <g:link>https://hayala.co/es/azafr-n-s-per-negin-28-g-onza/p895361493?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2023441167</g:id>
+      <g:title>Hinojo en grano 1 kg</g:title>
+      <g:description>Hinojo en grano 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/hinojo-en-grano-1-kg/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>2038336306</g:id>
+      <g:title>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
+      <g:description>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe. 10.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-lokmati-bashenfer-10-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p2038336306?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1567920614</g:id>
+      <g:title>Café Shadhiliyya, 4 envases</g:title>
+      <g:description>Café Shadhiliyya, 4 envases. 2.0 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>669353113</g:id>
+      <g:title>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe</g:title>
+      <g:description>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe. 10.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-harari-bashanfer-10-kg-caf-et-ope-al-khair-de-primera-calidad-para-caf-rabe/p669353113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>861941121</g:id>
+      <g:title>Fenogreco en grano 1 kg</g:title>
+      <g:description>Fenogreco en grano 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/fenogreco-en-grano-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>572967102</g:id>
+      <g:title>Café Shadhiliyya</g:title>
+      <g:description>Café Shadhiliyya. 0.5 kg.</g:description>
+      <g:link>https://hayala.co/es/caf-shadhiliyya/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1701109911</g:id>
+      <g:title>Salvia 1 kilo</g:title>
+      <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>140660040</g:id>
+      <g:title>Hojas de tomillo silvestre 1 kg</g:title>
+      <g:description>Hojas de tomillo silvestre 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-1-kg/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>Azafrán súper negin 5 gramos</g:title>
+      <g:description>Azafrán súper negin 5 gramos. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/es/azafr-n-s-per-negin-5-gramos/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1079475470</g:id>
+      <g:title>Semillas de lino - 500 g</g:title>
+      <g:description>Semillas de lino - 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-lino-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>988412748</g:id>
+      <g:title>Semillas de katuna (psilio) - 1 kg</g:title>
+      <g:description>Semillas de katuna (psilio) - 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>576004363</g:id>
+      <g:title>Mushat rojo (500 g)</g:title>
+      <g:description>Mushat rojo (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/mushat-rojo-500-g/p576004363?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>863440747</g:id>
+      <g:title>Raíz de regaliz molida (500 g)</g:title>
+      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>656732927</g:id>
+      <g:title>Incienso luban dhakar hojari (50 g)</g:title>
+      <g:description>Incienso luban dhakar hojari (50 g). 0.55 kg.</g:description>
+      <g:link>https://hayala.co/es/incienso-luban-dhakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>360158781</g:id>
+      <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
+      <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
+      <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1632683015</g:id>
@@ -45,22 +249,10 @@
       <g:link>https://hayala.co/es/especias-b-sicas-12-envases-medio-kilo-de-cebolla-frita/p528140923?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>2139954028</g:id>
-      <g:title>Semillas de katuna (psilio) - 250 g</g:title>
-      <g:description>Semillas de katuna (psilio) - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-250-g/p2139954028?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>811285941</g:id>
       <g:title>Hibisco 250 g</g:title>
       <g:description>Hibisco 250 g. 0.75 kg.</g:description>
       <g:link>https://hayala.co/es/hibisco-250-g/p811285941?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1701109911</g:id>
-      <g:title>Salvia 1 kilo</g:title>
-      <g:description>Salvia 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/salvia-1-kilo/p1701109911?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>638751991</g:id>
@@ -73,12 +265,6 @@
       <g:title>4 kg de miel de sidr natural + 2 kg gratis</g:title>
       <g:description>4 kg de miel de sidr natural + 2 kg gratis. 6.5 kg.</g:description>
       <g:link>https://hayala.co/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p282374221?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1303028575</g:id>
-      <g:title>4 envases de especias para sopa</g:title>
-      <g:description>4 envases de especias para sopa. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/4-envases-de-especias-para-sopa/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>323557872</g:id>
@@ -285,12 +471,6 @@
       <g:link>https://hayala.co/es/rallador-de-azafr-n/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>861941121</g:id>
-      <g:title>Fenogreco en grano 1 kg</g:title>
-      <g:description>Fenogreco en grano 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/fenogreco-en-grano-1-kg/p861941121?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1017600485</g:id>
       <g:title>Goma arábiga molida 250 g</g:title>
       <g:description>Goma arábiga molida 250 g. 0.75 kg.</g:description>
@@ -333,18 +513,6 @@
       <g:link>https://hayala.co/es/za-atar-molido-1-kg/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>140660040</g:id>
-      <g:title>Hojas de tomillo silvestre 1 kg</g:title>
-      <g:description>Hojas de tomillo silvestre 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-1-kg/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>2023441167</g:id>
-      <g:title>Hinojo en grano 1 kg</g:title>
-      <g:description>Hinojo en grano 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/hinojo-en-grano-1-kg/p2023441167?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1466026704</g:id>
       <g:title>Za'atar molido 250 g</g:title>
       <g:description>Za'atar molido 250 g. 0.75 kg.</g:description>
@@ -361,12 +529,6 @@
       <g:title>Hinojo 500 g</g:title>
       <g:description>Hinojo 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/hinojo-500-g/p1666335790?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>999780142</g:id>
-      <g:title>Ajowán (nanjá) 500 g</g:title>
-      <g:description>Ajowán (nanjá) 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/ajow-n-nanj-500-g/p999780142?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>196436999</g:id>
@@ -397,12 +559,6 @@
       <g:title>Romero 500 gramos</g:title>
       <g:description>Romero 500 gramos. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/romero-500-gramos/p1559719230?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>522208565</g:id>
-      <g:title>Romero 1 kilo</g:title>
-      <g:description>Romero 1 kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/romero-1-kilo/p522208565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>482971108</g:id>
@@ -459,12 +615,6 @@
       <g:link>https://hayala.co/es/vinagre-de-manzana-ecol-gico-500-ml/p597312706?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1669542650</g:id>
-      <g:title>Semillas de chía - 1 kg</g:title>
-      <g:description>Semillas de chía - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-ch-a-1-kg/p1669542650?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>540081798</g:id>
       <g:title>Semillas de chía - 500 g</g:title>
       <g:description>Semillas de chía - 500 g. 1.0 kg.</g:description>
@@ -495,22 +645,10 @@
       <g:link>https://hayala.co/es/azafr-n-s-per-negin-1-75-g/p758738089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>398016781</g:id>
-      <g:title>Azafrán súper negin 5 gramos</g:title>
-      <g:description>Azafrán súper negin 5 gramos. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/es/azafr-n-s-per-negin-5-gramos/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>655013926</g:id>
       <g:title>Cilantro molido 500 g</g:title>
       <g:description>Cilantro molido 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/es/cilantro-molido-500-g/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1832849003</g:id>
-      <g:title>Especias enteras 500 g</g:title>
-      <g:description>Especias enteras 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/especias-enteras-500-g/p1832849003?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>74605069</g:id>
@@ -579,12 +717,6 @@
       <g:link>https://hayala.co/es/nuez-pecana-500-g/p1924754372?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>988412748</g:id>
-      <g:title>Semillas de katuna (psilio) - 1 kg</g:title>
-      <g:description>Semillas de katuna (psilio) - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-katuna-psilio-1-kg/p988412748?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1408049071</g:id>
       <g:title>Nuez pecana - 1 kg</g:title>
       <g:description>Nuez pecana - 1 kg. 1.5 kg.</g:description>
@@ -615,24 +747,6 @@
       <g:link>https://hayala.co/es/nueces-americanas-250-g/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1002050183</g:id>
-      <g:title>Semillas de lino - 1 kg</g:title>
-      <g:description>Semillas de lino - 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-1-kg/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1567920614</g:id>
-      <g:title>Café Shadhiliyya, 4 envases</g:title>
-      <g:description>Café Shadhiliyya, 4 envases. 2.0 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-shadhiliyya-4-envases/p1567920614?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>572967102</g:id>
-      <g:title>Café Shadhiliyya</g:title>
-      <g:description>Café Shadhiliyya. 0.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-shadhiliyya/p572967102?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1635363747</g:id>
       <g:title>Piñones de Pakistán - 250 g</g:title>
       <g:description>Piñones de Pakistán - 250 g. 0.75 kg.</g:description>
@@ -657,24 +771,6 @@
       <g:link>https://hayala.co/es/bebida-de-miel-natural-con-jengibre-lim-n-y-c-rcuma-470-g/p868577170?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>897901817</g:id>
-      <g:title>Papaya deshidratada 500 g</g:title>
-      <g:description>Papaya deshidratada 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/papaya-deshidratada-500-g/p897901817?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1126381181</g:id>
-      <g:title>Moringa molida (500 g)</g:title>
-      <g:description>Moringa molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/moringa-molida-500-g/p1126381181?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1073244520</g:id>
-      <g:title>Kiwi deshidratado 500 g</g:title>
-      <g:description>Kiwi deshidratado 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-500-g/p1073244520?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>432604828</g:id>
       <g:title>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, 1 kg</g:title>
       <g:description>Cardamomo americano de primera calidad extra jumbo número 1, 8 mm, 1 kg. 1.5 kg.</g:description>
@@ -685,12 +781,6 @@
       <g:title>Cardamomo americano de primera calidad número 3, 6 mm, caja de 5 kg</g:title>
       <g:description>Cardamomo americano de primera calidad número 3, 6 mm, caja de 5 kg. 5.5 kg.</g:description>
       <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-caja-de-5-kg/p1434036849?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>2106298714</g:id>
-      <g:title>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg</g:title>
-      <g:description>Cardamomo americano jumbo de primera calidad número 2, 7 mm, caja de 5 kg. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1270839426</g:id>
@@ -711,46 +801,10 @@
       <g:link>https://hayala.co/es/cardamomo-americano-de-primera-calidad-n-mero-3-6-mm-1-kg/p1051236094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>2038336306</g:id>
-      <g:title>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
-      <g:description>Café Lokmati Bashenfer 10 kg - Café Al Khair etíope de primera calidad para café árabe. 10.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-lokmati-bashenfer-10-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p2038336306?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1621826523</g:id>
       <g:title>Café Harari Bashenfer 5 kg - Café Al Khair etíope de primera calidad para café árabe</g:title>
       <g:description>Café Harari Bashenfer 5 kg - Café Al Khair etíope de primera calidad para café árabe. 5.5 kg.</g:description>
       <g:link>https://hayala.co/es/caf-harari-bashenfer-5-kg-caf-al-khair-et-ope-de-primera-calidad-para-caf-rabe/p1621826523?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>669353113</g:id>
-      <g:title>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe</g:title>
-      <g:description>Café Harari Bashanfer 10 kg - Café etíope Al Khair de primera calidad para café árabe. 10.5 kg.</g:description>
-      <g:link>https://hayala.co/es/caf-harari-bashanfer-10-kg-caf-et-ope-al-khair-de-primera-calidad-para-caf-rabe/p669353113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>895361493</g:id>
-      <g:title>Azafrán súper negin 28 g (onza)</g:title>
-      <g:description>Azafrán súper negin 28 g (onza). 0.528 kg.</g:description>
-      <g:link>https://hayala.co/es/azafr-n-s-per-negin-28-g-onza/p895361493?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1841971411</g:id>
-      <g:title>Semillas de lino - 250 g</g:title>
-      <g:description>Semillas de lino - 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-250-g/p1841971411?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1079475470</g:id>
-      <g:title>Semillas de lino - 500 g</g:title>
-      <g:description>Semillas de lino - 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/semillas-de-lino-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>257201169</g:id>
-      <g:title>Ajowán (nanjá) 1 kg</g:title>
-      <g:description>Ajowán (nanjá) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/es/ajow-n-nanj-1-kg/p257201169?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1759502471</g:id>
@@ -783,28 +837,10 @@
       <g:link>https://hayala.co/es/mango-deshidratado-500-g/p1511230577?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>150479264</g:id>
-      <g:title>Kiwi deshidratado 250 g</g:title>
-      <g:description>Kiwi deshidratado 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/kiwi-deshidratado-250-g/p150479264?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>533576722</g:id>
-      <g:title>Papaya deshidratada 250 g</g:title>
-      <g:description>Papaya deshidratada 250 g. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/es/papaya-deshidratada-250-g/p533576722?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1718132750</g:id>
       <g:title>Surtido económico (cardamomo + azafrán + miel + especias + especias para sopa)</g:title>
       <g:description>Surtido económico (cardamomo + azafrán + miel + especias + especias para sopa). 3.0 kg.</g:description>
       <g:link>https://hayala.co/es/surtido-econ-mico-cardamomo-azafr-n-miel-especias-especias-para-sopa/p1718132750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>704453922</g:id>
-      <g:title>Polen de abeja (granos de polen) 30 g</g:title>
-      <g:description>Polen de abeja (granos de polen) 30 g. 0.53 kg.</g:description>
-      <g:link>https://hayala.co/es/polen-de-abeja-granos-de-polen-30-g/p704453922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1300632420</g:id>
@@ -825,46 +861,10 @@
       <g:link>https://hayala.co/es/prop-leo-en-polvo-prop-leo-o-pegamento-de-abejas-15-g/p1809311902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1285757989</g:id>
-      <g:title>Ginseng 15 g</g:title>
-      <g:description>Ginseng 15 g. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/ginseng-15-g/p1285757989?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>65975421</g:id>
-      <g:title>Polen de palmera datilera 15 g</g:title>
-      <g:description>Polen de palmera datilera 15 g. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/es/polen-de-palmera-datilera-15-g/p65975421?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>576004363</g:id>
-      <g:title>Mushat rojo (500 g)</g:title>
-      <g:description>Mushat rojo (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/mushat-rojo-500-g/p576004363?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>158190096</g:id>
-      <g:title>Cáscara de granada molida (500 g)</g:title>
-      <g:description>Cáscara de granada molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/c-scara-de-granada-molida-500-g/p158190096?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>863440747</g:id>
-      <g:title>Raíz de regaliz molida (500 g)</g:title>
-      <g:description>Raíz de regaliz molida (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/ra-z-de-regaliz-molida-500-g/p863440747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1071630418</g:id>
       <g:title>Sal gema rosada (450 g)</g:title>
       <g:description>Sal gema rosada (450 g). 0.95 kg.</g:description>
       <g:link>https://hayala.co/es/sal-gema-rosada-450-g/p1071630418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>656732927</g:id>
-      <g:title>Incienso luban dhakar hojari (50 g)</g:title>
-      <g:description>Incienso luban dhakar hojari (50 g). 0.55 kg.</g:description>
-      <g:link>https://hayala.co/es/incienso-luban-dhakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1033561560</g:id>
