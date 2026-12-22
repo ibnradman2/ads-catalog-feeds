@@ -14,7 +14,7 @@ Merchant Center عسل الجبال. فنأخذ ملف جوجل العربي ب�
 140 صفحة في كل تشغيل؛ لأن واجهة سلة تردّ 429 بعد نحو 300 طلب سريع. عند 429 يتوقف التحديث
 ويبقى النص المحفوظ.
 """
-import json, os, re, sys, time, html, threading, datetime as dt
+import functools, json, os, re, sys, time, html, threading, datetime as dt
 import xml.etree.ElementTree as ET
 from defusedxml.ElementTree import fromstring as safe_fromstring
 import requests
@@ -257,6 +257,72 @@ except Exception:  # noqa: BLE001
     _RG = None
 
 
+# نصوص قرأها الجهاز من سلة بالـAPI (2026-12-22): لقطة كل لغة (dashboard/content_snap.py، مرة في اليوم)، وما كُتب بعدها (سجل content_write).
+# كانت الترجمة الجديدة تنتظر 48 ساعة حتى تُقرأ صفحتها، وترجمة إنصاف (LOCAL_TEXT_STORES) لا تصل الملف أبدًا. وعلى GitHub لا ملف، فلا أثر.
+SALLA_SNAP = os.environ.get("FEEDS_SALLA_SNAP") or r"D:\ads-api-data\content_audit\snap"
+SALLA_LOG = os.environ.get("FEEDS_SALLA_LOG") or r"D:\ads-api-data\content_write\log.jsonl"
+SNAP_MARGIN = dt.timedelta(minutes=30)      # وقت اللقطة وقت نهاية سحبها، وأول منتج فيها قُرئ قبله بدقائق
+
+
+def _utc(s):
+    return dt.datetime.fromisoformat(s).astimezone(dt.timezone.utc)
+
+
+@functools.lru_cache(maxsize=None)
+def salla_texts(store, lang):
+    """{المنتج: (الاسم، الوصف أو None، الوقت)}: الأحدث من لقطة سلة وسجل الكتابة. ما غاب أو تلف منهما يُتخطى."""
+    out = {}
+    try:
+        with open(os.path.join(SALLA_SNAP, f"{store}.{lang}.json"), encoding="utf-8") as f:
+            d = json.load(f)
+        at = _utc(d["at"]) - SNAP_MARGIN
+        for pid, x in d["products"].items():
+            if (x.get("name") or "").strip():
+                out[str(pid)] = (html.unescape(x["name"]).strip(), x.get("description") or None, at)
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        out = {}
+    try:
+        with open(SALLA_LOG, encoding="utf-8") as f:
+            for line in f:
+                if '"name"' not in line or f'"{store}"' not in line:
+                    continue
+                try:
+                    r = json.loads(line)
+                    if r.get("store") != store or r.get("lang") != lang or not r.get("ok") or "name" not in (r.get("fields") or []):
+                        continue
+                    info, at, pid = r.get("info") or {}, _utc(r["at"]), str(r["id"])
+                    name = (info.get("name") or (info.get("new") or {}).get("name") or "").strip()
+                except (ValueError, KeyError, TypeError, AttributeError):
+                    continue
+                if name and (pid not in out or out[pid][2] < at):
+                    out[pid] = (name, None, at)
+    except OSError:
+        pass
+    return out
+
+
+def untranslated_title(title, ar_title, lang):
+    return title == ar_title or bool(lang != "ur" and AR.search(title)) or (lang == "ur" and _same_text(title, ar_title))
+
+
+def adopt(store, lang, cache, ar_titles):
+    """يضع في كاش اللغة نص سلة الأحدث منه. ونص سلة بلا ترجمة لا يغلب ترجمة محفوظة: الحكم فيه لقراءة الصفحة. يعيد عدد العناوين المتغيرة."""
+    sc, n = cache.setdefault(store, {}), 0
+    for pid, (name, desc, at) in salla_texts(store, lang).items():
+        e = sc.get(pid) or {}
+        if pid not in ar_titles or e.get("gone") or (e.get("at") and _utc(e["at"]) >= at) or untranslated_title(name, ar_titles[pid], lang):
+            continue        # الصفحة الغائبة (404) لا يعيدها إلا قراءة الصفحة نفسها
+        old = e.get("title") or ""
+        new = dict(e)
+        new["title"] = old if " ".join(old.split()) == " ".join(name.split()) else name
+        new["at"] = at.isoformat(timespec="seconds")
+        if desc and store not in LOCAL_TEXT_STORES:      # وصف إنصاف محلي منقّى من ملفه (insaf_desc.py feedtexts)
+            new["desc"] = desc
+        sc[pid] = new
+        n += new["title"] != old
+    return n
+
+
 class Budget:
     """حد طلبات مشترك بين المتاجر واللغات في التشغيل الواحد، وتوقف مشترك عند أول 429."""
     def __init__(self, n=MAX_FETCH):
@@ -340,6 +406,17 @@ def _same_text(a, b):
     if URDU_ONLY.search(a or "") and not URDU_ONLY.search(b or ""):
         return False
     return difflib.SequenceMatcher(None, " ".join((a or "").split()), " ".join((b or "").split())).ratio() >= 0.6
+
+
+PAREN_AR = re.compile(r"\s*[(（][^()（）]*[\u0600-\u06FF][^()（）]*[)）]")
+
+
+def drop_arabic(desc, title):
+    """كلمة عربية بين قوسين في وصف إنجليزي سليم تُحذف بقوسيها، والجملة التي يبقى فيها عربي تُحذف. كانت كلمة واحدة
+    «nakhwa (نخوة)» تُخرج المنتج كله من ملفات الإنجليزية الثلاثة بحارس النقاء (هيالة 257201169، 2026-12-22)."""
+    t = PAREN_AR.sub("", desc)
+    t = " ".join(p for p in re.split(r"(?<=[.!?])\s+", t) if not AR.search(p)).strip()
+    return t if len(t) >= 40 else title
 
 
 def _season(text):
@@ -504,7 +581,11 @@ def _script_ok(lang_script, text):
     if lang_script == "latin":
         return _arabic_share(text) <= 0.05
     letters = re.findall(r"[^\W\d_]", text or "")
-    return bool(letters) and len(SCRIPT_RE[lang_script].findall(text or "")) / len(letters) >= 0.3
+    own = len(SCRIPT_RE[lang_script].findall(text or ""))
+    if letters and own / len(letters) >= 0.3:
+        return True
+    # الصينية تكتب الكلمة بحرف أو حرفين، فاسما «Majra» و«Mardisia» يغلبان عنوانًا صينيًّا صحيحًا: الكلمة اللاتينية تُعدّ واحدة (2026-12-22)
+    return lang_script == "cjk" and own > len(re.findall(r"[A-Za-zÀ-ɏ]+", text or ""))
 
 
 def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
@@ -517,6 +598,7 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
     ids = [(it.findtext(G + "id") or "").strip() for it in items]
     ar_t = {pid: (it.findtext(G + "title") or it.findtext("title") or "").strip() for it, pid in zip(items, ids)}
     before = dict(cache.get(store, {}))
+    from_salla = adopt(store, lang, cache, ar_t)
     fetched, stop = refresh(store, [i for i in ids if i], cache, lang, budget, ar_t)
     try:
         cache = merge_save(cache, store, before, lang)
@@ -534,6 +616,8 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
             title = TITLE_FIX.get(f"{store}:{lang}:{pid}", title)
         if lang == "en":
             desc = clean_desc(e.get("desc"), title) if title else ""
+            if 0 < _arabic_share(desc) <= 0.05:       # وما زاد فوصف بلا ترجمة يُستبعد كما كان
+                desc = drop_arabic(desc, title)
         else:
             desc = title
         en_season = _season(title) if lang == "en" else None
@@ -615,7 +699,7 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
     ch = root.find("./channel/link")                     # رابط القناة نفسها
     if ch is not None and ch.text:
         ch.text = re.sub(r"/ar/?$", "/" + lang, ch.text.strip())
-    info = {"fetched": fetched, "stopped": stop, "cached": len(sc),
+    info = {"fetched": fetched, "from_salla": from_salla, "stopped": stop, "cached": len(sc),
             "untranslated_product_types": sorted(untranslated)}
     return ET.tostring(root, encoding="utf-8", xml_declaration=True), kept, excluded, info
 
