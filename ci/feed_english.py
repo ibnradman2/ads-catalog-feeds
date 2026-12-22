@@ -361,12 +361,46 @@ EN_NUMBER_WORD_RE = re.compile(r"\b(" + "|".join(EN_NUMBER_WORDS) + r")\b", re.I
 
 
 def _numbers(text):
+    return set(_number_list(text))
+
+
+def _number_list(text):
     # العدد المكتوب بالكلمات في الإنجليزية (Three jars) يُعدّ رقمًا حتى لا يُستبعد المنتج خطأً
     text = EN_NUMBER_WORD_RE.sub(lambda m: EN_NUMBER_WORDS[m.group(1).lower()], text or "")
     # نسبة الخصم (37%) ترويج لا هوية منتج: عنوان الإنجليزية النظيف بلا خصم صحيح، فلا تُعدّ رقمًا ناقصًا
     text = re.sub(r"\d+(?:\.\d+)?\s*[%٪]", " ", text.translate(AR_DIGITS))
     text = re.sub(r"(?<=\d),(?=\d{1,2}(?!\d))", ".", text)   # الفاصلة العشرية (5,5 في الإندونيسية والتركية والفرنسية) = 5.5
-    return set(re.findall(r"\d+(?:\.\d+)?", text))
+    return re.findall(r"\d+(?:\.\d+)?", text)
+
+
+# عدد يُحسب مما بقي في الترجمة ليس ناقصًا. كان الفحص الحرفي يستبعد 44 ترجمة صحيحة في 8 لغات، منها أكثر العروض بيعًا (2026-12-22):
+#   «12 عبوة × 1 جرام (المجموع 12 جرام)» ← «12 packs 12 g»، و«4 كيلو + 2 كيلو مجانا» ← «6 kg (3 × 2 kg)».
+# ولا يُقبل إلا ما تثبته القسمة أو الجمع. وما لا يُحسب (سماكة 8 ملم، ورقم الدرجة) يبقى ناقصًا.
+PACKS_AR = re.compile(r"(?:(\d+)\s*عبو(?:ة|ات)|عبوتين)[^×+(]*×\s*(\d+(?:\.\d+)?)\s*(?:جرام|غرام|كيلو)\s*\(المجموع\s*(\d+(?:\.\d+)?)")
+FREE_AR = re.compile(r"(\d+(?:\.\d+)?)\s*كيلو[^+(]*\+\s*(\d+(?:\.\d+)?)\s*كيلو\s*مجان")
+TWO_WORD = re.compile(r"\bdua\b|(?:^|\s)دو\s", re.I)     # «اثنان» في الإندونيسية والأردية
+
+
+def _missing_numbers(ar_title, title):
+    """أرقام العنوان العربي الغائبة عن الترجمة، بعد حذف ما يثبته الحساب."""
+    have, ar = _number_list(title), (ar_title or "").translate(AR_DIGITS)
+    miss = _numbers(ar_title) - set(have)
+    m = PACKS_AR.search(ar) if miss else None
+    if m:
+        count, unit, total = m.group(1) or "2", m.group(2), m.group(3)
+        if count == "2" and TWO_WORD.search(title):
+            have = have + ["2"]
+        # العدد والمجموع المتساويان (12 عبوة، 12 جرامًا) يُكتبان مرتين، وإلا فأحدهما خاطئ أو غائب
+        if min(have.count(count), have.count(total)) >= (2 if count == total else 1) and float(count) * float(unit) == float(total) \
+                and unit not in _numbers(ar[:m.start(2)] + " " + ar[m.end(2):]):
+            miss = miss - {unit}
+    m = FREE_AR.search(ar) if miss else None
+    if m:
+        paid, free = m.groups()
+        if {"%g" % (float(paid) + float(free)), free} <= set(have) \
+                and paid not in _numbers(ar[:m.start(1)] + " " + ar[m.end(1):]):
+            miss = miss - {paid}
+    return miss
 
 
 # الاسم الإنجليزي الشائع لعشبة العنز فيه كلمة يقرؤها جوجل محتوى جنسيًّا، فقيّد منتجات الخلطة في إعلانات العرض
@@ -518,8 +552,8 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
             why = "الوصف بلا ترجمة"
         elif en_season and en_season != ar_season:
             why = f"موسم العنوان الإنجليزي ({en_season}) يخالف العربي ({ar_season})"
-        elif _numbers(ar_title) - _numbers(title):
-            why = "أرقام العنوان العربي غائبة عن الترجمة: " + " ".join(sorted(_numbers(ar_title) - _numbers(title)))
+        elif _missing_numbers(ar_title, title):
+            why = "أرقام العنوان العربي غائبة عن الترجمة: " + " ".join(sorted(_missing_numbers(ar_title, title)))
         else:
             why = None
         if why:
