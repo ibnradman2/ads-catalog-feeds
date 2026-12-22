@@ -64,8 +64,14 @@ def improve_titles(xml_bytes, store):
 SUPPLEMENT_STORES = {"insaf"}
 
 
-def supplement_xml(pub_xml, base_xml):
-    """ملف تكميلي: المعرّف والعنوان وكل الصور الإضافية، لكل منتج تغيّر عنوانه أو له صور إضافية."""
+# ملف سلة الخام لا يحمل هذه الحقول، وجوجل يقرؤه مباشرة في إنصاف: كانت 0 من 38 منتجًا عربيًّا (2026-12-22).
+SUP_FIELDS = ("google_product_category", "mpn", "unit_pricing_measure", "unit_pricing_base_measure",
+              "custom_label_0", "custom_label_1", "custom_label_2", "custom_label_3")
+
+
+def supplement_xml(pub_xml, base_xml, tech=None):
+    """ملف تكميلي: المعرّف والعنوان وكل الصور الإضافية، لكل منتج تغيّر عنوانه أو له صور إضافية.
+    tech(pid) = هل يأخذ المنتج الحقول الفنية SUP_FIELDS أيضًا."""
     base = {_text(it, "id"): _text(it, "title") for it in safe_fromstring(base_xml).findall(".//item")}
     rss = ET.Element("rss", {"version": "2.0"})
     ch = ET.SubElement(rss, "channel")
@@ -74,12 +80,16 @@ def supplement_xml(pub_xml, base_xml):
     for it in safe_fromstring(pub_xml).findall(".//item"):
         pid, title = _text(it, "id"), _text(it, "title")
         imgs = [e.text for e in it.findall(G + "additional_image_link") if (e.text or "").startswith("https://")]
-        if not pid or (title == base.get(pid) and not imgs):
+        extra = [(t, _text(it, t)) for t in SUP_FIELDS if _text(it, t)] if tech and tech(pid) else []
+        if not pid or (title == base.get(pid) and not imgs and not extra):
             continue
         row = ET.SubElement(ch, "item")
         ET.SubElement(row, G + "id").text = pid
-        ET.SubElement(row, G + "title").text = title
+        if title != base.get(pid) or imgs:      # من دخل للحقول الفنية وحدها يبقى عنوانه من سلة مباشرة
+            ET.SubElement(row, G + "title").text = title
         for u in imgs:
             ET.SubElement(row, G + "additional_image_link").text = u
+        for t, v in extra:
+            ET.SubElement(row, G + t).text = v
         n += 1
     return ET.tostring(rss, encoding="utf-8", xml_declaration=True), n

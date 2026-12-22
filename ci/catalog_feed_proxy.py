@@ -123,7 +123,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from fp_clean import CLEAN, DESC_MAX, G, _num, _drop_bad_sale, clean_item, CLAIMS_IDS, CLAIM_RE, DESC_OVERRIDE, strip_claims  # noqa: E402,F401
 from fp_enrich import (FAMILIES, SEASONS, FREE_SHIP_STORES, PERF_TIERS, UNIT_RE, COUNT_RE, _text, _price_band,  # noqa: E402,F401
                        _unit_measure, PROMO_HEADS, PROMO_RE, YEARS_RE, owner_facts, trim_promo, _load_skus,
-                       enrich_google, MERCHANT_IMAGES, merchant_image_overrides)
+                       enrich_google, MERCHANT_IMAGES, merchant_image_overrides, add_category, in_trial)
 from fp_images import EXTRA_IMAGES, STORE_IMAGES, MAX_EXTRA_IMAGES, _img_key, _json_store, extra_image_links  # noqa: E402,F401
 from fp_titles import (TITLE_UNITS, TITLE_PROMO, PURE_HONEY, NOT_PURE, BRAND_SHORT, TITLE_MAX, better_title,  # noqa: E402,F401
                        improve_titles, SUPPLEMENT_STORES, supplement_xml)
@@ -199,6 +199,14 @@ def rewrite(xml_bytes, suffix, clean=False, claims_ids=(), enrich=None, store=No
     if enrich:
         n = enrich_google(items, enrich)
         print("   إثراء: " + " · ".join(f"{k} {v}" for k, v in n.items()))
+    if platform in ("snap", "meta") and store:
+        for it in items:            # سعر تخفيض يساوي السعر لا يعني شيئًا، وسناب يحذّر منه. وما خالفه لا يُمسّ
+            s = _num(_text(it, "sale_price"))
+            if s is not None and s == _num(_text(it, "price")) and in_trial(store, _text(it, "id")):
+                _drop_bad_sale(it)
+        k = add_category(items, store)
+        if k:
+            print(f"   تصنيف جوجل: {k}")
     if platform in ("google", "snap") and store:
         k = extra_image_links(items, store)
         if k:
@@ -242,7 +250,7 @@ def main():
                     for a, b in smp[:3]:
                         print(f"      {a}  ←  {b}")
                     if store in SUPPLEMENT_STORES and i == 0:
-                        sup, n_s = supplement_xml(pub_xml, out_xml)
+                        sup, n_s = supplement_xml(pub_xml, out_xml, lambda pid, st=store: in_trial(st, pid))
                         sname = f"{store}-{i+1}-google-sup.xml"
                         if not check:
                             open(os.path.join(OUT, sname), "wb").write(sup)

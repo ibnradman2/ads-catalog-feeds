@@ -59,6 +59,54 @@ def _text(it, tag):
     return (e.text or "").strip() if e is not None else ""
 
 
+GIFT_RE = re.compile(r"هدي[ةه]")
+WEIGHT_WORD = re.compile(r"كيلو|كجم|كغ|غرام|جرام|(?:^|[\s\d])جم")
+# التجربة قبل التعميم (2026-12-22): التصنيف الجديد لخمسة منتجات من إنصاف حتى يحكم جوجل وسناب. None = كل المنتجات.
+CATEGORY_TRIAL = {"insaf": {"1659176580", "1419760550", "423215357", "1041174705", "2048957687"}}
+
+
+def in_trial(store, pid):
+    return CATEGORY_TRIAL is None or pid in CATEGORY_TRIAL.get(store, ())
+
+
+def core_title(title):
+    """العنوان بلا جزء الهدية: «6 كيلو عسل سدر + هدية حبوب اللقاح» يصير «6 كيلو عسل سدر».
+    كانت كلمة «هدية» تجعل عروض العسل «سلال هدايا» عند جوجل لا عسلًا (2026-12-22)."""
+    return "+".join(p for p in title.split("+") if not GIFT_RE.search(p)).strip() or title
+
+
+# قواعد التصنيف وحده. لا تدخل FAMILIES لأن تحسين العناوين يقرؤها، والعنوان لا يتغيّر هنا.
+BEFORE = [("مكسرات وبذور", 433, re.compile(r"^\s*مكسرات(?! بالعسل)"))]      # «مكسرات مشكلة (خلطة تمر…)» ليست خلطة عسل
+AFTER = [("بهارات وأعشاب", 4611, re.compile(r"(?:^|\s)ملح(?:\s|$)")),
+         ("بهارات وأعشاب", 1529, re.compile(r"مورينجا|عرق سوس"))]
+
+
+def _family_of(text, rules=None):
+    return next(((name, cat) for name, cat, rx in rules or BEFORE + FAMILIES + AFTER if rx.search(text)), None)
+
+
+def family(it):
+    """(العائلة، رقم تصنيف جوجل) من عنوان المنتج بلا هديته. ويُسأل نوعه إن لم يكفِ العنوان، أو قال «عسل» بلا صنفه."""
+    first = _family_of(core_title(_text(it, "title")))
+    if first and first[0] != "عسل آخر":
+        return first
+    kind = _family_of(_text(it, "product_type"))
+    if first and (not kind or kind[1] != first[1]):
+        return first
+    return kind or ("أخرى", None)
+
+
+def add_category(items, store):
+    """تصنيف جوجل في ملفي سناب وميتا: كان غائبًا، فحذّر سناب من كل منتجاتنا (INVALID_GOOGLE_PRODUCT_CATEGORY)."""
+    n = 0
+    for it in items:
+        cat = family(it)[1] if in_trial(store, _text(it, "id")) else None
+        if cat and it.find(G + "google_product_category") is None:
+            ET.SubElement(it, G + "google_product_category").text = str(cat)
+            n += 1
+    return n
+
+
 def _price_band(it):
     p, s = _num(_text(it, "price")), _num(_text(it, "sale_price"))
     v = s if s is not None and p is not None and s < p else p
@@ -68,7 +116,9 @@ def _price_band(it):
 
 
 def _unit_measure(title):
-    """يعيد (الكمية، الأساس) إن كان في العنوان وزن واحد لعبوة واحدة، وإلا None."""
+    """يعيد (الكمية، الأساس) إن كان في العنوان وزن واحد لعبوة واحدة، وإلا None. والهدية التي بلا وزن لا تُحسب."""
+    if not any(GIFT_RE.search(p) and WEIGHT_WORD.search(p) for p in title.split("+")):
+        title = core_title(title)
     found = UNIT_RE.findall(title)
     if len(found) != 1 or COUNT_RE.search(title):
         return None
@@ -155,14 +205,15 @@ def enrich_google(items, store):
     for it in items:
         put(it, "mpn", skus.get(_text(it, "id")), "mpn")   # P-merchant-022: مفتاح مطابقة ملف التقييمات
         text = _text(it, "title") + " " + _text(it, "product_type")
-        fam = next(((name, cat) for name, cat, rx in FAMILIES if rx.search(text)), ("أخرى", None))
+        new = in_trial(store, _text(it, "id"))
+        fam = family(it) if new else _family_of(text, FAMILIES) or ("أخرى", None)
         season = next((name for name, rx in SEASONS if rx.search(text)), "دائم")
         put(it, "google_product_category", fam[1], "category")
         put(it, "custom_label_0", "أداء " + tiers.get(_text(it, "id"), "د"), "label_0")
         put(it, "custom_label_1", season, "label_1")
         put(it, "custom_label_2", _price_band(it), "label_2")
         put(it, "custom_label_3", fam[0], "label_3")
-        um = _unit_measure(_text(it, "title"))
+        um = _unit_measure(_text(it, "title")) if new or not GIFT_RE.search(_text(it, "title")) else None
         if um and it.find(G + "unit_pricing_measure") is None:
             ET.SubElement(it, G + "unit_pricing_measure").text = um[0]
             ET.SubElement(it, G + "unit_pricing_base_measure").text = um[1]
