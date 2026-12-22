@@ -109,8 +109,8 @@ BRAND_PHRASES = re.compile(r"Honey Bros|Premium Manuka Honey|Manuka Honey|Black 
 
 
 def _mixed_en(lang, title):
-    """عدد الكلمات الإنجليزية الدخيلة في عنوان مترجم."""
-    return sum(w.lower() not in MIXED_OK.get(lang, ()) for w in MIXED_EN.findall(BRAND_PHRASES.sub(" ", title)))
+    """عدد الكلمات الإنجليزية الدخيلة في العنوان كما سيُنشر، بعد حذف عبارة العرض منه (وإلا استبعد «Free Delivery» منتجًا سليمًا، 2026-12-22)."""
+    return sum(w.lower() not in MIXED_OK.get(lang, ()) for w in MIXED_EN.findall(BRAND_PHRASES.sub(" ", clean_title(title, lang))))
 
 
 # نوع المنتج بالإنجليزية. القيمة الجديدة غير المترجمة يُحذف حقلها من الملف الإنجليزي وتُذكر في
