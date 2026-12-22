@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 10:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:02:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -97,6 +97,12 @@
       <g:title>जिनसेंग (जिनसेंग) 15 ग्राम</g:title>
       <g:description>जिनसेंग (जिनसेंग) 15 ग्राम. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/hi/15/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>755790902</g:id>
+      <g:title>2 किलो प्राकृतिक सिद्र शहद + 2 किलो ब्लैक फ़ॉरेस्ट शहद</g:title>
+      <g:description>2 किलो प्राकृतिक सिद्र शहद + 2 किलो ब्लैक फ़ॉरेस्ट शहद. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/2-2/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1797099055</g:id>
@@ -232,9 +238,9 @@
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1487430420</g:id>
-      <g:title>प्राकृतिक सिद्र शहद 6 किलो (2 किलो के 3 पैक, तीसरा मुफ़्त)</g:title>
-      <g:description>प्राकृतिक सिद्र शहद 6 किलो (2 किलो के 3 पैक, तीसरा मुफ़्त). 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/6-2-3/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त</g:title>
+      <g:description>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>14589094</g:id>

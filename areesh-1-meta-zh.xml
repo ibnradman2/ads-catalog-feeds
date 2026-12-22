@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 10:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:02:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -99,6 +99,18 @@
       <g:link>https://areesh.sa/zh/15/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
+      <g:id>755790902</g:id>
+      <g:title>天然西德尔蜂蜜2公斤 + 黑森林蜂蜜2公斤</g:title>
+      <g:description>天然西德尔蜂蜜2公斤 + 黑森林蜂蜜2公斤. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2-2/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1797099055</g:id>
+      <g:title>天然西德尔蜂蜜一公斤</g:title>
+      <g:description>天然西德尔蜂蜜一公斤. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/product/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
       <g:id>26663992</g:id>
       <g:title>蜂花粉</g:title>
       <g:description>蜂花粉. 0.5 kg.</g:description>
@@ -142,9 +154,9 @@
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1256707703</g:id>
-      <g:title>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶</g:title>
-      <g:description>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/mardisia/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>白色Majra蜂蜜（Mardisia）一瓶，另送一瓶</g:title>
+      <g:description>白色Majra蜂蜜（Mardisia）一瓶，另送一瓶. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/majra-mardisia/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>399980213</g:id>
@@ -201,6 +213,12 @@
       <g:link>https://areesh.sa/zh/majra-mardisia/p2099040463?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
+      <g:id>1991696573</g:id>
+      <g:title>坚果蜂蜜</g:title>
+      <g:description>坚果蜂蜜. 0.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/product/p1991696573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
       <g:id>527688141</g:id>
       <g:title>本地野花蜂巢蜜 1公斤</g:title>
       <g:description>本地野花蜂巢蜜 1公斤. 1.0 kg.</g:description>
@@ -220,9 +238,9 @@
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1487430420</g:id>
-      <g:title>天然西德尔蜂蜜6公斤（3罐×2公斤，第三罐免费）</g:title>
-      <g:description>天然西德尔蜂蜜6公斤（3罐×2公斤，第三罐免费）. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/6-3-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>4公斤天然西德尔蜂蜜 + 2公斤免费</g:title>
+      <g:description>4公斤天然西德尔蜂蜜 + 2公斤免费. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>14589094</g:id>
@@ -597,6 +615,12 @@
       <g:link>https://areesh.sa/zh/1/p547643097?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
+      <g:id>681687163</g:id>
+      <g:title>天然西德尔蜂蜜2公斤</g:title>
+      <g:description>天然西德尔蜂蜜2公斤. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
       <g:id>311501392</g:id>
       <g:title>天然百花蜜 8公斤</g:title>
       <g:description>天然百花蜜 8公斤. 8.5 kg.</g:description>
@@ -625,6 +649,12 @@
       <g:title>蜂花粉 500克 3瓶装</g:title>
       <g:description>蜂花粉 500克 3瓶装. 2.0 kg.</g:description>
       <g:link>https://areesh.sa/zh/500-3/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>973829037</g:id>
+      <g:title>天然西德尔蜂蜜 12罐</g:title>
+      <g:description>天然西德尔蜂蜜 12罐. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/12/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>115482841</g:id>

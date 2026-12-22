@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 10:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:02:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -234,6 +234,36 @@
       <g:shipping_weight>0.515 kg</g:shipping_weight>
     <g:mpn>1404273996</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>香料与草本</g:custom_label_3><g:unit_pricing_measure>15g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
+      <guid isPermaLink="false">755790902</guid>
+      <g:id>755790902</g:id>
+      <g:title>天然西德尔蜂蜜2公斤 + 黑森林蜂蜜2公斤</g:title>
+      <g:description>天然西德尔蜂蜜2公斤 + 黑森林蜂蜜2公斤. 西德尔蜂蜜. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2-2/p755790902?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/O2cJwmQZXAOU6FZoU7521bfyUecgCGtL9aGoHSW4.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>475.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>01500601010</g:item_group_id>
+      <g:shipping_weight>4.5 kg</g:shipping_weight>
+    <g:mpn>01500601010</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1797099055</guid>
+      <g:id>1797099055</g:id>
+      <g:title>天然西德尔蜂蜜一公斤</g:title>
+      <g:description>天然西德尔蜂蜜一公斤. 西德尔蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/product/p1797099055?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/UwGLX2BxIoQrMgdos0yBqbwfSgrmmICH8SgRseuS.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>98.99 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>1797099055</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
+    <item>
       <guid isPermaLink="false">26663992</guid>
       <g:id>26663992</g:id>
       <g:title>蜂花粉</g:title>
@@ -342,9 +372,9 @@
     <item>
       <guid isPermaLink="false">1256707703</guid>
       <g:id>1256707703</g:id>
-      <g:title>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶</g:title>
-      <g:description>白色匈牙利蜂蜜（Mardisia）一瓶，另送一瓶. 白色马吉拉蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/zh/mardisia/p1256707703?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:title>白色Majra蜂蜜（Mardisia）一瓶，另送一瓶</g:title>
+      <g:description>白色Majra蜂蜜（Mardisia）一瓶，另送一瓶. 白色马吉拉蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/majra-mardisia/p1256707703?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/KPEvG/822vNmXelVdN7K67zNdIiys5VX7WYXggRx5xtkOV.png</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>329.99 SAR</g:price>
@@ -493,6 +523,21 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>2099040463</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂蜜混合</g:custom_label_3></item>
     <item>
+      <guid isPermaLink="false">1991696573</guid>
+      <g:id>1991696573</g:id>
+      <g:title>坚果蜂蜜</g:title>
+      <g:description>坚果蜂蜜. 其他蜂蜜. 0.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/product/p1991696573?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/d9SxgYTNDyILLAYSi8VBFFQk9EGRVzW34vAZwUCb.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>99.00 SAR</g:price>
+      <g:sale_price>79.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>0.5 kg</g:shipping_weight>
+    <g:mpn>1991696573</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3></item>
+    <item>
       <guid isPermaLink="false">527688141</guid>
       <g:id>527688141</g:id>
       <g:title>本地野花蜂巢蜜 1公斤</g:title>
@@ -540,9 +585,9 @@
     <item>
       <guid isPermaLink="false">1487430420</guid>
       <g:id>1487430420</g:id>
-      <g:title>天然西德尔蜂蜜6公斤（3罐×2公斤，第三罐免费）</g:title>
-      <g:description>天然西德尔蜂蜜6公斤（3罐×2公斤，第三罐免费）. 西德尔蜂蜜. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/6-3-2/p1487430420?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:title>4公斤天然西德尔蜂蜜 + 2公斤免费</g:title>
+      <g:description>4公斤天然西德尔蜂蜜 + 2公斤免费. 西德尔蜂蜜. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/4-2/p1487430420?tax_profile=sa&amp;currency=SAR</g:link>
       <g:image_link>https://cdn.salla.sa/KPEvG/1isD7TlIlzKdPMk8ddGQQsrgQ2sb0BDY9pgPpmsZ.png</g:image_link>
       <g:additional_image_link>https://cdn.salla.sa/KPEvG/ZyIFsUc3eiloTnHomYS0n7IYBFowdzpU1hv7h52P.png</g:additional_image_link>
       <g:additional_image_link>https://cdn.salla.sa/KPEvG/xO859mt6sAYEPXrlcZOBLa7YPkyRpXFmJ060xQnH.png</g:additional_image_link>
@@ -1511,6 +1556,21 @@
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>0041010003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丁</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
+      <guid isPermaLink="false">681687163</guid>
+      <g:id>681687163</g:id>
+      <g:title>天然西德尔蜂蜜2公斤</g:title>
+      <g:description>天然西德尔蜂蜜2公斤. 西德尔蜂蜜. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/2/p681687163?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/f32ba8ae-733b-44de-8822-8b1f26969708-500x500-s4Dl90idFG9O0O5kiQOLUCvGKji1AoaPeFhpqgEz.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>198.00 SAR</g:price>
+      <g:sale_price>138.00 SAR</g:sale_price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    <g:mpn>681687163</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
       <guid isPermaLink="false">311501392</guid>
       <g:id>311501392</g:id>
       <g:title>天然百花蜜 8公斤</g:title>
@@ -1592,6 +1652,21 @@
       <g:item_group_id>0061007004</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:mpn>0061007004</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>蜂产品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">973829037</guid>
+      <g:id>973829037</g:id>
+      <g:title>天然西德尔蜂蜜 12罐</g:title>
+      <g:description>天然西德尔蜂蜜 12罐. 西德尔蜂蜜. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/zh/12/p973829037?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/r1yH8aLt8F5In2bJf9mZE2d6tryNdZnJKr8iXr7Q.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>249.00 SAR</g:price>
+      <g:brand>阿里什</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>00410060012</g:item_group_id>
+      <g:shipping_weight>6.0 kg</g:shipping_weight>
+    <g:mpn>00410060012</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>西德尔蜂蜜</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">115482841</guid>
       <g:id>115482841</g:id>

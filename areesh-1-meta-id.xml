@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 10:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:02:33 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -97,6 +97,18 @@
       <g:title>Ginseng 15 Gram</g:title>
       <g:description>Ginseng 15 Gram. 0.515 kg.</g:description>
       <g:link>https://areesh.sa/ind/ginseng-15-gram/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>755790902</g:id>
+      <g:title>2 Kilo Madu Sidr Alami + 2 Kilo Madu Hutan Hitam</g:title>
+      <g:description>2 Kilo Madu Sidr Alami + 2 Kilo Madu Hutan Hitam. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/2-kilo-madu-sidr-alami-2-kilo-madu-hutan-hitam/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1797099055</g:id>
+      <g:title>Satu Kilo Madu Sidr Alami</g:title>
+      <g:description>Satu Kilo Madu Sidr Alami. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/satu-kilo-madu-sidr-alami/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>26663992</g:id>
@@ -199,6 +211,12 @@
       <g:title>Madu Royal Areesh + Madu Majra Putih (Mardisia) + Gratis Madu Kacang</g:title>
       <g:description>Madu Royal Areesh + Madu Majra Putih (Mardisia) + Gratis Madu Kacang. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/madu-royal-areesh-madu-majra-putih-mardisia-gratis-madu-kacang/p2099040463?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1991696573</g:id>
+      <g:title>Madu dengan Kacang-kacangan</g:title>
+      <g:description>Madu dengan Kacang-kacangan. 0.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-dengan-kacang-kacangan/p1991696573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>527688141</g:id>
@@ -597,6 +615,12 @@
       <g:link>https://areesh.sa/ind/madu-black-forest-1-kg/p547643097?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
+      <g:id>681687163</g:id>
+      <g:title>2 Kilo Madu Sidr Alami</g:title>
+      <g:description>2 Kilo Madu Sidr Alami. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/2-kilo-madu-sidr-alami/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
       <g:id>311501392</g:id>
       <g:title>8 Kilo Madu Bunga Alami</g:title>
       <g:description>8 Kilo Madu Bunga Alami. 8.5 kg.</g:description>
@@ -625,6 +649,12 @@
       <g:title>3 Kemasan Bee Pollen 500 gram</g:title>
       <g:description>3 Kemasan Bee Pollen 500 gram. 2.0 kg.</g:description>
       <g:link>https://areesh.sa/ind/3-kemasan-bee-pollen-500-gram/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>973829037</g:id>
+      <g:title>12 Kemasan Madu Sidr Alami</g:title>
+      <g:description>12 Kemasan Madu Sidr Alami. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/12-kemasan-madu-sidr-alami/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>115482841</g:id>
