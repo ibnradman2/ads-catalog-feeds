@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 11:01:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:08:30 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2070936862</g:id>
+      <g:title>椰枣花粉 15克</g:title>
+      <g:description>椰枣花粉 15克. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/15/p2070936862?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>661149787</g:id>
       <g:title>三叶草蜂蜜 7公斤桶装 批发价</g:title>
@@ -853,12 +859,6 @@
       <g:title>麦地那高地阿杰瓦特级椰枣 10公斤</g:title>
       <g:description>麦地那高地阿杰瓦特级椰枣 10公斤. 10.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/10/p2084549860?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2070936862</g:id>
-      <g:title>椰枣花粉 15克</g:title>
-      <g:description>椰枣花粉 15克. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/15/p2070936862?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>2062622663</g:id>
