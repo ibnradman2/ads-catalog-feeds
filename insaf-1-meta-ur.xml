@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 16:13:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:00:44 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1701257250</g:id>
+      <g:title>4 کلو قدرتی سدر شہد + شہد کا چھتہ 400 گرام + بی پولن کا تحفہ</g:title>
+      <g:description>4 کلو قدرتی سدر شہد + شہد کا چھتہ 400 گرام + بی پولن کا تحفہ. 4.9 kg.</g:description>
+      <g:link>https://insafcompany.sa/ur/4-400/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1518558086</g:id>
       <g:title>قدرتی سفید مجرا شہد 1 کلو</g:title>
@@ -145,12 +151,6 @@
       <g:title>قدرتی بلیک فاریسٹ شہد 500 گرام</g:title>
       <g:description>قدرتی بلیک فاریسٹ شہد 500 گرام. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/ur/500/p284822488?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1701257250</g:id>
-      <g:title>4 کلو قدرتی سدر شہد + شہد کا چھتہ 400 گرام + بی پولن کا تحفہ</g:title>
-      <g:description>4 کلو قدرتی سدر شہد + شہد کا چھتہ 400 گرام + بی پولن کا تحفہ. 4.9 kg.</g:description>
-      <g:link>https://insafcompany.sa/ur/4-400/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1949696355</g:id>

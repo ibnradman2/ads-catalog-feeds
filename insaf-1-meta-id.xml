@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 16:13:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:00:44 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1701257250</g:id>
+      <g:title>Penawaran Musim Dingin: 4 kg Madu Sidr Alami + Sarang Madu 400 g + Hadiah Serbuk Sari Lebah</g:title>
+      <g:description>Penawaran Musim Dingin: 4 kg Madu Sidr Alami + Sarang Madu 400 g + Hadiah Serbuk Sari Lebah. 4.9 kg.</g:description>
+      <g:link>https://insafcompany.sa/ind/penawaran-musim-dingin-4-kg-madu-sidr-alami-sarang-madu-400-g-hadiah-serbuk-sari/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1518558086</g:id>
       <g:title>Madu Putih Majra Alami 1 kg</g:title>
@@ -145,12 +151,6 @@
       <g:title>Madu Black Forest Alami 500 g</g:title>
       <g:description>Madu Black Forest Alami 500 g. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/ind/madu-black-forest-alami-500-g/p284822488?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1701257250</g:id>
-      <g:title>Penawaran Musim Dingin: 4 kg Madu Sidr Alami + Sarang Madu 400 g + Hadiah Serbuk Sari Lebah</g:title>
-      <g:description>Penawaran Musim Dingin: 4 kg Madu Sidr Alami + Sarang Madu 400 g + Hadiah Serbuk Sari Lebah. 4.9 kg.</g:description>
-      <g:link>https://insafcompany.sa/ind/penawaran-musim-dingin-4-kg-madu-sidr-alami-sarang-madu-400-g-hadiah-serbuk-sari/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1949696355</g:id>
