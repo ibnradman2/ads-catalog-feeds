@@ -123,14 +123,34 @@ def ensure_git_identity():
     sh(["git", "config", "--add", "credential.helper", "!gh auth git-credential"])
 
 
+def whole_files(mine):
+    """بعد الدمج: كل ملف منتجات أو نصوص (في جذر المستودع) يعود كاملًا كما هو في بنائنا الأحدث، لا خليطًا من بناءين.
+    وما أضافه البعيد وحده يبقى، والكود (في ci) يبقى مدموجًا."""
+    names = [n for n in sh(["git", "diff", "--name-only", "--diff-filter=d", "HEAD", mine]).splitlines()
+             if "/" not in n and n.endswith((".xml", ".json"))]
+    for i in range(0, len(names), 50):
+        sh(["git", "checkout", mine, "--", *names[i:i + 50]])
+    if names:
+        sh(["git", "commit", "-q", "-m", "ملفات المنتجات كاملة كما بُنيت، بعد رفعين متزامنين"])
+
+
 def push_main():
-    """يرفع main. إن رُفض لتقدّم الأصل (تشغيلان متداخلان) يعيد ربط commit المحلي فوقه مفضِّلًا ملفاتنا الأحدث ثم يرفع."""
-    p = subprocess.run(["git", "push", "origin", "main"], cwd=REPO, capture_output=True, text=True, encoding="utf-8", errors="replace")
-    if p.returncode == 0:
-        return
-    sh(["git", "fetch", "-q", "origin", "main"])
-    sh(["git", "rebase", "-X", "theirs", "origin/main"])
-    sh(["git", "push", "origin", "main"])
+    """يرفع main. إن رُفض لتقدّم الأصل (تشغيلان متداخلان) يعيد ربط commit المحلي فوقه، ثم يأخذ ملفات البيانات من بنائنا كاملة.
+
+    الدمج سطرًا بسطر يخلط بناءين للملف نفسه: في 2026-12-22 05:04 سقط 45 منتجًا من ملف جوجل لعسل الجبال، وأخذت 5 منتجات
+    سعر منتج آخر، ومثله في ملفات لغاته التسعة. وشرط القبول يفحص قبل الدمج، فلم يره."""
+    for _ in range(3):
+        p = subprocess.run(["git", "push", "origin", "main"], cwd=REPO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if p.returncode == 0:
+            return
+        mine = sh(["git", "rev-parse", "HEAD"])
+        sh(["git", "fetch", "-q", "origin", "main"])
+        r = subprocess.run(["git", "rebase", "-X", "theirs", "origin/main"], cwd=REPO, capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if r.returncode:
+            sh(["git", "rebase", "--abort"], check=False)      # لا يبقى المستودع عالقًا في منتصف الربط
+            die("تعذّر ربط الرفع فوق النسخة البعيدة: " + (r.stderr or r.stdout or "").strip()[:300])
+        whole_files(mine)
+    die("رُفض الرفع 3 مرات: " + (p.stderr or p.stdout or "").strip()[:300])
 
 
 def publish(changed):
