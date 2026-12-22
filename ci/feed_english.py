@@ -21,6 +21,7 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import feed_labels_i18n as LBL   # ترجمة التسميات (2026-10-11)
+from fp_enrich import SEASONS as AR_SEASONS
 G = "{http://base.google.com/ns/1.0}"
 REPO = os.environ.get("FEEDS_REPO_DIR") or r"C:\ads-api\feeds_repo"
 CACHE = os.path.join(REPO, "en_texts.json")          # كاش الإنجليزية (اسمه القديم باقٍ)
@@ -345,6 +346,12 @@ def _season(text):
     return next((name for name, rx in EN_SEASONS if rx.search(text or "")), None)
 
 
+def _season_ar(title):
+    """موسم العنوان العربي. ملفا سناب وميتا بلا custom_label_1، فكان كل عرض موسمي يُحسب «دائمًا» ويُستبعد من ملفهما
+    الإنجليزي: 14 من 38 في إنصاف، وفيها الأكثر مبيعًا (2026-12-22)."""
+    return next((name for name, rx in AR_SEASONS if rx.search(title or "")), "دائم")
+
+
 AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९", "0123456789" * 3)
 
 
@@ -487,7 +494,7 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
     for it, pid in zip(items, ids):
         e = sc.get(pid) or {}
         ar_title = ar_t[pid]
-        ar_season = (it.findtext(G + "custom_label_1") or "دائم").strip()
+        ar_season = (it.findtext(G + "custom_label_1") or _season_ar(ar_title)).strip()
         title = (e.get("title") or "").strip()
         if title:
             title = TITLE_FIX.get(f"{store}:{lang}:{pid}", title)
