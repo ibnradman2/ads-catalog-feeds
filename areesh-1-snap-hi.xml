@@ -4,10 +4,71 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 01:10:26 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:07:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">83194573</guid>
+      <g:id>83194573</g:id>
+      <g:title>5 किलो पेशावरी सिदर (बेर) शहद</g:title>
+      <g:description>5 किलो पेशावरी सिदर (बेर) शहद. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/5/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/sbwLr8GH2EiWaM0GjFlsTSXb7R1P32CWr5TsNZsz.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>575.00 SAR</g:price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007005</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">1225774404</guid>
+      <g:id>1225774404</g:id>
+      <g:title>पहाड़ी सिदर शहद 2 किलो</g:title>
+      <g:description>पहाड़ी सिदर शहद 2 किलो. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/2/p1225774404?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/SAQ9E9yYKsJVPTJchn6vQITnz5tqcKV9bFqWTdrJ.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>918.00 SAR</g:price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041021004</g:item_group_id>
+      <g:shipping_weight>2.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">378951093</guid>
+      <g:id>378951093</g:id>
+      <g:title>हद्रमी सिद्र शहद 1 किलो</g:title>
+      <g:description>हद्रमी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/1/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/xok4Bbw7fjjxNzsgtrqwlqoVKTOToaVXrFR6AFDr.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>450.00 SAR</g:price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0011207003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    </item>
+    <item>
+      <guid isPermaLink="false">146284993</guid>
+      <g:id>146284993</g:id>
+      <g:title>3 किलो प्राकृतिक सिदर शहद</g:title>
+      <g:description>3 किलो प्राकृतिक सिदर शहद. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/NrIYtY5Mk2GNnTxqB8QErYxprwfsSro7e191Eojp.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>299.00 SAR</g:price>
+      <g:sale_price>149.01 SAR</g:sale_price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>15152003</g:item_group_id>
+      <g:shipping_weight>3.5 kg</g:shipping_weight>
+    </item>
     <item>
       <guid isPermaLink="false">2097645574</guid>
       <g:id>2097645574</g:id>
@@ -186,21 +247,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">378951093</guid>
-      <g:id>378951093</g:id>
-      <g:title>हद्रमी सिद्र शहद 1 किलो</g:title>
-      <g:description>हद्रमी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/1/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/xok4Bbw7fjjxNzsgtrqwlqoVKTOToaVXrFR6AFDr.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>450.00 SAR</g:price>
-      <g:brand>अरीश</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0011207003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">26663992</guid>
@@ -507,6 +553,21 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     </item>
     <item>
+      <guid isPermaLink="false">153943694</guid>
+      <g:id>153943694</g:id>
+      <g:title>3 किलो प्राकृतिक सिद्र शहद + 3 किलो प्राकृतिक फूलों का शहद</g:title>
+      <g:description>3 किलो प्राकृतिक सिद्र शहद + 3 किलो प्राकृतिक फूलों का शहद. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/hi/3-3/p153943694?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/gSyLROe78536IAiJE0myu6dngyVKXNR39Eg4lJSq.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>419.00 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>अरीश</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>6.0 kg</g:shipping_weight>
+    </item>
+    <item>
       <guid isPermaLink="false">14589094</guid>
       <g:id>14589094</g:id>
       <g:title>4 किलो प्राकृतिक सिद्र शहद + 2 किलो फूलों का शहद मुफ़्त</g:title>
@@ -618,21 +679,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041006003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">83194573</guid>
-      <g:id>83194573</g:id>
-      <g:title>5 किलो पेशावरी सिदर (बेर) शहद</g:title>
-      <g:description>5 किलो पेशावरी सिदर (बेर) शहद. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/5/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/sbwLr8GH2EiWaM0GjFlsTSXb7R1P32CWr5TsNZsz.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>575.00 SAR</g:price>
-      <g:brand>अरीश</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007005</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">973260804</guid>
@@ -892,21 +938,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">1225774404</guid>
-      <g:id>1225774404</g:id>
-      <g:title>पहाड़ी सिदर शहद 2 किलो</g:title>
-      <g:description>पहाड़ी सिदर शहद 2 किलो. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/2/p1225774404?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/SAQ9E9yYKsJVPTJchn6vQITnz5tqcKV9bFqWTdrJ.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>918.00 SAR</g:price>
-      <g:brand>अरीश</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041021004</g:item_group_id>
-      <g:shipping_weight>2.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">1789520129</guid>
@@ -1631,22 +1662,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0061009015</g:item_group_id>
       <g:shipping_weight>0.515 kg</g:shipping_weight>
-    </item>
-    <item>
-      <guid isPermaLink="false">146284993</guid>
-      <g:id>146284993</g:id>
-      <g:title>3 किलो प्राकृतिक सिदर शहद</g:title>
-      <g:description>3 किलो प्राकृतिक सिदर शहद. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/NrIYtY5Mk2GNnTxqB8QErYxprwfsSro7e191Eojp.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>299.00 SAR</g:price>
-      <g:sale_price>149.01 SAR</g:sale_price>
-      <g:brand>अरीश</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>15152003</g:item_group_id>
-      <g:shipping_weight>3.5 kg</g:shipping_weight>
     </item>
     <item>
       <guid isPermaLink="false">283801056</guid>

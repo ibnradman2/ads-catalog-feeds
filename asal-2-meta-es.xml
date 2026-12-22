@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 01:10:28 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:07:16 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1017059861</g:id>
+      <g:title>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol</g:title>
+      <g:description>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/oferta-de-1-kg-de-miel-de-comino-negro-1-kg-de-miel-de-flor-de-tr-bol/p1017059861?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>84471662</g:id>
       <g:title>Propóleo Natural - 65 g</g:title>
@@ -1135,12 +1141,6 @@
       <g:title>Medio kilo de miel de Sidr de Cachemira + medio kilo de miel de comino negro + 2 envases de miel con jengibre, limón y cúrcuma (470 g) + granos de com</g:title>
       <g:description>Medio kilo de miel de Sidr de Cachemira + medio kilo de miel de comino negro + 2 envases de miel con jengibre, limón y cúrcuma (470 g) + granos de comino negro. 2.44 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/medio-kilo-de-miel-de-sidr-de-cachemira-medio-kilo-de-miel-de-comino-negro-2-env/p1030292422?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1017059861</g:id>
-      <g:title>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol</g:title>
-      <g:description>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/oferta-de-1-kg-de-miel-de-comino-negro-1-kg-de-miel-de-flor-de-tr-bol/p1017059861?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>101060786</g:id>
