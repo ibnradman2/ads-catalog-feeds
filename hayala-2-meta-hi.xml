@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:09:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006358433</g:id>
+      <g:title>पिसा लहसुन 500gm</g:title>
+      <g:description>पिसा लहसुन 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>सुपर नेगिन केसर 5 ग्राम</g:title>
+      <g:description>सुपर नेगिन केसर 5 ग्राम. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/hi/5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>2106298714</g:id>
       <g:title>प्रथम श्रेणी की जंबो अमेरिकन इलायची नंबर 2, 7 मिमी मोटाई, 5 किलो कार्टन</g:title>
@@ -259,12 +271,6 @@
       <g:title>जंगली ज़ातर की पत्तियाँ 1 किलो</g:title>
       <g:description>जंगली ज़ातर की पत्तियाँ 1 किलो. 1.5 kg.</g:description>
       <g:link>https://hayala.co/hi/1/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>398016781</g:id>
-      <g:title>सुपर नेगिन केसर 5 ग्राम</g:title>
-      <g:description>सुपर नेगिन केसर 5 ग्राम. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/hi/5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1079475470</g:id>
@@ -757,12 +763,6 @@
       <g:title>पिसी हल्दी 500gm</g:title>
       <g:description>पिसी हल्दी 500gm. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500gm/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2006358433</g:id>
-      <g:title>पिसा लहसुन 500gm</g:title>
-      <g:description>पिसा लहसुन 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1474254823</g:id>

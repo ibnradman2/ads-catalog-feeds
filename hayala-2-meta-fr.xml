@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:09:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006358433</g:id>
+      <g:title>Ail en poudre 500 g</g:title>
+      <g:description>Ail en poudre 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/ail-en-poudre-500-g/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>Safran Super Negin 5 g</g:title>
+      <g:description>Safran Super Negin 5 g. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/fr/safran-super-negin-5-g/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>2106298714</g:id>
       <g:title>Cardamome américaine jumbo de premier choix n° 2, calibre 7 mm, carton de 5 kg</g:title>
@@ -259,12 +271,6 @@
       <g:title>Feuilles de thym sauvage 1 kg</g:title>
       <g:description>Feuilles de thym sauvage 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/fr/feuilles-de-thym-sauvage-1-kg/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>398016781</g:id>
-      <g:title>Safran Super Negin 5 g</g:title>
-      <g:description>Safran Super Negin 5 g. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/fr/safran-super-negin-5-g/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1079475470</g:id>
@@ -757,12 +763,6 @@
       <g:title>Curcuma en poudre 500 g</g:title>
       <g:description>Curcuma en poudre 500 g. 1.0 kg.</g:description>
       <g:link>https://hayala.co/fr/curcuma-en-poudre-500-g/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>2006358433</g:id>
-      <g:title>Ail en poudre 500 g</g:title>
-      <g:description>Ail en poudre 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/fr/ail-en-poudre-500-g/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1474254823</g:id>

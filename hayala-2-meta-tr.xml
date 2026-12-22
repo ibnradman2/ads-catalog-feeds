@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:09:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006358433</g:id>
+      <g:title>Öğütülmüş Sarımsak 500 gr</g:title>
+      <g:description>Öğütülmüş Sarımsak 500 gr. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/t-lm-sar-msak-500-gr/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>Süper Negin Safran 5 Gram</g:title>
+      <g:description>Süper Negin Safran 5 Gram. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/tr/s-per-negin-safran-5-gram/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2106298714</g:id>
       <g:title>Amerikan Kakule Jumbo Birinci Sınıf No. 2, 7 mm Kalınlık 5 Kg Karton</g:title>
@@ -259,12 +271,6 @@
       <g:title>Yabani Kekik Yaprağı 1 Kg</g:title>
       <g:description>Yabani Kekik Yaprağı 1 Kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tr/yabani-kekik-yapra-1-kg/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>398016781</g:id>
-      <g:title>Süper Negin Safran 5 Gram</g:title>
-      <g:description>Süper Negin Safran 5 Gram. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/tr/s-per-negin-safran-5-gram/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1079475470</g:id>
@@ -757,12 +763,6 @@
       <g:title>Öğütülmüş Zerdeçal 500 gr</g:title>
       <g:description>Öğütülmüş Zerdeçal 500 gr. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tr/t-lm-zerde-al-500-gr/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>2006358433</g:id>
-      <g:title>Öğütülmüş Sarımsak 500 gr</g:title>
-      <g:description>Öğütülmüş Sarımsak 500 gr. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/t-lm-sar-msak-500-gr/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1474254823</g:id>

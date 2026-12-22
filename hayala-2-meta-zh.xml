@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:09:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006358433</g:id>
+      <g:title>蒜粉 500克</g:title>
+      <g:description>蒜粉 500克. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/zh/500/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>特级Negin藏红花 5克</g:title>
+      <g:description>特级Negin藏红花 5克. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/zh/negin-5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>2106298714</g:id>
       <g:title>美国巨型小豆蔻2号7毫米5公斤整箱</g:title>
@@ -259,12 +271,6 @@
       <g:title>野生百里香叶1公斤</g:title>
       <g:description>野生百里香叶1公斤. 1.5 kg.</g:description>
       <g:link>https://hayala.co/zh/1/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>398016781</g:id>
-      <g:title>特级Negin藏红花 5克</g:title>
-      <g:description>特级Negin藏红花 5克. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/zh/negin-5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1079475470</g:id>
@@ -757,12 +763,6 @@
       <g:title>姜黄粉 500克</g:title>
       <g:description>姜黄粉 500克. 1.0 kg.</g:description>
       <g:link>https://hayala.co/zh/500/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>2006358433</g:id>
-      <g:title>蒜粉 500克</g:title>
-      <g:description>蒜粉 500克. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/zh/500/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1474254823</g:id>

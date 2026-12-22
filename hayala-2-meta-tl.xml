@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 17:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:09:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2006358433</g:id>
+      <g:title>Giniling na Bawang 500gm</g:title>
+      <g:description>Giniling na Bawang 500gm. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-bawang-500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>398016781</g:id>
+      <g:title>Super Nakhil na Safron 5 Gramo</g:title>
+      <g:description>Super Nakhil na Safron 5 Gramo. 0.505 kg.</g:description>
+      <g:link>https://hayala.co/tl/super-nakhil-na-safron-5-gramo/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>2106298714</g:id>
       <g:title>Amerikanong Jumbo Cardamom na Unang Grado Blg. 2, 7 mm, Karton na 5 Kilo</g:title>
@@ -259,12 +271,6 @@
       <g:title>Dahon ng Ligaw na Thyme 1 Kilo</g:title>
       <g:description>Dahon ng Ligaw na Thyme 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-1-kilo/p140660040?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>398016781</g:id>
-      <g:title>Super Nakhil na Safron 5 Gramo</g:title>
-      <g:description>Super Nakhil na Safron 5 Gramo. 0.505 kg.</g:description>
-      <g:link>https://hayala.co/tl/super-nakhil-na-safron-5-gramo/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1079475470</g:id>
@@ -757,12 +763,6 @@
       <g:title>Giniling na Luyang Dilaw 500gm</g:title>
       <g:description>Giniling na Luyang Dilaw 500gm. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tl/giniling-na-luyang-dilaw-500gm/p373779673?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2006358433</g:id>
-      <g:title>Giniling na Bawang 500gm</g:title>
-      <g:description>Giniling na Bawang 500gm. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-bawang-500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1474254823</g:id>
