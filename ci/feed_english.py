@@ -467,7 +467,10 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
     ar_t = {pid: (it.findtext(G + "title") or it.findtext("title") or "").strip() for it, pid in zip(items, ids)}
     before = dict(cache.get(store, {}))
     fetched, stop = refresh(store, [i for i in ids if i], cache, lang, budget, ar_t)
-    cache = merge_save(cache, store, before, lang)
+    try:
+        cache = merge_save(cache, store, before, lang)
+    except PermissionError as e:   # النصوص كلها في الذاكرة: الملف يُبنى بها، والدفعة تُجلب في الجولة التالية (P-3693، 6 ملفات سقطت 12-22 09:00)
+        print(f"⚠️ لم يُحفظ كاش {lang} ({store}): {type(e).__name__}، والملف يُبنى من الذاكرة", file=sys.stderr)
     sc = cache.get(store, {})
     parent = {c: p for p in root.iter() for c in p}
     excluded, kept, untranslated = [], 0, set()
