@@ -4,10 +4,55 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 02:12:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:11:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">592690627</guid>
+      <g:id>592690627</g:id>
+      <g:title>天然百花蜂蜜 1公斤</g:title>
+      <g:description>天然百花蜂蜜 1公斤. 花蜜. 1.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/zh/1/p592690627?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/qbqyN/xiM1jMWE6zn2HgXeRcR1K65XNWfJlOzmBl88GscZ.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>100.00 SAR</g:price>
+      <g:sale_price>49.00 SAR</g:sale_price>
+      <g:brand>Insaf</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>592690627</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1659176580</guid>
+      <g:id>1659176580</g:id>
+      <g:title>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉</g:title>
+      <g:description>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉. 礼品. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/zh/4-2/p1659176580?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/qbqyN/eXJpxSkOLLiZ05zBWAg34CVY6hddP51fLfLzbLXR.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>419.99 SAR</g:price>
+      <g:sale_price>199.00 SAR</g:sale_price>
+      <g:brand>Insaf</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>6.5 kg</g:shipping_weight>
+    <g:mpn>1659176580</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>冬季</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1745075758</guid>
+      <g:id>1745075758</g:id>
+      <g:title>天然白色Majra蜂蜜 500克</g:title>
+      <g:description>天然白色Majra蜂蜜 500克. 白色马吉拉蜂蜜. 1.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/zh/majra-500/p1745075758?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/qbqyN/b2jwXReFMZzsrdmi5zMETcErnEq0VgdRX6oOEBjo.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>92.00 SAR</g:price>
+      <g:sale_price>56.35 SAR</g:sale_price>
+      <g:brand>Insaf</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:mpn>1745075758</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>白色马吉拉蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1458505546</guid>
       <g:id>1458505546</g:id>
@@ -188,21 +233,6 @@
       <g:shipping_weight>0.9 kg</g:shipping_weight>
     <g:mpn>504364220</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>其他蜂蜜</g:custom_label_3><g:unit_pricing_measure>400g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">592690627</guid>
-      <g:id>592690627</g:id>
-      <g:title>天然百花蜂蜜 1公斤</g:title>
-      <g:description>天然百花蜂蜜 1公斤. 花蜜. 1.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/zh/1/p592690627?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/qbqyN/xiM1jMWE6zn2HgXeRcR1K65XNWfJlOzmBl88GscZ.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>100.00 SAR</g:price>
-      <g:sale_price>49.00 SAR</g:sale_price>
-      <g:brand>Insaf</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>592690627</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1610749424</guid>
       <g:id>1610749424</g:id>
       <g:title>黑种草籽蜂蜜 500克</g:title>
@@ -337,21 +367,6 @@
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>673263980</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>花蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1745075758</guid>
-      <g:id>1745075758</g:id>
-      <g:title>天然白色Majra蜂蜜 500克</g:title>
-      <g:description>天然白色Majra蜂蜜 500克. 白色马吉拉蜂蜜. 1.0 kg.</g:description>
-      <g:link>https://insafcompany.sa/zh/majra-500/p1745075758?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/qbqyN/b2jwXReFMZzsrdmi5zMETcErnEq0VgdRX6oOEBjo.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>92.00 SAR</g:price>
-      <g:sale_price>56.35 SAR</g:sale_price>
-      <g:brand>Insaf</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>1745075758</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>全年</g:custom_label_1><g:custom_label_2>100以下</g:custom_label_2><g:custom_label_3>白色马吉拉蜂蜜</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1382517036</guid>
       <g:id>1382517036</g:id>
       <g:title>蜂花粉 250克</g:title>
@@ -396,21 +411,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>4.5 kg</g:shipping_weight>
     <g:mpn>2016323095</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 丙</g:custom_label_0><g:custom_label_1>冬季</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
-    <item>
-      <guid isPermaLink="false">1659176580</guid>
-      <g:id>1659176580</g:id>
-      <g:title>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉</g:title>
-      <g:description>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉. 礼品. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/zh/4-2/p1659176580?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/qbqyN/eXJpxSkOLLiZ05zBWAg34CVY6hddP51fLfLzbLXR.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>419.99 SAR</g:price>
-      <g:sale_price>199.00 SAR</g:sale_price>
-      <g:brand>Insaf</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>6.5 kg</g:shipping_weight>
-    <g:mpn>1659176580</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>表现 乙</g:custom_label_0><g:custom_label_1>冬季</g:custom_label_1><g:custom_label_2>100至299</g:custom_label_2><g:custom_label_3>礼品</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1419760550</guid>
       <g:id>1419760550</g:id>

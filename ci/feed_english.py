@@ -101,8 +101,18 @@ try:
     TITLE_FIX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "title_fix.json"), encoding="utf-8"))
 except (OSError, ValueError):
     TITLE_FIX = {}
-MIXED_EN = re.compile(r"(the|with|and|of|for|honey|jar|jars|natural|pure|box|bottle|delivery|free|offer|gift)", re.I)
+MIXED_EN = re.compile(r"\b(the|with|and|of|for|honey|jar|jars|natural|pure|box|bottle|delivery|free|offer|gift)\b", re.I)
+# كلمات من القائمة هي كلمات صحيحة في لغتها أو مستعارة فيها، فلا تُعدّ خلطًا (قياس 2026-12-22 على الملفات الحية: كانت
+# تستبعد 147 عنوانًا فلبينيًّا و58 إسبانيًّا سليمًا لو عمل حد الكلمة بلا هذا الاستثناء، P-3824)
+MIXED_OK = {"tl": {"natural", "honey", "box", "gift"}, "es": {"natural", "box"}, "id": {"box"}}
 BRAND_PHRASES = re.compile(r"Honey Bros|Premium Manuka Honey|Manuka Honey|Black Seed Honey", re.I)
+
+
+def _mixed_en(lang, title):
+    """عدد الكلمات الإنجليزية الدخيلة في عنوان مترجم."""
+    return sum(w.lower() not in MIXED_OK.get(lang, ()) for w in MIXED_EN.findall(BRAND_PHRASES.sub(" ", title)))
+
+
 # نوع المنتج بالإنجليزية. القيمة الجديدة غير المترجمة يُحذف حقلها من الملف الإنجليزي وتُذكر في
 # ملخص التشغيل، حتى لا يصل نص عربي إلى المصدر الإنجليزي.
 EN_PRODUCT_TYPE = {
@@ -495,7 +505,7 @@ def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
         # المفتاح يقبل رمز سلة (ind) ورمز Merchant (id): استبعاد google:areesh:id بقي بلا أثر من 11-05 إلى 11-22 لهذا (P جديدة)
         elif pid in (PLATFORM_EXCLUDE.get(f"{PLATFORM}:{store}:{lang}") or ())                 or pid in (PLATFORM_EXCLUDE.get(f"{PLATFORM}:{store}:{mlang}") or ()):
             why = "منتج رفضته المنصة في هذا الملف وحده"
-        elif lang in ("tl", "id", "fr", "tr", "es", "it", "pt") and len(MIXED_EN.findall(BRAND_PHRASES.sub(" ", title))) >= 1                 and lang != "fr" or (lang in ("fr", "tr", "es", "it", "pt") and len(MIXED_EN.findall(BRAND_PHRASES.sub(" ", title))) >= 2):
+        elif lang in ("tl", "id", "fr", "tr", "es", "it", "pt") and _mixed_en(lang, title) >= 1                 and lang != "fr" or (lang in ("fr", "tr", "es", "it", "pt") and _mixed_en(lang, title) >= 2):
             why = "ترجمة مختلطة بكلمات إنجليزية"
         elif lang == "en" and _arabic_share(desc) > 0.05:
             why = "الوصف بلا ترجمة"
