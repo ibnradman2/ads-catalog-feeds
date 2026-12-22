@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:07:16 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:12:37 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -13,6 +13,66 @@
       <g:title>Çörek Otlu Bal 1 Kilo + Yonca Çiçeği Balı 1 Kilo Teklifi</g:title>
       <g:description>Çörek Otlu Bal 1 Kilo + Yonca Çiçeği Balı 1 Kilo Teklifi. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/rek-otlu-bal-1-kilo-yonca-i-e-i-bal-1-kilo-teklifi/p1017059861?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>138985906</g:id>
+      <g:title>Yerli Sidr Balı 500 gr</g:title>
+      <g:description>Yerli Sidr Balı 500 gr. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/yerli-sidr-bal-500-gr/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1695821747</g:id>
+      <g:title>Moringa Balı 250 Gram</g:title>
+      <g:description>Moringa Balı 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/moringa-bal-250-gram/p1695821747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1121679642</g:id>
+      <g:title>Ginseng 15 gr</g:title>
+      <g:description>Ginseng 15 gr. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/ginseng-15-gr/p1121679642?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1204991584</g:id>
+      <g:title>Arı Zehirli Krem</g:title>
+      <g:description>Arı Zehirli Krem. 0.02 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/ar-zehirli-krem/p1204991584?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>480352283</g:id>
+      <g:title>Arı Ana Sütü 15 gr</g:title>
+      <g:description>Arı Ana Sütü 15 gr. 0.515 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/ar-ana-s-t-15-gr/p480352283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1849198782</g:id>
+      <g:title>Moringa Balı 2 kg</g:title>
+      <g:description>Moringa Balı 2 kg. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/moringa-bal-2-kg/p1849198782?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1819634026</g:id>
+      <g:title>Hail Talh Balı 500 Gram</g:title>
+      <g:description>Hail Talh Balı 500 Gram. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/hail-talh-bal-500-gram/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1880326017</g:id>
+      <g:title>Etl Balı (Sal) 1 Kilo</g:title>
+      <g:description>Etl Balı (Sal) 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/etl-bal-sal-1-kilo/p1880326017?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1129449226</g:id>
+      <g:title>Etl Balı (Sal) 250 Gram</g:title>
+      <g:description>Etl Balı (Sal) 250 Gram. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/etl-bal-sal-250-gram/p1129449226?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1279698288</g:id>
+      <g:title>Bal Teklifi Asimi Kraliyet Sidr Balı + Güney Dağ Sidr Balı + Güney Semer Dikeni Balı + Güney Seçkin Talh Balı</g:title>
+      <g:description>Bal Teklifi Asimi Kraliyet Sidr Balı + Güney Dağ Sidr Balı + Güney Semer Dikeni Balı + Güney Seçkin Talh Balı. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/bal-teklifi-asimi-kraliyet-sidr-bal-g-ney-da-sidr-bal-g-ney-semer-dikeni-bal-g-n/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>84471662</g:id>
@@ -277,12 +337,6 @@
       <g:title>Yeni Zelanda Manuka Balı Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 g</g:title>
       <g:description>Yeni Zelanda Manuka Balı Honey Bros Premium Manuka Honey UMF+5, MGO 100+, 250 g. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/yeni-zelanda-manuka-bal-honey-bros-premium-manuka-honey-umf-5-mgo-100-250-g/p1531426089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1204991584</g:id>
-      <g:title>Arı Zehirli Krem</g:title>
-      <g:description>Arı Zehirli Krem. 0.02 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/ar-zehirli-krem/p1204991584?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1436534649</g:id>
@@ -669,12 +723,6 @@
       <g:link>https://asalaljebal.sa/tr/ar-poleni-1-kg/p501836455?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>480352283</g:id>
-      <g:title>Arı Ana Sütü 15 gr</g:title>
-      <g:description>Arı Ana Sütü 15 gr. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/ar-ana-s-t-15-gr/p480352283?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>473047885</g:id>
       <g:title>Öğütülmüş Hint Kostu 150 g</g:title>
       <g:description>Öğütülmüş Hint Kostu 150 g. 0.65 kg.</g:description>
@@ -849,28 +897,10 @@
       <g:link>https://asalaljebal.sa/tr/mercank-k-bal-10-kg-galon-toptan-fiyat/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1880326017</g:id>
-      <g:title>Etl Balı (Sal) 1 Kilo</g:title>
-      <g:description>Etl Balı (Sal) 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/etl-bal-sal-1-kilo/p1880326017?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1870910750</g:id>
       <g:title>1 Kg Siyah Kuru Üzüm + 600 Gram Doğal Sidr Balı</g:title>
       <g:description>1 Kg Siyah Kuru Üzüm + 600 Gram Doğal Sidr Balı. 2.1 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/1-kg-siyah-kuru-z-m-600-gram-do-al-sidr-bal/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1849198782</g:id>
-      <g:title>Moringa Balı 2 kg</g:title>
-      <g:description>Moringa Balı 2 kg. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/moringa-bal-2-kg/p1849198782?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1819634026</g:id>
-      <g:title>Hail Talh Balı 500 Gram</g:title>
-      <g:description>Hail Talh Balı 500 Gram. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/hail-talh-bal-500-gram/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1819446678</g:id>
@@ -937,12 +967,6 @@
       <g:title>Ürdün Sıvı Propolis 50 ml</g:title>
       <g:description>Ürdün Sıvı Propolis 50 ml. 0.05 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/rd-n-s-v-propolis-50-ml/p1704938777?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1695821747</g:id>
-      <g:title>Moringa Balı 250 Gram</g:title>
-      <g:description>Moringa Balı 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/moringa-bal-250-gram/p1695821747?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1688053025</g:id>
@@ -1023,12 +1047,6 @@
       <g:link>https://asalaljebal.sa/tr/petekli-kraliyet-sidr-bal-10-kilo/p1407401907?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>138985906</g:id>
-      <g:title>Yerli Sidr Balı 500 gr</g:title>
-      <g:description>Yerli Sidr Balı 500 gr. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/yerli-sidr-bal-500-gr/p138985906?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1376557630</g:id>
       <g:title>Bomba Fırsatı 3 Kutu Kuruyemişli Bal</g:title>
       <g:description>Bomba Fırsatı 3 Kutu Kuruyemişli Bal. 1.5 kg.</g:description>
@@ -1101,22 +1119,10 @@
       <g:link>https://asalaljebal.sa/tr/da-sidr-bal-250-gr/p1158327183?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1129449226</g:id>
-      <g:title>Etl Balı (Sal) 250 Gram</g:title>
-      <g:description>Etl Balı (Sal) 250 Gram. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/etl-bal-sal-250-gram/p1129449226?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1125352869</g:id>
       <g:title>Yonca Çiçeği Balı 2 Kilo</g:title>
       <g:description>Yonca Çiçeği Balı 2 Kilo. 2.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/yonca-i-e-i-bal-2-kilo/p1125352869?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1121679642</g:id>
-      <g:title>Ginseng 15 gr</g:title>
-      <g:description>Ginseng 15 gr. 0.515 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/ginseng-15-gr/p1121679642?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1113268922</g:id>
@@ -1441,12 +1447,6 @@
       <g:title>5 Kg Peşaver Sidr Balı, Polen ve Çörek Otu ile Yüzde 15 İndirimli</g:title>
       <g:description>5 Kg Peşaver Sidr Balı, Polen ve Çörek Otu ile Yüzde 15 İndirimli. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/5-kg-pe-aver-sidr-bal-polen-ve-rek-otu-ile-y-zde-15-i-ndirimli/p1938149777?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1279698288</g:id>
-      <g:title>Bal Teklifi Asimi Kraliyet Sidr Balı + Güney Dağ Sidr Balı + Güney Semer Dikeni Balı + Güney Seçkin Talh Balı</g:title>
-      <g:description>Bal Teklifi Asimi Kraliyet Sidr Balı + Güney Dağ Sidr Balı + Güney Semer Dikeni Balı + Güney Seçkin Talh Balı. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/bal-teklifi-asimi-kraliyet-sidr-bal-g-ney-da-sidr-bal-g-ney-semer-dikeni-bal-g-n/p1279698288?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>612621130</g:id>
