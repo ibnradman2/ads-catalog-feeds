@@ -55,7 +55,7 @@
   "asal-en": {
    "store": "asal",
    "account_id": "262993710",
-   "data_source_id": "10749387459",
+   "data_source_id": "10760550476",
    "file": "asal-2-google-en.xml"
   },
   "areesh": {
@@ -67,7 +67,7 @@
   "areesh-en": {
    "store": "areesh",
    "account_id": "742634052",
-   "data_source_id": "10759279300",
+   "data_source_id": "10761968521",
    "file": "areesh-1-google-en.xml"
   },
   "hayala": {
@@ -79,14 +79,14 @@
   "hayala-en": {
    "store": "hayala",
    "account_id": "683146519",
-   "data_source_id": "10758050925",
+   "data_source_id": "10760550656",
    "file": "hayala-2-google-en.xml"
   },
-  "insaf": {
+  "insaf-en": {
    "store": "insaf",
    "account_id": "5684879639",
-   "data_source_id": "10761468783",
-   "file": "insaf-1-google.xml"
+   "data_source_id": "10776140750",
+   "file": "insaf-1-google-en.xml"
   }
  }
 }
