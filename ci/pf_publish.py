@@ -2,11 +2,15 @@
 """ناشر ملفات المنتجات: التوليد، وشرط القبول، والنسخ إلى المستودع، والرفع، والتحقق من الروابط."""
 import datetime as dt
 import json, os, subprocess, sys, time
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
 from pf_common import (BASE_URL, BUILD, DASH, FEEDS, IN_CI, LANG_FILE, MIN_LANG_RATIO, MIN_RATIO,
                        POLL_SECONDS, REPO, UA, VOLATILE, count_products, die, sh)
+
+DEVICE_TAG = "device-alive"
+DEVICE_MINUTES = 90          # الجهاز ينشر كل ساعة: إن نجح خلال هذه المدة تخطى ناشر GitHub دوره
 
 
 def build_feeds():
@@ -134,6 +138,52 @@ def whole_files(mine):
         sh(["git", "commit", "-q", "-m", "ملفات المنتجات كاملة كما بُنيت، بعد رفعين متزامنين"])
 
 
+def sync_first():
+    """قبل البناء: نسخة الجهاز تصير فوق آخر رفع بعيد، ولا يُكتم الفشل.
+
+    كان الجلب يُرفض بصمت إن كتب محرك الترجمة في ملفات النصوص بعد آخر رفع وغيّرها ناشر GitHub أيضًا، فيُبنى الرفع
+    على نسخة قديمة ثم يُرفض (2026-12-22 05:00، وقبله 22 مرة منذ 2026-09-27). فالتعديل المحلي يُحفظ أولًا."""
+    behind = lambda: sh(["git", "rev-list", "--count", "HEAD..origin/main"], check=False) not in ("", "0")
+    sh(["git", "fetch", "-q", "origin", "main"], check=False)
+    if not behind():
+        return
+    if sh(["git", "status", "--porcelain"], check=False):
+        sh(["git", "add", "-A"])
+        sh(["git", "commit", "-q", "-m", "تعديلات محلية قبل الجلب"])
+    if sh(["git", "rev-list", "--count", "origin/main..HEAD"], check=False) in ("", "0"):
+        sh(["git", "merge", "-q", "--ff-only", "origin/main"], check=False)
+    else:
+        # تفرّع الفرعان: يُدمج البعيد وتبقى ملفاتنا كاملة، فالبناء بعد لحظات يكتبها من سلة. بغير هذا توقّف النشر المحلي 101 ساعة
+        # (2026-10-15). «-X ours» لا «-s ours»: الثاني يرمي كل ما أضافه البعيد، فحذف دمجُ 2026-12-04 سير العمل pages.yml
+        # فتعطل فحص الصفحات من GitHub وفشلت مهمة google_revive (P-google_revive-pages).
+        mine = sh(["git", "rev-parse", "HEAD"])
+        sh(["git", "merge", "-q", "-X", "ours", "--no-edit", "origin/main"], check=False)
+        if sh(["git", "rev-parse", "-q", "--verify", "MERGE_HEAD"], check=False):
+            # تعارض لا يحلّه «-X ours» (حذف مقابل تعديل): الطريقة القديمة، ثم إرجاع سير العمل من البعيد
+            sh(["git", "merge", "--abort"], check=False)
+            sh(["git", "merge", "-q", "-s", "ours", "--no-edit", "origin/main"], check=False)
+            sh(["git", "checkout", "origin/main", "--", ".github"], check=False)
+            if sh(["git", "status", "--porcelain", "--", ".github"], check=False):
+                sh(["git", "commit", "-q", "-m", "إرجاع سير العمل من البعيد بعد الدمج", "--", ".github"], check=False)
+        whole_files(mine)
+    if behind():
+        print("🔴 تعذّر الجلب: نسخة الجهاز أقدم من المنشور. الرفع سيربط فوقه ويأخذ ملفات هذا البناء كاملة.")
+
+
+def beat():
+    """بعد نشر ناجح من الجهاز: وسم واحد في المستودع بوقته. يقرؤه ناشر GitHub فلا ينشر الاثنان معًا."""
+    sh(["git", "tag", "-f", "-a", DEVICE_TAG, "-m", "آخر نشر ناجح من الجهاز"], check=False)
+    sh(["git", "push", "-q", "-f", "origin", "refs/tags/" + DEVICE_TAG], check=False)
+
+
+def device_minutes(now=None):
+    """على GitHub: كم دقيقة مضت على آخر نشر ناجح من الجهاز، أو None إن لم يُعرف (فينشر GitHub)."""
+    ref = "refs/tags/" + DEVICE_TAG
+    sh(["git", "fetch", "-q", "--depth", "1", "origin", f"+{ref}:{ref}"], check=False)
+    t = sh(["git", "for-each-ref", "--format=%(taggerdate:unix)", ref], check=False)
+    return int(((now or time.time()) - int(t)) // 60) if t.isdigit() else None
+
+
 def push_main():
     """يرفع main. إن رُفض لتقدّم الأصل (تشغيلان متداخلان) يعيد ربط commit المحلي فوقه، ثم يأخذ ملفات البيانات من بنائنا كاملة.
 
@@ -171,31 +221,46 @@ def publish(changed):
     return sha, True
 
 
-def verify(rows, pushed):
-    """يتحقّق أن كل رابط يعيد 200 وبعدد المنتجات نفسه. ينتظر انتشار النسخة الجديدة."""
+def fresh_copy():
+    """على الجهاز: يكتب نسخة كلاودفلير من آخر رفع في الحال، فهي ما تقرؤه جوجل وميتا (dashboard/feeds_copy.py). True إن ساوته."""
+    try:
+        import feeds_copy
+        return feeds_copy.run(apply=True) == 0
+    except Exception as e:  # noqa: BLE001
+        print(f"🔴 نسخة كلاودفلير لم تُحدَّث ({type(e).__name__}: {str(e)[:120]}). تبقى قديمة حتى النسخ الساعي عند الدقيقة 37.")
+        return False
+
+
+def verify(rows, pushed, base=BASE_URL):
+    """يتحقّق أن كل رابط يقدّم الملف الذي بُني نفسه، وينتظر انتشار النسخة الجديدة قبل أن يُطلب من جوجل سحبها.
+
+    كان يقارن عدد المنتجات وحده، فقال «مطابق» للنسخة القديمة قبل وصول الجديدة: سحبها جوجل بأسعارها القديمة،
+    ولم يُرَ الملف التالف الذي وصل بعدها (2026-12-22 05:04)."""
     deadline = time.time() + (POLL_SECONDS if pushed else 60)
-    pending = {r["file"]: r for r in rows}
-    while pending:
-        for name in list(pending):
-            r = pending[name]
-            url = BASE_URL + name
-            try:
-                resp = requests.get(url, headers={"User-Agent": UA}, timeout=60)
-            except Exception as e:
-                r["http_status"], r["served_products"] = 0, None
-                r["note"] = type(e).__name__
-                continue
-            r["url"], r["http_status"] = url, resp.status_code
-            r["content_type"] = resp.headers.get("Content-Type", "")
-            r["served_products"] = count_products(resp.content) if resp.status_code == 200 else None
-            if resp.status_code == 200 and r["served_products"] == r["products"]:
-                r["note"] = "مطابق"
-                del pending[name]
-        if not pending or time.time() > deadline:
-            break
-        time.sleep(20)
-    for r in rows:
-        r.setdefault("url", BASE_URL + r["file"])
-        if r.get("note") != "مطابق":
-            r["note"] = "النسخة المنشورة لم تطابق بعدُ (قد يحتاج Pages دقائق إضافية)"
+
+    def same(r):
+        r["url"] = base + r["file"]
+        try:
+            resp = requests.get(r["url"], headers={"User-Agent": UA}, timeout=60)
+        except Exception as e:  # noqa: BLE001
+            r["http_status"], r["served_products"], r["note"] = 0, None, type(e).__name__
+            return False
+        r["http_status"], r["content_type"] = resp.status_code, resp.headers.get("Content-Type", "")
+        r["served_products"] = count_products(resp.content) if resp.status_code == 200 else None
+        with open(os.path.join(FEEDS, r["file"]), "rb") as f:
+            ok = resp.status_code == 200 and VOLATILE.sub(b"", resp.content) == VOLATILE.sub(b"", f.read())
+        r["note"] = "مطابق" if ok else "النسخة المنشورة لم تطابق بعدُ"
+        return ok
+
+    # الموقع يبدّل الملفات كلها معًا: يُنتظر أصغر ملف تغيّر، ثم يُقرأ الباقي مرة واحدة
+    first = min((r for r in rows if r.get("changed")), key=lambda r: r["bytes"], default=None) if pushed else None
+    while first and not same(first) and time.time() < deadline:
+        time.sleep(15)
+    pending = list(rows)
+    with ThreadPoolExecutor(8) as ex:
+        while pending:
+            pending = [r for r, ok in zip(pending, list(ex.map(same, pending))) if not ok]
+            if not pending or time.time() > deadline:
+                break
+            time.sleep(20)
     return rows

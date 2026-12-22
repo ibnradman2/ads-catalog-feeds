@@ -30,9 +30,10 @@ import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import pf_stores as S   # noqa: E402  (يقرأ stores.json عند الاستيراد، كما كان)
-from pf_common import BASE_URL, DASH, FEEDS, IN_CI, R, REPO, REPORT, count_products, die, sh   # noqa: E402
+from pf_common import BASE_URL, DASH, FEEDS, IN_CI, NEW_BASE, R, REPO, REPORT, count_products, die, sh   # noqa: E402
 from pf_google import google_fetch   # noqa: E402
-from pf_publish import build_feeds, copy_in, gate, publish, verify   # noqa: E402
+from pf_publish import (DEVICE_MINUTES, beat, build_feeds, copy_in, device_minutes, fresh_copy, gate, publish,   # noqa: E402
+                        sync_first, verify)
 from pf_snap import repoint, restore, snap_status, snap_uploads   # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -61,22 +62,17 @@ def main():
     if not os.path.isdir(REPO):
         die(f"مجلّد المستودع غير موجود: {REPO}")
     print(f"=== نشر ملفات المنتجات — {dt.datetime.now():%Y-%m-%d %H:%M} ===")
-    # جلب آخر نسخة أولًا: قد يكون الناشر الآخر (المهمة المحلية أو Actions) رفع قبلنا.
-    # بلا check: إن فشل الجلب يكمل كما كان، والرفع نفسه يرفض إن كان المستودع متأخّرًا.
-    sh(["git", "pull", "-q", "--ff-only", "origin", "main"], check=False)
-    if not IN_CI and sh(["git", "rev-list", "--count", "HEAD..origin/main"], check=False) not in ("", "0"):
-        # تفرّع الفرعان (رفع الناشر المحلي وActions في الوقت نفسه): يُدمج البعيد بلا أخذ ملفاته،
-        # لأن الملفات المحلية تُولَّد الآن من سلة فهي الأحدث. بغير هذا توقّف النشر المحلي 101 ساعة (2026-10-15).
-        # «-X ours» لا «-s ours»: الثاني يرمي كل ما أضافه البعيد، فحذف دمجُ 2026-12-04 سير العمل pages.yml
-        # فتعطل فحص الصفحات من GitHub وفشلت مهمة google_revive (P-google_revive-pages). والأول يأخذ ملفاتنا عند التعارض وحده.
-        sh(["git", "merge", "-q", "-X", "ours", "--no-edit", "origin/main"], check=False)
-        if sh(["git", "rev-parse", "-q", "--verify", "MERGE_HEAD"], check=False):
-            # تعارض لا يحلّه «-X ours» (حذف مقابل تعديل): الطريقة القديمة، ثم إرجاع سير العمل من البعيد
-            sh(["git", "merge", "--abort"], check=False)
-            sh(["git", "merge", "-q", "-s", "ours", "--no-edit", "origin/main"], check=False)
-            sh(["git", "checkout", "origin/main", "--", ".github"], check=False)
-            if sh(["git", "status", "--porcelain", "--", ".github"], check=False):
-                sh(["git", "commit", "-q", "-m", "إرجاع سير العمل من البعيد بعد الدمج", "--", ".github"], check=False)
+    if IN_CI and os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        # ناشر GitHub بديل عن الجهاز حين يُطفأ أو يفشل. وحين يعمل الجهاز ينشر واحد فقط (2026-12-22)
+        m = device_minutes()
+        if m is not None and m < DEVICE_MINUTES:
+            print(f"نشر الجهاز بنجاح قبل {m} دقيقة: لا ينشر GitHub معه.")
+            return
+    # جلب آخر نسخة أولًا: قد يكون الناشر الآخر (المهمة المحلية أو Actions) رفع قبلنا
+    if IN_CI or dry:
+        sh(["git", "pull", "-q", "--ff-only", "origin", "main"], check=False)
+    else:
+        sync_first()
     if not IN_CI and R is not None:   # كل مزامنة محلية تحدّث التصدير من السجل، فيرفعه copy_in مع الملفات (P-merchant-025)
         try:
             drift = S.export_stores(write=not dry)
@@ -103,11 +99,12 @@ def main():
         sh(["git", "checkout", "--", "*.xml"], check=False)
         return
     sha, pushed = publish(changed)
-    verify(rows, pushed)
+    base = NEW_BASE if not IN_CI and fresh_copy() else BASE_URL      # المنصات تقرأ من كلاودفلير، فتُكتب نسختها قبل طلب جوجل
+    verify(rows, pushed, base)
     if pushed:
         google_fetch(changed)
-    ok =sum(1 for r in rows if r.get("http_status") == 200)
-    report = {"as_of": dt.datetime.now().isoformat(timespec="seconds"), "base_url": BASE_URL,
+    ok = sum(1 for r in rows if r.get("http_status") == 200)
+    report = {"as_of": dt.datetime.now().isoformat(timespec="seconds"), "base_url": base,
               "commit": sha, "pushed": pushed, "changed_files": changed,
               "files_ok": ok, "files_total": len(rows), "files": rows}
     json.dump(report, open(REPORT, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
@@ -116,6 +113,8 @@ def main():
     print(f"\n{ok} من {len(rows)} ملفًّا تعيد 200. التقرير: build" + chr(92) + "publish_feeds.json")
     if ok != len(rows):
         sys.exit(2)
+    if not IN_CI:
+        beat()
 
 
 if __name__ == "__main__":
