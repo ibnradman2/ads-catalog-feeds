@@ -63,6 +63,7 @@
 !ci/data/stores.json
 # صور إضافية لمنتجات بعينها (روابط https عامة فقط، أمر المالك 2026-10-06).
 !ci/data/extra_images.json
+!ci/data/title_fix.json
 
 # صور المنتجات المعتمدة من المالك (المادتان 21 و112): ملفات PNG تحت img فقط
 !img/
