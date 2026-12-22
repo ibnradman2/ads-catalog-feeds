@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 07:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:00:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -165,6 +165,12 @@
       <g:link>https://hayala.co/es/cardamomo-americano-jumbo-de-primera-calidad-n-mero-2-7-mm-caja-de-5-kg/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
+      <g:id>1053775856</g:id>
+      <g:title>12 envases de azafrán súper negin 12 gramos</g:title>
+      <g:description>12 envases de azafrán súper negin 12 gramos. 0.512 kg.</g:description>
+      <g:link>https://hayala.co/es/12-envases-de-azafr-n-s-per-negin-12-gramos/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
       <g:id>65975421</g:id>
       <g:title>Polen de palmera datilera 15 g</g:title>
       <g:description>Polen de palmera datilera 15 g. 0.515 kg.</g:description>
@@ -255,10 +261,28 @@
       <g:link>https://hayala.co/es/incienso-luban-dhakar-hojari-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
+      <g:id>1939267679</g:id>
+      <g:title>24 sobres de azafrán Super Negin de 24 g</g:title>
+      <g:description>24 sobres de azafrán Super Negin de 24 g. 0.524 kg.</g:description>
+      <g:link>https://hayala.co/es/24-sobres-de-azafr-n-super-negin-de-24-g/p1939267679?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
       <g:id>360158781</g:id>
       <g:title>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo</g:title>
       <g:description>18 envases de azafrán súper negin de 1 g + mortero de azafrán de regalo. 0.518 kg.</g:description>
       <g:link>https://hayala.co/es/18-envases-de-azafr-n-s-per-negin-de-1-g-mortero-de-azafr-n-de-regalo/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>757548514</g:id>
+      <g:title>6 envases de azafrán súper negin 6 gramos</g:title>
+      <g:description>6 envases de azafrán súper negin 6 gramos. 0.506 kg.</g:description>
+      <g:link>https://hayala.co/es/6-envases-de-azafr-n-s-per-negin-6-gramos/p757548514?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1232653674</g:id>
+      <g:title>2 envases de azafrán súper negin 10 gramos</g:title>
+      <g:description>2 envases de azafrán súper negin 10 gramos. 0.51 kg.</g:description>
+      <g:link>https://hayala.co/es/2-envases-de-azafr-n-s-per-negin-10-gramos/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1632683015</g:id>

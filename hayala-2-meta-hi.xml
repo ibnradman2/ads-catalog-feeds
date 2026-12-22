@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 07:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:00:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -177,6 +177,12 @@
       <g:link>https://hayala.co/hi/2-7-5/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
+      <g:id>1053775856</g:id>
+      <g:title>सुपर नेगिन केसर के 12 पैकेट 12 ग्राम</g:title>
+      <g:description>सुपर नेगिन केसर के 12 पैकेट 12 ग्राम. 0.512 kg.</g:description>
+      <g:link>https://hayala.co/hi/12-12/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
       <g:id>65975421</g:id>
       <g:title>खजूर का पराग (तलअ) 15 ग्राम</g:title>
       <g:description>खजूर का पराग (तलअ) 15 ग्राम. 0.515 kg.</g:description>
@@ -265,6 +271,30 @@
       <g:title>लुबान ज़ुकर हौजरी (50 ग्राम)</g:title>
       <g:description>लुबान ज़ुकर हौजरी (50 ग्राम). 0.55 kg.</g:description>
       <g:link>https://hayala.co/hi/50/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1939267679</g:id>
+      <g:title>24 पैक सुपर नक़ील केसर 24 ग्राम</g:title>
+      <g:description>24 पैक सुपर नक़ील केसर 24 ग्राम. 0.524 kg.</g:description>
+      <g:link>https://hayala.co/hi/24-24/p1939267679?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>360158781</g:id>
+      <g:title>18 पैक सुपर नक़ील केसर 18 ग्राम + उपहार में केसर ग्राइंडर</g:title>
+      <g:description>18 पैक सुपर नक़ील केसर 18 ग्राम + उपहार में केसर ग्राइंडर. 0.518 kg.</g:description>
+      <g:link>https://hayala.co/hi/18-18/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>757548514</g:id>
+      <g:title>सुपर नेगिन केसर के 6 पैकेट 6 ग्राम</g:title>
+      <g:description>सुपर नेगिन केसर के 6 पैकेट 6 ग्राम. 0.506 kg.</g:description>
+      <g:link>https://hayala.co/hi/6-6/p757548514?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1232653674</g:id>
+      <g:title>सुपर नेगिन केसर के 2 पैकेट 10 ग्राम</g:title>
+      <g:description>सुपर नेगिन केसर के 2 पैकेट 10 ग्राम. 0.51 kg.</g:description>
+      <g:link>https://hayala.co/hi/2-10/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1632683015</g:id>

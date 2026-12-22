@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:07:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:00:46 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -555,7 +555,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:product_type>عروضنا</g:product_type>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>2099040463</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>2099040463</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>خلطات العسل</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1991696573</guid>
       <g:id>1991696573</g:id>

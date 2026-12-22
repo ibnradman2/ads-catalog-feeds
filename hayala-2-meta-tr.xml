@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 07:01:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:00:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -177,6 +177,12 @@
       <g:link>https://hayala.co/tr/amerikan-kakule-jumbo-birinci-s-n-f-no-2-7-mm-kal-nl-k-5-kg-karton/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
+      <g:id>1053775856</g:id>
+      <g:title>12 Paket Süper Negin Safran 12 Gram</g:title>
+      <g:description>12 Paket Süper Negin Safran 12 Gram. 0.512 kg.</g:description>
+      <g:link>https://hayala.co/tr/12-paket-s-per-negin-safran-12-gram/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
       <g:id>65975421</g:id>
       <g:title>Hurma Poleni 15 g</g:title>
       <g:description>Hurma Poleni 15 g. 0.515 kg.</g:description>
@@ -265,6 +271,30 @@
       <g:title>Hojari Erkek Kündür (50 g)</g:title>
       <g:description>Hojari Erkek Kündür (50 g). 0.55 kg.</g:description>
       <g:link>https://hayala.co/tr/hojari-erkek-k-nd-r-50-g/p656732927?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1939267679</g:id>
+      <g:title>24 Paket Süper Negin Safran 24 g</g:title>
+      <g:description>24 Paket Süper Negin Safran 24 g. 0.524 kg.</g:description>
+      <g:link>https://hayala.co/tr/24-paket-s-per-negin-safran-24-g/p1939267679?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>360158781</g:id>
+      <g:title>18 Ambalaj Süper Nakil Safran 18 g + Hediye Safran Öğütücü</g:title>
+      <g:description>18 Ambalaj Süper Nakil Safran 18 g + Hediye Safran Öğütücü. 0.518 kg.</g:description>
+      <g:link>https://hayala.co/tr/18-ambalaj-s-per-nakil-safran-18-g-hediye-safran-t-c/p360158781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>757548514</g:id>
+      <g:title>6 Paket Süper Negin Safran 6 Gram</g:title>
+      <g:description>6 Paket Süper Negin Safran 6 Gram. 0.506 kg.</g:description>
+      <g:link>https://hayala.co/tr/6-paket-s-per-negin-safran-6-gram/p757548514?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1232653674</g:id>
+      <g:title>2 Paket Süper Negin Safran 10 Gram</g:title>
+      <g:description>2 Paket Süper Negin Safran 10 Gram. 0.51 kg.</g:description>
+      <g:link>https://hayala.co/tr/2-paket-s-per-negin-safran-10-gram/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1632683015</g:id>

@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 22 Dec 2026 09:00:33 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:00:44 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -1272,7 +1272,7 @@
       <g:product_type>عروض الجمعة الذهبية</g:product_type>
       <g:item_group_id>1005005</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
-    <g:mpn>1162802741</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>1162802741</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>300 إلى 599</g:custom_label_2><g:custom_label_3>خلطات العسل</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1597532260</guid>
       <g:id>1597532260</g:id>
@@ -1624,7 +1624,7 @@
       <g:product_type>عسل الغابة السوداء</g:product_type>
       <g:item_group_id>10100033</g:item_group_id>
       <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:mpn>830068410</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>830068410</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">810196573</guid>
       <g:id>810196573</g:id>
@@ -1927,7 +1927,7 @@
       <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>00410210303</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:mpn>605570884</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>605570884</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">595190855</guid>
       <g:id>595190855</g:id>
@@ -3500,7 +3500,7 @@
       <g:product_type>مكسرات مشكلة</g:product_type>
       <g:item_group_id>0041017001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>803494818</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء أ</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>خلطات العسل</g:custom_label_3></item>
+    <g:mpn>803494818</g:mpn><g:google_product_category>433</g:google_product_category><g:custom_label_0>أداء أ</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>مكسرات وبذور</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">24757641</guid>
       <g:id>24757641</g:id>
@@ -3567,7 +3567,7 @@
       <g:product_type>قهوة الشاذلية</g:product_type>
       <g:item_group_id>0081010001</g:item_group_id>
       <g:shipping_weight>0.5 kg</g:shipping_weight>
-    <g:mpn>345536874</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>زعفران</g:custom_label_3></item>
+    <g:mpn>345536874</g:mpn><g:google_product_category>1868</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>بن وقهوة</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1293030213</guid>
       <g:id>1293030213</g:id>
@@ -4332,7 +4332,7 @@
       <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>004100603030</g:item_group_id>
       <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:mpn>1592997301</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>1592997301</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>سدر</g:custom_label_3><g:unit_pricing_measure>3kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">2138516999</guid>
       <g:id>2138516999</g:id>
@@ -4349,7 +4349,7 @@
       <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>00410040101</g:item_group_id>
       <g:shipping_weight>3.5 kg</g:shipping_weight>
-    <g:mpn>2138516999</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>2138516999</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>عسل آخر</g:custom_label_3><g:unit_pricing_measure>3kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1281597213</guid>
       <g:id>1281597213</g:id>
@@ -4445,7 +4445,7 @@
       <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>0091008001</g:item_group_id>
       <g:shipping_weight>0.02754 kg</g:shipping_weight>
-    <g:mpn>181063078</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>تمور</g:custom_label_3></item>
+    <g:mpn>181063078</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>أقل من 100</g:custom_label_2><g:custom_label_3>بهارات وأعشاب</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">331024429</guid>
       <g:id>331024429</g:id>
@@ -4547,7 +4547,7 @@
       <g:product_type>منتجات طبيعية</g:product_type>
       <g:item_group_id>10010002</g:item_group_id>
       <g:shipping_weight>0.53 kg</g:shipping_weight>
-    <g:mpn>394421153</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>تمور</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>394421153</g:mpn><g:google_product_category>1529</g:google_product_category><g:custom_label_0>أداء ج</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>بهارات وأعشاب</g:custom_label_3><g:unit_pricing_measure>30g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">34055028</guid>
       <g:id>34055028</g:id>
@@ -4667,7 +4667,7 @@
       <g:product_type>عروضنا</g:product_type>
       <g:item_group_id>0051020008</g:item_group_id>
       <g:shipping_weight>9.5 kg</g:shipping_weight>
-    <g:mpn>401025842</g:mpn><g:google_product_category>136</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>هدايا</g:custom_label_3></item>
+    <g:mpn>401025842</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>أداء د</g:custom_label_0><g:custom_label_1>دائم</g:custom_label_1><g:custom_label_2>100 إلى 299</g:custom_label_2><g:custom_label_3>تمور</g:custom_label_3><g:unit_pricing_measure>9kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1795183563</guid>
       <g:id>1795183563</g:id>
