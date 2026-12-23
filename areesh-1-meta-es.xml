@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:13:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:00:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1611390490</g:id>
+      <g:title>3 envases de bebida de miel con jengibre, limón y cúrcuma</g:title>
+      <g:description>3 envases de bebida de miel con jengibre, limón y cúrcuma. 0.47 kg.</g:description>
+      <g:link>https://areesh.sa/es/3-envases-de-bebida-de-miel-con-jengibre-lim-n-y-c-rcuma/p1611390490?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>957180464</g:id>
       <g:title>Polen de palmera datilera</g:title>
@@ -265,12 +271,6 @@
       <g:title>4 kg de miel de flores natural</g:title>
       <g:description>4 kg de miel de flores natural. 4.5 kg.</g:description>
       <g:link>https://areesh.sa/es/4-kg-de-miel-de-flores-natural/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1611390490</g:id>
-      <g:title>3 envases de bebida de miel con jengibre, limón y cúrcuma</g:title>
-      <g:description>3 envases de bebida de miel con jengibre, limón y cúrcuma. 0.47 kg.</g:description>
-      <g:link>https://areesh.sa/es/3-envases-de-bebida-de-miel-con-jengibre-lim-n-y-c-rcuma/p1611390490?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>827374682</g:id>
