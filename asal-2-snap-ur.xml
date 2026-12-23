@@ -4,10 +4,42 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 19:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:08:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">957082464</guid>
+      <g:id>957082464</g:id>
+      <g:title>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد</g:title>
+      <g:description>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/JG7Ldwk3ssZJkn7XDmGxKDHpCWFN2DdTmCAIsa0d.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sYiuTDssWrgvjpxE67GtkHYx9RNBK4mK02pKwccu.png</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1400.00 SAR</g:price>
+      <g:sale_price>950.00 SAR</g:sale_price>
+      <g:brand>عسل الجبل</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101008</g:item_group_id>
+      <g:shipping_weight>2.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category></item>
+    <item>
+      <guid isPermaLink="false">1829509087</guid>
+      <g:id>1829509087</g:id>
+      <g:title>3 ڈبے قدرتی سدر شہد</g:title>
+      <g:description>3 ڈبے قدرتی سدر شہد. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/3/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>149.00 SAR</g:price>
+      <g:brand>عسل الجبل</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007009</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">1919160088</guid>
       <g:id>1919160088</g:id>
@@ -1471,23 +1503,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041050</g:item_group_id>
       <g:shipping_weight>0.97 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category></item>
-    <item>
-      <guid isPermaLink="false">957082464</guid>
-      <g:id>957082464</g:id>
-      <g:title>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد</g:title>
-      <g:description>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/JG7Ldwk3ssZJkn7XDmGxKDHpCWFN2DdTmCAIsa0d.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/sYiuTDssWrgvjpxE67GtkHYx9RNBK4mK02pKwccu.png</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1400.00 SAR</g:price>
-      <g:sale_price>950.00 SAR</g:sale_price>
-      <g:brand>عسل الجبل</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101008</g:item_group_id>
-      <g:shipping_weight>2.0 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">1961576516</guid>
@@ -3863,21 +3878,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0140101003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category></item>
-    <item>
-      <guid isPermaLink="false">1829509087</guid>
-      <g:id>1829509087</g:id>
-      <g:title>3 ڈبے قدرتی سدر شہد</g:title>
-      <g:description>3 ڈبے قدرتی سدر شہد. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/3/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/PrzrC6v2qhDP1Iva3TF4XODuW5OmArFsme8ePXlU.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>149.00 SAR</g:price>
-      <g:brand>عسل الجبل</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007009</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category></item>
     <item>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 19:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:08:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>957082464</g:id>
+      <g:title>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد</g:title>
+      <g:description>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1829509087</g:id>
+      <g:title>3 ڈبے قدرتی سدر شہد</g:title>
+      <g:description>3 ڈبے قدرتی سدر شہد. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/3/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1919160088</g:id>
       <g:title>3 پیک الجبال رائل مکسچر، آدھا کلو سائز</g:title>
@@ -559,12 +571,6 @@
       <g:title>ادرک، لیموں اور ہلدی والا قدرتی شہد کا مشروب 470 گرام</g:title>
       <g:description>ادرک، لیموں اور ہلدی والا قدرتی شہد کا مشروب 470 گرام. 0.97 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/470/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>957082464</g:id>
-      <g:title>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد</g:title>
-      <g:description>عصیمی شاہی سدر شہد کی پیشکش - موم کے ساتھ شاہی سدر شہد. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1961576516</g:id>
@@ -1459,12 +1465,6 @@
       <g:title>پیشکش: جنگلی پھولوں کا شہد - پہاڑی سدر شہد - شوکہ شہد (سمرہ)</g:title>
       <g:description>پیشکش: جنگلی پھولوں کا شہد - پہاڑی سدر شہد - شوکہ شہد (سمرہ). 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/product/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1829509087</g:id>
-      <g:title>3 ڈبے قدرتی سدر شہد</g:title>
-      <g:description>3 ڈبے قدرتی سدر شہد. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/3/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1292771214</g:id>
