@@ -4,10 +4,25 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:10:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:10:43 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">758688219</guid>
+      <g:id>758688219</g:id>
+      <g:title>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml</g:title>
+      <g:description>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml. Inuming Pulot. 0.55 kg.</g:description>
+      <g:link>https://areesh.sa/tl/natural-na-inuming-pulot-na-may-luya-lemon-at-turmeric-550-ml/p758688219?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/yPvZFfErT3hOl7CqoNElmfsAt2rElXMAs87p2r39.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>55.00 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041050</g:item_group_id>
+      <g:shipping_weight>0.55 kg</g:shipping_weight>
+    <g:mpn>0041050</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap B</g:custom_label_0><g:custom_label_1>Taglamig</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Inuming Pulot</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1386198566</guid>
       <g:id>1386198566</g:id>
@@ -55,21 +70,6 @@
       <g:item_group_id>002100200212</g:item_group_id>
       <g:shipping_weight>12.5 kg</g:shipping_weight>
     <g:mpn>002100200212</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap A</g:custom_label_0><g:custom_label_1>Buong taon</g:custom_label_1><g:custom_label_2>100 hanggang 299</g:custom_label_2><g:custom_label_3>Pulot ng Bulaklak</g:custom_label_3><g:unit_pricing_measure>12kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">758688219</guid>
-      <g:id>758688219</g:id>
-      <g:title>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml</g:title>
-      <g:description>Natural na Inuming Pulot na may Luya, Lemon at Turmeric 550 ml. Inuming Pulot. 0.55 kg.</g:description>
-      <g:link>https://areesh.sa/tl/natural-na-inuming-pulot-na-may-luya-lemon-at-turmeric-550-ml/p758688219?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/yPvZFfErT3hOl7CqoNElmfsAt2rElXMAs87p2r39.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>55.00 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041050</g:item_group_id>
-      <g:shipping_weight>0.55 kg</g:shipping_weight>
-    <g:mpn>0041050</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Pagganap B</g:custom_label_0><g:custom_label_1>Taglamig</g:custom_label_1><g:custom_label_2>Wala pang 100</g:custom_label_2><g:custom_label_3>Inuming Pulot</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">83194573</guid>
       <g:id>83194573</g:id>
