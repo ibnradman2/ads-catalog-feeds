@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 07:08:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:09:40 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1403683377</g:id>
+      <g:title>6 جار پشاوری سدر شہد 500 گرام + بی پولن کا تحفہ</g:title>
+      <g:description>6 جار پشاوری سدر شہد 500 گرام + بی پولن کا تحفہ. 3.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/ur/6-500/p1403683377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1395738330</g:id>
       <g:title>پہاڑی چھتے والا شہد 1250 گرام</g:title>
@@ -103,12 +109,6 @@
       <g:title>2 جار چھتے والا شہد، بڑا سائز</g:title>
       <g:description>2 جار چھتے والا شہد، بڑا سائز. 2.5 kg.</g:description>
       <g:link>https://insafcompany.sa/ur/2/p1004145752?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1403683377</g:id>
-      <g:title>6 جار پشاوری سدر شہد 500 گرام + بی پولن کا تحفہ</g:title>
-      <g:description>6 جار پشاوری سدر شہد 500 گرام + بی پولن کا تحفہ. 3.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/ur/6-500/p1403683377?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>592690627</g:id>
