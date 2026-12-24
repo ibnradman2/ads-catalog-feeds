@@ -4,10 +4,40 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 24 Dec 2026 08:08:28 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:11:27 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1704938777</guid>
+      <g:id>1704938777</g:id>
+      <g:title>Propóleo líquido jordano 50 ml</g:title>
+      <g:description>Propóleo líquido jordano 50 ml. Productos de la colmena. 0.05 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/prop-leo-l-quido-jordano-50-ml/p1704938777?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/AhDLokkg8EUso9TiN8NBymt0P9Ye08FoG33DQuX1.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>65.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0060104801</g:item_group_id>
+      <g:shipping_weight>0.05 kg</g:shipping_weight>
+    <g:mpn>1704938777</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">84471662</guid>
+      <g:id>84471662</g:id>
+      <g:title>Propóleo Natural - 65 g</g:title>
+      <g:description>Propóleo Natural - 65 g. Productos de la colmena. 0.565 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/prop-leo-natural-65-g/p84471662?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/HhVfQfXZN0vDZDKEbzcdvzELBLlytEbHx6vaAFSl.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>87.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0061040001</g:item_group_id>
+      <g:shipping_weight>0.565 kg</g:shipping_weight>
+    <g:mpn>84471662</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>65g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1500398965</guid>
       <g:id>1500398965</g:id>
@@ -700,21 +730,6 @@
       <g:item_group_id>0021003003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>1880326017</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">84471662</guid>
-      <g:id>84471662</g:id>
-      <g:title>Propóleo Natural - 65 g</g:title>
-      <g:description>Propóleo Natural - 65 g. Productos de la colmena. 0.565 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/prop-leo-natural-65-g/p84471662?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/GOls8LdWOM9C9EyzleGpGeoOAwfg8s1xEbh21gW3.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>87.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0061040001</g:item_group_id>
-      <g:shipping_weight>0.565 kg</g:shipping_weight>
-    <g:mpn>84471662</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento B</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3><g:unit_pricing_measure>65g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">802419986</guid>
       <g:id>802419986</g:id>
@@ -2747,22 +2762,6 @@
       <g:item_group_id>008100202</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
     <g:mpn>170976614</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Frutas secas</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
-      <guid isPermaLink="false">1704938777</guid>
-      <g:id>1704938777</g:id>
-      <g:title>Propóleo líquido jordano 50 ml</g:title>
-      <g:description>Propóleo líquido jordano 50 ml. Productos de la colmena. 0.05 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/prop-leo-l-quido-jordano-50-ml/p1704938777?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/kUdideE63YJ3QZbK6slqYgXj9Xk1sj1hhYsx7BLf.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/glVtWHjWNfnOskYeCT6KPqkkRvmYFMWosaTWYeSa.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>65.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0060104801</g:item_group_id>
-      <g:shipping_weight>0.05 kg</g:shipping_weight>
-    <g:mpn>1704938777</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>Menos de 100</g:custom_label_2><g:custom_label_3>Productos de la colmena</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1688053025</guid>
       <g:id>1688053025</g:id>
