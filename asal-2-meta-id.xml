@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:08:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:08:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1500398965</g:id>
+      <g:title>Madu Anise Galon 5 kilo Harga Grosir</g:title>
+      <g:description>Madu Anise Galon 5 kilo Harga Grosir. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-anise-galon-5-kilo-harga-grosir/p1500398965?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1528377487</g:id>
+      <g:title>Madu Marjoram Galon 5 Kilo Harga Grosir</g:title>
+      <g:description>Madu Marjoram Galon 5 Kilo Harga Grosir. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-marjoram-galon-5-kilo-harga-grosir/p1528377487?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>957082464</g:id>
       <g:title>Penawaran Madu Sidr Royal Usaimi - Madu Sidr Royal dengan Sarang</g:title>
@@ -1059,12 +1071,6 @@
       <g:link>https://asalaljebal.sa/ind/madu-hutan-hitam-asli-1-kilo/p1610407007?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>1528377487</g:id>
-      <g:title>Madu Marjoram Galon 5 Kilo Harga Grosir</g:title>
-      <g:description>Madu Marjoram Galon 5 Kilo Harga Grosir. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-marjoram-galon-5-kilo-harga-grosir/p1528377487?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1519634473</g:id>
       <g:title>Sarang Madu Salam Lokal 1 Kilo</g:title>
       <g:description>Sarang Madu Salam Lokal 1 Kilo. 1.5 kg.</g:description>
@@ -1267,12 +1273,6 @@
       <g:title>Madu Kelor 10 Kilo Galon Harga Grosir</g:title>
       <g:description>Madu Kelor 10 Kilo Galon Harga Grosir. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-kelor-10-kilo-galon-harga-grosir/p24757641?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1500398965</g:id>
-      <g:title>Madu Anise Galon 5 kilo Harga Grosir</g:title>
-      <g:description>Madu Anise Galon 5 kilo Harga Grosir. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-anise-galon-5-kilo-harga-grosir/p1500398965?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1853234062</g:id>
@@ -1586,5 +1586,5 @@
       <g:description>Madu Akasia Sarang Hail 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-akasia-sarang-hail-1-kilo/p1372377871?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
-    </channel>
+  </channel>
 </rss>

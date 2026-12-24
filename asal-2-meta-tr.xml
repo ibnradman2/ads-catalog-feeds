@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:08:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:08:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1500398965</g:id>
+      <g:title>Anason Balı 5 Kilo Galon Toptan Fiyat</g:title>
+      <g:description>Anason Balı 5 Kilo Galon Toptan Fiyat. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/anason-bal-5-kilo-galon-toptan-fiyat/p1500398965?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1528377487</g:id>
+      <g:title>Mercanköşk Balı 5 kg Galon Toptan Fiyatı</g:title>
+      <g:description>Mercanköşk Balı 5 kg Galon Toptan Fiyatı. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/mercank-k-bal-5-kg-galon-toptan-fiyat/p1528377487?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>957082464</g:id>
       <g:title>Teklif Asimi Kraliyet Sidr Balı - Petekli Kraliyet Sidr Balı</g:title>
@@ -1071,12 +1083,6 @@
       <g:link>https://asalaljebal.sa/tr/orijinal-kara-orman-bal-1-kilo/p1610407007?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1528377487</g:id>
-      <g:title>Mercanköşk Balı 5 kg Galon Toptan Fiyatı</g:title>
-      <g:description>Mercanköşk Balı 5 kg Galon Toptan Fiyatı. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/mercank-k-bal-5-kg-galon-toptan-fiyat/p1528377487?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1519634473</g:id>
       <g:title>Yerel Selem Balı Petekte 1 kg</g:title>
       <g:description>Yerel Selem Balı Petekte 1 kg. 1.5 kg.</g:description>
@@ -1279,12 +1285,6 @@
       <g:title>Moringa Balı 10 kg Bidon - Toptan Fiyatı</g:title>
       <g:description>Moringa Balı 10 kg Bidon - Toptan Fiyatı. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/moringa-bal-10-kg-bidon-toptan-fiyat/p24757641?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1500398965</g:id>
-      <g:title>Anason Balı 5 Kilo Galon Toptan Fiyat</g:title>
-      <g:description>Anason Balı 5 Kilo Galon Toptan Fiyat. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/anason-bal-5-kilo-galon-toptan-fiyat/p1500398965?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1853234062</g:id>
@@ -1598,5 +1598,5 @@
       <g:description>Hail Talh Balı Petekli 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/hail-talh-bal-petekli-1-kg/p1372377871?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
-    </channel>
+  </channel>
 </rss>
