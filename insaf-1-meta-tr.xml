@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 19:09:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:12:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1004145752</g:id>
+      <g:title>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy</g:title>
+      <g:description>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy. 2.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/tr/k-f-rsat-2-kavanoz-petekli-bal-b-y-k-boy/p1004145752?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1403683377</g:id>
       <g:title>Kış Fırsatı: 6 Kavanoz Peshawari Sidr Balı 500 g + Hediye Arı Poleni</g:title>
@@ -103,12 +109,6 @@
       <g:title>Kış Fırsatı: 10 kg Doğal Çiçek Balı + Hediye Arı Poleni</g:title>
       <g:description>Kış Fırsatı: 10 kg Doğal Çiçek Balı + Hediye Arı Poleni. 10.5 kg.</g:description>
       <g:link>https://insafcompany.sa/tr/k-f-rsat-10-kg-do-al-i-ek-bal-hediye-ar-poleni/p2048957687?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1004145752</g:id>
-      <g:title>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy</g:title>
-      <g:description>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy. 2.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/tr/k-f-rsat-2-kavanoz-petekli-bal-b-y-k-boy/p1004145752?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>592690627</g:id>
