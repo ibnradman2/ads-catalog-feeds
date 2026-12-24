@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 24 Dec 2026 12:11:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:11:36 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>313018985</g:id>
+      <g:title>Miel de talh de Hail 1 kg</g:title>
+      <g:description>Miel de talh de Hail 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-talh-de-hail-1-kg/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1092237227</g:id>
+      <g:title>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja</g:title>
+      <g:description>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-10-kg-en-garrafa-con-polen-de-abeja/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1704938777</g:id>
       <g:title>Propóleo líquido jordano 50 ml</g:title>
@@ -1191,12 +1203,6 @@
       <g:link>https://asalaljebal.sa/es/frutos-secos-con-miel-almendra-anacardo-nuez-pecana-avellana-pistacho-1-kg/p1113268922?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1092237227</g:id>
-      <g:title>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja</g:title>
-      <g:description>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-10-kg-en-garrafa-con-polen-de-abeja/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1079393632</g:id>
       <g:title>Miel de bosque negro española de 500 g</g:title>
       <g:description>Miel de bosque negro española de 500 g. 1.0 kg.</g:description>
@@ -1357,12 +1363,6 @@
       <g:title>Miel de talh premium 250 g</g:title>
       <g:description>Miel de talh premium 250 g. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/miel-de-talh-premium-250-g/p1086532456?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>313018985</g:id>
-      <g:title>Miel de talh de Hail 1 kg</g:title>
-      <g:description>Miel de talh de Hail 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-talh-de-hail-1-kg/p313018985?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>2101740352</g:id>
