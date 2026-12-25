@@ -203,6 +203,52 @@ def push_main():
     die("رُفض الرفع 3 مرات: " + (p.stderr or p.stdout or "").strip()[:300])
 
 
+def push_code_only():
+    """حين يفشل البناء (حظر سلة لعنوان المكتب): يرفع مجلد ci وحده فوق آخر رفع بعيد، ليصل تعديل الكود إلى ناشر GitHub.
+
+    ملفات المنتجات لا تُرفع هنا: نسختها على الجهاز أقدم من نسخة GitHub وقت الحظر. وقبله بقي تعديل 2026-12-25 19:10 على الجهاز
+    طوال الحظر (الترحيل 1313). يعيد True إن رفع. ولا يوقف شيئًا إن تعذّر."""
+    git = lambda *a, env=None: subprocess.run(["git", *a], cwd=REPO, capture_output=True, text=True, encoding="utf-8",
+                                              errors="replace", env=env)
+    if IN_CI or git("merge-base", "--is-ancestor", "origin/main", "HEAD").returncode:
+        return False                       # نسخة الجهاز لا تحوي آخر البعيد: رفعها قد يمسح كودًا أحدث
+    names = git("diff", "--name-only", "origin/main", "HEAD", "--", "ci").stdout.split()
+    if not names:
+        return False
+    try:
+        for n in git("ls-tree", "-r", "--name-only", "HEAD", "ci").stdout.split():
+            text = git("show", "HEAD:" + n).stdout if n in names else ""
+            if text and n.endswith(".py"):
+                compile(text, n, "exec")
+            elif text and n.endswith(".json"):
+                json.loads(text)
+    except (SyntaxError, ValueError) as e:
+        print(f"🔴 لم يُرفع كود ci: ملف معطوب ({type(e).__name__}: {str(e)[:120]})")
+        return False
+    ensure_git_identity()
+    index = os.path.join(git("rev-parse", "--absolute-git-dir").stdout.strip(), "index-code-only")
+    env = dict(os.environ, GIT_INDEX_FILE=index)
+    try:
+        for step in (("read-tree", "origin/main"), ("rm", "-r", "-f", "-q", "--cached", "ci"), ("read-tree", "--prefix=ci/", "HEAD:ci")):
+            p = git(*step, env=env)
+            if p.returncode:
+                raise RuntimeError(p.stderr.strip()[:200])
+        tree = git("write-tree", env=env).stdout.strip()
+        sha = git("commit-tree", tree, "-p", "origin/main", "-m", "كود الناشر وحده: البناء المحلي متوقف").stdout.strip()
+        p = git("push", "-q", "origin", sha + ":refs/heads/main") if sha else None
+        if p is None or p.returncode:
+            raise RuntimeError((p.stderr if p else "لم يُنشأ commit").strip()[:200])
+    except RuntimeError as e:
+        print("🔴 تعذّر رفع كود ci وحده: " + str(e))
+        return False
+    finally:
+        if os.path.exists(index):
+            os.remove(index)
+    git("fetch", "-q", "origin", "main")
+    print(f"رُفع كود ci وحده ({len(names)} ملفات) إلى ناشر GitHub — commit {sha[:8]}")
+    return True
+
+
 def publish(changed):
     ensure_git_identity()
     if not changed:

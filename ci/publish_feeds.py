@@ -33,7 +33,7 @@ import pf_stores as S   # noqa: E402  (يقرأ stores.json عند الاستي�
 from pf_common import BASE_URL, DASH, FEEDS, IN_CI, NEW_BASE, R, REPO, REPORT, count_products, die, sh   # noqa: E402
 from pf_google import google_fetch   # noqa: E402
 from pf_publish import (DEVICE_MINUTES, beat, build_feeds, copy_in, device_minutes, fresh_copy, gate, publish,   # noqa: E402
-                        sync_first, verify)
+                        push_code_only, sync_first, verify)
 from pf_snap import repoint, restore, snap_status, snap_uploads   # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -80,10 +80,15 @@ def main():
                 print("stores.json: " + ("يختلف عن السجل (تجربة: لم يُكتب)." if dry else "حُدّث من السجل."))
         except RuntimeError as e:
             print("تحذير: تعذّر تصدير سجل المتاجر — " + str(e)[:150] + ". يبقى stores.json المرفوع.")
-    proxy_report = ({"files": [{"file": n, "products": count_products(os.path.join(FEEDS, n)), "links": None}
-                               for n in sorted(os.listdir(FEEDS)) if n.endswith(".xml")]}
-                    if "--no-build" in sys.argv else build_feeds())
-    rows = gate(proxy_report)
+    try:
+        proxy_report = ({"files": [{"file": n, "products": count_products(os.path.join(FEEDS, n)), "links": None}
+                                   for n in sorted(os.listdir(FEEDS)) if n.endswith(".xml")]}
+                        if "--no-build" in sys.argv else build_feeds())
+        rows = gate(proxy_report)
+    except SystemExit:
+        if not IN_CI and not dry:
+            push_code_only()      # البناء متوقف: الكود وحده يصل ناشر GitHub
+        raise
     if not IN_CI and not dry:
         try:   # ملفات التقييمات (عسل الجبال وعريش وهيالة): مرة يوميًّا، وفشلها لا يوقف النشر (P-merchant-022، خطة 2026-10-19)
             sys.path.insert(0, DASH)
