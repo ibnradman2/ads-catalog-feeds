@@ -12,7 +12,7 @@ import feed_english as FE  # noqa: E402
 
 
 def read(rows, get, pace=1.0):
-    out, stop = {}, {}
+    out, stop, away = {}, {}, {}
     langs = {x[0] for x in FE.LANGS}
     for store, lang, pid in rows:
         if store not in FE.STORES or lang not in langs or not pid.isdigit() or store in stop:
@@ -23,9 +23,12 @@ def read(rows, get, pace=1.0):
             stop[store] = type(e).__name__
             continue
         now = FE._now().isoformat(timespec="seconds")
-        if r.headers.get("cf-mitigated") or r.status_code not in (200, 404, 410) or (
-                r.status_code == 200 and not r.url.rstrip("/").endswith(f"/p{pid}")):
+        moved = r.status_code == 200 and not r.url.rstrip("/").endswith(f"/p{pid}")
+        away[store] = away.get(store, 0) + 1 if moved else 0
+        if r.headers.get("cf-mitigated") or r.status_code not in (200, 404, 410) or away[store] >= 5:
             stop[store] = str(r.status_code)
+        elif moved:
+            pass      # منتج مخفي يحوّل إلى صفحة أخرى: يُترك وحده. وخمسة متتالية تعني أن المتجر كله يحوّل
         elif r.status_code in (404, 410):
             out[f"{store}|{lang}|{pid}"] = {"gone": True, "at": now}
         else:
