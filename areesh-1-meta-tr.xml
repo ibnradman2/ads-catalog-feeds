@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 25 Dec 2026 18:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:52:01 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3 Kilo Doğal Sidr Balı</g:title>
+      <g:description>3 Kilo Doğal Sidr Balı. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>2047975632</g:id>
+      <g:title>12 Kilo Doğal Çiçek Balı</g:title>
+      <g:description>12 Kilo Doğal Çiçek Balı. 12.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/12-kilo-do-al-i-ek-bal/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>14589094</g:id>
+      <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı</g:title>
+      <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye-i-ek-bal/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1256707703</g:id>
+      <g:title>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye</g:title>
+      <g:description>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/beyaz-mecra-bal-mardisia-ambalaj-bir-ambalaj-hediye/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>153943694</g:id>
       <g:title>3 Kilo Doğal Sidr Balı + 3 Kilo Doğal Çiçek Balı</g:title>
@@ -45,12 +69,6 @@
       <g:link>https://areesh.sa/tr/yeni-zelanda-manuka-bal-homeland-premium-umf-20-mgo-830-250-g/p552143552?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>2047975632</g:id>
-      <g:title>12 Kilo Doğal Çiçek Balı</g:title>
-      <g:description>12 Kilo Doğal Çiçek Balı. 12.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/12-kilo-do-al-i-ek-bal/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>83194573</g:id>
       <g:title>5 kg Peşaver Sidr Balı</g:title>
       <g:description>5 kg Peşaver Sidr Balı. 5.5 kg.</g:description>
@@ -67,12 +85,6 @@
       <g:title>Hadramevt Sidr Balı 1 kg</g:title>
       <g:description>Hadramevt Sidr Balı 1 kg. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/hadramevt-sidr-bal-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>146284993</g:id>
-      <g:title>3 Kilo Doğal Sidr Balı</g:title>
-      <g:description>3 Kilo Doğal Sidr Balı. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2097645574</g:id>
@@ -183,12 +195,6 @@
       <g:link>https://areesh.sa/tr/aliye-medine-fahir-acve-hurmas-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1256707703</g:id>
-      <g:title>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye</g:title>
-      <g:description>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/beyaz-mecra-bal-mardisia-ambalaj-bir-ambalaj-hediye/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>399980213</g:id>
       <g:title>Kraliyet Usaymi Sidr Balı 1 kg</g:title>
       <g:description>Kraliyet Usaymi Sidr Balı 1 kg. 1.5 kg.</g:description>
@@ -259,12 +265,6 @@
       <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye</g:title>
       <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>14589094</g:id>
-      <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı</g:title>
-      <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye-i-ek-bal/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>277670775</g:id>
