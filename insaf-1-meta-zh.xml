@@ -4,22 +4,10 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 25 Dec 2026 19:11:49 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:12:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
-    <item>
-      <g:id>1745075758</g:id>
-      <g:title>天然白色Majra蜂蜜 500克</g:title>
-      <g:description>天然白色Majra蜂蜜 500克. 1.0 kg.</g:description>
-      <g:link>https://insafcompany.sa/zh/majra-500/p1745075758?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1659176580</g:id>
-      <g:title>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉</g:title>
-      <g:description>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/zh/4-2/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1004145752</g:id>
       <g:title>2罐巢蜜，大包装</g:title>
@@ -81,6 +69,12 @@
       <g:link>https://insafcompany.sa/zh/500/p673263980?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
+      <g:id>1745075758</g:id>
+      <g:title>天然白色Majra蜂蜜 500克</g:title>
+      <g:description>天然白色Majra蜂蜜 500克. 1.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/zh/majra-500/p1745075758?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
       <g:id>423215357</g:id>
       <g:title>6公斤高级天然西德尔蜂蜜 + 赠品蜂花粉</g:title>
       <g:description>6公斤高级天然西德尔蜂蜜 + 赠品蜂花粉. 6.5 kg.</g:description>
@@ -97,6 +91,12 @@
       <g:title>8公斤高级天然西德尔蜂蜜 + 赠品蜂巢</g:title>
       <g:description>8公斤高级天然西德尔蜂蜜 + 赠品蜂巢. 8.5 kg.</g:description>
       <g:link>https://insafcompany.sa/zh/8/p1041174705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1659176580</g:id>
+      <g:title>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉</g:title>
+      <g:description>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/zh/4-2/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1419760550</g:id>
