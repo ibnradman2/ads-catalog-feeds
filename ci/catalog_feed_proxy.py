@@ -106,7 +106,7 @@ def fetch(url):
     store = rg.acquire(url, "catalog_feed_proxy.py") if rg is not None else None
     r = requests.get(url, headers={"User-Agent": UA}, timeout=120)
     if rg is not None:
-        rg.report(store, r.status_code, "catalog_feed_proxy.py")
+        rg.report(store, r.status_code, "catalog_feed_proxy.py", r)
     r.raise_for_status()
     return r.content
 
