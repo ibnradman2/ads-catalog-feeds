@@ -56,6 +56,9 @@
 !ci/fp_titles.py
 !ci/fp_lang.py
 !ci/feed_english.py
+!ci/fe_text.py
+!ci/fe_checks.py
+!ci/fe_names.py
 !ci/read_texts.py
 !ci/data/
 !ci/data/meta_desc_override.json

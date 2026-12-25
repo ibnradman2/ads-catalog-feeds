@@ -21,7 +21,10 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import feed_labels_i18n as LBL   # ترجمة التسميات (2026-10-11)
-from fp_enrich import SEASONS as AR_SEASONS
+# الوحدات بجواره (تقسيم حارس الأداء، 2026-12-25). وكل وحدة جديدة تُضاف إلى .gitignore، وإلا فشل ناشر GitHub
+from fe_checks import _arabic_share, _missing_numbers, _mixed_en, _same_text, _script_ok, _season, _season_ar  # noqa: E402
+from fe_names import BRAND_L, EN_BRAND, en_product_type  # noqa: E402
+from fe_text import AR, clean_desc, clean_title, drop_arabic  # noqa: E402
 G = "{http://base.google.com/ns/1.0}"
 REPO = os.environ.get("FEEDS_REPO_DIR") or r"C:\ads-api\feeds_repo"
 CACHE = os.path.join(REPO, "en_texts.json")          # كاش الإنجليزية (اسمه القديم باقٍ)
@@ -43,8 +46,6 @@ STORES = _load_stores()   # المتجر ← رابطه؛ ترتيب المفا�
 # الأردية خارج القائمة: Merchant يرفض ur لغة محتوى (INVALID، 2026-10-11)، فلا مصدر لها ولا تُهدر عليها طلبات الجلب.
 LANGS = [("en", "en", "latin"), ("hi", "hi", "devanagari"), ("tl", "tl", "latin"),
          ("ind", "id", "latin"), ("fr", "fr", "latin"), ("tr", "tr", "latin"), ("zh", "zh", "cjk"), ("es", "es", "latin"), ("ur", "ur", "arabic")]   # الإيطالية والبرتغالية خارج الطلب مؤقتًا (أمر المالك 2026-10-11): أعدهما: ("it","it","latin"), ("pt","pt","latin")
-SCRIPT_RE = {"latin": re.compile(r"[A-Za-zÀ-ɏ]"), "arabic": re.compile(r"[؀-ۿ]"),
-             "devanagari": re.compile(r"[ऀ-ॿ]"), "cjk": re.compile(r"[一-鿿]")}
 UNTRANSLATED_RECHECK_HOURS = 48   # صفحة لغة لم تُترجم بعد (نصها = العربي) لا تُجلب أكثر من مرة كل يومين
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
@@ -53,41 +54,11 @@ FRESH_HOURS = int(os.environ.get("FEEDS_FRESH_HOURS") or 72)   # كان 24: نح
 # الفاصل بين صفحتين: 0.3 ثانية في GitHub، و1.5 على الجهاز لأن القراءة من شبكة المكتب تثير تحدي Cloudflare
 # لعنوانها كله فيرى المالك والفريق «التحقق البشري» بدل المتجر (P-2207، 2026-12-05)
 PACE_S = float(os.environ.get("FEEDS_PACE_S") or (0.3 if os.environ.get("GITHUB_ACTIONS") else 1.5))
-AR = re.compile(r"[\u0600-\u06FF]")
-LETTER = re.compile(r"[A-Za-z\u0600-\u06FF]")
 
-# المواسم بالإنجليزية، بأسماء تسمية custom_label_1 العربية في catalog_feed_proxy.SEASONS
-EN_SEASONS = [("اليوم الوطني", re.compile(r"national\s+day", re.I)),
-              ("يوم التأسيس", re.compile(r"found(?:ation|ing)\s+day", re.I)),
-              ("رمضان", re.compile(r"ramadan", re.I)),
-              ("العيد", re.compile(r"\beid\b", re.I)),
-              ("الشتاء", re.compile(r"winter", re.I))]
 
-# جمل غير منتجية في الوصف الإنجليزي، مقابل PROMO_RE العربي (البند M-13): الشحن والدفع والفروع
-# والسجل التجاري ودعوات الشراء واسم الشركة والتنبيه. وجمل الادّعاء الصحي (البند P-asal-merchant-003).
-EN_PROMO_RE = re.compile(
-    r"riyadh|cities|shipping|delivery|deliver|receipt|whatsapp|customer service|cash|payment|pay |"
-    r"tabby|tamara|mada|apple pay|installment|credit card|branch|commercial registration|tax number|"
-    r"who are we|about us|rawdat|our experience|years in the honey|return within|right to return|"
-    r"guarantee|hurry|stock runs out|quantity is limited|add to cart|click|order it now|order now|"
-    r"examination certificate|examined in the laboratory|alert|food and drug|medical benefits|"
-    r"research its benefits|why buy|mall|street|location link", re.I)
-EN_CLAIM_RE = re.compile(
-    r"\btreat|\bcure|heal|disease|immun|doctor|medic|inflamm|\bpain|diabet|cough|throat|wound|burn|"
-    r"infection|bacteri|virus|antibiot|blood pressure|liver|stomach|colon|joint|anemia|nerve|insomnia|"
-    r"strengthen|boost|prevent|symptom|patient|therap|health", re.I)
-YEARS_RE = re.compile(r"\b3[68](\s*)years", re.I)   # عسل الجبال منذ 40 عامًا (أمر المالك 2026-09-24)
-
-# العلامة الإنجليزية الموحدة بدل القيم العربية الثلاث (قرار المالك 2026-09-28، البند P-merchant-011)
-EN_BRAND = {"asal": "Asal Aljebal", "areesh": "Areesh", "hayala": "Hayala", "insaf": "Insaf"}
 # متاجر تأتي نصوص لغاتها من ترجماتنا المحلية لا من جلب صفحاتها (إنصاف: Cloudflare يحجب الجلب الآلي بـ403،
 # والنصوص يكتبها dashboard/insaf_desc.py feedtexts في كاش اللغة نفسه، المادة 272). فلا تُجلب صفحاتها أبدًا.
 LOCAL_TEXT_STORES = {"insaf"}
-# علامة المتجر بحروف لغة الملف حين تكون غير لاتينية (أمر المالك 2026-10-11: لا بيانات بغير لغة الملف)
-BRAND_L = {"ur": {"asal": "عسل الجبل", "areesh": "عریش", "hayala": "ہیالہ", "insaf": "انصاف"},
-           "hi": {"asal": "असल अल-जबल", "areesh": "अरीश", "hayala": "हयाला", "insaf": "इंसाफ़"},
-           "zh": {"asal": "阿萨尔·阿尔杰巴勒", "areesh": "阿里什", "hayala": "哈亚拉", "insaf": "Insaf"}}
-# كلمات إنجليزية دخيلة في عناوين اللغات اللاتينية (ترجمة مختلطة تُستبعد حتى تُصلح)
 PLATFORM = "google"   # يضبطه catalog_feed_proxy قبل بناء ملفات ميتا وسناب
 # استبعاد منتج بعينه من منصة ولغة بعينهما فقط (ci/data/platform_exclusions.json، مفتاحه "<منصة>:<متجر>:<لغة>").
 # أمر المالك 2026-10-11: لا يُستبعد منتج من كل الحملات والكتالوجات والفيدات، بل من الملف الذي رفضته منصته وحده.
@@ -102,56 +73,6 @@ try:
     TITLE_FIX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "title_fix.json"), encoding="utf-8"))
 except (OSError, ValueError):
     TITLE_FIX = {}
-MIXED_EN = re.compile(r"\b(the|with|and|of|for|honey|jar|jars|natural|pure|box|bottle|delivery|free|offer|gift)\b", re.I)
-# كلمات من القائمة هي كلمات صحيحة في لغتها أو مستعارة فيها، فلا تُعدّ خلطًا (قياس 2026-12-22 على الملفات الحية: كانت
-# تستبعد 147 عنوانًا فلبينيًّا و58 إسبانيًّا سليمًا لو عمل حد الكلمة بلا هذا الاستثناء، P-3824)
-MIXED_OK = {"tl": {"natural", "honey", "box", "gift"}, "es": {"natural", "box"}, "id": {"box"}}
-BRAND_PHRASES = re.compile(r"Honey Bros|Premium Manuka Honey|Manuka Honey|Black Seed Honey", re.I)
-
-
-def _mixed_en(lang, title):
-    """عدد الكلمات الإنجليزية الدخيلة في العنوان كما سيُنشر، بعد حذف عبارة العرض منه (وإلا استبعد «Free Delivery» منتجًا سليمًا، 2026-12-22)."""
-    return sum(w.lower() not in MIXED_OK.get(lang, ()) for w in MIXED_EN.findall(BRAND_PHRASES.sub(" ", clean_title(title, lang))))
-
-
-# نوع المنتج بالإنجليزية. القيمة الجديدة غير المترجمة يُحذف حقلها من الملف الإنجليزي وتُذكر في
-# ملخص التشغيل، حتى لا يصل نص عربي إلى المصدر الإنجليزي.
-EN_PRODUCT_TYPE = {
-    "أعسال بالوزن": "Honey by Weight", "أصناف العسل": "Honey Varieties",
-    "منتجات طبيعية": "Natural Products", "أعسال بلدية محلية": "Local Saudi Honey",
-    "ربع كيلو": "Quarter Kilo (250 g)", "نصف كيلو": "Half Kilo (500 g)",
-    "1 كيلو": "1 kg", "2 كيلو": "2 kg", "5 كيلو": "5 kg", "7 كيلو": "7 kg", "10 كيلو": "10 kg",
-    "عسل سدر كشميري": "Kashmiri Sidr Honey", "عسل سدر حضرمي": "Hadrami Sidr Honey",
-    "عسل سدر ملكي": "Royal Sidr Honey", "عسل سدر جبلي": "Mountain Sidr Honey",
-    "عسل سدر بيشاوري": "Peshawari Sidr Honey", "عسل سدر طبيعي": "Natural Sidr Honey",
-    "عسل سدر بالزنجبيل والليمون والكركم": "Sidr Honey with Ginger, Lemon and Turmeric",
-    "أعسال بالشمع": "Honeycomb Honey", "أعسال بالجملة": "Wholesale Honey",
-    "غذاء ملكات النحل": "Royal Jelly", "حبوب اللقاح": "Bee Pollen", "مشتقات النحل": "Bee Products",
-    "عكبر": "Propolis", "كريم سم النحل": "Bee Venom Cream", "جنسنج": "Ginseng",
-    "عسل حبة البركة السوداء": "Black Seed Honey", "عسل اليانسون": "Anise Honey",
-    "عسل شوكة سمرة جنوبي": "Southern Samra Thorn Honey", "عسل الغابة السوداء": "Black Forest Honey",
-    "عسل أبو فروة الكستناء": "Chestnut Honey", "عسل البردقوش": "Marjoram Honey",
-    "عسل طلح جنوبي وحائلي": "Southern and Hail Talh Honey", "عسل الصبار المر": "Bitter Aloe Vera Honey",
-    "عسل المجرى الأبيض": "White Majra Honey", "عسل زهور برية بلدي": "Local Wildflower Honey",
-    "عسل زهور البرسيم": "Clover Flower Honey", "عسل المورينجا": "Moringa Honey",
-    "عسل الأثل": "Athal (Tamarisk) Honey", "خلطة الجبال": "Aljebal Mountain Mix",
-    "عروض اليوم الوطني 96": "Saudi National Day 96 Offers", "ملاعق عسل": "Honey Spoons",
-    "تمر عجوة عالية المدينة": "Ajwa Alia Al-Madina Dates", "تمر سكري القصيم": "Qassim Sukkari Dates",
-    "تلبينة نبوية": "Nabawi Talbinah", "سمن بلدي": "Local Ghee", "زبيب أحمر": "Red Raisins",
-    "زبيب أسود": "Black Raisins", "مكسرات مشكلة": "Mixed Nuts", "لوز يمني": "Yemeni Almonds",
-    "قهوة الشاذلية": "Shazliya Coffee", "العسل الاسباني": "Spanish Honey",
-    "عسل مانوكا نيوزلندي": "New Zealand Manuka Honey", "تمر خلاص القصيم": "Qassim Khalas Dates",
-    "عروض حصرية لمدة 48 ساعة": "48-Hour Exclusive Offers",
-    "تمور": "Dates", "تين مجفف": "Dried Figs", "زيت سمسم": "Sesame Oil", "صمغ عربي": "Gum Arabic",
-    "طلع النخل": "Date Palm Pollen", "عسل أكاسيا": "Acacia Honey", "عسل السلم": "Salam Honey",
-}
-
-
-def en_product_type(value):
-    """يترجم نوع المنتج جزءًا جزءًا (الفاصل ‹>›). يعيد None إن بقي جزء بلا ترجمة."""
-    parts = [" ".join(p.split()) for p in (value or "").split(">") if p.strip()]
-    out = [p if not AR.search(p) else EN_PRODUCT_TYPE.get(p) for p in parts]
-    return None if not out or None in out else " > ".join(out)
 
 
 def _now():
@@ -196,7 +117,7 @@ def save_cache(cache, lang="en"):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     tmp = f"{path}.{os.getpid()}.{threading.get_ident()}.tmp"
     with open(tmp, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(cache, f, ensure_ascii=False, indent=0, sort_keys=True)
+        f.write(json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True))     # كتابة واحدة، لا كتابة لكل حقل
     for i in range(12):
         try:
             os.replace(tmp, path)
@@ -219,7 +140,8 @@ def merge_save(cache, store, before, lang="en"):
             print("⚠️ لم يُحفظ الكاش:", e, file=sys.stderr)
             return cache
         disk.setdefault(store, {}).update(got)
-        save_cache(disk, lang)
+        if got:                     # لا جديد = لا إعادة كتابة للملف كله
+            save_cache(disk, lang)
     return disk
 
 
@@ -268,6 +190,28 @@ def _utc(s):
     return dt.datetime.fromisoformat(s).astimezone(dt.timezone.utc)
 
 
+@functools.lru_cache(maxsize=1)
+def _log_rows(path, mtime_ns, size):
+    """{(المتجر، اللغة): [(المنتج، الاسم، الوقت)]} من سجل الكتابة بقراءة واحدة. كان كل متجر ولغة يقرأ الملف كله: 36 قراءة في كل بناء (2026-12-25).
+    الوقت والحجم في المفتاح، فالسجل الذي تغيّر يُقرأ من جديد."""
+    out = {}
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            if '"name"' not in line:
+                continue
+            try:
+                r = json.loads(line)
+                if not r.get("ok") or "name" not in (r.get("fields") or []):
+                    continue
+                info, at, pid = r.get("info") or {}, _utc(r["at"]), str(r["id"])
+                name = (info.get("name") or (info.get("new") or {}).get("name") or "").strip()
+                if name:
+                    out.setdefault((r.get("store"), r.get("lang")), []).append((pid, name, at))
+            except (ValueError, KeyError, TypeError, AttributeError):
+                continue
+    return out
+
+
 @functools.lru_cache(maxsize=None)
 def salla_texts(store, lang):
     """{المنتج: (الاسم، الوصف أو None، الوقت)}: الأحدث من لقطة سلة وسجل الكتابة. ما غاب أو تلف منهما يُتخطى."""
@@ -282,22 +226,13 @@ def salla_texts(store, lang):
     except (OSError, ValueError, KeyError, TypeError, AttributeError):
         out = {}
     try:
-        with open(SALLA_LOG, encoding="utf-8") as f:
-            for line in f:
-                if '"name"' not in line or f'"{store}"' not in line:
-                    continue
-                try:
-                    r = json.loads(line)
-                    if r.get("store") != store or r.get("lang") != lang or not r.get("ok") or "name" not in (r.get("fields") or []):
-                        continue
-                    info, at, pid = r.get("info") or {}, _utc(r["at"]), str(r["id"])
-                    name = (info.get("name") or (info.get("new") or {}).get("name") or "").strip()
-                except (ValueError, KeyError, TypeError, AttributeError):
-                    continue
-                if name and (pid not in out or out[pid][2] < at):
-                    out[pid] = (name, None, at)
+        st = os.stat(SALLA_LOG)
+        rows = _log_rows(SALLA_LOG, st.st_mtime_ns, st.st_size).get((store, lang), ())
     except OSError:
-        pass
+        rows = ()
+    for pid, name, at in rows:
+        if pid not in out or out[pid][2] < at:
+            out[pid] = (name, None, at)
     return out
 
 
@@ -404,204 +339,6 @@ def refresh(store, ids, cache, lang="en", budget=None, ar_titles=None):
         budget.left -= 1
         time.sleep(PACE_S)
     return done, budget.stop_by.get(store)
-
-
-def _arabic_share(text):
-    letters = LETTER.findall(text or "")
-    return (len(AR.findall(text or "")) / len(letters)) if letters else 0.0
-
-
-URDU_ONLY = re.compile("[کگںھہۃیےٹڈڑ]")
-
-
-def _same_text(a, b):
-    """الأردية تكتب بالحرف العربي، فنص صفحة /ur الذي يطابق العربي (أو يكاد) لم يُترجم بعد (2026-10-06)."""
-    import difflib
-    # حروف خاصة بالأردية (ی ک گ ہ ے ں ٹ ڈ ڑ ھ ۃ) لا تكتبها عناوين سلة العربية. وجودها يعني أن المحرر كتب
-    # الأردية، فالأسماء المنقولة صوتًا (مانوکا، جنسنگ، اکلیل الجبل) ترجمة لا نص عربي (P-1622، 2026-11-29)
-    if URDU_ONLY.search(a or "") and not URDU_ONLY.search(b or ""):
-        return False
-    return difflib.SequenceMatcher(None, " ".join((a or "").split()), " ".join((b or "").split())).ratio() >= 0.6
-
-
-PAREN_AR = re.compile(r"\s*[(（][^()（）]*[\u0600-\u06FF][^()（）]*[)）]")
-
-
-def drop_arabic(desc, title):
-    """كلمة عربية بين قوسين في وصف إنجليزي سليم تُحذف بقوسيها، والجملة التي يبقى فيها عربي تُحذف. كانت كلمة واحدة
-    «nakhwa (نخوة)» تُخرج المنتج كله من ملفات الإنجليزية الثلاثة بحارس النقاء (هيالة 257201169، 2026-12-22)."""
-    t = PAREN_AR.sub("", desc)
-    t = " ".join(p for p in re.split(r"(?<=[.!?])\s+", t) if not AR.search(p)).strip()
-    return t if len(t) >= 40 else title
-
-
-def _season(text):
-    return next((name for name, rx in EN_SEASONS if rx.search(text or "")), None)
-
-
-def _season_ar(title):
-    """موسم العنوان العربي. ملفا سناب وميتا بلا custom_label_1، فكان كل عرض موسمي يُحسب «دائمًا» ويُستبعد من ملفهما
-    الإنجليزي: 14 من 38 في إنصاف، وفيها الأكثر مبيعًا (2026-12-22)."""
-    return next((name for name, rx in AR_SEASONS if rx.search(title or "")), "دائم")
-
-
-AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹०१२३४५६७८९", "0123456789" * 3)
-
-
-EN_NUMBER_WORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": "6",
-                   "seven": "7", "eight": "8", "nine": "9", "ten": "10"}
-EN_NUMBER_WORD_RE = re.compile(r"\b(" + "|".join(EN_NUMBER_WORDS) + r")\b", re.I)
-
-
-def _numbers(text):
-    return set(_number_list(text))
-
-
-def _number_list(text):
-    # العدد المكتوب بالكلمات في الإنجليزية (Three jars) يُعدّ رقمًا حتى لا يُستبعد المنتج خطأً
-    text = EN_NUMBER_WORD_RE.sub(lambda m: EN_NUMBER_WORDS[m.group(1).lower()], text or "")
-    # نسبة الخصم (37%) ترويج لا هوية منتج: عنوان الإنجليزية النظيف بلا خصم صحيح، فلا تُعدّ رقمًا ناقصًا
-    text = re.sub(r"\d+(?:\.\d+)?\s*[%٪]", " ", text.translate(AR_DIGITS))
-    text = re.sub(r"(?<=\d),(?=\d{1,2}(?!\d))", ".", text)   # الفاصلة العشرية (5,5 في الإندونيسية والتركية والفرنسية) = 5.5
-    return re.findall(r"\d+(?:\.\d+)?", text)
-
-
-# عدد يُحسب مما بقي في الترجمة ليس ناقصًا. كان الفحص الحرفي يستبعد 44 ترجمة صحيحة في 8 لغات، منها أكثر العروض بيعًا (2026-12-22):
-#   «12 عبوة × 1 جرام (المجموع 12 جرام)» ← «12 packs 12 g»، و«4 كيلو + 2 كيلو مجانا» ← «6 kg (3 × 2 kg)».
-# ولا يُقبل إلا ما تثبته القسمة أو الجمع. وما لا يُحسب (سماكة 8 ملم، ورقم الدرجة) يبقى ناقصًا.
-PACKS_AR = re.compile(r"(?:(\d+)\s*عبو(?:ة|ات)|عبوتين)[^×+(]*×\s*(\d+(?:\.\d+)?)\s*(?:جرام|غرام|كيلو)\s*\(المجموع\s*(\d+(?:\.\d+)?)")
-FREE_AR = re.compile(r"(\d+(?:\.\d+)?)\s*كيلو[^+(]*\+\s*(\d+(?:\.\d+)?)\s*كيلو\s*مجان")
-TWO_WORD = re.compile(r"\bdua\b|(?:^|\s)دو\s", re.I)     # «اثنان» في الإندونيسية والأردية
-
-
-def _missing_numbers(ar_title, title):
-    """أرقام العنوان العربي الغائبة عن الترجمة، بعد حذف ما يثبته الحساب."""
-    have, ar = _number_list(title), (ar_title or "").translate(AR_DIGITS)
-    miss = _numbers(ar_title) - set(have)
-    m = PACKS_AR.search(ar) if miss else None
-    if m:
-        count, unit, total = m.group(1) or "2", m.group(2), m.group(3)
-        if count == "2" and TWO_WORD.search(title):
-            have = have + ["2"]
-        # العدد والمجموع المتساويان (12 عبوة، 12 جرامًا) يُكتبان مرتين، وإلا فأحدهما خاطئ أو غائب
-        if min(have.count(count), have.count(total)) >= (2 if count == total else 1) and float(count) * float(unit) == float(total) \
-                and unit not in _numbers(ar[:m.start(2)] + " " + ar[m.end(2):]):
-            miss = miss - {unit}
-    m = FREE_AR.search(ar) if miss else None
-    if m:
-        paid, free = m.groups()
-        if {"%g" % (float(paid) + float(free)), free} <= set(have) \
-                and paid not in _numbers(ar[:m.start(1)] + " " + ar[m.end(1):]):
-            miss = miss - {paid}
-    return miss
-
-
-# الاسم الإنجليزي الشائع لعشبة العنز فيه كلمة يقرؤها جوجل محتوى جنسيًّا، فقيّد منتجات الخلطة في إعلانات العرض
-# (sexual_interests وrestricted_nfs، P-1760، 2026-12-17). والبديل اسمها العلمي Epimedium، وهو العشبة نفسها.
-GOAT_WEED_RE = re.compile(r"horny[\s-]+goat[\s-]+weed(?:\s*[(（]\s*epimedium\s*[)）])?", re.I)
-
-
-def clean_desc(body_html, title):
-    """نص الوصف الإنجليزي بلا HTML، بلا جمل ترويجية أو ادّعاءات صحية، و40 عامًا بدل 36 أو 38."""
-    t = re.sub(r"</(p|li|h\d|div)>|<br\s*/?>", "\n", body_html or "", flags=re.I)
-    t = html.unescape(re.sub(r"<[^>]+>", " ", t)).replace("\xa0", " ")
-    parts = [re.sub(r"\s+", " ", p).strip(" -•") for p in re.split(r"\n|(?<=[.!?])\s+", t)]
-    kept = [p for p in parts if len(re.sub(r"\W", "", p)) >= 3
-            and not EN_PROMO_RE.search(p) and not EN_CLAIM_RE.search(p)]
-    new = YEARS_RE.sub(r"40\1years", " ".join(kept)).strip()
-    new = GOAT_WEED_RE.sub("Epimedium", new)
-    return new if len(new) >= 40 else title
-
-
-# عبارات ترويجية في العنوان يرفضها جوجل بالرمز non_product_data (37 منتجًا في أول سحب 2026-09-27):
-# الشحن المجاني ونسبة الخصم والدفع عند الاستلام وبادئة «عرض/عروض ...:».
-TITLE_PROMO = [re.compile(p, re.I) for p in (
-    r"\(\s*free\s+shipping\s*\)", r"\bwith\s+free\s+shipping\b", r"\bfree\s+shipping\b",
-    r"\b(?:at|with)\s+an?\s+\d+(?:\.\d+)?\s*%\s*discount\b", r"\b\d+(?:\.\d+)?\s*%\s*(?:discount|off)\b",
-    r"\b(?:and\s+)?pay(?:ment)?\s+(?:on|upon)\s+(?:delivery|receipt)\b", r"\bcash\s+on\s+delivery\b",
-    r"^[^:]{0,40}\boffers?\s*:\s*", r"\s+offers?\b(?=\s*,)", r"^(?:an?\s+)?offer\s+(?:of\s+)?")]
-
-
-# العبارات نفسها في باقي لغات الملفات (المفتاح رمز سلة في الرابط). كان التنظيف للإنجليزية وحدها،
-# فبقي «توصيل مجاني» ونسبة الخصم في 39 عنوانًا هنديًّا (2026-11-29) وفي عناوين اللغات الأخرى.
-# في كل لغة: الشحن المجاني، ونسبة الخصم، والتقسيط والدفع عند الاستلام، وبادئة «عرض:» بكلمتين قبلها أو أقل
-# (البادئة الأطول تبقى لأنها اسم المنتج نفسه)، ومعها حرف العطف الذي قبلها.
-_NUKTA_F = "(?:फ़?|फ़)"          # «फ़» مركّبة أو مفصولة
-_OFFER_HEAD = r"^(?:[^\s:：]+\s+){0,2}"
-TITLE_PROMO_L = {lang: [re.compile(p, re.I) for p in pats] for lang, pats in {
-    "hi": (r"(?:(?:और|तथा)\s+)?(?:मु" + _NUKTA_F + r"्त|" + _NUKTA_F + r"्री|निःशुल्क)\s+(?:होम\s+)?(?:डिलीवरी|डिलिवरी|शिपिंग)(?:\s+के\s+साथ)?",
-           r"(?:(?:और|तथा)\s+)?(?:\d+(?:\.\d+)?\s*%\s*(?:की\s+)?छूट(?:\s+(?:पर|के\s+साथ))?|छूट\s+(?:पर|के\s+साथ))",
-           r"(?:(?:और|तथा)\s+)?(?:(?:क़?|क़)िस्तों\s+में\s+भुगतान(?:\s+की\s+सुविधा)?|(?:डिलीवरी|प्राप्ति)\s+पर\s+भुगतान|कैश\s+ऑन\s+डिलीवरी)",
-           _OFFER_HEAD + r"ऑ" + _NUKTA_F + r"(?:र|र्स)\s*:\s*"),
-    # «na may» (مع) تُحذف مع الشحن والخصم، وإلا انتهى العنوان بـ«na may» (2026-12-02).
-    # والخصم بالكلمة أيضًا: «36 Porsiyentong Diskwento» و«Diskwentong 15 Porsyento».
-    "tl": (r"(?:\b(?:at|na\s+may|may)\s+)?\bLibreng\s+(?:Pagpapadala|Padala|Delivery|Shipping|Paghahatid)\b",
-           r"(?:\b(?:na\s+)?may\s+)?(?:\b\d+(?:\.\d+)?\s*(?:%|Porsi?yento(?:ng)?)\s*(?:na\s+)?(?:Diskwento|Bawas|Off)\b"
-           r"|\bDiskwentong\s+\d+(?:\.\d+)?\s*(?:%|Porsi?yento)\b)",
-           r"(?:\bat\s+)?\b(?:Hulugan|Bayad\s+sa\s+Pagdating)\b",
-           _OFFER_HEAD + r"Alok\s*:\s*"),
-    "ind": (r"(?:\b(?:dengan|dan)\s+)?\b(?:Gratis\s+(?:Ongkir|Ongkos\s+Kirim|Pengiriman)|(?:Pengiriman|Ongkos\s+Kirim)\s+Gratis|Free\s+Ongkir)\b",
-            r"(?:\bdengan\s+)?(?:\b(?:Diskon|Potongan)\s+\d+(?:[.,]\d+)?\s*%|\b\d+(?:[.,]\d+)?\s*%\s*(?:Diskon|Off)\b)",
-            r"(?:\b(?:dan|dengan)\s+)?\b(?:Bisa\s+)?(?:Cicilan|Cicil|Bayar\s+di\s+Tempat)\b",
-            _OFFER_HEAD + r"(?:Penawaran|Promo)\s*:\s*"),
-    "fr": (r"(?:\b(?:et|avec)\s+)?\blivraison\s+(?:gratuite|offerte)\b",
-           r"(?:\bavec\s+)?\b(?:\d+(?:[.,]\d+)?\s*(?:%|pour\s+cent)\s*de\s+(?:remise|réduction)|(?:remise|réduction)\s+de\s+\d+(?:[.,]\d+)?\s*(?:%|pour\s+cent))",
-           r"(?:\bet\s+)?\bpaiement\s+(?:échelonné|en\s+plusieurs\s+fois|à\s+la\s+livraison)",
-           _OFFER_HEAD + r"Offres?\s*:\s*"),
-    "tr": (r"(?:\bve\s+)?\b(?:Ücretsiz|Bedava)\s+(?:Kargo|Teslimat)\w*",
-           r"(?:%\s*\d+(?:[.,]\d+)?|\d+(?:[.,]\d+)?\s*%|\d+\s+yüzde)\s*[İIi]ndirim\w*",
-           r"(?:\bve\s+)?\b(?:Taksit\s+[İIi]mk[aâ]n[ıi]|Taksitli\s+[Öö]deme|Kapıda\s+[Öö]deme)",
-           _OFFER_HEAD + r"(?:Kampanya|Fırsat|Teklif)\s*:\s*"),
-    "zh": (r"免费(?:配送|送货|运送|快递|邮寄)|包邮|免运费",
-           r"立减\s*(?:\d+(?:\.\d+)?\s*%|百分之[零一二三四五六七八九十百]+)|\d+(?:\.\d+)?\s*%\s*(?:折扣|优惠)",
-           r"分期付款|货到付款",
-           r"^[^:：\s]{0,8}(?:优惠|特惠|特价)\s*[:：]\s*"),
-    "es": (r"(?:\b(?:y|con)\s+)?\benv[íi]o\s+(?:gratis|gratuito)\b",
-           r"(?:\bcon\s+(?:un\s+)?)?(?:\b\d+(?:[.,]\d+)?\s*%\s*(?:de\s+)?descuento|\bdescuento\s+del?\s+\d+(?:[.,]\d+)?\s*%)",
-           r"(?:\bcon\s+)?(?:\b(?:\d+(?:[.,]\d+)?|[a-záéíóú]+(?:\s+y\s+[a-záéíóú]+)?)\s+por\s+ciento\s+de\s+descuento|\bdescuento\s+del?\s+(?:\d+(?:[.,]\d+)?|[a-záéíóú]+(?:\s+y\s+[a-záéíóú]+)?)\s+por\s+ciento)",
-           r"(?:\by\s+)?\bpago\s+(?:a\s+plazos|en\s+cuotas|contra\s+entrega|al\s+recibir)\b",
-           _OFFER_HEAD + r"Ofertas?\s*:\s*"),
-    "ur": (r"(?:اور\s+)?مفت\s+(?:ہوم\s+)?(?:ڈیلیوری|ڈلیوری|شپنگ|ترسیل)(?:\s+کے\s+ساتھ)?",
-           r"(?:اور\s+)?[\d۰-۹]+(?:\.\d+)?\s*(?:%|فیصد)\s*(?:کی\s+)?(?:رعایت|ڈسکاؤنٹ|چھوٹ)(?:\s+(?:پر|کے\s+ساتھ))?",
-           r"(?:اور\s+)?(?:اقساط|قسطوں)\s*(?:میں\s+ادائیگی\s*)?(?:کی\s+سہولت)?",
-           _OFFER_HEAD + r"آفر\s*:\s*"),
-}.items()}
-TITLE_PROMO_L["id"] = TITLE_PROMO_L["ind"]      # رمز Merchant للإندونيسية
-
-
-def clean_title(title, lang="en"):
-    """العنوان بلا عبارات ترويجية في كل اللغات؛ يعود العنوان كما هو إن صار أقصر من 10 أحرف (4 في الصينية).
-    الإنجليزية بسلوكها الأصلي حرفًا بحرف، وباقي اللغات بعباراتها في TITLE_PROMO_L فوق الإنجليزية."""
-    t = title
-    for rx in TITLE_PROMO + (TITLE_PROMO_L.get(lang, []) if lang != "en" else []):
-        t = rx.sub(" ", t)
-    if lang == "en":
-        t = re.sub(r"\(\s*\)", " ", t)
-        t = re.sub(r"\s*\+\s*(?=\+|$)", " ", t)
-        t = re.sub(r"\s+([,)])", r"\1", re.sub(r"\s+", " ", t)).strip(" ,-+:")
-        return t[:1].upper() + t[1:] if len(t) >= 10 else title
-    if t == title:
-        return title
-    t = re.sub(r"[(（]\s*[)）]|\s*[(（]\s*$", " ", t)                 # قوس فارغ، أو قوس مفتوح في آخر العنوان
-    t = re.sub(r"[,،，、]\s*(?=[,،，、+]|[(（]|$)", " ", t)            # فاصلة بقيت بلا ما بعدها
-    for _ in range(3):
-        t = re.sub(r"\s*\+\s*(?=\+|[,،，、]|[(（]|$)", " ", t)       # «+» بقيت بلا ما بعدها
-    t = re.sub(r"\s+([,،，、)）])", r"\1", re.sub(r"\s+", " ", t)).strip(" ,-+:،，、：")
-    if len(t) < (4 if lang == "zh" else 10):       # العنوان الصيني قصير بطبعه
-        return title
-    return ("İ" + t[1:] if lang == "tr" and t[:1] == "i" else t[:1].upper() + t[1:])
-
-
-def _script_ok(lang_script, text):
-    """النص مكتوب بنظام اللغة المطلوبة (لا عربي في لغة لاتينية، ولا لاتيني خالص في الهندية والصينية)."""
-    if lang_script == "latin":
-        return _arabic_share(text) <= 0.05
-    letters = re.findall(r"[^\W\d_]", text or "")
-    own = len(SCRIPT_RE[lang_script].findall(text or ""))
-    if letters and own / len(letters) >= 0.3:
-        return True
-    # الصينية تكتب الكلمة بحرف أو حرفين، فاسما «Majra» و«Mardisia» يغلبان عنوانًا صينيًّا صحيحًا: الكلمة اللاتينية تُعدّ واحدة (2026-12-22)
-    return lang_script == "cjk" and own > len(re.findall(r"[A-Za-zÀ-ɏ]+", text or ""))
 
 
 def build(xml_bytes, store, lang="en", budget=None, mlang=None, script="latin"):
