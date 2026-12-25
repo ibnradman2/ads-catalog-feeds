@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 24 Dec 2026 01:11:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:00:40 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3 Kilo Madu Sidr Alami</g:title>
+      <g:description>3 Kilo Madu Sidr Alami. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/3-kilo-madu-sidr-alami/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>2047975632</g:id>
+      <g:title>12 Kilo Madu Bunga Alami</g:title>
+      <g:description>12 Kilo Madu Bunga Alami. 12.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/12-kilo-madu-bunga-alami/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>14589094</g:id>
+      <g:title>4 kg Madu Sidr Alami + Gratis 2 kg Madu Bunga</g:title>
+      <g:description>4 kg Madu Sidr Alami + Gratis 2 kg Madu Bunga. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/4-kg-madu-sidr-alami-gratis-2-kg-madu-bunga/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1256707703</g:id>
+      <g:title>Satu Kemasan Madu Majra Putih (Mardisia) + Satu Kemasan Gratis</g:title>
+      <g:description>Satu Kemasan Madu Majra Putih (Mardisia) + Satu Kemasan Gratis. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/satu-kemasan-madu-majra-putih-mardisia-satu-kemasan-gratis/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>153943694</g:id>
       <g:title>3 Kilo Madu Sidr Alami + 3 Kilo Madu Bunga Alami</g:title>
@@ -45,12 +69,6 @@
       <g:link>https://areesh.sa/ind/madu-manuka-selandia-baru-homeland-premium-manuka-honey-umf-20-mgo-830-250-gm/p552143552?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>2047975632</g:id>
-      <g:title>12 Kilo Madu Bunga Alami</g:title>
-      <g:description>12 Kilo Madu Bunga Alami. 12.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/12-kilo-madu-bunga-alami/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>83194573</g:id>
       <g:title>Madu Sidr Peshawari 5 Kg</g:title>
       <g:description>Madu Sidr Peshawari 5 Kg. 5.5 kg.</g:description>
@@ -67,12 +85,6 @@
       <g:title>Madu Sidr Hadrami 1 Kilo</g:title>
       <g:description>Madu Sidr Hadrami 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/madu-sidr-hadrami-1-kilo/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>146284993</g:id>
-      <g:title>3 Kilo Madu Sidr Alami</g:title>
-      <g:description>3 Kilo Madu Sidr Alami. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/3-kilo-madu-sidr-alami/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>2097645574</g:id>
@@ -183,12 +195,6 @@
       <g:link>https://areesh.sa/ind/kurma-ajwa-aliyah-madinah-premium-1-kilo/p682371662?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>1256707703</g:id>
-      <g:title>Satu Kemasan Madu Majra Putih (Mardisia) + Satu Kemasan Gratis</g:title>
-      <g:description>Satu Kemasan Madu Majra Putih (Mardisia) + Satu Kemasan Gratis. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/satu-kemasan-madu-majra-putih-mardisia-satu-kemasan-gratis/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>399980213</g:id>
       <g:title>Madu Sidr Royal Osaimi 1 kg</g:title>
       <g:description>Madu Sidr Royal Osaimi 1 kg. 1.5 kg.</g:description>
@@ -220,9 +226,9 @@
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>916755779</g:id>
-      <g:title>12 Kemasan Madu Sidr Alami</g:title>
-      <g:description>12 Kemasan Madu Sidr Alami. 3.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/12-kemasan-madu-sidr-alami/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>12 Kemasan Madu Sidr Alami (Total 3 Kilo)</g:title>
+      <g:description>12 Kemasan Madu Sidr Alami (Total 3 Kilo). 3.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/12-kemasan-madu-sidr-alami-total-3-kilo/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>311732055</g:id>
@@ -244,9 +250,9 @@
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>527688141</g:id>
-      <g:title>Satu Kilo Sarang Madu Bunga Liar Lokal</g:title>
-      <g:description>Satu Kilo Sarang Madu Bunga Liar Lokal. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/satu-kilo-sarang-madu-bunga-liar-lokal/p527688141?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>Madu Bunga Liar Lokal dalam Sarang Lebah, 1 kg</g:title>
+      <g:description>Madu Bunga Liar Lokal dalam Sarang Lebah, 1 kg. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-bunga-liar-lokal-dalam-sarang-lebah-1-kg/p527688141?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1001322391</g:id>
@@ -259,12 +265,6 @@
       <g:title>4 Kilo Madu Sidr Alami + 2 Kilo Gratis</g:title>
       <g:description>4 Kilo Madu Sidr Alami + 2 Kilo Gratis. 6.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/4-kilo-madu-sidr-alami-2-kilo-gratis/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>14589094</g:id>
-      <g:title>4 kg Madu Sidr Alami + Gratis 2 kg Madu Bunga</g:title>
-      <g:description>4 kg Madu Sidr Alami + Gratis 2 kg Madu Bunga. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/4-kg-madu-sidr-alami-gratis-2-kg-madu-bunga/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>277670775</g:id>
@@ -658,9 +658,9 @@
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>973829037</g:id>
-      <g:title>12 Kemasan Madu Sidr Alami</g:title>
-      <g:description>12 Kemasan Madu Sidr Alami. 6.0 kg.</g:description>
-      <g:link>https://areesh.sa/ind/12-kemasan-madu-sidr-alami/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>12 Kemasan Madu Sidr Alami (Total 6 Kilo)</g:title>
+      <g:description>12 Kemasan Madu Sidr Alami (Total 6 Kilo). 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/ind/12-kemasan-madu-sidr-alami-total-6-kilo/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>115482841</g:id>
