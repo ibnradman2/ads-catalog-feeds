@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 23 Dec 2026 00:00:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 04:49:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -585,16 +585,16 @@
       <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-250-g/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>518818921</g:id>
-      <g:title>Hojas de tomillo silvestre (500 g)</g:title>
-      <g:description>Hojas de tomillo silvestre (500 g). 1.0 kg.</g:description>
-      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-500-g/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>2082144846</g:id>
       <g:title>Za'atar molido 1 kg</g:title>
       <g:description>Za'atar molido 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/za-atar-molido-1-kg/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>518818921</g:id>
+      <g:title>Hojas de tomillo silvestre (500 g)</g:title>
+      <g:description>Hojas de tomillo silvestre (500 g). 1.0 kg.</g:description>
+      <g:link>https://hayala.co/es/hojas-de-tomillo-silvestre-500-g/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1466026704</g:id>
