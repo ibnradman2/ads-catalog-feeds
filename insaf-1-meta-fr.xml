@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 25 Dec 2026 18:01:08 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 14:12:00 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -106,9 +106,9 @@
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>2048957687</g:id>
-      <g:title>Miel de fleurs naturel 10 kg, avec pollen d'abeille offert</g:title>
-      <g:description>Miel de fleurs naturel 10 kg, avec pollen d'abeille offert. 10.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/fr/miel-de-fleurs-naturel-10-kg-avec-pollen-d-abeille-offert/p2048957687?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>Offre d'hiver : 10 kg de miel de fleurs naturel + pollen d'abeille en cadeau</g:title>
+      <g:description>Offre d'hiver : 10 kg de miel de fleurs naturel + pollen d'abeille en cadeau. 10.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/fr/offre-d-hiver-10-kg-de-miel-de-fleurs-naturel-pollen-d-abeille-en-cadeau/p2048957687?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>592690627</g:id>
