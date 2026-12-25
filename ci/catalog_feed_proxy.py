@@ -102,13 +102,31 @@ def load_sources():
 
 
 def fetch(url):
+    """ملف سلة المصدر. على الجهاز نسخة واحدة مشتركة مع حارس المخزون نصف ساعة (P-4321)، وعلى GitHub تنزيل مباشر."""
+    shared = None
+    rg = getattr(feed_english, "_RG", None)
+    if not IN_CI and rg is not None:
+        dash = os.path.dirname(os.path.abspath(rg.__file__))
+        if dash not in sys.path:
+            sys.path.append(dash)
+        try:
+            from salla_feed_raw import shared
+        except ImportError:
+            shared = None
+    if shared is None:
+        r = _download(url)
+        r.raise_for_status()
+        return r.content
+    return shared(url, lambda: _download(url))
+
+
+def _download(url):
     rg = getattr(feed_english, "_RG", None)      # المادة 248: ملف سلة المصدر على نطاق المتجر يمرّ بحاكم القراءة
     store = rg.acquire(url, "catalog_feed_proxy.py") if rg is not None else None
     r = requests.get(url, headers={"User-Agent": UA}, timeout=120)
     if rg is not None:
-        rg.report(store, r.status_code, "catalog_feed_proxy.py")
-    r.raise_for_status()
-    return r.content
+        rg.report(store, r.status_code, "catalog_feed_proxy.py", r)
+    return r
 
 
 def safe_error(e):

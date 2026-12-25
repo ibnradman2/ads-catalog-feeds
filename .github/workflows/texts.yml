@@ -1,0 +1,45 @@
+# نصوص صفحات اللغات للمتاجر من خوادم GitHub بدل شبكة المكتب (P-4321).
+# يطلبه dashboard\cloud_texts.py في الجهاز بعد كل نشر، ثم ينزّل الناتج (texts.json) من التشغيل.
+# يقرأ الصفحات العامة وحدها بمحلّل ci/feed_english.py نفسه، ويقف عن المتجر عند أول حجب. لا أسرار فيه، ولا يرفع إلى المستودع.
+
+name: نصوص صفحات اللغات
+run-name: texts ${{ inputs.tag }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: معرّف الطلب
+        required: true
+      due:
+        description: المتجر|اللغة|رقم المنتج، واحد في كل سطر
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      DUE: ${{ inputs.due }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: تثبيت المكتبات
+        run: pip install --quiet requests defusedxml
+
+      - name: قراءة الصفحات
+        run: python ci/read_texts.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: texts
+          path: texts.json
+          retention-days: 2
