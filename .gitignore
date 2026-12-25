@@ -39,6 +39,7 @@
 !.github/workflows/
 !.github/workflows/feeds.yml
 !.github/workflows/pages.yml
+!.github/workflows/texts.yml
 !ci/
 !ci/publish_feeds.py
 # وحدات الناشر بعد تقسيمه (حارس الأداء، 2026-11-18): بلا أسرار، وبغيرها يفشل publish_feeds.py على Actions.
@@ -55,6 +56,7 @@
 !ci/fp_titles.py
 !ci/fp_lang.py
 !ci/feed_english.py
+!ci/read_texts.py
 !ci/data/
 !ci/data/meta_desc_override.json
 !ci/data/feed_labels.json

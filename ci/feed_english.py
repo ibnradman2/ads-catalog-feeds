@@ -333,6 +333,18 @@ class Budget:
         return next(iter(self.stop_by.values()), None)
 
 
+DUE_FILE = os.environ.get("FEEDS_DUE_FILE") or ""
+_DUE = []
+
+
+def note_due(store, lang, ids):
+    """يكتب صفحات اللغة المستحقة في ملف: [[المتجر، اللغة، رقم المنتج]]. وأول كتابة في العملية تمسح قائمة التشغيل السابق."""
+    with _SAVE:
+        _DUE.extend([store, lang, str(p)] for p in ids)
+        with open(DUE_FILE, "w", encoding="utf-8") as f:
+            json.dump(_DUE, f)
+
+
 def refresh(store, ids, cache, lang="en", budget=None, ar_titles=None):
     """يحدّث نصوص صفحات اللغة لما مضى عليه يوم أو لم يُجلب. يعيد (المحدَّث، سبب التوقف أو None).
     صفحة لغة نصها هو العربي نفسه (لم تُترجم) تُعاد بعد 48 ساعة لا يوميًّا، توفيرًا للحد."""
@@ -356,6 +368,10 @@ def refresh(store, ids, cache, lang="en", budget=None, ar_titles=None):
         return UNTRANSLATED_RECHECK_HOURS if same else FRESH_HOURS
 
     due = sorted((p for p in ids if age(p) < now - dt.timedelta(hours=hours(p))), key=age)[:budget.left]
+    if DUE_FILE:      # الجهاز لا يقرأ الصفحات: يكتب المستحق، وتقرؤه خوادم GitHub (dashboard/cloud_texts.py، P-4321)
+        budget.left -= len(due)
+        note_due(store, lang, due)
+        return 0, None
     s = requests.Session()
     s.headers["User-Agent"] = UA
     done = 0
