@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 25 Dec 2026 21:00:41 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:00:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -47,9 +47,9 @@
     <item>
       <guid isPermaLink="false">2080319034</guid>
       <g:id>2080319034</g:id>
-      <g:title>Premium Sri Lanka Karanfili 1 Kg</g:title>
-      <g:description>Premium Sri Lanka Karanfili 1 Kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tr/premium-sri-lanka-karanfili-1-kg/p2080319034?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:title>Premium Endonezya Karanfili 1 Kg</g:title>
+      <g:description>Premium Endonezya Karanfili 1 Kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tr/premium-endonezya-karanfili-1-kg/p2080319034?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:image_link>https://cdn.salla.sa/DnGQb/dWOtTz4g3KwziU0n9f4MpjX8xxDCy7hMaTCV6n3M.jpg</g:image_link>
       <g:availability>in stock</g:availability>
       <g:price>99.00 SAR</g:price>
