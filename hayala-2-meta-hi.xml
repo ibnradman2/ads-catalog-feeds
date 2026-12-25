@@ -9,24 +9,6 @@
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <g:id>1053775856</g:id>
-      <g:title>सुपर नेगिन केसर के 12 पैकेट × 1 ग्राम (कुल 12 ग्राम)</g:title>
-      <g:description>सुपर नेगिन केसर के 12 पैकेट × 1 ग्राम (कुल 12 ग्राम). 0.512 kg.</g:description>
-      <g:link>https://hayala.co/hi/12-1-12/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2071592201</g:id>
-      <g:title>अमेरिकी इलायची प्रथम श्रेणी नंबर 1, मोटाई 8 मिमी, कार्टन 2.5 किलो</g:title>
-      <g:description>अमेरिकी इलायची प्रथम श्रेणी नंबर 1, मोटाई 8 मिमी, कार्टन 2.5 किलो. 3.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/1-8-2-5/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2080319034</g:id>
-      <g:title>प्रीमियम श्रीलंकाई लौंग 1 किलो</g:title>
-      <g:description>प्रीमियम श्रीलंकाई लौंग 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/1/p2080319034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1270839426</g:id>
       <g:title>प्रथम श्रेणी की अमेरिकन इलायची एक्स्ट्रा जंबो नंबर 1, 8 मिमी मोटाई, 5 किलो कार्टन</g:title>
       <g:description>प्रथम श्रेणी की अमेरिकन इलायची एक्स्ट्रा जंबो नंबर 1, 8 मिमी मोटाई, 5 किलो कार्टन. 5.5 kg.</g:description>
@@ -103,6 +85,12 @@
       <g:title>अखरोट (ऐन अल-जमल) (अमेरिकी) - 250gm</g:title>
       <g:description>अखरोट (ऐन अल-जमल) (अमेरिकी) - 250gm. 0.75 kg.</g:description>
       <g:link>https://hayala.co/hi/250gm/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>2071592201</g:id>
+      <g:title>अमेरिकी इलायची प्रथम श्रेणी नंबर 1, मोटाई 8 मिमी, कार्टन 2.5 किलो</g:title>
+      <g:description>अमेरिकी इलायची प्रथम श्रेणी नंबर 1, मोटाई 8 मिमी, कार्टन 2.5 किलो. 3.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/1-8-2-5/p2071592201?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>10846494</g:id>
@@ -229,6 +217,12 @@
       <g:title>अलसी के बीज - 1 किलो</g:title>
       <g:description>अलसी के बीज - 1 किलो. 1.5 kg.</g:description>
       <g:link>https://hayala.co/hi/1/p1002050183?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1053775856</g:id>
+      <g:title>सुपर नेगिन केसर के 12 पैकेट × 1 ग्राम (कुल 12 ग्राम)</g:title>
+      <g:description>सुपर नेगिन केसर के 12 पैकेट × 1 ग्राम (कुल 12 ग्राम). 0.512 kg.</g:description>
+      <g:link>https://hayala.co/hi/12-1-12/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>65975421</g:id>
@@ -775,6 +769,12 @@
       <g:title>पिसी दालचीनी 500gm</g:title>
       <g:description>पिसी दालचीनी 500gm. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500gm/p1474254823?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>2080319034</g:id>
+      <g:title>प्रीमियम श्रीलंकाई लौंग 1 किलो</g:title>
+      <g:description>प्रीमियम श्रीलंकाई लौंग 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/1/p2080319034?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1924754372</g:id>
