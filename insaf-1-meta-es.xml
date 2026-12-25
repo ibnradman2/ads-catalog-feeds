@@ -4,10 +4,22 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 24 Dec 2026 14:12:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:11:49 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1745075758</g:id>
+      <g:title>Miel blanca Majra natural 500 g</g:title>
+      <g:description>Miel blanca Majra natural 500 g. 1.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/es/miel-blanca-majra-natural-500-g/p1745075758?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1659176580</g:id>
+      <g:title>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo</g:title>
+      <g:description>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/es/oferta-de-invierno-4-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-p/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1004145752</g:id>
       <g:title>Oferta de invierno: 2 frascos de miel en panal, tamaño grande</g:title>
@@ -69,12 +81,6 @@
       <g:link>https://insafcompany.sa/es/miel-de-flores-natural-500-g/p673263980?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1745075758</g:id>
-      <g:title>Miel blanca Majra natural 500 g</g:title>
-      <g:description>Miel blanca Majra natural 500 g. 1.0 kg.</g:description>
-      <g:link>https://insafcompany.sa/es/miel-blanca-majra-natural-500-g/p1745075758?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>423215357</g:id>
       <g:title>Oferta de invierno: 6 kg de miel de Sidr natural premium + polen de abeja de regalo</g:title>
       <g:description>Oferta de invierno: 6 kg de miel de Sidr natural premium + polen de abeja de regalo. 6.5 kg.</g:description>
@@ -91,12 +97,6 @@
       <g:title>Oferta de invierno: 8 kg de miel de Sidr natural premium + panal de miel de regalo</g:title>
       <g:description>Oferta de invierno: 8 kg de miel de Sidr natural premium + panal de miel de regalo. 8.5 kg.</g:description>
       <g:link>https://insafcompany.sa/es/oferta-de-invierno-8-kg-de-miel-de-sidr-natural-premium-panal-de-miel-de-regalo/p1041174705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1659176580</g:id>
-      <g:title>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo</g:title>
-      <g:description>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/es/oferta-de-invierno-4-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-p/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1419760550</g:id>
