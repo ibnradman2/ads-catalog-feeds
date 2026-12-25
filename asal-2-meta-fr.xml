@@ -4,22 +4,10 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 25 Dec 2026 07:00:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:11:36 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
-    <item>
-      <g:id>458800063</g:id>
-      <g:title>Miel en rayon de Sidr royal 1 kg</g:title>
-      <g:description>Miel en rayon de Sidr royal 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-en-rayon-de-sidr-royal-1-kg/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1250122150</g:id>
-      <g:title>5 kg de miel de sidr cachemiri + un pot de pollen (récolte de qualité rare, quantité très limitée)</g:title>
-      <g:description>5 kg de miel de sidr cachemiri + un pot de pollen (récolte de qualité rare, quantité très limitée). 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/5-kg-de-miel-de-sidr-cachemiri-un-pot-de-pollen-r-colte-de-qualit-rare-quantit-t/p1250122150?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>313018985</g:id>
       <g:title>Miel de Talh de Haïl 1 kg</g:title>
@@ -139,6 +127,12 @@
       <g:title>Miel de sidr du Hadramaout Daoani 5 kg</g:title>
       <g:description>Miel de sidr du Hadramaout Daoani 5 kg. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-sidr-du-hadramaout-daoani-5-kg/p1445425444?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>458800063</g:id>
+      <g:title>Miel en rayon de Sidr royal 1 kg</g:title>
+      <g:description>Miel en rayon de Sidr royal 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-en-rayon-de-sidr-royal-1-kg/p458800063?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1333415564</g:id>
@@ -1273,6 +1267,12 @@
       <g:title>3 pots de boisson au miel, gingembre, citron et curcuma</g:title>
       <g:description>3 pots de boisson au miel, gingembre, citron et curcuma. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/3-pots-de-boisson-au-miel-gingembre-citron-et-curcuma/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1250122150</g:id>
+      <g:title>5 kg de miel de sidr cachemiri + un pot de pollen (récolte de qualité rare, quantité très limitée)</g:title>
+      <g:description>5 kg de miel de sidr cachemiri + un pot de pollen (récolte de qualité rare, quantité très limitée). 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/5-kg-de-miel-de-sidr-cachemiri-un-pot-de-pollen-r-colte-de-qualit-rare-quantit-t/p1250122150?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>24757641</g:id>
