@@ -4,10 +4,44 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 26 Dec 2026 07:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">1632997500</guid>
+      <g:id>1632997500</g:id>
+      <g:title>Miel de fleurs de trèfle 5 kg</g:title>
+      <g:description>Miel de fleurs de trèfle 5 kg. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-fleurs-de-tr-fle-5-kg/p1632997500?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/Cb6SDdEppN2mcgOEf1hrCmqy4SAM4qzhfsPKDw2B.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>517.01 SAR</g:price>
+      <g:sale_price>350.00 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0140101050</g:item_group_id>
+      <g:shipping_weight>5.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category></item>
+    <item>
+      <guid isPermaLink="false">1473483671</guid>
+      <g:id>1473483671</g:id>
+      <g:title>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois</g:title>
+      <g:description>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/offre-miel-de-sidr-de-peshawar-pakistanais-10-kg-deux-bidons-avec-pollen-nigelle/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/9uFXFbYnqv0Gr2t0eT8Htl6hvJE8fNpQG8AJY3Vj.png</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/SGjZhGEVbFvyiJt7cn7dc8uGxRwCrH8YElq7ifSh.jpg</g:additional_image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RCxXyVitr2oF35Byanu84Zwc9G8nAmA4IgIDTOTy.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>1180.00 SAR</g:price>
+      <g:sale_price>885.01 SAR</g:sale_price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041007007</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">1999644171</guid>
       <g:id>1999644171</g:id>
@@ -851,22 +885,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041003002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category></item>
-    <item>
-      <guid isPermaLink="false">1632997500</guid>
-      <g:id>1632997500</g:id>
-      <g:title>Miel de fleurs de trèfle 5 kg</g:title>
-      <g:description>Miel de fleurs de trèfle 5 kg. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-fleurs-de-tr-fle-5-kg/p1632997500?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/Cb6SDdEppN2mcgOEf1hrCmqy4SAM4qzhfsPKDw2B.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>517.01 SAR</g:price>
-      <g:sale_price>350.00 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0140101050</g:item_group_id>
-      <g:shipping_weight>5.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">1620894175</guid>
@@ -3811,24 +3829,6 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041021010</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category></item>
-    <item>
-      <guid isPermaLink="false">1473483671</guid>
-      <g:id>1473483671</g:id>
-      <g:title>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois</g:title>
-      <g:description>Offre miel de sidr de Peshawar pakistanais 10 kg, deux bidons avec pollen, nigelle et cuillères en bois. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/offre-miel-de-sidr-de-peshawar-pakistanais-10-kg-deux-bidons-avec-pollen-nigelle/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/9uFXFbYnqv0Gr2t0eT8Htl6hvJE8fNpQG8AJY3Vj.png</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/SGjZhGEVbFvyiJt7cn7dc8uGxRwCrH8YElq7ifSh.jpg</g:additional_image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/RCxXyVitr2oF35Byanu84Zwc9G8nAmA4IgIDTOTy.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>1180.00 SAR</g:price>
-      <g:sale_price>885.01 SAR</g:sale_price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041007007</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">565752464</guid>

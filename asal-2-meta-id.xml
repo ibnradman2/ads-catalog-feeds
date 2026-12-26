@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 26 Dec 2026 07:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1632997500</g:id>
+      <g:title>Madu Bunga Semanggi 5 Kilo</g:title>
+      <g:description>Madu Bunga Semanggi 5 Kilo. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-bunga-semanggi-5-kilo/p1632997500?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1473483671</g:id>
+      <g:title>Paket Madu Sidr Peshawari Pakistan 10 Kg Dua Galon dengan Serbuk Sari, Jintan Hitam, dan Sendok Madu Kayu</g:title>
+      <g:description>Paket Madu Sidr Peshawari Pakistan 10 Kg Dua Galon dengan Serbuk Sari, Jintan Hitam, dan Sendok Madu Kayu. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/paket-madu-sidr-peshawari-pakistan-10-kg-dua-galon-dengan-serbuk-sari-jintan-hit/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1999644171</g:id>
       <g:title>Kurma Ajwa Aliyah Madinah Premium 1 Kilo</g:title>
@@ -319,12 +331,6 @@
       <g:title>Madu Semanggi 500 g</g:title>
       <g:description>Madu Semanggi 500 g. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-semanggi-500-g/p950198944?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1632997500</g:id>
-      <g:title>Madu Bunga Semanggi 5 Kilo</g:title>
-      <g:description>Madu Bunga Semanggi 5 Kilo. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-bunga-semanggi-5-kilo/p1632997500?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1620894175</g:id>
@@ -1441,12 +1447,6 @@
       <g:title>Madu Sidr Gunung 1 Kg</g:title>
       <g:description>Madu Sidr Gunung 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-sidr-gunung-1-kg/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1473483671</g:id>
-      <g:title>Paket Madu Sidr Peshawari Pakistan 10 Kg Dua Galon dengan Serbuk Sari, Jintan Hitam, dan Sendok Madu Kayu</g:title>
-      <g:description>Paket Madu Sidr Peshawari Pakistan 10 Kg Dua Galon dengan Serbuk Sari, Jintan Hitam, dan Sendok Madu Kayu. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/paket-madu-sidr-peshawari-pakistan-10-kg-dua-galon-dengan-serbuk-sari-jintan-hit/p1473483671?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>565752464</g:id>
