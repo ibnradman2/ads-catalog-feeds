@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 26 Dec 2026 17:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:00:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>581260348</g:id>
+      <g:title>Lüks Kutu (2 Kavanoz Doğal Sidr Balı)</g:title>
+      <g:description>Lüks Kutu (2 Kavanoz Doğal Sidr Balı). 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/l-ks-kutu-2-kavanoz-do-al-sidr-bal/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>827374682</g:id>
+      <g:title>6 Kilo Çörek Otu Balı</g:title>
+      <g:description>6 Kilo Çörek Otu Balı. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/6-kilo-rek-otu-bal/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>893293328</g:id>
       <g:title>4 kavanoz çörek otu balı</g:title>
@@ -85,12 +97,6 @@
       <g:title>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye</g:title>
       <g:description>Beyaz Mecra Balı (Mardisia) Ambalajı + Bir Ambalaj Hediye. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/tr/beyaz-mecra-bal-mardisia-ambalaj-bir-ambalaj-hediye/p1256707703?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>827374682</g:id>
-      <g:title>6 Kilo Çörek Otu Balı</g:title>
-      <g:description>6 Kilo Çörek Otu Balı. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/6-kilo-rek-otu-bal/p827374682?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1927503162</g:id>
@@ -451,12 +457,6 @@
       <g:title>Asir Bölgesinden Kraliyet Sidr Mumlu Bal Kazanı</g:title>
       <g:description>Asir Bölgesinden Kraliyet Sidr Mumlu Bal Kazanı. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/asir-b-lgesinden-kraliyet-sidr-mumlu-bal-kazan/p1789520129?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>581260348</g:id>
-      <g:title>Lüks Kutu (2 Kavanoz Doğal Sidr Balı)</g:title>
-      <g:description>Lüks Kutu (2 Kavanoz Doğal Sidr Balı). 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/l-ks-kutu-2-kavanoz-do-al-sidr-bal/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1400408185</g:id>
