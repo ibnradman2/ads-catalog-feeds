@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 25 Dec 2026 21:00:41 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>10846494</g:id>
+      <g:title>Grade 1 American Cardamom Blg. 2, 7mm ang Kapal, Karton na 2.5 Kilo</g:title>
+      <g:description>Grade 1 American Cardamom Blg. 2, 7mm ang Kapal, Karton na 2.5 Kilo. 3.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/grade-1-american-cardamom-blg-2-7mm-ang-kapal-karton-na-2-5-kilo/p10846494?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1053775856</g:id>
       <g:title>12 Pakete ng Super Nakhil na Safron × 1 Gramo (Kabuuan 12 Gramo)</g:title>
@@ -103,12 +109,6 @@
       <g:title>Walnut (Amerikano) - 250 Gramo</g:title>
       <g:description>Walnut (Amerikano) - 250 Gramo. 0.75 kg.</g:description>
       <g:link>https://hayala.co/tl/walnut-amerikano-250-gramo/p339666110?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>10846494</g:id>
-      <g:title>Grade 1 American Cardamom Blg. 2, 7mm ang Kapal, Karton na 2.5 Kilo</g:title>
-      <g:description>Grade 1 American Cardamom Blg. 2, 7mm ang Kapal, Karton na 2.5 Kilo. 3.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/grade-1-american-cardamom-blg-2-7mm-ang-kapal-karton-na-2-5-kilo/p10846494?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>669353113</g:id>
@@ -591,16 +591,16 @@
       <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-250-gramo/p583414674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>2082144846</g:id>
-      <g:title>Giniling na Thyme 1 Kilo</g:title>
-      <g:description>Giniling na Thyme 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/tl/giniling-na-thyme-1-kilo/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>518818921</g:id>
       <g:title>Dahon ng Ligaw na Thyme 500 Gramo</g:title>
       <g:description>Dahon ng Ligaw na Thyme 500 Gramo. 1.0 kg.</g:description>
       <g:link>https://hayala.co/tl/dahon-ng-ligaw-na-thyme-500-gramo/p518818921?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>2082144846</g:id>
+      <g:title>Giniling na Thyme 1 Kilo</g:title>
+      <g:description>Giniling na Thyme 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/tl/giniling-na-thyme-1-kilo/p2082144846?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1466026704</g:id>
