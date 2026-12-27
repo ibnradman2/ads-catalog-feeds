@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 09:21:56 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:10:31 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1487430420</g:id>
+      <g:title>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त</g:title>
+      <g:description>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/hi/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>277670775</g:id>
       <g:title>4 किलो प्राकृतिक फूलों का शहद</g:title>
@@ -73,12 +79,6 @@
       <g:title>प्राकृतिक सिद्र शहद ऑफ़र: 2 किलो + 2 किलो मुफ़्त</g:title>
       <g:description>प्राकृतिक सिद्र शहद ऑफ़र: 2 किलो + 2 किलो मुफ़्त. 4.5 kg.</g:description>
       <g:link>https://areesh.sa/hi/2-2/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1487430420</g:id>
-      <g:title>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त</g:title>
-      <g:description>4 किलो प्राकृतिक सिद्र शहद + 2 किलो मुफ़्त. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/hi/4-2/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1797099055</g:id>
