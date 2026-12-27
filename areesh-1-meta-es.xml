@@ -4,21 +4,105 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 02:40:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:20:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <g:id>378951093</g:id>
-      <g:title>Miel de Sidr de Hadramaut 1 kg</g:title>
-      <g:description>Miel de Sidr de Hadramaut 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-de-hadramaut-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:id>755790902</g:id>
+      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra</g:title>
+      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-la-selva-negra/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>14589094</g:id>
+      <g:title>4 kg de miel de Sidr natural + 2 kg de miel de flores gratis</g:title>
+      <g:description>4 kg de miel de Sidr natural + 2 kg de miel de flores gratis. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/4-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-gratis/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>190273304</g:id>
+      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel del Bosque Negro europea</g:title>
+      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel del Bosque Negro europea. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-2-kg-de-miel-del-bos/p190273304?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>717865418</g:id>
+      <g:title>Caja de regalo con 8 envases de miel de Sidr natural</g:title>
+      <g:description>Caja de regalo con 8 envases de miel de Sidr natural. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/caja-de-regalo-con-8-envases-de-miel-de-sidr-natural/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1036170524</g:id>
+      <g:title>2 kg de miel de Sidr natural + 2 kg gratis</g:title>
+      <g:description>2 kg de miel de Sidr natural + 2 kg gratis. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-gratis/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1487430420</g:id>
+      <g:title>4 kg de miel de Sidr natural + 2 kg gratis</g:title>
+      <g:description>4 kg de miel de Sidr natural + 2 kg gratis. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1797099055</g:id>
+      <g:title>Un kilo de miel de Sidr natural</g:title>
+      <g:description>Un kilo de miel de Sidr natural. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/un-kilo-de-miel-de-sidr-natural/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>681687163</g:id>
+      <g:title>2 kg de miel de Sidr natural</g:title>
+      <g:description>2 kg de miel de Sidr natural. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1425604290</g:id>
+      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de flores natural</g:title>
+      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de flores natural. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>973829037</g:id>
+      <g:title>12 envases de miel de Sidr natural (6 kg en total)</g:title>
+      <g:description>12 envases de miel de Sidr natural (6 kg en total). 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/12-envases-de-miel-de-sidr-natural-6-kg-en-total/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>916755779</g:id>
+      <g:title>12 envases de miel de Sidr natural (3 kg en total)</g:title>
+      <g:description>12 envases de miel de Sidr natural (3 kg en total). 3.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/12-envases-de-miel-de-sidr-natural-3-kg-en-total/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3 kilos de miel de Sidr natural</g:title>
+      <g:description>3 kilos de miel de Sidr natural. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/3-kilos-de-miel-de-sidr-natural/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>443912774</g:id>
+      <g:title>Miel de Sidr natural 10 kg</g:title>
+      <g:description>Miel de Sidr natural 10 kg. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-natural-10-kg/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>153943694</g:id>
+      <g:title>3 kg de miel de Sidr natural + 3 kg de miel de flores natural</g:title>
+      <g:description>3 kg de miel de Sidr natural + 3 kg de miel de flores natural. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/es/3-kg-de-miel-de-sidr-natural-3-kg-de-miel-de-flores-natural/p153943694?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>581260348</g:id>
       <g:title>Box de Lujo (dos envases de miel de Sidr natural)</g:title>
       <g:description>Box de Lujo (dos envases de miel de Sidr natural). 1.0 kg.</g:description>
       <g:link>https://areesh.sa/es/box-de-lujo-dos-envases-de-miel-de-sidr-natural/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>378951093</g:id>
+      <g:title>Miel de Sidr de Hadramaut 1 kg</g:title>
+      <g:description>Miel de Sidr de Hadramaut 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-de-hadramaut-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>827374682</g:id>
@@ -123,28 +207,10 @@
       <g:link>https://areesh.sa/es/miel-de-samura-en-panal-espino-1-kg/p587159425?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>153943694</g:id>
-      <g:title>3 kg de miel de Sidr natural + 3 kg de miel de flores natural</g:title>
-      <g:description>3 kg de miel de Sidr natural + 3 kg de miel de flores natural. 6.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/3-kg-de-miel-de-sidr-natural-3-kg-de-miel-de-flores-natural/p153943694?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>146284993</g:id>
-      <g:title>3 kilos de miel de Sidr natural</g:title>
-      <g:description>3 kilos de miel de Sidr natural. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/3-kilos-de-miel-de-sidr-natural/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>2047975632</g:id>
       <g:title>Miel de flores natural 12 kg</g:title>
       <g:description>Miel de flores natural 12 kg. 12.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flores-natural-12-kg/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>14589094</g:id>
-      <g:title>4 kg de miel de Sidr natural + 2 kg de miel de flores gratis</g:title>
-      <g:description>4 kg de miel de Sidr natural + 2 kg de miel de flores gratis. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/4-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-gratis/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1611390490</g:id>
@@ -237,28 +303,10 @@
       <g:link>https://areesh.sa/es/ginseng-15-g/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>755790902</g:id>
-      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra</g:title>
-      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-la-selva-negra/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1797099055</g:id>
-      <g:title>Un kilo de miel de Sidr natural</g:title>
-      <g:description>Un kilo de miel de Sidr natural. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/un-kilo-de-miel-de-sidr-natural/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>26663992</g:id>
       <g:title>Polen de abeja</g:title>
       <g:description>Polen de abeja. 0.5 kg.</g:description>
       <g:link>https://areesh.sa/es/polen-de-abeja/p26663992?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1036170524</g:id>
-      <g:title>2 kg de miel de Sidr natural + 2 kg gratis</g:title>
-      <g:description>2 kg de miel de Sidr natural + 2 kg gratis. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-gratis/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1889402382</g:id>
@@ -315,12 +363,6 @@
       <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-500-g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>916755779</g:id>
-      <g:title>12 envases de miel de Sidr natural (3 kg en total)</g:title>
-      <g:description>12 envases de miel de Sidr natural (3 kg en total). 3.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/12-envases-de-miel-de-sidr-natural-3-kg-en-total/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>311732055</g:id>
       <g:title>Propóleo en polvo (própolis o pegamento de abejas) 15 g</g:title>
       <g:description>Propóleo en polvo (própolis o pegamento de abejas) 15 g. 0.515 kg.</g:description>
@@ -351,22 +393,10 @@
       <g:link>https://areesh.sa/es/garrafa-de-7-kilos-de-miel-de-flores-silvestres/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1487430420</g:id>
-      <g:title>4 kg de miel de Sidr natural + 2 kg gratis</g:title>
-      <g:description>4 kg de miel de Sidr natural + 2 kg gratis. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/4-kg-de-miel-de-sidr-natural-2-kg-gratis/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>277670775</g:id>
       <g:title>4 kg de miel de flores natural</g:title>
       <g:description>4 kg de miel de flores natural. 4.5 kg.</g:description>
       <g:link>https://areesh.sa/es/4-kg-de-miel-de-flores-natural/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>443912774</g:id>
-      <g:title>Miel de Sidr natural 10 kg</g:title>
-      <g:description>Miel de Sidr natural 10 kg. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-natural-10-kg/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1753534952</g:id>
@@ -513,12 +543,6 @@
       <g:link>https://areesh.sa/es/miel-de-sidr-real-asimi-500-g/p1700113743?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>717865418</g:id>
-      <g:title>Caja de regalo con 8 envases de miel de Sidr natural</g:title>
-      <g:description>Caja de regalo con 8 envases de miel de Sidr natural. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/caja-de-regalo-con-8-envases-de-miel-de-sidr-natural/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>2144586991</g:id>
       <g:title>Miel en panal natural 1250 g</g:title>
       <g:description>Miel en panal natural 1250 g. 1.75 kg.</g:description>
@@ -621,28 +645,10 @@
       <g:link>https://areesh.sa/es/miel-de-athl-saal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>681687163</g:id>
-      <g:title>2 kg de miel de Sidr natural</g:title>
-      <g:description>2 kg de miel de Sidr natural. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>311501392</g:id>
       <g:title>Miel de flores natural 8 kg</g:title>
       <g:description>Miel de flores natural 8 kg. 8.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flores-natural-8-kg/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1425604290</g:id>
-      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de flores natural</g:title>
-      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de flores natural. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>190273304</g:id>
-      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel del Bosque Negro europea</g:title>
-      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel del Bosque Negro europea. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-2-kg-de-miel-del-bos/p190273304?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>480738937</g:id>
@@ -655,12 +661,6 @@
       <g:title>3 envases de polen de abeja de 500 g</g:title>
       <g:description>3 envases de polen de abeja de 500 g. 2.0 kg.</g:description>
       <g:link>https://areesh.sa/es/3-envases-de-polen-de-abeja-de-500-g/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>973829037</g:id>
-      <g:title>12 envases de miel de Sidr natural (6 kg en total)</g:title>
-      <g:description>12 envases de miel de Sidr natural (6 kg en total). 6.0 kg.</g:description>
-      <g:link>https://areesh.sa/es/12-envases-de-miel-de-sidr-natural-6-kg-en-total/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>115482841</g:id>

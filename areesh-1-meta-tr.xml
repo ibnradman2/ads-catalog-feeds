@@ -4,21 +4,105 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 02:40:02 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:20:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
     <item>
-      <g:id>378951093</g:id>
-      <g:title>Hadramevt Sidr Balı 1 kg</g:title>
-      <g:description>Hadramevt Sidr Balı 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/hadramevt-sidr-bal-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:id>755790902</g:id>
+      <g:title>2 Kilo Doğal Sidr Balı + 2 Kilo Kara Orman Balı</g:title>
+      <g:description>2 Kilo Doğal Sidr Balı + 2 Kilo Kara Orman Balı. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal-2-kilo-kara-orman-bal/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>14589094</g:id>
+      <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı</g:title>
+      <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye-i-ek-bal/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>190273304</g:id>
+      <g:title>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı + 2 Kilo Avrupa Kara Orman Balı</g:title>
+      <g:description>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı + 2 Kilo Avrupa Kara Orman Balı. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal-2-kilo-do-al-i-ek-bal-2-kilo-avrupa-kara-orman-bal/p190273304?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>717865418</g:id>
+      <g:title>Hediye kutusu: 8 kavanoz doğal Sidr balı</g:title>
+      <g:description>Hediye kutusu: 8 kavanoz doğal Sidr balı. 2.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/hediye-kutusu-8-kavanoz-do-al-sidr-bal/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1036170524</g:id>
+      <g:title>2 kg doğal Sidr balı + 2 kg hediye</g:title>
+      <g:description>2 kg doğal Sidr balı + 2 kg hediye. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/2-kg-do-al-sidr-bal-2-kg-hediye/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1487430420</g:id>
+      <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye</g:title>
+      <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye. 6.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1797099055</g:id>
+      <g:title>Bir Kilo Doğal Sidr Balı</g:title>
+      <g:description>Bir Kilo Doğal Sidr Balı. 1.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/bir-kilo-do-al-sidr-bal/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>681687163</g:id>
+      <g:title>2 Kilo Doğal Sidr Balı</g:title>
+      <g:description>2 Kilo Doğal Sidr Balı. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1425604290</g:id>
+      <g:title>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı</g:title>
+      <g:description>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal-2-kilo-do-al-i-ek-bal/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>973829037</g:id>
+      <g:title>12 Kavanoz Doğal Sidr Balı (Toplam 6 Kilo)</g:title>
+      <g:description>12 Kavanoz Doğal Sidr Balı (Toplam 6 Kilo). 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/12-kavanoz-do-al-sidr-bal-toplam-6-kilo/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>916755779</g:id>
+      <g:title>12 Paket Doğal Sidr Balı (Toplam 3 Kilo)</g:title>
+      <g:description>12 Paket Doğal Sidr Balı (Toplam 3 Kilo). 3.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/12-paket-do-al-sidr-bal-toplam-3-kilo/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3 Kilo Doğal Sidr Balı</g:title>
+      <g:description>3 Kilo Doğal Sidr Balı. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>443912774</g:id>
+      <g:title>Doğal Sidr Balı 10 Kilo</g:title>
+      <g:description>Doğal Sidr Balı 10 Kilo. 10.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/do-al-sidr-bal-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>153943694</g:id>
+      <g:title>3 Kilo Doğal Sidr Balı + 3 Kilo Doğal Çiçek Balı</g:title>
+      <g:description>3 Kilo Doğal Sidr Balı + 3 Kilo Doğal Çiçek Balı. 6.0 kg.</g:description>
+      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal-3-kilo-do-al-i-ek-bal/p153943694?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>581260348</g:id>
       <g:title>Lüks Kutu (2 Kavanoz Doğal Sidr Balı)</g:title>
       <g:description>Lüks Kutu (2 Kavanoz Doğal Sidr Balı). 1.0 kg.</g:description>
       <g:link>https://areesh.sa/tr/l-ks-kutu-2-kavanoz-do-al-sidr-bal/p581260348?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>378951093</g:id>
+      <g:title>Hadramevt Sidr Balı 1 kg</g:title>
+      <g:description>Hadramevt Sidr Balı 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tr/hadramevt-sidr-bal-1-kg/p378951093?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>827374682</g:id>
@@ -123,28 +207,10 @@
       <g:link>https://areesh.sa/tr/mumlu-semer-dikenli-bal-1-kg/p587159425?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>153943694</g:id>
-      <g:title>3 Kilo Doğal Sidr Balı + 3 Kilo Doğal Çiçek Balı</g:title>
-      <g:description>3 Kilo Doğal Sidr Balı + 3 Kilo Doğal Çiçek Balı. 6.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal-3-kilo-do-al-i-ek-bal/p153943694?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>146284993</g:id>
-      <g:title>3 Kilo Doğal Sidr Balı</g:title>
-      <g:description>3 Kilo Doğal Sidr Balı. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/3-kilo-do-al-sidr-bal/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>2047975632</g:id>
       <g:title>12 Kilo Doğal Çiçek Balı</g:title>
       <g:description>12 Kilo Doğal Çiçek Balı. 12.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/12-kilo-do-al-i-ek-bal/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>14589094</g:id>
-      <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı</g:title>
-      <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye Çiçek Balı. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye-i-ek-bal/p14589094?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1611390490</g:id>
@@ -237,28 +303,10 @@
       <g:link>https://areesh.sa/tr/ginseng-15-gram/p1404273996?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>755790902</g:id>
-      <g:title>2 Kilo Doğal Sidr Balı + 2 Kilo Kara Orman Balı</g:title>
-      <g:description>2 Kilo Doğal Sidr Balı + 2 Kilo Kara Orman Balı. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal-2-kilo-kara-orman-bal/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1797099055</g:id>
-      <g:title>Bir Kilo Doğal Sidr Balı</g:title>
-      <g:description>Bir Kilo Doğal Sidr Balı. 1.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/bir-kilo-do-al-sidr-bal/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>26663992</g:id>
       <g:title>Arı Poleni</g:title>
       <g:description>Arı Poleni. 0.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/ar-poleni/p26663992?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1036170524</g:id>
-      <g:title>2 kg doğal Sidr balı + 2 kg hediye</g:title>
-      <g:description>2 kg doğal Sidr balı + 2 kg hediye. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/2-kg-do-al-sidr-bal-2-kg-hediye/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1889402382</g:id>
@@ -315,12 +363,6 @@
       <g:link>https://areesh.sa/tr/yonca-i-e-i-bal-500-g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>916755779</g:id>
-      <g:title>12 Paket Doğal Sidr Balı (Toplam 3 Kilo)</g:title>
-      <g:description>12 Paket Doğal Sidr Balı (Toplam 3 Kilo). 3.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/12-paket-do-al-sidr-bal-toplam-3-kilo/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>311732055</g:id>
       <g:title>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g</g:title>
       <g:description>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g. 0.515 kg.</g:description>
@@ -351,22 +393,10 @@
       <g:link>https://areesh.sa/tr/7-kg-yabani-i-ek-bal-bidon/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1487430420</g:id>
-      <g:title>4 kg Doğal Sidr Balı + 2 kg Hediye</g:title>
-      <g:description>4 kg Doğal Sidr Balı + 2 kg Hediye. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/4-kg-do-al-sidr-bal-2-kg-hediye/p1487430420?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>277670775</g:id>
       <g:title>4 kg Doğal Çiçek Balı</g:title>
       <g:description>4 kg Doğal Çiçek Balı. 4.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/4-kg-do-al-i-ek-bal/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>443912774</g:id>
-      <g:title>Doğal Sidr Balı 10 Kilo</g:title>
-      <g:description>Doğal Sidr Balı 10 Kilo. 10.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/do-al-sidr-bal-10-kilo/p443912774?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1753534952</g:id>
@@ -513,12 +543,6 @@
       <g:link>https://areesh.sa/tr/kraliyet-usaymi-sidr-bal-500-g/p1700113743?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>717865418</g:id>
-      <g:title>Hediye kutusu: 8 kavanoz doğal Sidr balı</g:title>
-      <g:description>Hediye kutusu: 8 kavanoz doğal Sidr balı. 2.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/hediye-kutusu-8-kavanoz-do-al-sidr-bal/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>2144586991</g:id>
       <g:title>Doğal Petek Balı 1250 gram</g:title>
       <g:description>Doğal Petek Balı 1250 gram. 1.75 kg.</g:description>
@@ -621,28 +645,10 @@
       <g:link>https://areesh.sa/tr/ilg-n-sal-bal-250-g/p940145162?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>681687163</g:id>
-      <g:title>2 Kilo Doğal Sidr Balı</g:title>
-      <g:description>2 Kilo Doğal Sidr Balı. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>311501392</g:id>
       <g:title>8 Kilo Doğal Çiçek Balı</g:title>
       <g:description>8 Kilo Doğal Çiçek Balı. 8.5 kg.</g:description>
       <g:link>https://areesh.sa/tr/8-kilo-do-al-i-ek-bal/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1425604290</g:id>
-      <g:title>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı</g:title>
-      <g:description>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal-2-kilo-do-al-i-ek-bal/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>190273304</g:id>
-      <g:title>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı + 2 Kilo Avrupa Kara Orman Balı</g:title>
-      <g:description>2 Kilo Doğal Sidr Balı + 2 Kilo Doğal Çiçek Balı + 2 Kilo Avrupa Kara Orman Balı. 6.5 kg.</g:description>
-      <g:link>https://areesh.sa/tr/2-kilo-do-al-sidr-bal-2-kilo-do-al-i-ek-bal-2-kilo-avrupa-kara-orman-bal/p190273304?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>480738937</g:id>
@@ -655,12 +661,6 @@
       <g:title>3 Paket Polen Taneleri 500 gram</g:title>
       <g:description>3 Paket Polen Taneleri 500 gram. 2.0 kg.</g:description>
       <g:link>https://areesh.sa/tr/3-paket-polen-taneleri-500-gram/p1808589975?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>973829037</g:id>
-      <g:title>12 Kavanoz Doğal Sidr Balı (Toplam 6 Kilo)</g:title>
-      <g:description>12 Kavanoz Doğal Sidr Balı (Toplam 6 Kilo). 6.0 kg.</g:description>
-      <g:link>https://areesh.sa/tr/12-kavanoz-do-al-sidr-bal-toplam-6-kilo/p973829037?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>115482841</g:id>
