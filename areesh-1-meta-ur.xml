@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 05:20:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1425604290</g:id>
+      <g:title>2 کلو قدرتی سدر شہد + 2 کلو قدرتی پھولوں کا شہد</g:title>
+      <g:description>2 کلو قدرتی سدر شہد + 2 کلو قدرتی پھولوں کا شہد. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/2-2/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>681687163</g:id>
+      <g:title>2 کلو قدرتی سدر شہد کا پیک</g:title>
+      <g:description>2 کلو قدرتی سدر شہد کا پیک. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/2/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>480738937</g:id>
+      <g:title>2 کلو قدرتی پھولوں کا شہد</g:title>
+      <g:description>2 کلو قدرتی پھولوں کا شہد. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/2/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>277670775</g:id>
+      <g:title>4 کلو قدرتی پھولوں کا شہد</g:title>
+      <g:description>4 کلو قدرتی پھولوں کا شہد. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/ur/4/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>755790902</g:id>
       <g:title>2 کلو قدرتی سدر شہد + 2 کلو بلیک فاریسٹ شہد</g:title>
@@ -49,18 +73,6 @@
       <g:title>1 کلو قدرتی سدر شہد</g:title>
       <g:description>1 کلو قدرتی سدر شہد. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/ur/1/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>681687163</g:id>
-      <g:title>2 کلو قدرتی سدر شہد کا پیک</g:title>
-      <g:description>2 کلو قدرتی سدر شہد کا پیک. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/2/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1425604290</g:id>
-      <g:title>2 کلو قدرتی سدر شہد + 2 کلو قدرتی پھولوں کا شہد</g:title>
-      <g:description>2 کلو قدرتی سدر شہد + 2 کلو قدرتی پھولوں کا شہد. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/2-2/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>973829037</g:id>
@@ -405,12 +417,6 @@
       <g:link>https://areesh.sa/ur/7/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
-      <g:id>277670775</g:id>
-      <g:title>4 کلو قدرتی پھولوں کا شہد</g:title>
-      <g:description>4 کلو قدرتی پھولوں کا شہد. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/4/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
       <g:id>1753534952</g:id>
       <g:title>کشمیری سدر شہد 1 کلو</g:title>
       <g:description>کشمیری سدر شہد 1 کلو. 1.5 kg.</g:description>
@@ -661,12 +667,6 @@
       <g:title>8 کلو قدرتی پھولوں کا شہد</g:title>
       <g:description>8 کلو قدرتی پھولوں کا شہد. 8.5 kg.</g:description>
       <g:link>https://areesh.sa/ur/8/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>480738937</g:id>
-      <g:title>2 کلو قدرتی پھولوں کا شہد</g:title>
-      <g:description>2 کلو قدرتی پھولوں کا شہد. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/ur/2/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1808589975</g:id>

@@ -4,10 +4,34 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 05:20:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1425604290</g:id>
+      <g:title>2 Kilo Madu Sidr Alami + 2 Kilo Madu Bunga Alami</g:title>
+      <g:description>2 Kilo Madu Sidr Alami + 2 Kilo Madu Bunga Alami. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/2-kilo-madu-sidr-alami-2-kilo-madu-bunga-alami/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>681687163</g:id>
+      <g:title>2 Kilo Madu Sidr Alami</g:title>
+      <g:description>2 Kilo Madu Sidr Alami. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/2-kilo-madu-sidr-alami/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>480738937</g:id>
+      <g:title>2 Kilo Madu Bunga Alami</g:title>
+      <g:description>2 Kilo Madu Bunga Alami. 2.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/2-kilo-madu-bunga-alami/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>277670775</g:id>
+      <g:title>4 kg Madu Bunga Alami</g:title>
+      <g:description>4 kg Madu Bunga Alami. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/4-kg-madu-bunga-alami/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>755790902</g:id>
       <g:title>2 Kilo Madu Sidr Alami + 2 Kilo Madu Hutan Hitam</g:title>
@@ -49,18 +73,6 @@
       <g:title>Satu Kilo Madu Sidr Alami</g:title>
       <g:description>Satu Kilo Madu Sidr Alami. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/ind/satu-kilo-madu-sidr-alami/p1797099055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>681687163</g:id>
-      <g:title>2 Kilo Madu Sidr Alami</g:title>
-      <g:description>2 Kilo Madu Sidr Alami. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/2-kilo-madu-sidr-alami/p681687163?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1425604290</g:id>
-      <g:title>2 Kilo Madu Sidr Alami + 2 Kilo Madu Bunga Alami</g:title>
-      <g:description>2 Kilo Madu Sidr Alami + 2 Kilo Madu Bunga Alami. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/2-kilo-madu-sidr-alami-2-kilo-madu-bunga-alami/p1425604290?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>973829037</g:id>
@@ -393,12 +405,6 @@
       <g:link>https://areesh.sa/ind/galon-7-kg-madu-bunga-liar/p1001322391?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>277670775</g:id>
-      <g:title>4 kg Madu Bunga Alami</g:title>
-      <g:description>4 kg Madu Bunga Alami. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/4-kg-madu-bunga-alami/p277670775?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1753534952</g:id>
       <g:title>Madu Sidr Kashmiri 1 Kilo</g:title>
       <g:description>Madu Sidr Kashmiri 1 Kilo. 1.5 kg.</g:description>
@@ -649,12 +655,6 @@
       <g:title>8 Kilo Madu Bunga Alami</g:title>
       <g:description>8 Kilo Madu Bunga Alami. 8.5 kg.</g:description>
       <g:link>https://areesh.sa/ind/8-kilo-madu-bunga-alami/p311501392?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>480738937</g:id>
-      <g:title>2 Kilo Madu Bunga Alami</g:title>
-      <g:description>2 Kilo Madu Bunga Alami. 2.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/2-kilo-madu-bunga-alami/p480738937?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1808589975</g:id>
