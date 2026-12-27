@@ -138,7 +138,7 @@ def safe_error(e):
 
 # الوحدات المتخصصة (حارس الأداء 2026-12-03: قُسّم الملف من 787 سطرًا بلا تغيير في السلوك)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from fp_clean import CLEAN, DESC_MAX, G, _num, _drop_bad_sale, clean_item, CLAIMS_IDS, CLAIM_RE, DESC_OVERRIDE, strip_claims  # noqa: E402,F401
+from fp_clean import CLEAN, DESC_MAX, G, _num, _drop_bad_sale, clean_item, CLAIMS_IDS, CLAIM_RE, DESC_OVERRIDE, strip_claims, drop_origin  # noqa: E402,F401
 from fp_enrich import (FAMILIES, SEASONS, FREE_SHIP_STORES, PERF_TIERS, UNIT_RE, COUNT_RE, _text, _price_band,  # noqa: E402,F401
                        _unit_measure, PROMO_HEADS, PROMO_RE, YEARS_RE, owner_facts, trim_promo, _load_skus,
                        enrich_google, MERCHANT_IMAGES, merchant_image_overrides, add_category, in_trial)
@@ -208,6 +208,9 @@ def rewrite(xml_bytes, suffix, clean=False, claims_ids=(), enrich=None, store=No
     fixed = sum(owner_facts(it, store) for it in items)
     if fixed:
         print(f"   تصحيح السنوات: {fixed} منتج")
+    gone = sum(drop_origin(it) for it in items)
+    if gone:
+        print(f"   سطر المنشأ حُذف من الإعلان: {gone} منتج")
     if enrich and not clean:   # سعر التخفيض غير الأقل في كل ملفات جوجل (M-43، P-merchant-019)
         for it in items:
             _drop_bad_sale(it)

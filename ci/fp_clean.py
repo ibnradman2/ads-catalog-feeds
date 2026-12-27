@@ -87,3 +87,20 @@ def strip_claims(it):
     kept = [x for x in parts if not CLAIM_RE.search(x)]
     d.text = re.sub(r"\s*\n\s*", "\n", "".join(kept)).strip()
     return len(parts) - len(kept)
+
+
+# كلمة المالك 2026-12-27 (المادة 59): بلد السدر الطبيعي بخط صغير في صفحة المنتج وحدها، ولا يُذكر في إعلان.
+# فيُحذف سطر «بلد المنشأ» الذي فيه الصين من وصف المنتج في كل ملفات الإعلانات، والمتجر بلا تغيير.
+_GAP = r"(?:\s|&nbsp;|<[^>]+>)*"
+ORIGIN_CN = re.compile(r"بلد\s+المنشأ" + _GAP + ":?" + _GAP + r"(?:(?:السدر(?:\s+الطبيعي)?|العسل)\s*:\s*)?الصين(?![ء-ي])"
+                       r"(?:\s*،\s*و[^:،<\n]{2,25}:\s*(?:مصر|تركيا|ألمانيا|باكستان|جبال\s+الهمالايا))*")
+
+
+def drop_origin(it):
+    """يحذف سطر المنشأ من الوصف. يعيد صحيحًا إن حذف."""
+    hit = False
+    for tag in (G + "description", "description"):
+        d = it.find(tag)
+        if d is not None and d.text and ORIGIN_CN.search(d.text):
+            d.text, hit = ORIGIN_CN.sub(" ", d.text), True
+    return hit
