@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 09:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:22:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>758738089</g:id>
+      <g:title>سپر نقیل زعفران 1.75 گرام</g:title>
+      <g:description>سپر نقیل زعفران 1.75 گرام. 0.502 kg.</g:description>
+      <g:link>https://hayala.co/ur/1-75/p758738089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1051236094</g:id>
       <g:title>امریکی الائچی درجہ اول نمبر 3 موٹائی 6 ملی میٹر 1 کلو</g:title>
@@ -61,12 +67,6 @@
       <g:title>سپر نقیل زعفران 5 گرام</g:title>
       <g:description>سپر نقیل زعفران 5 گرام. 0.505 kg.</g:description>
       <g:link>https://hayala.co/ur/5/p398016781?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>758738089</g:id>
-      <g:title>سپر نقیل زعفران 1.75 گرام</g:title>
-      <g:description>سپر نقیل زعفران 1.75 گرام. 0.502 kg.</g:description>
-      <g:link>https://hayala.co/ur/1-75/p758738089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>360158781</g:id>

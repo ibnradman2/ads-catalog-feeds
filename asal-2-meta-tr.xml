@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 10:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1880326017</g:id>
+      <g:title>Etl Balı (Sal) 1 Kilo</g:title>
+      <g:description>Etl Balı (Sal) 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/etl-bal-sal-1-kilo/p1880326017?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1613959166</g:id>
+      <g:title>Zencefilli, Limonlu ve Zerdeçallı Doğal Bal İçeceği 470 g</g:title>
+      <g:description>Zencefilli, Limonlu ve Zerdeçallı Doğal Bal İçeceği 470 g. 0.97 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/zencefilli-limonlu-ve-zerde-all-do-al-bal-i-ece-i-470-g/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1829509087</g:id>
       <g:title>3 Kavanoz Doğal Sidr Balı</g:title>
@@ -561,12 +573,6 @@
       <g:link>https://asalaljebal.sa/tr/5-kg-ke-mir-sidr-bal-ar-poleni-paketi-ok-s-n-rl-miktarda-nadir-kalite-hasat/p1250122150?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1613959166</g:id>
-      <g:title>Zencefilli, Limonlu ve Zerdeçallı Doğal Bal İçeceği 470 g</g:title>
-      <g:description>Zencefilli, Limonlu ve Zerdeçallı Doğal Bal İçeceği 470 g. 0.97 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/zencefilli-limonlu-ve-zerde-all-do-al-bal-i-ece-i-470-g/p1613959166?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>458800063</g:id>
       <g:title>Kraliyet Sidr Petekli Bal 1 kg</g:title>
       <g:description>Kraliyet Sidr Petekli Bal 1 kg. 1.5 kg.</g:description>
@@ -733,12 +739,6 @@
       <g:title>Hail Talh Balı 500 Gram</g:title>
       <g:description>Hail Talh Balı 500 Gram. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/hail-talh-bal-500-gram/p1819634026?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1880326017</g:id>
-      <g:title>Etl Balı (Sal) 1 Kilo</g:title>
-      <g:description>Etl Balı (Sal) 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/etl-bal-sal-1-kilo/p1880326017?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>802419986</g:id>

@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 10:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:09:54 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>423215357</g:id>
+      <g:title>Handog sa Taglamig: 6 kg Premium Natural na Sidr Honey + Regalong Bee Pollen</g:title>
+      <g:description>Handog sa Taglamig: 6 kg Premium Natural na Sidr Honey + Regalong Bee Pollen. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/tl/handog-sa-taglamig-6-kg-premium-natural-na-sidr-honey-regalong-bee-pollen/p423215357?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>592690627</g:id>
       <g:title>Natural na Pulot ng Bulaklak 1 kg</g:title>
@@ -73,12 +79,6 @@
       <g:title>Natural na Sidr Honey 500 g</g:title>
       <g:description>Natural na Sidr Honey 500 g. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/tl/natural-na-sidr-honey-500-g/p1863085925?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>423215357</g:id>
-      <g:title>Handog sa Taglamig: 6 kg Premium Natural na Sidr Honey + Regalong Bee Pollen</g:title>
-      <g:description>Handog sa Taglamig: 6 kg Premium Natural na Sidr Honey + Regalong Bee Pollen. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/tl/handog-sa-taglamig-6-kg-premium-natural-na-sidr-honey-regalong-bee-pollen/p423215357?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1041174705</g:id>
