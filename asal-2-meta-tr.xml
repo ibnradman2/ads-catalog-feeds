@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 08:40:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:00:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1829509087</g:id>
+      <g:title>3 Kavanoz Doğal Sidr Balı</g:title>
+      <g:description>3 Kavanoz Doğal Sidr Balı. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/3-kavanoz-do-al-sidr-bal/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>953218840</g:id>
+      <g:title>Doğal Sidr Balı Kaşıkları 25 Kaşık</g:title>
+      <g:description>Doğal Sidr Balı Kaşıkları 25 Kaşık. 0.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-25-ka-k/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1292771214</g:id>
+      <g:title>Doğal Sidr Balı Kaşıkları - 100 Adet</g:title>
+      <g:description>Doğal Sidr Balı Kaşıkları - 100 Adet. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-100-adet/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>200318229</g:id>
+      <g:title>Doğal Sidr Balı Kaşıkları - 50 Adet</g:title>
+      <g:description>Doğal Sidr Balı Kaşıkları - 50 Adet. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-50-adet/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1436534649</g:id>
       <g:title>Manuka Balı UMF 5+ | UMF 15+ | UMF 20+</g:title>
@@ -37,12 +61,6 @@
       <g:title>Beyaz Majra Balı (Mardisia) 1 Kilo</g:title>
       <g:description>Beyaz Majra Balı (Mardisia) 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/beyaz-majra-bal-mardisia-1-kilo/p1228632179?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1292771214</g:id>
-      <g:title>Doğal Sidr Balı Kaşıkları - 100 Adet</g:title>
-      <g:description>Doğal Sidr Balı Kaşıkları - 100 Adet. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-100-adet/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1883389928</g:id>
@@ -219,12 +237,6 @@
       <g:link>https://asalaljebal.sa/tr/da-kar-m-bal-do-al-sidr-polen-krali-e-ar-s-t-ve-ginseng-2-paket-500-gram/p52483795?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>200318229</g:id>
-      <g:title>Doğal Sidr Balı Kaşıkları - 50 Adet</g:title>
-      <g:description>Doğal Sidr Balı Kaşıkları - 50 Adet. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-50-adet/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1080100078</g:id>
       <g:title>Yarım Kilo Sidr Balı + Yarım Kilo Majra Balı (Mardisia) + Yarım Kilo Kara Orman Balı Paketi</g:title>
       <g:description>Yarım Kilo Sidr Balı + Yarım Kilo Majra Balı (Mardisia) + Yarım Kilo Kara Orman Balı Paketi. 1.5 kg.</g:description>
@@ -235,12 +247,6 @@
       <g:title>1 Kg Siyah Kuru Üzüm + 600 Gram Doğal Sidr Balı</g:title>
       <g:description>1 Kg Siyah Kuru Üzüm + 600 Gram Doğal Sidr Balı. 2.1 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/1-kg-siyah-kuru-z-m-600-gram-do-al-sidr-bal/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>953218840</g:id>
-      <g:title>Doğal Sidr Balı Kaşıkları 25 Kaşık</g:title>
-      <g:description>Doğal Sidr Balı Kaşıkları 25 Kaşık. 0.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/do-al-sidr-bal-ka-klar-25-ka-k/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1125352869</g:id>
@@ -601,12 +607,6 @@
       <g:title>Teklif Asimi Kraliyet Sidr Balı - Petekli Kraliyet Sidr Balı</g:title>
       <g:description>Teklif Asimi Kraliyet Sidr Balı - Petekli Kraliyet Sidr Balı. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/teklif-asimi-kraliyet-sidr-bal-petekli-kraliyet-sidr-bal/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1829509087</g:id>
-      <g:title>3 Kavanoz Doğal Sidr Balı</g:title>
-      <g:description>3 Kavanoz Doğal Sidr Balı. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/3-kavanoz-do-al-sidr-bal/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>608043670</g:id>

@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 08:40:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:00:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1829509087</g:id>
+      <g:title>3 Kemasan Madu Sidr Alami</g:title>
+      <g:description>3 Kemasan Madu Sidr Alami. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-sidr-alami/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>953218840</g:id>
+      <g:title>Sendok Madu Sidr Alami 25 Sendok</g:title>
+      <g:description>Sendok Madu Sidr Alami 25 Sendok. 0.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-25-sendok/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1292771214</g:id>
+      <g:title>Sendok Madu Sidr Alami - 100 Buah</g:title>
+      <g:description>Sendok Madu Sidr Alami - 100 Buah. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-100-buah/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>200318229</g:id>
+      <g:title>Sendok Madu Sidr Alami - 50 Buah</g:title>
+      <g:description>Sendok Madu Sidr Alami - 50 Buah. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-50-buah/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>1436534649</g:id>
       <g:title>Madu Manuka UMF 5+ | UMF 15+ | UMF 20+</g:title>
@@ -37,12 +61,6 @@
       <g:title>Madu Putih Mujra (Mardisia) 1 Kg</g:title>
       <g:description>Madu Putih Mujra (Mardisia) 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-putih-mujra-mardisia-1-kg/p1228632179?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1292771214</g:id>
-      <g:title>Sendok Madu Sidr Alami - 100 Buah</g:title>
-      <g:description>Sendok Madu Sidr Alami - 100 Buah. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-100-buah/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1883389928</g:id>
@@ -219,12 +237,6 @@
       <g:link>https://asalaljebal.sa/ind/dua-kemasan-madu-campuran-pegunungan-dengan-sidr-serbuk-sari-royal-jelly-dan-gin/p52483795?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>200318229</g:id>
-      <g:title>Sendok Madu Sidr Alami - 50 Buah</g:title>
-      <g:description>Sendok Madu Sidr Alami - 50 Buah. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-50-buah/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>1080100078</g:id>
       <g:title>Paket Madu Sidr Alami + Madu Majra (Mardisia) + Madu Hutan Hitam, masing-masing setengah kilo</g:title>
       <g:description>Paket Madu Sidr Alami + Madu Majra (Mardisia) + Madu Hutan Hitam, masing-masing setengah kilo. 1.5 kg.</g:description>
@@ -235,12 +247,6 @@
       <g:title>1 Kilo Kismis Hitam + 600 Gram Madu Sidr Alami</g:title>
       <g:description>1 Kilo Kismis Hitam + 600 Gram Madu Sidr Alami. 2.1 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/1-kilo-kismis-hitam-600-gram-madu-sidr-alami/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>953218840</g:id>
-      <g:title>Sendok Madu Sidr Alami 25 Sendok</g:title>
-      <g:description>Sendok Madu Sidr Alami 25 Sendok. 0.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/sendok-madu-sidr-alami-25-sendok/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1125352869</g:id>
@@ -601,12 +607,6 @@
       <g:title>Penawaran Madu Sidr Royal Usaimi - Madu Sidr Royal dengan Sarang</g:title>
       <g:description>Penawaran Madu Sidr Royal Usaimi - Madu Sidr Royal dengan Sarang. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/penawaran-madu-sidr-royal-usaimi-madu-sidr-royal-dengan-sarang/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1829509087</g:id>
-      <g:title>3 Kemasan Madu Sidr Alami</g:title>
-      <g:description>3 Kemasan Madu Sidr Alami. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/3-kemasan-madu-sidr-alami/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>608043670</g:id>

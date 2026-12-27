@@ -4,10 +4,34 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 08:40:04 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:00:17 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1829509087</g:id>
+      <g:title>3罐天然西德尔蜂蜜</g:title>
+      <g:description>3罐天然西德尔蜂蜜. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>953218840</g:id>
+      <g:title>天然西德尔蜂蜜便携小勺 25支</g:title>
+      <g:description>天然西德尔蜂蜜便携小勺 25支. 0.25 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/25/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1292771214</g:id>
+      <g:title>天然西德尔蜂蜜便携小勺 100支</g:title>
+      <g:description>天然西德尔蜂蜜便携小勺 100支. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/100/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>200318229</g:id>
+      <g:title>天然西德尔蜂蜜便携小勺 50支</g:title>
+      <g:description>天然西德尔蜂蜜便携小勺 50支. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/50/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1436534649</g:id>
       <g:title>麦卢卡蜂蜜 UMF 5+ | UMF 15+ | UMF 20+</g:title>
@@ -37,12 +61,6 @@
       <g:title>Majra白蜜（Mardisia）1公斤</g:title>
       <g:description>Majra白蜜（Mardisia）1公斤. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/majra-mardisia-1/p1228632179?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1292771214</g:id>
-      <g:title>天然西德尔蜂蜜便携小勺 100支</g:title>
-      <g:description>天然西德尔蜂蜜便携小勺 100支. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/100/p1292771214?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1883389928</g:id>
@@ -219,12 +237,6 @@
       <g:link>https://asalaljebal.sa/zh/500/p52483795?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>200318229</g:id>
-      <g:title>天然西德尔蜂蜜便携小勺 50支</g:title>
-      <g:description>天然西德尔蜂蜜便携小勺 50支. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/50/p200318229?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1080100078</g:id>
       <g:title>半公斤天然西德尔蜂蜜 + 半公斤Majra白蜜（Mardisia）+ 半公斤黑森林蜂蜜</g:title>
       <g:description>半公斤天然西德尔蜂蜜 + 半公斤Majra白蜜（Mardisia）+ 半公斤黑森林蜂蜜. 1.5 kg.</g:description>
@@ -235,12 +247,6 @@
       <g:title>黑葡萄干1公斤 + 天然西德尔蜂蜜600克</g:title>
       <g:description>黑葡萄干1公斤 + 天然西德尔蜂蜜600克. 2.1 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/1-600/p1870910750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>953218840</g:id>
-      <g:title>天然西德尔蜂蜜便携小勺 25支</g:title>
-      <g:description>天然西德尔蜂蜜便携小勺 25支. 0.25 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/25/p953218840?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1125352869</g:id>
@@ -601,12 +607,6 @@
       <g:title>皇家奥西米西德尔蜂蜜特惠 - 带蜂巢皇家西德尔蜂蜜</g:title>
       <g:description>皇家奥西米西德尔蜂蜜特惠 - 带蜂巢皇家西德尔蜂蜜. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/product/p957082464?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1829509087</g:id>
-      <g:title>3罐天然西德尔蜂蜜</g:title>
-      <g:description>3罐天然西德尔蜂蜜. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3/p1829509087?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>608043670</g:id>
