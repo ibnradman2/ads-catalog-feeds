@@ -4,10 +4,28 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 19:09:54 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:00:38 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>504364220</g:id>
+      <g:title>पहाड़ी छत्ते वाला शहद 400 ग्राम</g:title>
+      <g:description>पहाड़ी छत्ते वाला शहद 400 ग्राम. 0.9 kg.</g:description>
+      <g:link>https://insafcompany.sa/hi/400/p504364220?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>850933620</g:id>
+      <g:title>पहाड़ी छत्ते वाला शहद 200 ग्राम</g:title>
+      <g:description>पहाड़ी छत्ते वाला शहद 200 ग्राम. 0.7 kg.</g:description>
+      <g:link>https://insafcompany.sa/hi/200/p850933620?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1395738330</g:id>
+      <g:title>पहाड़ी छत्ते वाला शहद 1250 ग्राम</g:title>
+      <g:description>पहाड़ी छत्ते वाला शहद 1250 ग्राम. 1.75 kg.</g:description>
+      <g:link>https://insafcompany.sa/hi/1250/p1395738330?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>423215357</g:id>
       <g:title>6 किलो प्रीमियम प्राकृतिक सिद्र शहद + उपहार में मधुमक्खी परागकण</g:title>
@@ -129,28 +147,10 @@
       <g:link>https://insafcompany.sa/hi/500/p1745075758?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>1395738330</g:id>
-      <g:title>पहाड़ी छत्ते वाला शहद 1250 ग्राम</g:title>
-      <g:description>पहाड़ी छत्ते वाला शहद 1250 ग्राम. 1.75 kg.</g:description>
-      <g:link>https://insafcompany.sa/hi/1250/p1395738330?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1518558086</g:id>
       <g:title>प्राकृतिक सफ़ेद मजरा शहद 1 किलो</g:title>
       <g:description>प्राकृतिक सफ़ेद मजरा शहद 1 किलो. 1.5 kg.</g:description>
       <g:link>https://insafcompany.sa/hi/1/p1518558086?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>850933620</g:id>
-      <g:title>पहाड़ी छत्ते वाला शहद 200 ग्राम</g:title>
-      <g:description>पहाड़ी छत्ते वाला शहद 200 ग्राम. 0.7 kg.</g:description>
-      <g:link>https://insafcompany.sa/hi/200/p850933620?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>504364220</g:id>
-      <g:title>पहाड़ी छत्ते वाला शहद 400 ग्राम</g:title>
-      <g:description>पहाड़ी छत्ते वाला शहद 400 ग्राम. 0.9 kg.</g:description>
-      <g:link>https://insafcompany.sa/hi/400/p504364220?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1086517048</g:id>
