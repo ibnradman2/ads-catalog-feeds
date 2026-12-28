@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 09:40:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:41:47 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>612621130</g:id>
+      <g:title>Yabani Çiçek Balı, Dağ Sidr Balı ve Semur Dikeni Balı Fırsatı</g:title>
+      <g:description>Yabani Çiçek Balı, Dağ Sidr Balı ve Semur Dikeni Balı Fırsatı. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/yabani-i-ek-bal-da-sidr-bal-ve-semur-dikeni-bal-f-rsat/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>379104845</g:id>
       <g:title>Premium Semure Dikenli Bal 250 g</g:title>
@@ -1495,12 +1501,6 @@
       <g:title>Dağ Sidr Balı 1 Kg</g:title>
       <g:description>Dağ Sidr Balı 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/da-sidr-bal-1-kg/p424111501?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>612621130</g:id>
-      <g:title>Yabani Çiçek Balı, Dağ Sidr Balı ve Semur Dikeni Balı Fırsatı</g:title>
-      <g:description>Yabani Çiçek Balı, Dağ Sidr Balı ve Semur Dikeni Balı Fırsatı. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/yabani-i-ek-bal-da-sidr-bal-ve-semur-dikeni-bal-f-rsat/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>863586339</g:id>
