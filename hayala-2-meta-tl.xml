@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 04:40:06 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 08:30:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1053775856</g:id>
+      <g:title>12 Pakete ng Super Nakhil na Safron × 1 Gramo (Kabuuan 12 Gramo)</g:title>
+      <g:description>12 Pakete ng Super Nakhil na Safron × 1 Gramo (Kabuuan 12 Gramo). 0.512 kg.</g:description>
+      <g:link>https://hayala.co/tl/12-pakete-ng-super-nakhil-na-safron-1-gramo-kabuuan-12-gramo/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1038697929</g:id>
       <g:title>Mga Gift Box - Premium na American Cardamom + Super Negin Saffron + Regalong Grater</g:title>
@@ -139,12 +145,6 @@
       <g:title>2 Kilo ng Natural na Pulot ng Sidr</g:title>
       <g:description>2 Kilo ng Natural na Pulot ng Sidr. 2.5 kg.</g:description>
       <g:link>https://hayala.co/tl/2-kilo-ng-natural-na-pulot-ng-sidr/p1854428382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1053775856</g:id>
-      <g:title>12 Pakete ng Super Nakhil na Safron × 1 Gramo (Kabuuan 12 Gramo)</g:title>
-      <g:description>12 Pakete ng Super Nakhil na Safron × 1 Gramo (Kabuuan 12 Gramo). 0.512 kg.</g:description>
-      <g:link>https://hayala.co/tl/12-pakete-ng-super-nakhil-na-safron-1-gramo-kabuuan-12-gramo/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>398016781</g:id>
