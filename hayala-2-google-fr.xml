@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 02:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:40:06 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -1349,20 +1349,6 @@
       <g:shipping_weight>0.75 kg</g:shipping_weight>
     <g:mpn>1956516321</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">801044632</guid>
-      <g:id>801044632</g:id>
-      <g:title>Kiwi séché 1 kg</g:title>
-      <g:description>Kiwi séché 1 kg. Fruits secs. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/kiwi-s-ch-1-kg/p801044632?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/DnGQb/JY2398uaErnQRYUonMH2zT1O6NOIYV15GST81ZRw.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>72.00 SAR</g:price>
-      <g:brand>Hayala</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>801044632</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">176539565</guid>
       <g:id>176539565</g:id>
       <g:title>Mangue séchée 1 kg</g:title>
@@ -1376,6 +1362,20 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>176539565</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">801044632</guid>
+      <g:id>801044632</g:id>
+      <g:title>Kiwi séché 1 kg</g:title>
+      <g:description>Kiwi séché 1 kg. Fruits secs. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/kiwi-s-ch-1-kg/p801044632?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/JY2398uaErnQRYUonMH2zT1O6NOIYV15GST81ZRw.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>72.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>801044632</g:mpn><g:google_product_category>1755</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Fruits secs</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">5849117</guid>
       <g:id>5849117</g:id>

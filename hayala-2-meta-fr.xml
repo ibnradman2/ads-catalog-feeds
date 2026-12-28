@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 02:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:40:06 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -567,16 +567,16 @@
       <g:link>https://hayala.co/fr/mangue-s-ch-e-250-g/p1956516321?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>801044632</g:id>
-      <g:title>Kiwi séché 1 kg</g:title>
-      <g:description>Kiwi séché 1 kg. 1.5 kg.</g:description>
-      <g:link>https://hayala.co/fr/kiwi-s-ch-1-kg/p801044632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>176539565</g:id>
       <g:title>Mangue séchée 1 kg</g:title>
       <g:description>Mangue séchée 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/fr/mangue-s-ch-e-1-kg/p176539565?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>801044632</g:id>
+      <g:title>Kiwi séché 1 kg</g:title>
+      <g:description>Kiwi séché 1 kg. 1.5 kg.</g:description>
+      <g:link>https://hayala.co/fr/kiwi-s-ch-1-kg/p801044632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>5849117</g:id>
