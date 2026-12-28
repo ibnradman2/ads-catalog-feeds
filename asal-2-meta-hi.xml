@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 20:41:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:27:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>525279123</g:id>
+      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 1 किलो</g:title>
+      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/1/p525279123?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1303334119</g:id>
+      <g:title>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो</g:title>
+      <g:description>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो. 6.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3-3/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>612621130</g:id>
       <g:title>जंगली फूलों का शहद - पहाड़ी सिद्र शहद - शौका समर शहद</g:title>
@@ -711,12 +723,6 @@
       <g:link>https://asalaljebal.sa/hi/250/p101060786?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>1303334119</g:id>
-      <g:title>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो</g:title>
-      <g:description>कश्मीरी सिद्र शहद गैलन 3 किलो + बरसीम फूल का शहद गैलन 3 किलो. 6.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3-3/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1895717401</g:id>
       <g:title>पराग कण (बी पोलन) 30 ग्राम</g:title>
       <g:description>पराग कण (बी पोलन) 30 ग्राम. 0.53 kg.</g:description>
@@ -1153,12 +1159,6 @@
       <g:title>बी पोलन (मधुमक्खी का पराग) 500 ग्राम</g:title>
       <g:description>बी पोलन (मधुमक्खी का पराग) 500 ग्राम. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/500/p54884563?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>525279123</g:id>
-      <g:title>पाकिस्तानी पेशावरी सिद्र शहद 1 किलो</g:title>
-      <g:description>पाकिस्तानी पेशावरी सिद्र शहद 1 किलो. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/1/p525279123?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>520040245</g:id>

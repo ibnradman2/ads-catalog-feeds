@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 20:41:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:27:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>525279123</g:id>
+      <g:title>Miel de Sidr Peshawari de Pakistán 1 kg</g:title>
+      <g:description>Miel de Sidr Peshawari de Pakistán 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-peshawari-de-pakist-n-1-kg/p525279123?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1303334119</g:id>
+      <g:title>Garrafa de miel de Sidr de Cachemira de 3 kg + garrafa de miel de flor de trébol de 3 kg</g:title>
+      <g:description>Garrafa de miel de Sidr de Cachemira de 3 kg + garrafa de miel de flor de trébol de 3 kg. 6.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/garrafa-de-miel-de-sidr-de-cachemira-de-3-kg-garrafa-de-miel-de-flor-de-tr-bol-d/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>612621130</g:id>
       <g:title>Oferta de miel de flores silvestres, miel de Sidr de montaña y miel de Samar</g:title>
@@ -711,12 +723,6 @@
       <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-250-g/p101060786?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1303334119</g:id>
-      <g:title>Garrafa de miel de Sidr de Cachemira de 3 kg + garrafa de miel de flor de trébol de 3 kg</g:title>
-      <g:description>Garrafa de miel de Sidr de Cachemira de 3 kg + garrafa de miel de flor de trébol de 3 kg. 6.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/garrafa-de-miel-de-sidr-de-cachemira-de-3-kg-garrafa-de-miel-de-flor-de-tr-bol-d/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1895717401</g:id>
       <g:title>Polen de abeja (granos de polen) 30 g</g:title>
       <g:description>Polen de abeja (granos de polen) 30 g. 0.53 kg.</g:description>
@@ -1153,12 +1159,6 @@
       <g:title>Polen de Abeja 500 g</g:title>
       <g:description>Polen de Abeja 500 g. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/polen-de-abeja-500-g/p54884563?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>525279123</g:id>
-      <g:title>Miel de Sidr Peshawari de Pakistán 1 kg</g:title>
-      <g:description>Miel de Sidr Peshawari de Pakistán 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-peshawari-de-pakist-n-1-kg/p525279123?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>520040245</g:id>

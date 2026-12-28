@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 20:41:47 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:27:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>525279123</g:id>
+      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 1公斤</g:title>
+      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/1/p525279123?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1303334119</g:id>
+      <g:title>3公斤克什米尔西德尔蜂蜜桶装 + 3公斤三叶草花蜂蜜桶装</g:title>
+      <g:description>3公斤克什米尔西德尔蜂蜜桶装 + 3公斤三叶草花蜂蜜桶装. 6.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3-3/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>612621130</g:id>
       <g:title>蜂蜜套装：山地西德尔蜂蜜 + 野花蜂蜜 + 萨姆拉刺蜂蜜</g:title>
@@ -711,12 +723,6 @@
       <g:link>https://asalaljebal.sa/zh/250/p101060786?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1303334119</g:id>
-      <g:title>3公斤克什米尔西德尔蜂蜜桶装 + 3公斤三叶草花蜂蜜桶装</g:title>
-      <g:description>3公斤克什米尔西德尔蜂蜜桶装 + 3公斤三叶草花蜂蜜桶装. 6.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3-3/p1303334119?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1895717401</g:id>
       <g:title>蜂花粉（花粉粒）30克</g:title>
       <g:description>蜂花粉（花粉粒）30克. 0.53 kg.</g:description>
@@ -1153,12 +1159,6 @@
       <g:title>蜜蜂花粉 500克</g:title>
       <g:description>蜜蜂花粉 500克. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/500/p54884563?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>525279123</g:id>
-      <g:title>巴基斯坦白沙瓦西德尔蜂蜜 1公斤</g:title>
-      <g:description>巴基斯坦白沙瓦西德尔蜂蜜 1公斤. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/1/p525279123?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>520040245</g:id>
