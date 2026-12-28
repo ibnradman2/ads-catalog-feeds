@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:40:04 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>379104845</g:id>
+      <g:title>فاخر سمرہ کانٹے کا شہد 250 گرام</g:title>
+      <g:description>فاخر سمرہ کانٹے کا شہد 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/250/p379104845?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>52483795</g:id>
       <g:title>دو ڈبے خلطۃ الجبال شہد، قدرتی سدر، پولن، رائل جیلی اور جنسینگ کے ساتھ، 500 گرام</g:title>
@@ -715,12 +721,6 @@
       <g:title>عجوہ کھجور عالیہ مدینہ فاخر (5) کلو</g:title>
       <g:description>عجوہ کھجور عالیہ مدینہ فاخر (5) کلو. 5.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/5/p112154521?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>379104845</g:id>
-      <g:title>فاخر سمرہ کانٹے کا شہد 250 گرام</g:title>
-      <g:description>فاخر سمرہ کانٹے کا شہد 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/250/p379104845?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>453091196</g:id>
