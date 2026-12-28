@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 23:10:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>311732055</g:id>
+      <g:title>پروپولس پاؤڈر (Propolis یا شہد کی مکھی کا گوند Bee Glue) 15 گرام</g:title>
+      <g:description>پروپولس پاؤڈر (Propolis یا شہد کی مکھی کا گوند Bee Glue) 15 گرام. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/ur/propolis-bee-glue-15/p311732055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>681687163</g:id>
       <g:title>2 کلو قدرتی سدر شہد کا پیک</g:title>
@@ -397,12 +403,6 @@
       <g:title>برسیم کے پھول کا شہد 500 گرام</g:title>
       <g:description>برسیم کے پھول کا شہد 500 گرام. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/ur/500/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>311732055</g:id>
-      <g:title>پروپولس پاؤڈر (Propolis یا شہد کی مکھی کا گوند Bee Glue) 15 گرام</g:title>
-      <g:description>پروپولس پاؤڈر (Propolis یا شہد کی مکھی کا گوند Bee Glue) 15 گرام. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/ur/propolis-bee-glue-15/p311732055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>2099040463</g:id>

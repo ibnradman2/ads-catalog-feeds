@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sun, 27 Dec 2026 23:10:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:00:18 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>311732055</g:id>
+      <g:title>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g</g:title>
+      <g:description>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g. 0.515 kg.</g:description>
+      <g:link>https://areesh.sa/tr/toz-propolis-propolis-veya-ar-zamk-bee-glue-15-g/p311732055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>681687163</g:id>
       <g:title>2 Kilo Doğal Sidr Balı</g:title>
@@ -385,12 +391,6 @@
       <g:title>Yonca Çiçeği Balı 500 g</g:title>
       <g:description>Yonca Çiçeği Balı 500 g. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/tr/yonca-i-e-i-bal-500-g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>311732055</g:id>
-      <g:title>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g</g:title>
-      <g:description>Toz Propolis (Propolis veya Arı Zamkı, Bee Glue) 15 g. 0.515 kg.</g:description>
-      <g:link>https://areesh.sa/tr/toz-propolis-propolis-veya-ar-zamk-bee-glue-15-g/p311732055?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2099040463</g:id>
