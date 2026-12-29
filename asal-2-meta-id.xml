@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>327789971</g:id>
+      <g:title>Kurma Ajwa Aliyah Madinah Premium 2 Kilo</g:title>
+      <g:description>Kurma Ajwa Aliyah Madinah Premium 2 Kilo. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-2-kilo/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>312187437</g:id>
+      <g:title>Madu Sidr Pegunungan Peshawar 3 Kilo</g:title>
+      <g:description>Madu Sidr Pegunungan Peshawar 3 Kilo. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-sidr-pegunungan-peshawar-3-kilo/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>381563450</g:id>
       <g:title>Bubuk Royal Jelly - 30 Gram</g:title>
@@ -679,18 +691,6 @@
       <g:title>Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Seperempat Kilo Madu Sidr Kashmir + Seperempat Kilo Madu Habbatussauda + Biji Habbatussauda</g:title>
       <g:description>Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Seperempat Kilo Madu Sidr Kashmir + Seperempat Kilo Madu Habbatussauda + Biji Habbatussauda. 1.47 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/minuman-madu-jahe-lemon-dan-kunyit-470-g-seperempat-kilo-madu-sidr-kashmir-seper/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>327789971</g:id>
-      <g:title>Kurma Ajwa Aliyah Madinah Premium 2 Kilo</g:title>
-      <g:description>Kurma Ajwa Aliyah Madinah Premium 2 Kilo. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/kurma-ajwa-aliyah-madinah-premium-2-kilo/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>312187437</g:id>
-      <g:title>Madu Sidr Pegunungan Peshawar 3 Kilo</g:title>
-      <g:description>Madu Sidr Pegunungan Peshawar 3 Kilo. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-sidr-pegunungan-peshawar-3-kilo/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1051366582</g:id>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>327789971</g:id>
+      <g:title>Aliye Medine Acve Hurması Seçkin 2 Kilo</g:title>
+      <g:description>Aliye Medine Acve Hurması Seçkin 2 Kilo. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/aliye-medine-acve-hurmas-se-kin-2-kilo/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>312187437</g:id>
+      <g:title>3 Kg Dağ Sidr Balı Peşaver</g:title>
+      <g:description>3 Kg Dağ Sidr Balı Peşaver. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/3-kg-da-sidr-bal-pe-aver/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>381563450</g:id>
       <g:title>Arı Sütü Tozu - 30 Gram</g:title>
@@ -679,18 +691,6 @@
       <g:title>Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği (470 g) + Çeyrek Kilo Keşmir Sidr Balı + Çeyrek Kilo Çörek Otlu Bal + Çörek Otu Tohumu</g:title>
       <g:description>Zencefilli, Limonlu ve Zerdeçallı Bal İçeceği (470 g) + Çeyrek Kilo Keşmir Sidr Balı + Çeyrek Kilo Çörek Otlu Bal + Çörek Otu Tohumu. 1.47 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/zencefilli-limonlu-ve-zerde-all-bal-i-ece-i-470-g-eyrek-kilo-ke-mir-sidr-bal-eyr/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>327789971</g:id>
-      <g:title>Aliye Medine Acve Hurması Seçkin 2 Kilo</g:title>
-      <g:description>Aliye Medine Acve Hurması Seçkin 2 Kilo. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/aliye-medine-acve-hurmas-se-kin-2-kilo/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>312187437</g:id>
-      <g:title>3 Kg Dağ Sidr Balı Peşaver</g:title>
-      <g:description>3 Kg Dağ Sidr Balı Peşaver. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/3-kg-da-sidr-bal-pe-aver/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1051366582</g:id>

@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>327789971</g:id>
+      <g:title>麦地那高地阿杰瓦椰枣 优质2公斤</g:title>
+      <g:description>麦地那高地阿杰瓦椰枣 优质2公斤. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>312187437</g:id>
+      <g:title>白沙瓦山地西德尔蜂蜜 3公斤</g:title>
+      <g:description>白沙瓦山地西德尔蜂蜜 3公斤. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/3/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>381563450</g:id>
       <g:title>蜂王浆干粉 30克 大包装</g:title>
@@ -679,18 +691,6 @@
       <g:title>姜柠檬姜黄蜂蜜饮品（470克）+ 四分之一公斤克什米尔西德尔蜂蜜 + 四分之一公斤黑种草蜂蜜 + 黑种草籽</g:title>
       <g:description>姜柠檬姜黄蜂蜜饮品（470克）+ 四分之一公斤克什米尔西德尔蜂蜜 + 四分之一公斤黑种草蜂蜜 + 黑种草籽. 1.47 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/470/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>327789971</g:id>
-      <g:title>麦地那高地阿杰瓦椰枣 优质2公斤</g:title>
-      <g:description>麦地那高地阿杰瓦椰枣 优质2公斤. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>312187437</g:id>
-      <g:title>白沙瓦山地西德尔蜂蜜 3公斤</g:title>
-      <g:description>白沙瓦山地西德尔蜂蜜 3公斤. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/3/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1051366582</g:id>

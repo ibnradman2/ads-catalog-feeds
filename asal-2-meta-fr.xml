@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:00:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>327789971</g:id>
+      <g:title>Dattes Ajwa d'Aliyah Médine premium 2 kg</g:title>
+      <g:description>Dattes Ajwa d'Aliyah Médine premium 2 kg. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/dattes-ajwa-d-aliyah-m-dine-premium-2-kg/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>312187437</g:id>
+      <g:title>Miel de sidr de montagne de Peshawar 3 kg</g:title>
+      <g:description>Miel de sidr de montagne de Peshawar 3 kg. 3.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-sidr-de-montagne-de-peshawar-3-kg/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>381563450</g:id>
       <g:title>Poudre de gelée royale – 30 g</g:title>
@@ -679,18 +691,6 @@
       <g:title>Boisson au miel, gingembre, citron et curcuma (470 g) + un quart de kilo de miel de sidr du Cachemire + un quart de kilo de miel de nigelle + graines </g:title>
       <g:description>Boisson au miel, gingembre, citron et curcuma (470 g) + un quart de kilo de miel de sidr du Cachemire + un quart de kilo de miel de nigelle + graines de nigelle. 1.47 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/boisson-au-miel-gingembre-citron-et-curcuma-470-g-un-quart-de-kilo-de-miel-de-si/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>327789971</g:id>
-      <g:title>Dattes Ajwa d'Aliyah Médine premium 2 kg</g:title>
-      <g:description>Dattes Ajwa d'Aliyah Médine premium 2 kg. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/dattes-ajwa-d-aliyah-m-dine-premium-2-kg/p327789971?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>312187437</g:id>
-      <g:title>Miel de sidr de montagne de Peshawar 3 kg</g:title>
-      <g:description>Miel de sidr de montagne de Peshawar 3 kg. 3.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-sidr-de-montagne-de-peshawar-3-kg/p312187437?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1051366582</g:id>
