@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 05:00:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:07:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1087629233</g:id>
+      <g:title>Safran Rendesi Metal Orta Boy</g:title>
+      <g:description>Safran Rendesi Metal Orta Boy. 0.04 kg.</g:description>
+      <g:link>https://hayala.co/tr/safran-rendesi-metal-orta-boy/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1053775856</g:id>
       <g:title>12 Paket Süper Negin Safran × 1 Gram (Toplam 12 Gram)</g:title>
@@ -607,12 +613,6 @@
       <g:title>Anason 1 Kg</g:title>
       <g:description>Anason 1 Kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tr/anason-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1087629233</g:id>
-      <g:title>Safran Rendesi Metal Orta Boy</g:title>
-      <g:description>Safran Rendesi Metal Orta Boy. 0.04 kg.</g:description>
-      <g:link>https://hayala.co/tr/safran-rendesi-metal-orta-boy/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1017600485</g:id>

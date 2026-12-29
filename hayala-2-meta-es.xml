@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 05:00:32 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:07:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1087629233</g:id>
+      <g:title>Rallador de azafrán</g:title>
+      <g:description>Rallador de azafrán. 0.04 kg.</g:description>
+      <g:link>https://hayala.co/es/rallador-de-azafr-n/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1053775856</g:id>
       <g:title>12 envases de azafrán súper negin × 1 g (total 12 g)</g:title>
@@ -607,12 +613,6 @@
       <g:title>Anís 1 kg</g:title>
       <g:description>Anís 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/es/an-s-1-kg/p357854595?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1087629233</g:id>
-      <g:title>Rallador de azafrán</g:title>
-      <g:description>Rallador de azafrán. 0.04 kg.</g:description>
-      <g:link>https://hayala.co/es/rallador-de-azafr-n/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1017600485</g:id>
