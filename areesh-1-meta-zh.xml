@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 06:27:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:40:03 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>146284993</g:id>
+      <g:title>3公斤天然西德尔蜜</g:title>
+      <g:description>3公斤天然西德尔蜜. 3.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1400408185</g:id>
       <g:title>7公斤桶装山地西德尔蜜</g:title>
@@ -139,12 +145,6 @@
       <g:title>天然西德尔蜂蜜 12瓶装 (共3公斤)</g:title>
       <g:description>天然西德尔蜂蜜 12瓶装 (共3公斤). 3.0 kg.</g:description>
       <g:link>https://areesh.sa/zh/12-3/p916755779?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>146284993</g:id>
-      <g:title>3公斤天然西德尔蜜</g:title>
-      <g:description>3公斤天然西德尔蜜. 3.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/3/p146284993?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>443912774</g:id>
