@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 19:07:19 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:00:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -23,6 +23,34 @@
       <g:is_bundle>no</g:is_bundle>
       <g:shipping_weight>0.04 kg</g:shipping_weight>
     <g:mpn>1087629233</g:mpn><g:google_product_category>3999</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2></item>
+    <item>
+      <guid isPermaLink="false">1910963766</guid>
+      <g:id>1910963766</g:id>
+      <g:title>Henné naturel</g:title>
+      <g:description>Henné naturel. Noix et graines. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/henn-naturel/p1910963766?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/aeR3cJmcO7SjEBiC4ieaERkq8vzdJn1BGqenVEVT.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>433</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Noix et graines</g:custom_label_3></item>
+    <item>
+      <guid isPermaLink="false">1865434557</guid>
+      <g:id>1865434557</g:id>
+      <g:title>Sidr de l'Hadramaout en poudre</g:title>
+      <g:description>Sidr de l'Hadramaout en poudre. Miel de Sidr. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/fr/sidr-de-l-hadramaout-en-poudre/p1865434557?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/DnGQb/4vIgnjchieP7AfKvxwLvOBmGZKLSa5VY86LunhpO.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>40.00 SAR</g:price>
+      <g:brand>Hayala</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:shipping_weight>1.0 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Toute l'année</g:custom_label_1><g:custom_label_2>Moins de 100</g:custom_label_2><g:custom_label_3>Miel de Sidr</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1053775856</guid>
       <g:id>1053775856</g:id>

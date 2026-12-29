@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 20:15:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:00:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2099040463</g:id>
+      <g:title>Royal Areesh Blend + White Majra Honey + Libreng Pulot na may Mani</g:title>
+      <g:description>Royal Areesh Blend + White Majra Honey + Libreng Pulot na may Mani. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/royal-areesh-blend-white-majra-honey-libreng-pulot-na-may-mani/p2099040463?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>509119034</g:id>
       <g:title>Premium na Pulot ng Talh na 2 Kilo</g:title>
@@ -421,12 +427,6 @@
       <g:title>Pulot ng Bulaklak ng Klouber 500g</g:title>
       <g:description>Pulot ng Bulaklak ng Klouber 500g. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/tl/pulot-ng-bulaklak-ng-klouber-500g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>2099040463</g:id>
-      <g:title>Royal Areesh Blend + White Majra Honey + Libreng Pulot na may Mani</g:title>
-      <g:description>Royal Areesh Blend + White Majra Honey + Libreng Pulot na may Mani. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/royal-areesh-blend-white-majra-honey-libreng-pulot-na-may-mani/p2099040463?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1991696573</g:id>

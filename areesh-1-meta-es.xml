@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 20:15:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:00:20 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2099040463</g:id>
+      <g:title>Mezcla Real de Areesh + miel blanca Majra (Mardisia) + miel con frutos secos de regalo</g:title>
+      <g:description>Mezcla Real de Areesh + miel blanca Majra (Mardisia) + miel con frutos secos de regalo. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/mezcla-real-de-areesh-miel-blanca-majra-mardisia-miel-con-frutos-secos-de-regalo/p2099040463?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>509119034</g:id>
       <g:title>Miel de talh premium 2 kg</g:title>
@@ -421,12 +427,6 @@
       <g:title>Miel de flor de trébol 500 g</g:title>
       <g:description>Miel de flor de trébol 500 g. 1.0 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-500-g/p1930504799?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>2099040463</g:id>
-      <g:title>Mezcla Real de Areesh + miel blanca Majra (Mardisia) + miel con frutos secos de regalo</g:title>
-      <g:description>Mezcla Real de Areesh + miel blanca Majra (Mardisia) + miel con frutos secos de regalo. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/mezcla-real-de-areesh-miel-blanca-majra-mardisia-miel-con-frutos-secos-de-regalo/p2099040463?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1991696573</g:id>
