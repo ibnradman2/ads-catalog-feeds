@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Mon, 28 Dec 2026 23:40:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:00:19 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>381563450</g:id>
+      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام</g:title>
+      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام. 0.53 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1473483671</g:id>
       <g:title>پاکستانی پشاوری سدر شہد 10 کلو کے دو گیلن، ساتھ بی پولن، کلونجی اور شہد کا لکڑی کا چمچ</g:title>
@@ -1195,12 +1201,6 @@
       <g:title>موم والا پہاڑی سدر شہد 500 گرام</g:title>
       <g:description>موم والا پہاڑی سدر شہد 500 گرام. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/500/p405294933?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>381563450</g:id>
-      <g:title>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام</g:title>
-      <g:description>رائل جیلی (ملکہ کی غذا) پاؤڈر - 30 گرام. 0.53 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/30/p381563450?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>371437637</g:id>
