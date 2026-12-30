@@ -4,10 +4,28 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 06:01:45 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:34 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>655013926</g:id>
+      <g:title>पिसी धनिया 500 ग्राम</g:title>
+      <g:description>पिसी धनिया 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>74605069</g:id>
+      <g:title>पिसी अदरक 500 ग्राम</g:title>
+      <g:description>पिसी अदरक 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p74605069?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>816858337</g:id>
+      <g:title>पिसी करी 500 ग्राम</g:title>
+      <g:description>पिसी करी 500 ग्राम. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/hi/500/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1959531644</g:id>
       <g:title>पिसी मीठी मिर्च (पपरिका) 500 ग्राम</g:title>
@@ -31,6 +49,18 @@
       <g:title>देसी भेड़ का घी 680 ग्राम</g:title>
       <g:description>देसी भेड़ का घी 680 ग्राम. 1.18 kg.</g:description>
       <g:link>https://hayala.co/hi/680/p638751991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>2065623105</g:id>
+      <g:title>जौ का आटा 250 ग्राम</g:title>
+      <g:description>जौ का आटा 250 ग्राम. 0.75 kg.</g:description>
+      <g:link>https://hayala.co/hi/250/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
+    <item>
+      <g:id>1809311902</g:id>
+      <g:title>प्रोपोलिस पाउडर (बी ग्लू) 15 ग्राम</g:title>
+      <g:description>प्रोपोलिस पाउडर (बी ग्लू) 15 ग्राम. 0.515 kg.</g:description>
+      <g:link>https://hayala.co/hi/15/p1809311902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1434036849</g:id>
@@ -471,12 +501,6 @@
       <g:link>https://hayala.co/hi/1/p1632683015?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>816858337</g:id>
-      <g:title>पिसी करी 500 ग्राम</g:title>
-      <g:description>पिसी करी 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p816858337?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>811285941</g:id>
       <g:title>हिबिस्कस 250 ग्राम</g:title>
       <g:description>हिबिस्कस 250 ग्राम. 0.75 kg.</g:description>
@@ -777,18 +801,6 @@
       <g:link>https://hayala.co/hi/1/p2133906442?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>655013926</g:id>
-      <g:title>पिसी धनिया 500 ग्राम</g:title>
-      <g:description>पिसी धनिया 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p655013926?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>74605069</g:id>
-      <g:title>पिसी अदरक 500 ग्राम</g:title>
-      <g:description>पिसी अदरक 500 ग्राम. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/hi/500/p74605069?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1091901970</g:id>
       <g:title>सूप मसाला</g:title>
       <g:description>सूप मसाला. 0.2 kg.</g:description>
@@ -867,12 +879,6 @@
       <g:link>https://hayala.co/hi/250/p1759502471?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
-      <g:id>2065623105</g:id>
-      <g:title>जौ का आटा 250 ग्राम</g:title>
-      <g:description>जौ का आटा 250 ग्राम. 0.75 kg.</g:description>
-      <g:link>https://hayala.co/hi/250/p2065623105?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
       <g:id>1511230577</g:id>
       <g:title>सूखा आम 500 ग्राम</g:title>
       <g:description>सूखा आम 500 ग्राम. 1.0 kg.</g:description>
@@ -889,12 +895,6 @@
       <g:title>प्रोपोलिस दाने (बी ग्लू) 15 ग्राम</g:title>
       <g:description>प्रोपोलिस दाने (बी ग्लू) 15 ग्राम. 0.515 kg.</g:description>
       <g:link>https://hayala.co/hi/15/p1387194813?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1809311902</g:id>
-      <g:title>प्रोपोलिस पाउडर (बी ग्लू) 15 ग्राम</g:title>
-      <g:description>प्रोपोलिस पाउडर (बी ग्लू) 15 ग्राम. 0.515 kg.</g:description>
-      <g:link>https://hayala.co/hi/15/p1809311902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1071630418</g:id>

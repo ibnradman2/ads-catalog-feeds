@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 07:00:24 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:30 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -19,6 +19,30 @@
       <g:title>Galon ng Pulot ng Chestnut (Abu Farwa) na 10 Kilo, Presyong Pakyawan</g:title>
       <g:description>Galon ng Pulot ng Chestnut (Abu Farwa) na 10 Kilo, Presyong Pakyawan. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/galon-ng-pulot-ng-chestnut-abu-farwa-na-10-kilo-presyong-pakyawan/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>768106172</g:id>
+      <g:title>Royal Sidr na Pulot sa Pagkit, 7 Kilo</g:title>
+      <g:description>Royal Sidr na Pulot sa Pagkit, 7 Kilo. 7.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/royal-sidr-na-pulot-sa-pagkit-7-kilo/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1655973819</g:id>
+      <g:title>Royal Asimi Sidr Honey, Galon na 5.5 Kilo, Presyong Pakyawan</g:title>
+      <g:description>Royal Asimi Sidr Honey, Galon na 5.5 Kilo, Presyong Pakyawan. 6.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/royal-asimi-sidr-honey-galon-na-5-5-kilo-presyong-pakyawan/p1655973819?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1327702593</g:id>
+      <g:title>Premium Samra Thorn Honey, Galon na 5 Kilo, Presyong Pakyawan</g:title>
+      <g:description>Premium Samra Thorn Honey, Galon na 5 Kilo, Presyong Pakyawan. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-galon-na-5-kilo-presyong-pakyawan/p1327702593?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1883389928</g:id>
+      <g:title>Pulot ng Marjoram 10 Kilo Galon sa Presyong Pakyawan</g:title>
+      <g:description>Pulot ng Marjoram 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-marjoram-10-kilo-galon-sa-presyong-pakyawan/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1333415564</g:id>
@@ -399,12 +423,6 @@
       <g:link>https://asalaljebal.sa/tl/white-majra-honey-mardisia-1-kilo/p1228632179?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1883389928</g:id>
-      <g:title>Pulot ng Marjoram 10 Kilo Galon sa Presyong Pakyawan</g:title>
-      <g:description>Pulot ng Marjoram 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-marjoram-10-kilo-galon-sa-presyong-pakyawan/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>284104890</g:id>
       <g:title>Royal Asimi Sidr Honey, Galon na 7 Kilo, Presyong Pakyawan</g:title>
       <g:description>Royal Asimi Sidr Honey, Galon na 7 Kilo, Presyong Pakyawan. 7.5 kg.</g:description>
@@ -415,12 +433,6 @@
       <g:title>Wildflower Honey, Timog o Hadramawt, Galon na 5 Kilo, Presyong Pakyawan</g:title>
       <g:description>Wildflower Honey, Timog o Hadramawt, Galon na 5 Kilo, Presyong Pakyawan. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/wildflower-honey-timog-o-hadramawt-galon-na-5-kilo-presyong-pakyawan/p560043605?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1655973819</g:id>
-      <g:title>Royal Asimi Sidr Honey, Galon na 5.5 Kilo, Presyong Pakyawan</g:title>
-      <g:description>Royal Asimi Sidr Honey, Galon na 5.5 Kilo, Presyong Pakyawan. 6.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/royal-asimi-sidr-honey-galon-na-5-5-kilo-presyong-pakyawan/p1655973819?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1257152391</g:id>
@@ -595,12 +607,6 @@
       <g:title>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan</g:title>
       <g:description>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/premium-na-pulot-ng-samra-shawka-10-kilo-galon-sa-presyong-pakyawan/p595190855?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1327702593</g:id>
-      <g:title>Premium Samra Thorn Honey, Galon na 5 Kilo, Presyong Pakyawan</g:title>
-      <g:description>Premium Samra Thorn Honey, Galon na 5 Kilo, Presyong Pakyawan. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/premium-samra-thorn-honey-galon-na-5-kilo-presyong-pakyawan/p1327702593?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1792368707</g:id>
@@ -1051,12 +1057,6 @@
       <g:title>Wild Flower Honey mula sa Timog o Hadhrami 500 Gramo</g:title>
       <g:description>Wild Flower Honey mula sa Timog o Hadhrami 500 Gramo. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/wild-flower-honey-mula-sa-timog-o-hadhrami-500-gramo/p1759318609?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>768106172</g:id>
-      <g:title>Royal Sidr na Pulot sa Pagkit, 7 Kilo</g:title>
-      <g:description>Royal Sidr na Pulot sa Pagkit, 7 Kilo. 7.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/royal-sidr-na-pulot-sa-pagkit-7-kilo/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>625331805</g:id>
