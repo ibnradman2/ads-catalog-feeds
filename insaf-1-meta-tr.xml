@@ -4,10 +4,28 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 08:36:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:59:32 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>504364220</g:id>
+      <g:title>Petekli Dağ Balı 400 g</g:title>
+      <g:description>Petekli Dağ Balı 400 g. 0.9 kg.</g:description>
+      <g:link>https://insafcompany.sa/tr/petekli-da-bal-400-g/p504364220?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1701257250</g:id>
+      <g:title>Kış Fırsatı: 4 kg Doğal Sidr Balı + Bal Peteği 400 g + Hediye Arı Poleni</g:title>
+      <g:description>Kış Fırsatı: 4 kg Doğal Sidr Balı + Bal Peteği 400 g + Hediye Arı Poleni. 4.9 kg.</g:description>
+      <g:link>https://insafcompany.sa/tr/k-f-rsat-4-kg-do-al-sidr-bal-bal-pete-i-400-g-hediye-ar-poleni/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>850933620</g:id>
+      <g:title>Petekli Dağ Balı 200 g</g:title>
+      <g:description>Petekli Dağ Balı 200 g. 0.7 kg.</g:description>
+      <g:link>https://insafcompany.sa/tr/petekli-da-bal-200-g/p850933620?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1659176580</g:id>
       <g:title>Kış Fırsatı: 4 kg Doğal Sidr Balı + 2 kg Doğal Çiçek Balı + Hediye Arı Poleni</g:title>
@@ -19,12 +37,6 @@
       <g:title>Kış Fırsatı: 3 kg Doğal Sidr Balı + 3 kg Doğal Çiçek Balı</g:title>
       <g:description>Kış Fırsatı: 3 kg Doğal Sidr Balı + 3 kg Doğal Çiçek Balı. 6.0 kg.</g:description>
       <g:link>https://insafcompany.sa/tr/k-f-rsat-3-kg-do-al-sidr-bal-3-kg-do-al-i-ek-bal/p1000220080?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>850933620</g:id>
-      <g:title>Petekli Dağ Balı 200 g</g:title>
-      <g:description>Petekli Dağ Balı 200 g. 0.7 kg.</g:description>
-      <g:link>https://insafcompany.sa/tr/petekli-da-bal-200-g/p850933620?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>879693415</g:id>
@@ -85,12 +97,6 @@
       <g:title>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy</g:title>
       <g:description>Kış Fırsatı: 2 Kavanoz Petekli Bal, Büyük Boy. 2.5 kg.</g:description>
       <g:link>https://insafcompany.sa/tr/k-f-rsat-2-kavanoz-petekli-bal-b-y-k-boy/p1004145752?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>504364220</g:id>
-      <g:title>Petekli Dağ Balı 400 g</g:title>
-      <g:description>Petekli Dağ Balı 400 g. 0.9 kg.</g:description>
-      <g:link>https://insafcompany.sa/tr/petekli-da-bal-400-g/p504364220?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>423215357</g:id>
@@ -181,12 +187,6 @@
       <g:title>Kış Fırsatı: 2 kg Doğal Sidr Balı + 2 kg Doğal Çiçek Balı + 2 kg Çörek Otlu Bal + Hediye Arı Poleni</g:title>
       <g:description>Kış Fırsatı: 2 kg Doğal Sidr Balı + 2 kg Doğal Çiçek Balı + 2 kg Çörek Otlu Bal + Hediye Arı Poleni. 6.5 kg.</g:description>
       <g:link>https://insafcompany.sa/tr/k-f-rsat-2-kg-do-al-sidr-bal-2-kg-do-al-i-ek-bal-2-kg-rek-otlu-bal-hediye-ar-pol/p1463543429?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1701257250</g:id>
-      <g:title>Kış Fırsatı: 4 kg Doğal Sidr Balı + Bal Peteği 400 g + Hediye Arı Poleni</g:title>
-      <g:description>Kış Fırsatı: 4 kg Doğal Sidr Balı + Bal Peteği 400 g + Hediye Arı Poleni. 4.9 kg.</g:description>
-      <g:link>https://insafcompany.sa/tr/k-f-rsat-4-kg-do-al-sidr-bal-bal-pete-i-400-g-hediye-ar-poleni/p1701257250?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1086517048</g:id>
