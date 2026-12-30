@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 20:15:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:29 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1333415564</g:id>
+      <g:title>2 Kg Madu Sidr Gunung</g:title>
+      <g:description>2 Kg Madu Sidr Gunung. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/2-kg-madu-sidr-gunung/p1333415564?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>2125447012</g:id>
       <g:title>Galon Madu Akasia 5 Kilo Harga Grosir</g:title>
@@ -829,12 +835,6 @@
       <g:title>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+15, MGO 550+, 250 gm</g:title>
       <g:description>Madu Manuka Selandia Baru Honey Bros Premium Manuka Honey UMF+15, MGO 550+, 250 gm. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-manuka-selandia-baru-honey-bros-premium-manuka-honey-umf-15-mgo-550-250-gm/p2037297617?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1333415564</g:id>
-      <g:title>2 Kg Madu Sidr Gunung</g:title>
-      <g:description>2 Kg Madu Sidr Gunung. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/2-kg-madu-sidr-gunung/p1333415564?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>36619997</g:id>

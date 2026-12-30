@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 20:15:09 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:00:29 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1333415564</g:id>
+      <g:title>2公斤山区西德尔蜂蜜</g:title>
+      <g:description>2公斤山区西德尔蜂蜜. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/2/p1333415564?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>2125447012</g:id>
       <g:title>洋槐蜂蜜 5公斤桶装 批发价</g:title>
@@ -829,12 +835,6 @@
       <g:title>新西兰麦卢卡蜂蜜 Honey Bros UMF 15+ MGO 550+ 250克</g:title>
       <g:description>新西兰麦卢卡蜂蜜 Honey Bros UMF 15+ MGO 550+ 250克. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/honey-bros-umf-15-mgo-550-250/p2037297617?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1333415564</g:id>
-      <g:title>2公斤山区西德尔蜂蜜</g:title>
-      <g:description>2公斤山区西德尔蜂蜜. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/2/p1333415564?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>36619997</g:id>
