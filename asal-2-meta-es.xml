@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 12:09:10 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:55:01 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>519107408</g:id>
+      <g:title>Miel de flores silvestres del sur o de Hadramaut 1 kg</g:title>
+      <g:description>Miel de flores silvestres del sur o de Hadramaut 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-1-kg/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1715451278</g:id>
       <g:title>Miel de castaño (Abu Farwa) 10 kg, garrafa a precio de mayorista</g:title>
@@ -351,16 +357,16 @@
       <g:link>https://asalaljebal.sa/es/polen-de-abeja-1-kg/p501836455?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1092237227</g:id>
-      <g:title>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja</g:title>
-      <g:description>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-10-kg-en-garrafa-con-polen-de-abeja/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1429478431</g:id>
       <g:title>Ghee de oveja tradicional 680 g</g:title>
       <g:description>Ghee de oveja tradicional 680 g. 1.18 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/ghee-de-oveja-tradicional-680-g/p1429478431?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1092237227</g:id>
+      <g:title>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja</g:title>
+      <g:description>Miel de Sidr de Cachemira 10 kg en garrafa con polen de abeja. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-cachemira-10-kg-en-garrafa-con-polen-de-abeja/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1500398965</g:id>
@@ -1195,12 +1201,6 @@
       <g:title>Miel de Sidr de Hadramaut, Do'an, 500 g</g:title>
       <g:description>Miel de Sidr de Hadramaut, Do'an, 500 g. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/miel-de-sidr-de-hadramaut-do-an-500-g/p520040245?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>519107408</g:id>
-      <g:title>Miel de flores silvestres del sur o de Hadramaut 1 kg</g:title>
-      <g:description>Miel de flores silvestres del sur o de Hadramaut 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-1-kg/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>516049282</g:id>
