@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 09:40:04 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:09:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -117,12 +117,6 @@
       <g:link>https://asalaljebal.sa/tl/clover-honey-7-kg-galon-presyong-pakyawan/p661149787?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>640611244</g:id>
-      <g:title>Pulot ng Marjoram 2 Kilo</g:title>
-      <g:description>Pulot ng Marjoram 2 Kilo. 2.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/pulot-ng-marjoram-2-kilo/p640611244?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>1718386524</g:id>
       <g:title>Tunay na Black Forest Honey 7 Kilo Galon sa Pakyawan</g:title>
       <g:description>Tunay na Black Forest Honey 7 Kilo Galon sa Pakyawan. 7.5 kg.</g:description>
@@ -133,6 +127,12 @@
       <g:title>Pulot ng Anis 1 Kilo</g:title>
       <g:description>Pulot ng Anis 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/pulot-ng-anis-1-kilo/p1212649180?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>640611244</g:id>
+      <g:title>Pulot ng Marjoram 2 Kilo</g:title>
+      <g:description>Pulot ng Marjoram 2 Kilo. 2.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/pulot-ng-marjoram-2-kilo/p640611244?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>327789971</g:id>
