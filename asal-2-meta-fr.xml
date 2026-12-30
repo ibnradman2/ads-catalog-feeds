@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 01:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:00:21 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -19,12 +19,6 @@
       <g:title>Bidon de miel d'acacia 5 kg en gros</g:title>
       <g:description>Bidon de miel d'acacia 5 kg en gros. 5.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/bidon-de-miel-d-acacia-5-kg-en-gros/p2125447012?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>1212649180</g:id>
-      <g:title>Miel d'anis 1 kg</g:title>
-      <g:description>Miel d'anis 1 kg. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-d-anis-1-kg/p1212649180?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>204409672</g:id>
@@ -49,6 +43,12 @@
       <g:title>Miel de la Forêt-Noire authentique, bidon de 7 kg en gros</g:title>
       <g:description>Miel de la Forêt-Noire authentique, bidon de 7 kg en gros. 7.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-la-for-t-noire-authentique-bidon-de-7-kg-en-gros/p1718386524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1212649180</g:id>
+      <g:title>Miel d'anis 1 kg</g:title>
+      <g:description>Miel d'anis 1 kg. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-d-anis-1-kg/p1212649180?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>327789971</g:id>
