@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 05:00:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>63390305</g:id>
+      <g:title>Premium Talh Balı 10 Kilo Toptan Bidon</g:title>
+      <g:description>Premium Talh Balı 10 Kilo Toptan Bidon. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-10-kilo-toptan-bidon/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1715451278</g:id>
+      <g:title>Abu Farwa (Kestane) Balı 10 Kilo Bidon, Toptan Fiyat</g:title>
+      <g:description>Abu Farwa (Kestane) Balı 10 Kilo Bidon, Toptan Fiyat. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/abu-farwa-kestane-bal-10-kilo-bidon-toptan-fiyat/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1333415564</g:id>
       <g:title>2 Kg Dağ Sidr Balı</g:title>
@@ -439,12 +451,6 @@
       <g:title>Akasya Balı 10 Kilo Bidon, Toptan Fiyat</g:title>
       <g:description>Akasya Balı 10 Kilo Bidon, Toptan Fiyat. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/akasya-bal-10-kilo-bidon-toptan-fiyat/p1497729139?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1715451278</g:id>
-      <g:title>Abu Farwa (Kestane) Balı 10 Kilo Bidon, Toptan Fiyat</g:title>
-      <g:description>Abu Farwa (Kestane) Balı 10 Kilo Bidon, Toptan Fiyat. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/abu-farwa-kestane-bal-10-kilo-bidon-toptan-fiyat/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1434663258</g:id>
@@ -1459,12 +1465,6 @@
       <g:title>Yemen Kırmızı Kuru Üzüm 1 Kilo</g:title>
       <g:description>Yemen Kırmızı Kuru Üzüm 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/yemen-k-rm-z-kuru-z-m-1-kilo/p1679623271?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>63390305</g:id>
-      <g:title>Premium Talh Balı 10 Kilo Toptan Bidon</g:title>
-      <g:description>Premium Talh Balı 10 Kilo Toptan Bidon. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/premium-talh-bal-10-kilo-toptan-bidon/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1994787951</g:id>

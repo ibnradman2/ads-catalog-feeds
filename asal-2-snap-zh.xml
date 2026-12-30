@@ -4,10 +4,43 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 05:00:21 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <guid isPermaLink="false">63390305</guid>
+      <g:id>63390305</g:id>
+      <g:title>特级塔勒蜂蜜 10公斤桶装 批发价</g:title>
+      <g:description>特级塔勒蜂蜜 10公斤桶装 批发价. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/10/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/1cFROcsW3CHXj6ZzLFvE7SRk5YglCc5XMY0rkJAw.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>4020.00 SAR</g:price>
+      <g:sale_price>2868.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041029007</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category></item>
+    <item>
+      <guid isPermaLink="false">1715451278</guid>
+      <g:id>1715451278</g:id>
+      <g:title>Abu Farwa栗子蜂蜜 10公斤桶装 批发价</g:title>
+      <g:description>Abu Farwa栗子蜂蜜 10公斤桶装 批发价. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/abu-farwa-10/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/QKTHAqbZVQ6uEYbrqCVBaatCPE9vWewTAgVEHBJ2.jpg</g:image_link>
+      <g:additional_image_link>https://cdn.salla.sa/mgEBE/mDsxhY346NsJLNv4IWS8kssAst42KCAWwODuIKUh.jpg</g:additional_image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>2100.00 SAR</g:price>
+      <g:sale_price>1400.00 SAR</g:sale_price>
+      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041027006</g:item_group_id>
+      <g:shipping_weight>10.5 kg</g:shipping_weight>
+    <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">1333415564</guid>
       <g:id>1333415564</g:id>
@@ -1139,23 +1172,6 @@
       <g:condition>new</g:condition>
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041035006</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category></item>
-    <item>
-      <guid isPermaLink="false">1715451278</guid>
-      <g:id>1715451278</g:id>
-      <g:title>Abu Farwa栗子蜂蜜 10公斤桶装 批发价</g:title>
-      <g:description>Abu Farwa栗子蜂蜜 10公斤桶装 批发价. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/abu-farwa-10/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/QKTHAqbZVQ6uEYbrqCVBaatCPE9vWewTAgVEHBJ2.jpg</g:image_link>
-      <g:additional_image_link>https://cdn.salla.sa/mgEBE/mDsxhY346NsJLNv4IWS8kssAst42KCAWwODuIKUh.jpg</g:additional_image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>2100.00 SAR</g:price>
-      <g:sale_price>1400.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041027006</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
     <g:google_product_category>4947</g:google_product_category></item>
     <item>
@@ -3858,22 +3874,6 @@
       <g:item_group_id>008100101</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:google_product_category>1755</g:google_product_category></item>
-    <item>
-      <guid isPermaLink="false">63390305</guid>
-      <g:id>63390305</g:id>
-      <g:title>特级塔勒蜂蜜 10公斤桶装 批发价</g:title>
-      <g:description>特级塔勒蜂蜜 10公斤桶装 批发价. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/10/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source=snapchat&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adSet.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/1cFROcsW3CHXj6ZzLFvE7SRk5YglCc5XMY0rkJAw.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>4020.00 SAR</g:price>
-      <g:sale_price>2868.00 SAR</g:sale_price>
-      <g:brand>阿萨尔·阿尔杰巴勒</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041029007</g:item_group_id>
-      <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:google_product_category>4947</g:google_product_category></item>
     <item>
       <guid isPermaLink="false">1994787951</guid>
       <g:id>1994787951</g:id>

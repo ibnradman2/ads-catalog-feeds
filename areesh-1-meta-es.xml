@@ -4,10 +4,22 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Tue, 29 Dec 2026 23:00:20 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:13:06 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1036170524</g:id>
+      <g:title>2 kg de miel de Sidr natural + 2 kg gratis</g:title>
+      <g:description>2 kg de miel de Sidr natural + 2 kg gratis. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-gratis/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>755790902</g:id>
+      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra</g:title>
+      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra. 4.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-la-selva-negra/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>2099040463</g:id>
       <g:title>Mezcla Real de Areesh + miel blanca Majra (Mardisia) + miel con frutos secos de regalo</g:title>
@@ -123,12 +135,6 @@
       <g:link>https://areesh.sa/es/miel-de-flores-natural-12-kg/p2047975632?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>755790902</g:id>
-      <g:title>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra</g:title>
-      <g:description>2 kg de miel de Sidr natural + 2 kg de miel de la Selva Negra. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-la-selva-negra/p755790902?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>190273304</g:id>
       <g:title>2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel del Bosque Negro europea</g:title>
       <g:description>2 kg de miel de Sidr natural + 2 kg de miel de flores natural + 2 kg de miel del Bosque Negro europea. 6.5 kg.</g:description>
@@ -139,12 +145,6 @@
       <g:title>Caja de regalo con 8 envases de miel de Sidr natural</g:title>
       <g:description>Caja de regalo con 8 envases de miel de Sidr natural. 2.0 kg.</g:description>
       <g:link>https://areesh.sa/es/caja-de-regalo-con-8-envases-de-miel-de-sidr-natural/p717865418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1036170524</g:id>
-      <g:title>2 kg de miel de Sidr natural + 2 kg gratis</g:title>
-      <g:description>2 kg de miel de Sidr natural + 2 kg gratis. 4.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/2-kg-de-miel-de-sidr-natural-2-kg-gratis/p1036170524?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1797099055</g:id>
