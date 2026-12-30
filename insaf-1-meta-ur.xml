@@ -4,7 +4,7 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 05:59:32 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:00:37 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -25,6 +25,30 @@
       <g:title>پہاڑی چھتے والا شہد 200 گرام</g:title>
       <g:description>پہاڑی چھتے والا شہد 200 گرام. 0.7 kg.</g:description>
       <g:link>https://insafcompany.sa/ur/200/p850933620?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>284822488</g:id>
+      <g:title>قدرتی بلیک فاریسٹ شہد 500 گرام</g:title>
+      <g:description>قدرتی بلیک فاریسٹ شہد 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/ur/500/p284822488?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1382517036</g:id>
+      <g:title>بی پولن 250 گرام</g:title>
+      <g:description>بی پولن 250 گرام. 0.75 kg.</g:description>
+      <g:link>https://insafcompany.sa/ur/250/p1382517036?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1632724705</g:id>
+      <g:title>ایکیشیا شہد 500 گرام</g:title>
+      <g:description>ایکیشیا شہد 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/ur/500/p1632724705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
+    <item>
+      <g:id>1392084004</g:id>
+      <g:title>صنوبر کا شہد 500 گرام</g:title>
+      <g:description>صنوبر کا شہد 500 گرام. 1.0 kg.</g:description>
+      <g:link>https://insafcompany.sa/ur/500/p1392084004?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1659176580</g:id>
@@ -211,30 +235,6 @@
       <g:title>مقامی بلدی سمرہ (شوکہ) شہد 500 گرام</g:title>
       <g:description>مقامی بلدی سمرہ (شوکہ) شہد 500 گرام. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/ur/500/p293213385?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>284822488</g:id>
-      <g:title>قدرتی بلیک فاریسٹ شہد 500 گرام</g:title>
-      <g:description>قدرتی بلیک فاریسٹ شہد 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://insafcompany.sa/ur/500/p284822488?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1392084004</g:id>
-      <g:title>صنوبر کا شہد 500 گرام</g:title>
-      <g:description>صنوبر کا شہد 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://insafcompany.sa/ur/500/p1392084004?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1632724705</g:id>
-      <g:title>ایکیشیا شہد 500 گرام</g:title>
-      <g:description>ایکیشیا شہد 500 گرام. 1.0 kg.</g:description>
-      <g:link>https://insafcompany.sa/ur/500/p1632724705?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1382517036</g:id>
-      <g:title>بی پولن 250 گرام</g:title>
-      <g:description>بی پولن 250 گرام. 0.75 kg.</g:description>
-      <g:link>https://insafcompany.sa/ur/250/p1382517036?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
   </channel>
 </rss>
