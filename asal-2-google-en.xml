@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 18:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:40:11 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -41,7 +41,7 @@
       <g:product_type>Honey by Weight</g:product_type>
       <g:item_group_id>0041027006</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:mpn>1715451278</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3></item>
+    <g:mpn>1715451278</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1853234062</guid>
       <g:id>1853234062</g:id>
@@ -843,7 +843,7 @@
       <g:is_bundle>no</g:is_bundle>
       <g:item_group_id>0041023004</g:item_group_id>
       <g:shipping_weight>2.0 kg</g:shipping_weight>
-    <g:mpn>1292771214</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
+    <g:mpn>1292771214</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1314226407</guid>
       <g:id>1314226407</g:id>
@@ -2127,7 +2127,7 @@
       <g:product_type>Marjoram Honey</g:product_type>
       <g:item_group_id>0041018001</g:item_group_id>
       <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>272226114</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>272226114</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">275181506</guid>
       <g:id>275181506</g:id>
@@ -2144,7 +2144,7 @@
       <g:product_type>Sidr Honey with Ginger, Lemon and Turmeric</g:product_type>
       <g:item_group_id>0140101015</g:item_group_id>
       <g:shipping_weight>1.47 kg</g:shipping_weight>
-    <g:mpn>275181506</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Honey Drink</g:custom_label_3></item>
+    <g:mpn>275181506</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Honey Drink</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1051366582</guid>
       <g:id>1051366582</g:id>
@@ -2523,7 +2523,7 @@
       <g:product_type>Natural Products</g:product_type>
       <g:item_group_id>0051020007</g:item_group_id>
       <g:shipping_weight>6.5 kg</g:shipping_weight>
-    <g:mpn>896811152</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Dates</g:custom_label_3><g:unit_pricing_measure>6kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <g:mpn>896811152</g:mpn><g:google_product_category>6812</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Dates</g:custom_label_3><g:unit_pricing_measure>6kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1624354525</guid>
       <g:id>1624354525</g:id>
@@ -2634,7 +2634,7 @@
       <g:product_type>Propolis</g:product_type>
       <g:item_group_id>10050002</g:item_group_id>
       <g:shipping_weight>0.3 kg</g:shipping_weight>
-    <g:mpn>531948709</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Bee Products</g:custom_label_3></item>
+    <g:mpn>531948709</g:mpn><g:google_product_category>422</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Bee Products</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">555928119</guid>
       <g:id>555928119</g:id>
@@ -2723,7 +2723,7 @@
       <g:product_type>Honey Varieties</g:product_type>
       <g:item_group_id>0031024013</g:item_group_id>
       <g:shipping_weight>10.5 kg</g:shipping_weight>
-    <g:mpn>1407401907</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance B</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
+    <g:mpn>1407401907</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>600 and above</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1129449226</guid>
       <g:id>1129449226</g:id>
@@ -3510,7 +3510,7 @@
       <g:product_type>Anise Honey</g:product_type>
       <g:item_group_id>0041049002</g:item_group_id>
       <g:shipping_weight>1.0 kg</g:shipping_weight>
-    <g:mpn>715471592</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
+    <g:mpn>715471592</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>Under 100</g:custom_label_2><g:custom_label_3>Other Honey</g:custom_label_3><g:unit_pricing_measure>500g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">696442397</guid>
       <g:id>696442397</g:id>
@@ -3885,7 +3885,7 @@
       <g:product_type>Kashmiri Sidr Honey</g:product_type>
       <g:item_group_id>1006002002</g:item_group_id>
       <g:shipping_weight>4.0 kg</g:shipping_weight>
-    <g:mpn>200955964</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
+    <g:mpn>200955964</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
     <item>
       <guid isPermaLink="false">1884272643</guid>
       <g:id>1884272643</g:id>
