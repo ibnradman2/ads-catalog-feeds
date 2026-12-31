@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Wed, 30 Dec 2026 18:55:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:00:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>275181506</g:id>
+      <g:title>Boisson au miel, gingembre, citron et curcuma (470 g) + un quart de kilo de miel de sidr du Cachemire + un quart de kilo de miel de nigelle + graines </g:title>
+      <g:description>Boisson au miel, gingembre, citron et curcuma (470 g) + un quart de kilo de miel de sidr du Cachemire + un quart de kilo de miel de nigelle + graines de nigelle. 1.47 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/boisson-au-miel-gingembre-citron-et-curcuma-470-g-un-quart-de-kilo-de-miel-de-si/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>379104845</g:id>
+      <g:title>Miel de samar premium 250 g</g:title>
+      <g:description>Miel de samar premium 250 g. 0.75 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-samar-premium-250-g/p379104845?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
     <item>
       <g:id>519107408</g:id>
       <g:title>Miel de fleurs sauvages du Sud ou du Hadramout 1 kg</g:title>
@@ -87,16 +99,16 @@
       <g:link>https://asalaljebal.sa/fr/miel-de-samar-pineux-premium-5-kg-bidon-prix-de-gros/p1327702593?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>1883389928</g:id>
-      <g:title>Miel de marjolaine 10 kg bidon prix de gros</g:title>
-      <g:description>Miel de marjolaine 10 kg bidon prix de gros. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-marjolaine-10-kg-bidon-prix-de-gros/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>768106172</g:id>
       <g:title>Miel en rayon de Sidr royal 7 kg</g:title>
       <g:description>Miel en rayon de Sidr royal 7 kg. 7.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-en-rayon-de-sidr-royal-7-kg/p768106172?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1883389928</g:id>
+      <g:title>Miel de marjolaine 10 kg bidon prix de gros</g:title>
+      <g:description>Miel de marjolaine 10 kg bidon prix de gros. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/miel-de-marjolaine-10-kg-bidon-prix-de-gros/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1333415564</g:id>
@@ -193,12 +205,6 @@
       <g:title>Offre de miel : fleurs sauvages, Sidr de montagne et Samra</g:title>
       <g:description>Offre de miel : fleurs sauvages, Sidr de montagne et Samra. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/offre-de-miel-fleurs-sauvages-sidr-de-montagne-et-samra/p612621130?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>379104845</g:id>
-      <g:title>Miel de samar premium 250 g</g:title>
-      <g:description>Miel de samar premium 250 g. 0.75 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/miel-de-samar-premium-250-g/p379104845?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>52483795</g:id>
@@ -751,12 +757,6 @@
       <g:title>Miel de marjolaine 250 g</g:title>
       <g:description>Miel de marjolaine 250 g. 0.75 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/miel-de-marjolaine-250-g/p272226114?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
-      <g:id>275181506</g:id>
-      <g:title>Boisson au miel, gingembre, citron et curcuma (470 g) + un quart de kilo de miel de sidr du Cachemire + un quart de kilo de miel de nigelle + graines </g:title>
-      <g:description>Boisson au miel, gingembre, citron et curcuma (470 g) + un quart de kilo de miel de sidr du Cachemire + un quart de kilo de miel de nigelle + graines de nigelle. 1.47 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/boisson-au-miel-gingembre-citron-et-curcuma-470-g-un-quart-de-kilo-de-miel-de-si/p275181506?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1051366582</g:id>
