@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 07:00:25 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:00:27 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -93,12 +93,6 @@
       <g:link>https://asalaljebal.sa/zh/5-5/p1655973819?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>1327702593</g:id>
-      <g:title>高级萨姆拉刺树蜂蜜 5公斤桶装 批发价</g:title>
-      <g:description>高级萨姆拉刺树蜂蜜 5公斤桶装 批发价. 5.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/zh/5/p1327702593?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>768106172</g:id>
       <g:title>带蜂巢的皇家西德尔蜂蜜7公斤</g:title>
       <g:description>带蜂巢的皇家西德尔蜂蜜7公斤. 7.5 kg.</g:description>
@@ -109,6 +103,12 @@
       <g:title>马郁兰蜂蜜 10公斤桶装批发价</g:title>
       <g:description>马郁兰蜂蜜 10公斤桶装批发价. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/zh/10/p1883389928?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>1327702593</g:id>
+      <g:title>高级萨姆拉刺树蜂蜜 5公斤桶装 批发价</g:title>
+      <g:description>高级萨姆拉刺树蜂蜜 5公斤桶装 批发价. 5.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/zh/5/p1327702593?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1333415564</g:id>
