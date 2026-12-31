@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:00:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -363,16 +363,16 @@
       <g:link>https://asalaljebal.sa/fr/pollen-d-abeille-1-kg/p501836455?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
-      <g:id>1092237227</g:id>
-      <g:title>Offre miel de Sidr du Cachemire 10 kg en jerrican avec pollen</g:title>
-      <g:description>Offre miel de Sidr du Cachemire 10 kg en jerrican avec pollen. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/fr/offre-miel-de-sidr-du-cachemire-10-kg-en-jerrican-avec-pollen/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>fr_XX</g:override></item>
-    <item>
       <g:id>1429478431</g:id>
       <g:title>Samn de brebis du terroir 680 g</g:title>
       <g:description>Samn de brebis du terroir 680 g. 1.18 kg.</g:description>
       <g:link>https://asalaljebal.sa/fr/samn-de-brebis-du-terroir-680-g/p1429478431?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>fr_XX</g:override></item>
+    <item>
+      <g:id>1092237227</g:id>
+      <g:title>Offre miel de Sidr du Cachemire 10 kg en jerrican avec pollen</g:title>
+      <g:description>Offre miel de Sidr du Cachemire 10 kg en jerrican avec pollen. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/fr/offre-miel-de-sidr-du-cachemire-10-kg-en-jerrican-avec-pollen/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>fr_XX</g:override></item>
     <item>
       <g:id>1500398965</g:id>

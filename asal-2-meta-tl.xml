@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 16:00:22 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -363,16 +363,16 @@
       <g:link>https://asalaljebal.sa/tl/pollen-ng-bubuyog-1-kilo/p501836455?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1092237227</g:id>
-      <g:title>Kashmiri Sidr na Pulot, 10 Kilo na Galon na may Bee Pollen</g:title>
-      <g:description>Kashmiri Sidr na Pulot, 10 Kilo na Galon na may Bee Pollen. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/kashmiri-sidr-na-pulot-10-kilo-na-galon-na-may-bee-pollen/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>1429478431</g:id>
       <g:title>Katutubong Samn ng Tupa 680 g</g:title>
       <g:description>Katutubong Samn ng Tupa 680 g. 1.18 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/katutubong-samn-ng-tupa-680-g/p1429478431?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1092237227</g:id>
+      <g:title>Kashmiri Sidr na Pulot, 10 Kilo na Galon na may Bee Pollen</g:title>
+      <g:description>Kashmiri Sidr na Pulot, 10 Kilo na Galon na may Bee Pollen. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/kashmiri-sidr-na-pulot-10-kilo-na-galon-na-may-bee-pollen/p1092237227?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1500398965</g:id>
