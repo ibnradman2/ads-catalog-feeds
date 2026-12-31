@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 08:00:27 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:07:46 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>523734598</g:id>
+      <g:title>Kraliyet Bal Kaşıkları, Dağ Karışımı</g:title>
+      <g:description>Kraliyet Bal Kaşıkları, Dağ Karışımı. 0.43 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tr/kraliyet-bal-ka-klar-da-kar-m/p523734598?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1715451278</g:id>
       <g:title>Abu Farwa (Kestane) Balı 10 Kilo Bidon, Toptan Fiyat</g:title>
@@ -1069,12 +1075,6 @@
       <g:title>2 Kutu Kraliyet Dağ Karışımı 500 g + Yarım Kilo Kuruyemişli Bal</g:title>
       <g:description>2 Kutu Kraliyet Dağ Karışımı 500 g + Yarım Kilo Kuruyemişli Bal. 2.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/tr/2-kutu-kraliyet-da-kar-m-500-g-yar-m-kilo-kuruyemi-li-bal/p425796384?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>523734598</g:id>
-      <g:title>Kraliyet Bal Kaşıkları, Dağ Karışımı</g:title>
-      <g:description>Kraliyet Bal Kaşıkları, Dağ Karışımı. 0.43 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tr/kraliyet-bal-ka-klar-da-kar-m/p523734598?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1162802741</g:id>
