@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1715451278</g:id>
+      <g:title>Miel de castaño (Abu Farwa) 10 kg, garrafa a precio de mayorista</g:title>
+      <g:description>Miel de castaño (Abu Farwa) 10 kg, garrafa a precio de mayorista. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-casta-o-abu-farwa-10-kg-garrafa-a-precio-de-mayorista/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>275181506</g:id>
       <g:title>Bebida de miel con jengibre, limón y cúrcuma (470 g) + 250 g de miel de Sidr de Cachemira + 250 g de miel de comino negro + granos de comino negro</g:title>
@@ -25,12 +31,6 @@
       <g:title>Miel de flores silvestres del sur o de Hadramaut 1 kg</g:title>
       <g:description>Miel de flores silvestres del sur o de Hadramaut 1 kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/miel-de-flores-silvestres-del-sur-o-de-hadramaut-1-kg/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1715451278</g:id>
-      <g:title>Miel de castaño (Abu Farwa) 10 kg, garrafa a precio de mayorista</g:title>
-      <g:description>Miel de castaño (Abu Farwa) 10 kg, garrafa a precio de mayorista. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-casta-o-abu-farwa-10-kg-garrafa-a-precio-de-mayorista/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1853234062</g:id>

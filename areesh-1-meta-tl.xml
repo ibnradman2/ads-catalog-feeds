@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 05:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:27 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -27,12 +27,6 @@
       <g:link>https://areesh.sa/tl/pulot-ng-bulaklak-ng-klouber-1-kilo/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1889402382</g:id>
-      <g:title>Pulot ng Athl (Saal) na 1 Kilo</g:title>
-      <g:description>Pulot ng Athl (Saal) na 1 Kilo. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/tl/pulot-ng-athl-saal-na-1-kilo/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>649125645</g:id>
       <g:title>Pulot ng Athl (Saal) na 2 Kilo</g:title>
       <g:description>Pulot ng Athl (Saal) na 2 Kilo. 2.5 kg.</g:description>
@@ -43,6 +37,12 @@
       <g:title>Royal na Pulot ng Sidr na Aseemi, 250 gm</g:title>
       <g:description>Royal na Pulot ng Sidr na Aseemi, 250 gm. 0.75 kg.</g:description>
       <g:link>https://areesh.sa/tl/royal-na-pulot-ng-sidr-na-aseemi-250-gm/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1889402382</g:id>
+      <g:title>Pulot ng Athl (Saal) na 1 Kilo</g:title>
+      <g:description>Pulot ng Athl (Saal) na 1 Kilo. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/tl/pulot-ng-athl-saal-na-1-kilo/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1036170524</g:id>

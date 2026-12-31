@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 05:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:27 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -27,12 +27,6 @@
       <g:link>https://areesh.sa/ind/madu-bunga-semanggi-1-kg/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
-      <g:id>1889402382</g:id>
-      <g:title>Madu Athl (Saal) 1 kg</g:title>
-      <g:description>Madu Athl (Saal) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/ind/madu-athl-saal-1-kg/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
       <g:id>649125645</g:id>
       <g:title>Madu Athl (Saal) 2 kg</g:title>
       <g:description>Madu Athl (Saal) 2 kg. 2.5 kg.</g:description>
@@ -43,6 +37,12 @@
       <g:title>Madu Sidr Royal Osaimi 250 g</g:title>
       <g:description>Madu Sidr Royal Osaimi 250 g. 0.75 kg.</g:description>
       <g:link>https://areesh.sa/ind/madu-sidr-royal-osaimi-250-g/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
+    <item>
+      <g:id>1889402382</g:id>
+      <g:title>Madu Athl (Saal) 1 kg</g:title>
+      <g:description>Madu Athl (Saal) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/ind/madu-athl-saal-1-kg/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1036170524</g:id>

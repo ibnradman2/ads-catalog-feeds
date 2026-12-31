@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1715451278</g:id>
+      <g:title>अबू फ़रवा (चेस्टनट) शहद 10 किलो गैलन, थोक मूल्य पर</g:title>
+      <g:description>अबू फ़रवा (चेस्टनट) शहद 10 किलो गैलन, थोक मूल्य पर. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/10/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>275181506</g:id>
       <g:title>अदरक, नींबू और हल्दी वाला शहद ड्रिंक (470 ग्राम) + पाव किलो कश्मीरी सिद्र शहद + पाव किलो कलौंजी शहद + कलौंजी के दाने</g:title>
@@ -25,12 +31,6 @@
       <g:title>जंगली फूलों का शहद, दक्षिणी या हद्रमी 1 किलो</g:title>
       <g:description>जंगली फूलों का शहद, दक्षिणी या हद्रमी 1 किलो. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/1/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1715451278</g:id>
-      <g:title>अबू फ़रवा (चेस्टनट) शहद 10 किलो गैलन, थोक मूल्य पर</g:title>
-      <g:description>अबू फ़रवा (चेस्टनट) शहद 10 किलो गैलन, थोक मूल्य पर. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/10/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1853234062</g:id>

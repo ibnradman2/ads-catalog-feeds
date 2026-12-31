@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1715451278</g:id>
+      <g:title>Madu Kastanye Abu Farwa 10 Kilo Galon Harga Grosir</g:title>
+      <g:description>Madu Kastanye Abu Farwa 10 Kilo Galon Harga Grosir. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ind/madu-kastanye-abu-farwa-10-kilo-galon-harga-grosir/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>id_ID</g:override></item>
     <item>
       <g:id>275181506</g:id>
       <g:title>Minuman Madu Jahe, Lemon, dan Kunyit (470 g) + Seperempat Kilo Madu Sidr Kashmir + Seperempat Kilo Madu Habbatussauda + Biji Habbatussauda</g:title>
@@ -25,12 +31,6 @@
       <g:title>Madu Bunga Liar Selatan atau Hadramaut 1 Kg</g:title>
       <g:description>Madu Bunga Liar Selatan atau Hadramaut 1 Kg. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ind/madu-bunga-liar-selatan-atau-hadramaut-1-kg/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>id_ID</g:override></item>
-    <item>
-      <g:id>1715451278</g:id>
-      <g:title>Madu Kastanye Abu Farwa 10 Kilo Galon Harga Grosir</g:title>
-      <g:description>Madu Kastanye Abu Farwa 10 Kilo Galon Harga Grosir. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ind/madu-kastanye-abu-farwa-10-kilo-galon-harga-grosir/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>id_ID</g:override></item>
     <item>
       <g:id>1853234062</g:id>

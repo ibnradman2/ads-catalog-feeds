@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 02:32:06 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:00:25 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1715451278</g:id>
+      <g:title>Galon ng Pulot ng Chestnut (Abu Farwa) na 10 Kilo, Presyong Pakyawan</g:title>
+      <g:description>Galon ng Pulot ng Chestnut (Abu Farwa) na 10 Kilo, Presyong Pakyawan. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/galon-ng-pulot-ng-chestnut-abu-farwa-na-10-kilo-presyong-pakyawan/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>275181506</g:id>
       <g:title>Inuming Pulot na may Luya, Lemon at Turmerik (470 g) + Isang-kapat na Kilo ng Kashmiri Sidr Honey + Isang-kapat na Kilo ng Black Seed Honey + Buto ng </g:title>
@@ -25,12 +31,6 @@
       <g:title>Wildflower Honey, Timog o Hadramawt, 1 Kilo</g:title>
       <g:description>Wildflower Honey, Timog o Hadramawt, 1 Kilo. 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/wildflower-honey-timog-o-hadramawt-1-kilo/p519107408?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1715451278</g:id>
-      <g:title>Galon ng Pulot ng Chestnut (Abu Farwa) na 10 Kilo, Presyong Pakyawan</g:title>
-      <g:description>Galon ng Pulot ng Chestnut (Abu Farwa) na 10 Kilo, Presyong Pakyawan. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/galon-ng-pulot-ng-chestnut-abu-farwa-na-10-kilo-presyong-pakyawan/p1715451278?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1853234062</g:id>
