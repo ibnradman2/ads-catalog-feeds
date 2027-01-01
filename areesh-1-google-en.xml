@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:00:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:13:01 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -122,21 +122,6 @@
       <g:shipping_weight>6.5 kg</g:shipping_weight>
     <g:mpn>0150070105</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance D</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>300 to 599</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3></item>
     <item>
-      <guid isPermaLink="false">427525089</guid>
-      <g:id>427525089</g:id>
-      <g:title>Royal Osaimi Sidr Honey (Doani Sidr), 250 g Gift Size</g:title>
-      <g:description>It arrives sealed in its original jar. ✅ Quick facts Variety: Royal Osaimi Sidr honey Family: Doani Sidr Jar weight: 250 g A size that suits gifts and a first taste of Osaimi Keep sealed at room temperature 👅 Taste, colour and use Enjoy a spoonful on bread or with coffee, or stir it into yogurt. 📏 Jar specifications A 250 g jar looks generous without a large size, and suits anyone who loves fine honey. Add it to a gift basket beside dates and coffee. 🧊 Storage Keep the lid closed on a shaded shelf at room temperature. With time its colour deepens and its body thickens, which is normal. ⭐ Why order from Areesh? ❓ Frequently asked questions Is a 250 g jar a good size for a gift? What kind of honey is it? Royal Osaimi Sidr from the Doani Sidr family. Does the colour change over time? Yes, it darkens and thickens with time, which is normal. How do I store it? With the lid closed, on a shaded shelf at room temperature. 👈 Add the honey to your cart and finish your order</g:description>
-      <g:link>https://areesh.sa/en/royal-osaimi-sidr-honey-doani-sidr-250-g-gift-size/p427525089?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/KPEvG/Kywlg8BoSYhjO7VnjtnY0ACbQ48bUrPbJqKIodoH.jpg</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>169.99 SAR</g:price>
-      <g:brand>Areesh</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>001002001</g:item_group_id>
-      <g:shipping_weight>0.75 kg</g:shipping_weight>
-    <g:mpn>001002001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">1889402382</guid>
       <g:id>1889402382</g:id>
       <g:title>Athel Honey (Sal Honey) 1 kg, Aromatic Honey from Tamarisk Trees</g:title>
@@ -166,6 +151,21 @@
       <g:item_group_id>0041003003</g:item_group_id>
       <g:shipping_weight>1.5 kg</g:shipping_weight>
     <g:mpn>0041003003</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Flower Honey</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">427525089</guid>
+      <g:id>427525089</g:id>
+      <g:title>Royal Osaimi Sidr Honey (Doani Sidr), 250 g Gift Size</g:title>
+      <g:description>It arrives sealed in its original jar. ✅ Quick facts Variety: Royal Osaimi Sidr honey Family: Doani Sidr Jar weight: 250 g A size that suits gifts and a first taste of Osaimi Keep sealed at room temperature 👅 Taste, colour and use Enjoy a spoonful on bread or with coffee, or stir it into yogurt. 📏 Jar specifications A 250 g jar looks generous without a large size, and suits anyone who loves fine honey. Add it to a gift basket beside dates and coffee. 🧊 Storage Keep the lid closed on a shaded shelf at room temperature. With time its colour deepens and its body thickens, which is normal. ⭐ Why order from Areesh? ❓ Frequently asked questions Is a 250 g jar a good size for a gift? What kind of honey is it? Royal Osaimi Sidr from the Doani Sidr family. Does the colour change over time? Yes, it darkens and thickens with time, which is normal. How do I store it? With the lid closed, on a shaded shelf at room temperature. 👈 Add the honey to your cart and finish your order</g:description>
+      <g:link>https://areesh.sa/en/royal-osaimi-sidr-honey-doani-sidr-250-g-gift-size/p427525089?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/KPEvG/Kywlg8BoSYhjO7VnjtnY0ACbQ48bUrPbJqKIodoH.jpg</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>169.99 SAR</g:price>
+      <g:brand>Areesh</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>001002001</g:item_group_id>
+      <g:shipping_weight>0.75 kg</g:shipping_weight>
+    <g:mpn>001002001</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Performance C</g:custom_label_0><g:custom_label_1>Year-round</g:custom_label_1><g:custom_label_2>100 to 299</g:custom_label_2><g:custom_label_3>Sidr Honey</g:custom_label_3><g:unit_pricing_measure>250g</g:unit_pricing_measure><g:unit_pricing_base_measure>100g</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">1036170524</guid>
       <g:id>1036170524</g:id>

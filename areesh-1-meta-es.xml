@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:00:25 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:13:01 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -45,12 +45,6 @@
       <g:link>https://areesh.sa/es/miel-de-athl-salal-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>427525089</g:id>
-      <g:title>Miel de Sidr Asimi real 250 g</g:title>
-      <g:description>Miel de Sidr Asimi real 250 g. 0.75 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-sidr-asimi-real-250-g/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>1889402382</g:id>
       <g:title>Miel de athl (salal) 1 kg</g:title>
       <g:description>Miel de athl (salal) 1 kg. 1.5 kg.</g:description>
@@ -61,6 +55,12 @@
       <g:title>Miel de flor de trébol 1 kilo</g:title>
       <g:description>Miel de flor de trébol 1 kilo. 1.5 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-flor-de-tr-bol-1-kilo/p557058910?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>427525089</g:id>
+      <g:title>Miel de Sidr Asimi real 250 g</g:title>
+      <g:description>Miel de Sidr Asimi real 250 g. 0.75 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-sidr-asimi-real-250-g/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1036170524</g:id>
