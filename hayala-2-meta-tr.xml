@@ -4,7 +4,7 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 20:00:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:11:39 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -111,16 +111,16 @@
       <g:link>https://hayala.co/tr/kurutulmu-avokado-500-g/p441888257?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
-      <g:id>1079475470</g:id>
-      <g:title>Keten Tohumu - 500 g</g:title>
-      <g:description>Keten Tohumu - 500 g. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tr/keten-tohumu-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
       <g:id>1072059977</g:id>
       <g:title>Kurutulmuş Avokado 1 kg</g:title>
       <g:description>Kurutulmuş Avokado 1 kg. 1.5 kg.</g:description>
       <g:link>https://hayala.co/tr/kurutulmu-avokado-1-kg/p1072059977?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
+    <item>
+      <g:id>1079475470</g:id>
+      <g:title>Keten Tohumu - 500 g</g:title>
+      <g:description>Keten Tohumu - 500 g. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tr/keten-tohumu-500-g/p1079475470?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>655013926</g:id>
