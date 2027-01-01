@@ -4,10 +4,22 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 02:00:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:00:27 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1303028575</g:id>
+      <g:title>4 na Kahon ng Pampalasa sa Sopas</g:title>
+      <g:description>4 na Kahon ng Pampalasa sa Sopas. 1.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/4-na-kahon-ng-pampalasa-sa-sopas/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
+    <item>
+      <g:id>1718132750</g:id>
+      <g:title>Ekonomikong Set (Cardamom + Saffron + Pulot + Pampalasa + Pampalasa sa Sabaw)</g:title>
+      <g:description>Ekonomikong Set (Cardamom + Saffron + Pulot + Pampalasa + Pampalasa sa Sabaw). 3.0 kg.</g:description>
+      <g:link>https://hayala.co/tl/ekonomikong-set-cardamom-saffron-pulot-pampalasa-pampalasa-sa-sabaw/p1718132750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1053775856</g:id>
       <g:title>12 Pakete ng Super Nakhil na Safron × 1 Gramo (Kabuuan 12 Gramo)</g:title>
@@ -219,12 +231,6 @@
       <g:link>https://hayala.co/tl/3-lalagyan-ng-honey-drink-na-may-luya-lemon-at-turmeric/p1588483287?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
-      <g:id>1718132750</g:id>
-      <g:title>Ekonomikong Set (Cardamom + Saffron + Pulot + Pampalasa + Pampalasa sa Sabaw)</g:title>
-      <g:description>Ekonomikong Set (Cardamom + Saffron + Pulot + Pampalasa + Pampalasa sa Sabaw). 3.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/ekonomikong-set-cardamom-saffron-pulot-pampalasa-pampalasa-sa-sabaw/p1718132750?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
       <g:id>528140923</g:id>
       <g:title>Pangunahing Pampalasa, 12 Pakete + Kalahating Kilo ng Pritong Sibuyas</g:title>
       <g:description>Pangunahing Pampalasa, 12 Pakete + Kalahating Kilo ng Pritong Sibuyas. 1.6 kg.</g:description>
@@ -235,12 +241,6 @@
       <g:title>2 Pakete ng Super Nakhil na Safron × 5 Gramo (Kabuuan 10 Gramo)</g:title>
       <g:description>2 Pakete ng Super Nakhil na Safron × 5 Gramo (Kabuuan 10 Gramo). 0.51 kg.</g:description>
       <g:link>https://hayala.co/tl/2-pakete-ng-super-nakhil-na-safron-5-gramo-kabuuan-10-gramo/p1232653674?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1303028575</g:id>
-      <g:title>4 na Kahon ng Pampalasa sa Sopas</g:title>
-      <g:description>4 na Kahon ng Pampalasa sa Sopas. 1.0 kg.</g:description>
-      <g:link>https://hayala.co/tl/4-na-kahon-ng-pampalasa-sa-sopas/p1303028575?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1147148756</g:id>
