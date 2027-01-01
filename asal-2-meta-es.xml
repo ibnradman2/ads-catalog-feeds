@@ -4,10 +4,22 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 16:00:22 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:10:38 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1017059861</g:id>
+      <g:title>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol</g:title>
+      <g:description>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol. 2.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/oferta-de-1-kg-de-miel-de-comino-negro-1-kg-de-miel-de-flor-de-tr-bol/p1017059861?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1480885382</g:id>
+      <g:title>Miel de Sidr real Usaimi yemení 500 g</g:title>
+      <g:description>Miel de Sidr real Usaimi yemení 500 g. 1.0 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-usaimi-yemen-500-g/p1480885382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>523734598</g:id>
       <g:title>Cucharas de miel real de la Mezcla Real de Al Jabal</g:title>
@@ -639,12 +651,6 @@
       <g:link>https://asalaljebal.sa/es/oferta-plata-miel-de-la-selva-negra-miel-de-comino-negro-miel-de-flor-de-tr-bol/p987199113?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1017059861</g:id>
-      <g:title>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol</g:title>
-      <g:description>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol. 2.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/oferta-de-1-kg-de-miel-de-comino-negro-1-kg-de-miel-de-flor-de-tr-bol/p1017059861?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>486057126</g:id>
       <g:title>Miel de flor de trébol 1 kg</g:title>
       <g:description>Miel de flor de trébol 1 kg. 1.5 kg.</g:description>
@@ -949,12 +955,6 @@
       <g:title>Miel de Athel (Al Sal), 500 gramos</g:title>
       <g:description>Miel de Athel (Al Sal), 500 gramos. 1.0 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/miel-de-athel-al-sal-500-gramos/p1059074726?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1480885382</g:id>
-      <g:title>Miel de Sidr real Usaimi yemení 500 g</g:title>
-      <g:description>Miel de Sidr real Usaimi yemení 500 g. 1.0 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-sidr-real-usaimi-yemen-500-g/p1480885382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>2074483289</g:id>
