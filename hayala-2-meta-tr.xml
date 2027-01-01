@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 23:00:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 02:00:30 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1053775856</g:id>
+      <g:title>12 Paket Süper Negin Safran × 1 Gram (Toplam 12 Gram)</g:title>
+      <g:description>12 Paket Süper Negin Safran × 1 Gram (Toplam 12 Gram). 0.512 kg.</g:description>
+      <g:link>https://hayala.co/tr/12-paket-s-per-negin-safran-1-gram-toplam-12-gram/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tr_TR</g:override></item>
     <item>
       <g:id>2071592201</g:id>
       <g:title>Birinci Sınıf Amerikan Kakule No. 1 8 mm Kalınlık 2.5 Kilo Karton</g:title>
@@ -187,12 +193,6 @@
       <g:title>Safran Rendesi Metal Orta Boy</g:title>
       <g:description>Safran Rendesi Metal Orta Boy. 0.04 kg.</g:description>
       <g:link>https://hayala.co/tr/safran-rendesi-metal-orta-boy/p1087629233?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tr_TR</g:override></item>
-    <item>
-      <g:id>1053775856</g:id>
-      <g:title>12 Paket Süper Negin Safran × 1 Gram (Toplam 12 Gram)</g:title>
-      <g:description>12 Paket Süper Negin Safran × 1 Gram (Toplam 12 Gram). 0.512 kg.</g:description>
-      <g:link>https://hayala.co/tr/12-paket-s-per-negin-safran-1-gram-toplam-12-gram/p1053775856?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tr_TR</g:override></item>
     <item>
       <g:id>1038697929</g:id>
