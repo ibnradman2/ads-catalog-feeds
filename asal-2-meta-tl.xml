@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 23:10:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:40:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>595190855</g:id>
+      <g:title>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan</g:title>
+      <g:description>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/premium-na-pulot-ng-samra-shawka-10-kilo-galon-sa-presyong-pakyawan/p595190855?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1017059861</g:id>
       <g:title>Isang Kilo ng Black Seed Honey + Isang Kilo ng Clover Honey</g:title>
@@ -67,12 +73,6 @@
       <g:title>Premium Talh Honey 10 Kilo Galon sa Presyong Pakyawan</g:title>
       <g:description>Premium Talh Honey 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/premium-talh-honey-10-kilo-galon-sa-presyong-pakyawan/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>595190855</g:id>
-      <g:title>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan</g:title>
-      <g:description>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/premium-na-pulot-ng-samra-shawka-10-kilo-galon-sa-presyong-pakyawan/p595190855?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>1934538070</g:id>

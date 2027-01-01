@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 23:10:38 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:40:10 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>595190855</g:id>
+      <g:title>Miel de samar espinosa premium en galón de 10 kg a precio de mayorista</g:title>
+      <g:description>Miel de samar espinosa premium en galón de 10 kg a precio de mayorista. 10.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-samar-espinosa-premium-en-gal-n-de-10-kg-a-precio-de-mayorista/p595190855?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1017059861</g:id>
       <g:title>Oferta de 1 kg de miel de comino negro + 1 kg de miel de flor de trébol</g:title>
@@ -73,12 +79,6 @@
       <g:title>Miel de talh premium 10 kg en garrafa a precio de mayorista</g:title>
       <g:description>Miel de talh premium 10 kg en garrafa a precio de mayorista. 10.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/es/miel-de-talh-premium-10-kg-en-garrafa-a-precio-de-mayorista/p63390305?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>595190855</g:id>
-      <g:title>Miel de samar espinosa premium en galón de 10 kg a precio de mayorista</g:title>
-      <g:description>Miel de samar espinosa premium en galón de 10 kg a precio de mayorista. 10.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-samar-espinosa-premium-en-gal-n-de-10-kg-a-precio-de-mayorista/p595190855?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1934538070</g:id>
