@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 21:11:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:00:26 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -159,12 +159,6 @@
       <g:link>https://areesh.sa/zh/250/p1749454899?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
-      <g:id>83194573</g:id>
-      <g:title>白沙瓦西德尔蜂蜜5公斤</g:title>
-      <g:description>白沙瓦西德尔蜂蜜5公斤. 5.5 kg.</g:description>
-      <g:link>https://areesh.sa/zh/5/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
       <g:id>1225774404</g:id>
       <g:title>2公斤山地西德尔蜜</g:title>
       <g:description>2公斤山地西德尔蜜. 2.5 kg.</g:description>
@@ -175,6 +169,12 @@
       <g:title>野花蜂蜜2公斤</g:title>
       <g:description>野花蜂蜜2公斤. 2.5 kg.</g:description>
       <g:link>https://areesh.sa/zh/2/p643067018?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
+    <item>
+      <g:id>83194573</g:id>
+      <g:title>白沙瓦西德尔蜂蜜5公斤</g:title>
+      <g:description>白沙瓦西德尔蜂蜜5公斤. 5.5 kg.</g:description>
+      <g:link>https://areesh.sa/zh/5/p83194573?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1457720894</g:id>

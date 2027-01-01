@@ -4,7 +4,7 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 13:40:10 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:00:24 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -409,21 +409,6 @@
       <g:shipping_weight>7.5 kg</g:shipping_weight>
     <g:mpn>1718386524</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>600 o más</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>7kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
-      <guid isPermaLink="false">1212649180</guid>
-      <g:id>1212649180</g:id>
-      <g:title>Miel de anís 1 kg</g:title>
-      <g:description>Miel de anís 1 kg. Otras mieles. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/es/miel-de-an-s-1-kg/p1212649180?tax_profile=sa&amp;currency=SAR</g:link>
-      <g:image_link>https://cdn.salla.sa/mgEBE/TJJiNF8dJhJ7JJDvs2tScM2tbgbnWf2wf9q7fVI0.png</g:image_link>
-      <g:availability>in stock</g:availability>
-      <g:price>180.00 SAR</g:price>
-      <g:brand>Asal Aljebal</g:brand>
-      <g:condition>new</g:condition>
-      <g:is_bundle>no</g:is_bundle>
-      <g:item_group_id>0041049003</g:item_group_id>
-      <g:shipping_weight>1.5 kg</g:shipping_weight>
-    <g:mpn>1212649180</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
-    <item>
       <guid isPermaLink="false">640611244</guid>
       <g:id>640611244</g:id>
       <g:title>Miel de mejorana 2 kg</g:title>
@@ -438,6 +423,21 @@
       <g:item_group_id>0041018004</g:item_group_id>
       <g:shipping_weight>2.5 kg</g:shipping_weight>
     <g:mpn>640611244</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento D</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>300 a 599</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>2kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
+    <item>
+      <guid isPermaLink="false">1212649180</guid>
+      <g:id>1212649180</g:id>
+      <g:title>Miel de anís 1 kg</g:title>
+      <g:description>Miel de anís 1 kg. Otras mieles. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/es/miel-de-an-s-1-kg/p1212649180?tax_profile=sa&amp;currency=SAR</g:link>
+      <g:image_link>https://cdn.salla.sa/mgEBE/TJJiNF8dJhJ7JJDvs2tScM2tbgbnWf2wf9q7fVI0.png</g:image_link>
+      <g:availability>in stock</g:availability>
+      <g:price>180.00 SAR</g:price>
+      <g:brand>Asal Aljebal</g:brand>
+      <g:condition>new</g:condition>
+      <g:is_bundle>no</g:is_bundle>
+      <g:item_group_id>0041049003</g:item_group_id>
+      <g:shipping_weight>1.5 kg</g:shipping_weight>
+    <g:mpn>1212649180</g:mpn><g:google_product_category>4947</g:google_product_category><g:custom_label_0>Rendimiento C</g:custom_label_0><g:custom_label_1>Todo el año</g:custom_label_1><g:custom_label_2>100 a 299</g:custom_label_2><g:custom_label_3>Otras mieles</g:custom_label_3><g:unit_pricing_measure>1kg</g:unit_pricing_measure><g:unit_pricing_base_measure>1kg</g:unit_pricing_base_measure></item>
     <item>
       <guid isPermaLink="false">327789971</guid>
       <g:id>327789971</g:id>
