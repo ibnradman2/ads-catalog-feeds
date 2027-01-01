@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:36:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1659176580</g:id>
+      <g:title>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉</g:title>
+      <g:description>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/zh/4-2/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1395738330</g:id>
       <g:title>山地巢蜜 1250克</g:title>
@@ -61,12 +67,6 @@
       <g:title>松树蜂蜜 500克</g:title>
       <g:description>松树蜂蜜 500克. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/zh/500/p1392084004?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>zh_CN</g:override></item>
-    <item>
-      <g:id>1659176580</g:id>
-      <g:title>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉</g:title>
-      <g:description>4公斤天然西德尔蜂蜜 + 2公斤天然百花蜂蜜 + 赠品蜂花粉. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/zh/4-2/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>zh_CN</g:override></item>
     <item>
       <g:id>1000220080</g:id>

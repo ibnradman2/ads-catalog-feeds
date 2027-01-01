@@ -4,10 +4,16 @@
     <title>Product Feed - Store insafcompany.sa</title>
     <link>https://insafcompany.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Thu, 31 Dec 2026 15:01:06 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:36:28 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1659176580</g:id>
+      <g:title>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo</g:title>
+      <g:description>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo. 6.5 kg.</g:description>
+      <g:link>https://insafcompany.sa/es/oferta-de-invierno-4-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-p/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
     <item>
       <g:id>1395738330</g:id>
       <g:title>Miel de montaña en panal 1250 g</g:title>
@@ -61,12 +67,6 @@
       <g:title>Miel de pino 500 g</g:title>
       <g:description>Miel de pino 500 g. 1.0 kg.</g:description>
       <g:link>https://insafcompany.sa/es/miel-de-pino-500-g/p1392084004?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>1659176580</g:id>
-      <g:title>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo</g:title>
-      <g:description>Oferta de invierno: 4 kg de miel de Sidr natural + 2 kg de miel de flores natural + polen de abeja de regalo. 6.5 kg.</g:description>
-      <g:link>https://insafcompany.sa/es/oferta-de-invierno-4-kg-de-miel-de-sidr-natural-2-kg-de-miel-de-flores-natural-p/p1659176580?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1000220080</g:id>
