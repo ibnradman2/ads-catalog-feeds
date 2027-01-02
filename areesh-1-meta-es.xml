@@ -4,7 +4,7 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 02 Jan 2027 07:33:57 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
@@ -51,12 +51,6 @@
       <g:link>https://areesh.sa/es/miel-de-athl-salal-2-kg/p649125645?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
-      <g:id>1889402382</g:id>
-      <g:title>Miel de athl (salal) 1 kg</g:title>
-      <g:description>Miel de athl (salal) 1 kg. 1.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/miel-de-athl-salal-1-kg/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
       <g:id>557058910</g:id>
       <g:title>Miel de flor de trébol 1 kilo</g:title>
       <g:description>Miel de flor de trébol 1 kilo. 1.5 kg.</g:description>
@@ -67,6 +61,12 @@
       <g:title>Miel de Sidr Asimi real 250 g</g:title>
       <g:description>Miel de Sidr Asimi real 250 g. 0.75 kg.</g:description>
       <g:link>https://areesh.sa/es/miel-de-sidr-asimi-real-250-g/p427525089?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
+      <g:id>1889402382</g:id>
+      <g:title>Miel de athl (salal) 1 kg</g:title>
+      <g:description>Miel de athl (salal) 1 kg. 1.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/miel-de-athl-salal-1-kg/p1889402382?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>1036170524</g:id>
@@ -195,6 +195,12 @@
       <g:link>https://areesh.sa/es/garrafa-de-5-kg-de-miel-de-shawka-samra-premium/p2072608418?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
+      <g:id>982423131</g:id>
+      <g:title>Garrafa de 7 kilos de miel de comino negro</g:title>
+      <g:description>Garrafa de 7 kilos de miel de comino negro. 7.5 kg.</g:description>
+      <g:link>https://areesh.sa/es/garrafa-de-7-kilos-de-miel-de-comino-negro/p982423131?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>es_XX</g:override></item>
+    <item>
       <g:id>658291884</g:id>
       <g:title>Miel de Shawka Samra premium 2 kg</g:title>
       <g:description>Miel de Shawka Samra premium 2 kg. 2.5 kg.</g:description>
@@ -205,12 +211,6 @@
       <g:title>4 envases de miel de Habba Sawda (comino negro)</g:title>
       <g:description>4 envases de miel de Habba Sawda (comino negro). 2.0 kg.</g:description>
       <g:link>https://areesh.sa/es/4-envases-de-miel-de-habba-sawda-comino-negro/p893293328?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>es_XX</g:override></item>
-    <item>
-      <g:id>982423131</g:id>
-      <g:title>Garrafa de 7 kilos de miel de comino negro</g:title>
-      <g:description>Garrafa de 7 kilos de miel de comino negro. 7.5 kg.</g:description>
-      <g:link>https://areesh.sa/es/garrafa-de-7-kilos-de-miel-de-comino-negro/p982423131?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>es_XX</g:override></item>
     <item>
       <g:id>2132981371</g:id>
