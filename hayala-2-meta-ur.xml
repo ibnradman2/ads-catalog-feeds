@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 21:11:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:40:04 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2106298714</g:id>
+      <g:title>امریکی الائچی جمبو درجہ اول نمبر 2 موٹائی 7 ملی میٹر 5 کلو کارٹن</g:title>
+      <g:description>امریکی الائچی جمبو درجہ اول نمبر 2 موٹائی 7 ملی میٹر 5 کلو کارٹن. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/ur/2-7-5/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1038697929</g:id>
       <g:title>گفٹ باکس: فاخر امریکی الائچی + سپر نقیل زعفران + سنہری کھرل بطور تحفہ</g:title>
@@ -361,12 +367,6 @@
       <g:title>پسا ہوا لہسن 500 گرام</g:title>
       <g:description>پسا ہوا لہسن 500 گرام. 1.0 kg.</g:description>
       <g:link>https://hayala.co/ur/500/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>2106298714</g:id>
-      <g:title>امریکی الائچی جمبو درجہ اول نمبر 2 موٹائی 7 ملی میٹر 5 کلو کارٹن</g:title>
-      <g:description>امریکی الائچی جمبو درجہ اول نمبر 2 موٹائی 7 ملی میٹر 5 کلو کارٹن. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/ur/2-7-5/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>1665411110</g:id>

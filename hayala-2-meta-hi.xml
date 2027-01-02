@@ -4,10 +4,16 @@
     <title>Product Feed - Store hayala.co</title>
     <link>https://hayala.co</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 21:11:39 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 08:40:04 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>2106298714</g:id>
+      <g:title>प्रथम श्रेणी की जंबो अमेरिकन इलायची नंबर 2, 7 मिमी मोटाई, 5 किलो कार्टन</g:title>
+      <g:description>प्रथम श्रेणी की जंबो अमेरिकन इलायची नंबर 2, 7 मिमी मोटाई, 5 किलो कार्टन. 5.5 kg.</g:description>
+      <g:link>https://hayala.co/hi/2-7-5/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1038697929</g:id>
       <g:title>गिफ़्ट बॉक्स - प्रीमियम अमेरिकी इलायची + सुपर नक़ील केसर + उपहार में घिसनी</g:title>
@@ -373,12 +379,6 @@
       <g:title>पिसा लहसुन 500gm</g:title>
       <g:description>पिसा लहसुन 500gm. 1.0 kg.</g:description>
       <g:link>https://hayala.co/hi/500gm/p2006358433?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>2106298714</g:id>
-      <g:title>प्रथम श्रेणी की जंबो अमेरिकन इलायची नंबर 2, 7 मिमी मोटाई, 5 किलो कार्टन</g:title>
-      <g:description>प्रथम श्रेणी की जंबो अमेरिकन इलायची नंबर 2, 7 मिमी मोटाई, 5 किलो कार्टन. 5.5 kg.</g:description>
-      <g:link>https://hayala.co/hi/2-7-5/p2106298714?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1665411110</g:id>
