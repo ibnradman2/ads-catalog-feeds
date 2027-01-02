@@ -1,5 +1,7 @@
 # -*- coding: utf-8 -*-
 """عناوين ملف جوجل المحسّنة والملف التكميلي (من catalog_feed_proxy)."""
+import json
+import os
 import re
 import xml.etree.ElementTree as ET
 from defusedxml.ElementTree import fromstring as safe_fromstring
@@ -37,6 +39,28 @@ def better_title(title, brand, family):
     return t[:TITLE_MAX].strip()
 
 
+# تصحيح العنوان العربي لمنتج رفضه جوجل بسياسة خاطئة (P-3985، 2027-01-02): الملف نفسه الذي تقرؤه اللغات
+# (feed_english.TITLE_FIX)، بالمفتاح "<متجر>:ar:<المعرّف>". والمفتاح "<متجر>:ar:<المعرّف>:desc" قائمة [قديم، جديد]
+# تستبدل عبارة في الوصف المنشور. يغلب استثناء شريحة «أ»، لأن المرفوض لا يُعرض أصلًا.
+try:
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "title_fix.json"), encoding="utf-8") as _f:
+        AR_FIX = {k: v for k, v in json.load(_f).items() if ":ar:" in k}
+except (OSError, ValueError):
+    AR_FIX = {}
+
+
+def fix_rejected(it, store):
+    """يطبّق تصحيح المنتج المرفوض على عنصره. يعيد صحيحًا إن تغيّر شيء."""
+    key, changed = f"{store}:ar:{_text(it, 'id')}", False
+    el, title = it.find(G + "title"), AR_FIX.get(key)
+    if el is not None and title and el.text != title:
+        el.text, changed = title, True
+    de, pair = it.find(G + "description"), AR_FIX.get(key + ":desc")
+    if de is not None and pair and pair[0] in (de.text or ""):
+        de.text, changed = de.text.replace(pair[0], pair[1]), True
+    return changed
+
+
 def improve_titles(xml_bytes, store):
     """يحسّن عناوين ملف جوجل العربي خارج شريحة «أ». يعيد (xml، عدد المتغيّر، عيّنات قبل/بعد)."""
     root = safe_fromstring(xml_bytes)
@@ -44,6 +68,9 @@ def improve_titles(xml_bytes, store):
     n, samples = 0, []
     for it in root.findall(".//item"):
         el = it.find(G + "title")
+        if f"{store}:ar:{_text(it, 'id')}" in AR_FIX:
+            n += fix_rejected(it, store)
+            continue
         if el is None or not (el.text or "").strip() or tiers.get(_text(it, "id")) == "أ":
             continue
         old = el.text.strip()
