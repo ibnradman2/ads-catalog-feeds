@@ -4,10 +4,16 @@
     <title>Product Feed - Store areesh.sa</title>
     <link>https://areesh.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Fri, 01 Jan 2027 23:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:33:57 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1525447859</g:id>
+      <g:title>प्राकृतिक मोम वाला शहद 400 ग्राम</g:title>
+      <g:description>प्राकृतिक मोम वाला शहद 400 ग्राम. 0.9 kg.</g:description>
+      <g:link>https://areesh.sa/hi/400/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>979497193</g:id>
       <g:title>कश्मीरी सिदर शहद 500 ग्राम</g:title>
@@ -607,12 +613,6 @@
       <g:title>प्राकृतिक मोम वाला शहद 1250 ग्राम</g:title>
       <g:description>प्राकृतिक मोम वाला शहद 1250 ग्राम. 1.75 kg.</g:description>
       <g:link>https://areesh.sa/hi/1250/p2144586991?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1525447859</g:id>
-      <g:title>प्राकृतिक मोम वाला शहद 400 ग्राम</g:title>
-      <g:description>प्राकृतिक मोम वाला शहद 400 ग्राम. 0.9 kg.</g:description>
-      <g:link>https://areesh.sa/hi/400/p1525447859?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>1307810461</g:id>

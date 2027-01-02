@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 02 Jan 2027 06:36:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1590568579</g:id>
+      <g:title>ادرک، لیموں اور ہلدی والا شہد، 3 بوتلیں</g:title>
+      <g:description>ادرک، لیموں اور ہلدی والا شہد، 3 بوتلیں. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/ur/3/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>ur_PK</g:override></item>
     <item>
       <g:id>595190855</g:id>
       <g:title>فاخر سمرہ کانٹے کا شہد 10 کلو گیلن، تھوک قیمت پر</g:title>
@@ -1411,12 +1417,6 @@
       <g:title>سفید مجری شہد (مرڈیسیا) کے 2 ڈبے (500 گرام)</g:title>
       <g:description>سفید مجری شہد (مرڈیسیا) کے 2 ڈبے (500 گرام). 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/ur/2-500/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>ur_PK</g:override></item>
-    <item>
-      <g:id>1590568579</g:id>
-      <g:title>ادرک، لیموں اور ہلدی والا شہد، 3 بوتلیں</g:title>
-      <g:description>ادرک، لیموں اور ہلدی والا شہد، 3 بوتلیں. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/ur/3/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>ur_PK</g:override></item>
     <item>
       <g:id>345536874</g:id>

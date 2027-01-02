@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 02 Jan 2027 06:36:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1590568579</g:id>
+      <g:title>3 Bote ng Inuming Pulot na may Luya, Lemon at Turmeric</g:title>
+      <g:description>3 Bote ng Inuming Pulot na may Luya, Lemon at Turmeric. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/tl/3-bote-ng-inuming-pulot-na-may-luya-lemon-at-turmeric/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>tl_XX</g:override></item>
     <item>
       <g:id>595190855</g:id>
       <g:title>Premium na Pulot ng Samra Shawka 10 Kilo Galon sa Presyong Pakyawan</g:title>
@@ -1411,12 +1417,6 @@
       <g:title>Dalawang Pakete ng White Majra Honey (Mardisia) (500 gramo)</g:title>
       <g:description>Dalawang Pakete ng White Majra Honey (Mardisia) (500 gramo). 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/tl/dalawang-pakete-ng-white-majra-honey-mardisia-500-gramo/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>tl_XX</g:override></item>
-    <item>
-      <g:id>1590568579</g:id>
-      <g:title>3 Bote ng Inuming Pulot na may Luya, Lemon at Turmeric</g:title>
-      <g:description>3 Bote ng Inuming Pulot na may Luya, Lemon at Turmeric. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/tl/3-bote-ng-inuming-pulot-na-may-luya-lemon-at-turmeric/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>tl_XX</g:override></item>
     <item>
       <g:id>345536874</g:id>

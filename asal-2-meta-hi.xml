@@ -4,10 +4,16 @@
     <title>Product Feed - Store asalaljebal.sa</title>
     <link>https://asalaljebal.sa</link>
     <description>Product feed for AR language and SAR currency</description>
-    <lastBuildDate>Sat, 02 Jan 2027 06:36:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:40:02 GMT</lastBuildDate>
     <language>ar</language>
     <generator>Feed Service XML Generator v1.0</generator>
     <ttl>60</ttl>
+    <item>
+      <g:id>1590568579</g:id>
+      <g:title>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार</g:title>
+      <g:description>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार. 1.5 kg.</g:description>
+      <g:link>https://asalaljebal.sa/hi/3/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
+      <g:override>hi_IN</g:override></item>
     <item>
       <g:id>595190855</g:id>
       <g:title>प्रीमियम शौका (समर) शहद 10 किलो गैलन, थोक भाव में</g:title>
@@ -1417,12 +1423,6 @@
       <g:title>2 जार सफ़ेद मजरा शहद (मरडीसिया) (500 ग्राम)</g:title>
       <g:description>2 जार सफ़ेद मजरा शहद (मरडीसिया) (500 ग्राम). 1.5 kg.</g:description>
       <g:link>https://asalaljebal.sa/hi/2-500/p1862684535?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
-      <g:override>hi_IN</g:override></item>
-    <item>
-      <g:id>1590568579</g:id>
-      <g:title>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार</g:title>
-      <g:description>अदरक, नींबू और हल्दी वाला शहद ड्रिंक, 3 जार. 1.5 kg.</g:description>
-      <g:link>https://asalaljebal.sa/hi/3/p1590568579?tax_profile=sa&amp;currency=SAR&amp;utm_source={{site_source_name}}&amp;utm_medium=paid&amp;utm_campaign={{campaign.id}}&amp;utm_content={{adset.id}}&amp;utm_term={{ad.id}}</g:link>
       <g:override>hi_IN</g:override></item>
     <item>
       <g:id>345536874</g:id>
